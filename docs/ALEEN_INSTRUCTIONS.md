@@ -2,22 +2,21 @@
 
 Your responsibility is **Gemma 4 31B Instruct generation and RunPod environment reporting**. We are extending the existing [llm-spoken-conversation repository](https://github.com/diyarh26/llm-spoken-conversation), keeping its paired topics, personas, prompts, and original results.
 
-## Current pause on agent runs
+## A3 and A4 runs are open
 
-Diyar has paused **A3/C3 and A4/C4** while the team reviews whether the implementation matches the intended agent experiment. A3/A4 are the poster names for C3/C4 in the code. Do not start, resume, or schedule C3/C4 GPU pilots or production. If either is running, interrupt that process with Ctrl+C in its tmux session, keep completed files and logs, and report the completed IDs to Diyar. Do not delete outputs or stop another person's job.
+A3 and A4 on the poster are C3 and C4 in the code. Start with the development pilot in the [shared agent run guide](AGENT_RUNS.md), then use the reviewed settings for production. A5, where two agents decide when to speak and can listen while the other speaks, is a separate follow-up.
 
-The active commands below run **C1 and C2 only**. C3/C4 remain available in the code for review and deterministic tests. Resume them only after Diyar explicitly lifts this pause; the decided model pairings remain unchanged.
+The C1/C2 commands in this guide cover the original Gemma assignment. Use the shared agent guide for the additional C3/C4 conditions.
 
 ## Your assignment
 
 | Item | Your setting |
 | --- | --- |
 | Model | `google/gemma-4-31B-it` |
-| Active architectures | C1 and C2 only |
-| Paused architectures | A3/C3 and A4/C4; no pilot or production runs yet |
-| Prompt levels | P0, P1, P2 |
+| Active architectures | C1, C2, C3 and C4 |
+| Prompt levels | P0 through P2 for the main comparison, P3 for the C3/C4 listener test |
 | Production conversations | Existing 50 IDs in `generation/target_ids.json` |
-| Production total | 6 active conditions x 50 = 300 conversations |
+| Production total | 300 C1/C2 and 400 C3/C4 conversations |
 | Development conversations | Existing five `dev_ids` in the same manifest |
 | Branch | `aleen/gemma4-generation` |
 | Production output | `data/generated_workshop/gemma4-31b-it/` |
@@ -34,7 +33,7 @@ C4 pairings are now decided by the team:
 | Sham | Qwen ↔ Gemma | Qwen3.5-9B | Gemma 4 31B Instruct |
 | Aleen | Gemma ↔ OLMo | Gemma 4 31B Instruct | OLMo 3 Instruct |
 
-For execution, the commands use the listed order as A/B, consistent with the earlier proposed assignments. The pairing decision does not itself specify counterbalancing; do not add reversed runs unless the team records that extension. Your C4 uses `google/gemma-4-31B-it` for ParticipantA and `allenai/Olmo-3-7B-Instruct` for ParticipantB. After the pause is lifted, C4 would add 150 conversations across the three prompts. C3 would add another 150. Those 300 agent conversations are excluded from your current active assignment of 300 C1/C2 conversations. The directory slug identifies your assigned batch; C4 records must identify both models explicitly.
+Use `google/gemma-4-31B-it` for both speakers in C3 and for ParticipantA in C4. Use `allenai/Olmo-3-7B-Instruct` for ParticipantB in C4. Keep the listed A/B order. C3 and C4 each have 150 main-comparison conversations and 50 P3 listener-test conversations. The directory slug identifies the assigned batch, and C4 records identify both models.
 
 The commercial model and base-model test remain separate assignments.
 
@@ -42,7 +41,7 @@ The commercial model and base-model test remain separate assignments.
 
 The shared update now provides model selection, native model/processor loading, thinking-off controls, private raw-response traces, immutable model revisions, per-conversation seeds, atomic saves, and run manifests. The original released dataset is protected from new generation writes.
 
-Local automated tests and CPU checks do not verify GPU memory, quantized loading, runtime, or generated conversation quality. Complete the preflight and the active C1/C2 development pilot below before production. A3/C3 and A4/C4 remain paused.
+Local automated tests and CPU checks do not verify GPU memory, quantized loading, runtime, or generated conversation quality. Complete preflight and the development pilot for each architecture before its production run.
 
 Each condition has a `run_manifest.meta` file. Resuming with a different model revision, precision, seed, source code, environment, input data, or decoding configuration fails rather than mixing results. Preserve this manifest with the condition files. Raw prompts/responses, including retries, are saved under `_private/generation_raw/<run_id>/`; back them up privately because P2 prompts contain licensed examples.
 
@@ -80,8 +79,8 @@ SSH command: [paste the command with my own host, port, and local key path]
 Project path on the Pod: /workspace/llm-spoken-conversation
 Read my assigned guide from this repository.
 First check the connection, nvidia-smi, disk space, Git branch, and Python environment.
-Prepare and run the C1/C2 development pilot after the required preflight checks pass.
-C3/A3 and C4/A4 are paused; do not run them.
+Prepare and run the assigned development pilots after preflight passes.
+For C3/C4, use the shared instructions in docs/AGENT_RUNS.md.
 Use my agreed spending limit. Keep long runs in tmux and preserve all completed files.
 ```
 
@@ -231,9 +230,9 @@ Next check the actual checkpoint configs, native templates, and installed model-
 python generation/preflight.py --owner aleen
 ```
 
-This downloads small configuration/tokenizer/processor files, not model weights. It also checks the assigned C4 partner's template for future compatibility; it does not run paused C3/C4 conversations. Its private report `_private/preflight-aleen.json` records immutable checkpoint revisions used by the commands below. Keep the same report from pilot through production; do not rerun it to silently change revisions mid-experiment.
+This downloads small configuration/tokenizer/processor files, not model weights. It checks both assigned checkpoints and their native templates. GPU generation is checked in the pilot. Its private report `_private/preflight-aleen.json` records immutable checkpoint revisions used by the commands below. Keep the same report from pilot through production; do not rerun it to silently change revisions mid-experiment.
 
-## 5. Run the development pilot
+## 5. Run the C1/C2 development pilot
 
 Confirm the active scripts expose model and runtime options:
 
@@ -276,7 +275,7 @@ done
 
 Detach with **Ctrl+B**, then **D**. Reconnect with `tmux attach -t gemma4-31b-it`. Detaching does not stop the run.
 
-The active development pilot is 30 conversations: C1/C2 x three prompts x five development IDs. C3/C4 are paused, including their GPU pilots. Before letting it finish unattended, inspect the first outputs with Diyar:
+The C1/C2 development pilot covers 30 conversations across three prompts and five development IDs. For C3/C4, use the [shared agent run guide](AGENT_RUNS.md) with `OWNER=aleen`. Before letting it finish unattended, inspect the first outputs with Diyar:
 
 - The recorded model is your assigned checkpoint.
 - C1 contains a parseable full dialogue; C2 contains single spoken turns.
@@ -289,7 +288,7 @@ A weird conversation is not automatically an implementation failure. Preserve it
 
 Send Diyar the code commit, environment, pilot counts, runtime, memory use, and representative issues before production. Agree the frozen configuration and expected cost.
 
-## 6. Generate your 300 active production conversations
+## 6. Generate your 300 C1/C2 production conversations
 
 Use the same code commit and frozen configuration verified in the pilot. Run inside tmux with the agreed environment active:
 
@@ -332,7 +331,7 @@ from generation.sampling import load_target_ids
 root = Path("data/generated_workshop/gemma4-31b-it")
 targets = set(load_target_ids())
 expected_conditions = {f"C{a}-P{p}" for a in (1, 2) for p in (0, 1, 2)}
-assert {p.name for p in root.iterdir() if p.is_dir()} == expected_conditions
+assert expected_conditions <= {p.name for p in root.iterdir() if p.is_dir()}
 for condition in sorted(expected_conditions):
     paths = list((root / condition).glob("*.json"))
     assert {int(p.stem) for p in paths} == targets, condition
@@ -349,7 +348,7 @@ for condition in sorted(expected_conditions):
         else:
             assert record["turns"] and all(turn[1].strip() for turn in record["turns"]), path
     print(condition, len(paths), "files OK")
-print("300 active files passed basic validation. Manual review and run-metadata checks still required.")
+print("300 C1/C2 files passed basic validation. Manual review and run-metadata checks still required.")
 PY
 ```
 
@@ -398,12 +397,12 @@ Confirm the generated files and report are backed up outside the Pod and pushed 
 - [ ] Shared code is pulled, CPU preflight passes, and the GPU pilot environment is verified.
 - [ ] Metadata and two P2 examples pass the preflight check.
 - [ ] Development pilot is reviewed and production settings are frozen.
-- [ ] All six active C1/C2 conditions contain the same 50 production IDs.
-- [ ] Your 300 active conversations pass basic checks and sample review.
+- [ ] All six C1/C2 conditions contain the same 50 production IDs.
+- [ ] Your 300 C1/C2 conversations pass basic checks and sample review.
 - [ ] Your run report records versions, settings, failures, and cost.
 - [ ] Outputs are backed up and a pull request is open.
 - [ ] RunPod compute is shut down after backup.
-- [ ] No A3/C3 or A4/C4 GPU jobs run while the agent review is pending.
+- [ ] The 400 C3/C4 files pass the [shared agent validation](AGENT_RUNS.md#validate-and-report).
 
 ## References
 

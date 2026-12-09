@@ -2,7 +2,7 @@
 
 The study's central safeguard against circular evaluation: no prompt in the main design
 (P0-P2) ever names or shows the listener behaviour that is measured. P3 is the one
-exploratory condition that shows it on purpose, and is reported separately."""
+exploratory condition that explicitly permits a listener-only turn."""
 
 from __future__ import annotations
 
@@ -76,9 +76,13 @@ def test_p2_differs_from_p1_only_by_the_examples(personas, fake_fewshot):
         assert " ".join(instruction_text(p2).split()) == " ".join(p1.split())
 
 
-def test_p3_is_the_declared_exception(personas, monkeypatch):
-    monkeypatch.setattr(templates, "_p3_fewshot_block", lambda: "")
-    assert any(MEASURED.search(p) for p in all_prompts("P3", *personas))
+def test_p3_adds_only_listener_permission_to_p1(personas):
+    p1 = all_prompts("P1", *personas)
+    p3 = all_prompts("P3", *personas)
+    permission = f" {templates.P3_LISTENER_OPTION}"
+    assert sum(prompt.count(permission) for prompt in p3) == 3
+    assert [prompt.replace(permission, "") for prompt in p3] == p1
+    assert not any(MEASURED.search(prompt) for prompt in p3)
 
 
 def test_persona_cards_are_seeded_and_stable(personas):

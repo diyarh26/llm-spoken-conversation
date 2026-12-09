@@ -199,9 +199,10 @@ The full protocol, including every declared caveat, is in **[docs/methods.md](do
 
 **Workshop extension:** [Sham's run guide](docs/SHAM_INSTRUCTIONS.md) and
 [Aleen's run guide](docs/ALEEN_INSTRUCTIONS.md) cover the new models, GitHub, RunPod,
-preflight checks and development pilots. **C3/A3 and C4/A4 GPU runs are currently paused**
-for agent-design review; the active assignment is C1/C2 × P0–P2 × 50 IDs = 300 calls per
-teammate. The original 600 released calls remain under `data/generated/`.
+preflight checks and development pilots. **C3/A3 and C4/A4 runs are open.** The
+[shared agent run guide](docs/AGENT_RUNS.md) covers the matched P0–P2 comparison and
+the separate P3 listener test. A5 will explore agents that choose when to speak and can
+listen while the other speaks. The original 600 released calls remain under `data/generated/`.
 
 New runs accept `--model`, `--precision`, `--revision` and `--seed`; C4 accepts two
 model names and revisions. Each condition saves a run manifest and refuses mixed-model
@@ -209,7 +210,7 @@ or mixed-settings resumes. Raw prompts and responses stay in gitignored `_privat
 Start with `python generation/preflight.py --owner sham` (or `aleen` / `diyar`) after
 installing `environment/workshop-requirements.txt` and extracting `swda.zip` with
 `python -m zipfile -e swda.zip data/switchboard`. This checks native templates without downloading weights; GPU loading and memory
-still require a pilot. `make generate` now defaults to C1/C2 only and writes to
+still require a pilot. `make generate` defaults to C1–C4 across P0–P2 and writes to
 `data/generated_reproduction/`; use the teammate guides for workshop output locations.
 
 ```bash
