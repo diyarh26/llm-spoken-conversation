@@ -2,22 +2,21 @@
 
 Your responsibility is **Qwen3.5-9B generation and output completeness**. We are extending the existing [llm-spoken-conversation repository](https://github.com/diyarh26/llm-spoken-conversation), keeping its paired topics, personas, prompts, and original results.
 
-## Current pause on agent runs
+## A3 and A4 runs are open
 
-Diyar has paused **A3/C3 and A4/C4** while the team reviews whether the implementation matches the intended agent experiment. A3/A4 are the poster names for C3/C4 in the code. Do not start, resume, or schedule C3/C4 GPU pilots or production. If either is running, interrupt that process with Ctrl+C in its tmux session, keep completed files and logs, and report the completed IDs to Diyar. Do not delete outputs or stop another person's job.
+A3 and A4 on the poster are C3 and C4 in the code. Start with the development pilot in the [shared agent run guide](AGENT_RUNS.md), then use the reviewed settings for production. A5, where two agents decide when to speak and can listen while the other speaks, is a separate follow-up.
 
-The active commands below run **C1 and C2 only**. C3/C4 remain available in the code for review and deterministic tests. Resume them only after Diyar explicitly lifts this pause; the decided model pairings remain unchanged.
+Your C1/C2 Qwen batch is already in [PR #10](https://github.com/diyarh26/llm-spoken-conversation/pull/10). Use that batch for C1/C2 and continue with the agent conditions below.
 
 ## Your assignment
 
 | Item | Your setting |
 | --- | --- |
 | Model | `Qwen/Qwen3.5-9B` |
-| Active architectures | C1 and C2 only |
-| Paused architectures | A3/C3 and A4/C4; no pilot or production runs yet |
-| Prompt levels | P0, P1, P2 |
+| Active architectures | C3 and C4 |
+| Prompt levels | P0 through P2 for the main comparison, P3 for the C3/C4 listener test |
 | Production conversations | Existing 50 IDs in `generation/target_ids.json` |
-| Production total | 6 active conditions x 50 = 300 conversations |
+| Production total | 400 new C3/C4 conversations |
 | Development conversations | Existing five `dev_ids` in the same manifest |
 | Branch | `sham/qwen35-generation` |
 | Production output | `data/generated_workshop/qwen35-9b/` |
@@ -34,7 +33,7 @@ C4 pairings are now decided by the team:
 | Sham | Qwen ↔ Gemma | Qwen3.5-9B | Gemma 4 31B Instruct |
 | Aleen | Gemma ↔ OLMo | Gemma 4 31B Instruct | OLMo 3 Instruct |
 
-For execution, the commands use the listed order as A/B, consistent with the earlier proposed assignments. The pairing decision does not itself specify counterbalancing; do not add reversed runs unless the team records that extension. Your C4 uses `Qwen/Qwen3.5-9B` for ParticipantA and `google/gemma-4-31B-it` for ParticipantB. After the pause is lifted, C4 would add 150 conversations across the three prompts. C3 would add another 150. Those 300 agent conversations are excluded from your current active assignment of 300 C1/C2 conversations. The directory slug identifies your assigned batch; C4 records must identify both models explicitly.
+Use `Qwen/Qwen3.5-9B` for both speakers in C3 and for ParticipantA in C4. Use `google/gemma-4-31B-it` for ParticipantB in C4. Keep the listed A/B order. C3 and C4 each have 150 main-comparison conversations and 50 P3 listener-test conversations. The directory slug identifies the assigned batch, and C4 records identify both models.
 
 The commercial model and base-model test remain separate assignments.
 
@@ -42,7 +41,7 @@ The commercial model and base-model test remain separate assignments.
 
 The shared update now provides model selection, native model/processor loading, thinking-off controls, private raw-response traces, immutable model revisions, per-conversation seeds, atomic saves, and run manifests. The original released dataset is protected from new generation writes.
 
-Local automated tests and CPU checks do not verify GPU memory, quantized loading, runtime, or generated conversation quality. Complete the preflight and the active C1/C2 development pilot below before production. A3/C3 and A4/C4 remain paused.
+Local automated tests and CPU checks do not verify GPU memory, quantized loading, runtime, or generated conversation quality. Complete preflight and the development pilot for each architecture before its production run.
 
 Each condition has a `run_manifest.meta` file. Resuming with a different model revision, precision, seed, source code, environment, input data, or decoding configuration fails rather than mixing results. Preserve this manifest with the condition files. Raw prompts/responses, including retries, are saved under `_private/generation_raw/<run_id>/`; back them up privately because P2 prompts contain licensed examples.
 
@@ -80,8 +79,8 @@ SSH command: [paste the command with my own host, port, and local key path]
 Project path on the Pod: /workspace/llm-spoken-conversation
 Read my assigned guide from this repository.
 First check the connection, nvidia-smi, disk space, Git branch, and Python environment.
-Prepare and run the C1/C2 development pilot after the required preflight checks pass.
-C3/A3 and C4/A4 are paused; do not run them.
+Prepare and run the assigned development pilots after preflight passes.
+For C3/C4, use the shared instructions in docs/AGENT_RUNS.md.
 Use my agreed spending limit. Keep long runs in tmux and preserve all completed files.
 ```
 
@@ -109,7 +108,7 @@ df -h /workspace
 
 If a command is missing, have Diyar update the shared template/setup recipe. Record the selected template and GPU in your report. Do not assume closing the browser stops billing.
 
-Qwen/Qwen3.5-9B is the post-trained checkpoint; do not substitute a base checkpoint or a differently sized Qwen model. Its official example uses a multimodal model/processor interface even though our experiment is text-only. Diyar must verify that the shared loader supports it; changing only the model name in the old loader is insufficient.
+Qwen/Qwen3.5-9B is the post-trained checkpoint; use this exact model. The shared loader uses its native processor for text-only generation. Preflight checks the native template and the pilot verifies generation on your GPU.
 
 Confirm and record its thinking/reasoning setting with Diyar. Only spoken dialogue should enter the conversation history and metrics. Preserve any reasoning separately in private raw diagnostics, and report leakage instead of silently deleting it. Do not let hidden reasoning consume the spoken-output budget without recording what happened.
 
@@ -229,133 +228,11 @@ Next check the actual checkpoint configs, native templates, and installed model-
 python generation/preflight.py --owner sham
 ```
 
-This downloads small configuration/tokenizer/processor files, not model weights. It also checks the assigned C4 partner's template for future compatibility; it does not run paused C3/C4 conversations. Its private report `_private/preflight-sham.json` records immutable checkpoint revisions used by the commands below. Keep the same report from pilot through production; do not rerun it to silently change revisions mid-experiment.
+This downloads small configuration/tokenizer/processor files, not model weights. It checks both assigned checkpoints and their native templates. GPU generation is checked in the pilot. Its private report `_private/preflight-sham.json` records immutable checkpoint revisions used by the commands below. Keep the same report from pilot through production; do not rerun it to silently change revisions mid-experiment.
 
-## 5. Run the development pilot
+## 5–7. Pilot, generate, and validate C3/C4
 
-Confirm the active scripts expose model and runtime options:
-
-```bash
-python generation/generate_c1.py --help
-python generation/generate_c2.py --help
-```
-
-If `--model` is absent, your checkout is outdated. Update it before running these commands.
-
-Start a persistent terminal for the active C1/C2 pilot:
-
-```bash
-tmux new -s qwen35-9b
-```
-
-Inside tmux, enter the repo, activate the agreed environment, and run the following block. It uses the existing development IDs, not production IDs, and stops on the first failed command.
-
-```bash
-(
-set -euo pipefail
-mkdir -p _private/logs
-MODEL_REVISION=$(python -c 'import json; print(json.load(open("_private/preflight-sham.json"))["models"][0]["revision"])')
-DEV_IDS=$(python -c 'from generation.sampling import load_dev_ids; print(",".join(map(str, load_dev_ids())))')
-for prompt in P0 P1 P2; do
-  for arch in c1 c2; do
-    python -u "generation/generate_${arch}.py" \
-      --model "Qwen/Qwen3.5-9B" \
-      --revision "$MODEL_REVISION" \
-      --precision nf4 --thinking off --seed 20261115 \
-      --prompt "$prompt" \
-      --ids "$DEV_IDS" \
-      --out-root "_private/pilots/qwen35-9b" \
-      2>&1 | tee -a "_private/logs/qwen35-9b-pilot.log"
-  done
-
-done
-)
-```
-
-Detach with **Ctrl+B**, then **D**. Reconnect with `tmux attach -t qwen35-9b`. Detaching does not stop the run.
-
-The active development pilot is 30 conversations: C1/C2 x three prompts x five development IDs. C3/C4 are paused, including their GPU pilots. Before letting it finish unattended, inspect the first outputs with Diyar:
-
-- The recorded model is your assigned checkpoint.
-- C1 contains a parseable full dialogue; C2 contains single spoken turns.
-- P2 actually includes both examples, and each architecture has the intended view.
-- No reasoning or assistant commentary enters spoken history.
-- Token-cap hits, retries, and empty outputs are recorded; record observed peak memory in your report.
-- Short acknowledgments remain possible under the shared decoding settings.
-
-A weird conversation is not automatically an implementation failure. Preserve it and report it. If settings or code change after the pilot, use a new pilot output directory so resumability does not reuse the old run.
-
-Send Diyar the code commit, environment, pilot counts, runtime, memory use, and representative issues before production. Agree the frozen configuration and expected cost.
-
-## 6. Generate your 300 active production conversations
-
-Use the same code commit and frozen configuration verified in the pilot. Run inside tmux with the agreed environment active:
-
-```bash
-(
-set -euo pipefail
-mkdir -p _private/logs
-MODEL_REVISION=$(python -c 'import json; print(json.load(open("_private/preflight-sham.json"))["models"][0]["revision"])')
-for prompt in P0 P1 P2; do
-  for arch in c1 c2; do
-    python -u "generation/generate_${arch}.py" \
-      --model "Qwen/Qwen3.5-9B" \
-      --revision "$MODEL_REVISION" \
-      --precision nf4 --thinking off --seed 20261115 \
-      --prompt "$prompt" \
-      --out-root "data/generated_workshop/qwen35-9b" \
-      2>&1 | tee -a "_private/logs/qwen35-9b-production.log"
-  done
-
-done
-)
-```
-
-Without `--ids` or `--n`, the scripts use all 50 committed targets. Prompt-outer ordering completes an architecture comparison at each prompt level first.
-
-After a disconnect, reattach to tmux before starting another process. If the process actually stopped, rerun the same block with the same settings and output root. Existing completed IDs are skipped. Never run two jobs that write the same output directory.
-
-Do not use `make generate` or the original `run_all.sh` for this assignment unless Diyar has explicitly updated them for these model-specific runs: the original versions target the old experiment.
-
-## 7. Validate and review your results
-
-This checks file coverage, required identity fields, and basic nonempty output using the existing JSON format:
-
-```bash
-python - <<'PY'
-import json
-from pathlib import Path
-from generation.sampling import load_target_ids
-
-root = Path("data/generated_workshop/qwen35-9b")
-targets = set(load_target_ids())
-expected_conditions = {f"C{a}-P{p}" for a in (1, 2) for p in (0, 1, 2)}
-assert {p.name for p in root.iterdir() if p.is_dir()} == expected_conditions
-for condition in sorted(expected_conditions):
-    paths = list((root / condition).glob("*.json"))
-    assert {int(p.stem) for p in paths} == targets, condition
-    for path in paths:
-        record = json.loads(path.read_text(encoding="utf-8"))
-        assert record["condition"] == condition, path
-        assert record["conversation_no"] == int(path.stem), path
-        assert record["architecture"] == condition.split("-")[0], path
-        assert record["prompt_level"] == condition.split("-")[1], path
-        models = {record["model"]} if "model" in record else set(record["models"].values())
-        assert models == {"Qwen/Qwen3.5-9B"}, path
-        if condition.startswith("C1-"):
-            assert record["raw_output"].strip(), path
-        else:
-            assert record["turns"] and all(turn[1].strip() for turn in record["turns"]), path
-    print(condition, len(paths), "files OK")
-print("300 active files passed basic validation. Manual review and run-metadata checks still required.")
-PY
-```
-
-This is a basic check, not the full scientific evaluation. Review a sample from every condition and ask Aleen to review some of yours. Report cap hits, retries, parsing problems, and unusual dialogue without replacing difficult cases.
-
-Your extra responsibility is completeness. After your run, use the validation block above and review Aleen's summary against the same 50 IDs. Report missing IDs, duplicate jobs, wrong model identities, failed parsing, and token-cap hits. Do not remove odd or unnatural conversations to make the dataset look better.
-
-Do not overwrite the original `data/generated/` or `results/`. Some existing analysis scripts hardcode those original paths; Diyar will handle adapting and combining the workshop analyses.
+Use the [shared agent run guide](AGENT_RUNS.md) with `OWNER=sham`. Review the pilot with Diyar and record the production counts and model assignments in your run report. Your completeness check also covers Aleen’s outputs against the same 50 target IDs. Report missing IDs, wrong model identities, parsing failures, and token-cap hits. Preserve unusual conversations for review.
 
 ## 8. Write your run report and push your work
 
@@ -375,7 +252,7 @@ After each completed condition, back up outputs off the Pod. When ready to submi
 
 ```bash
 git status --short
-git add data/generated_workshop/qwen35-9b/ reports/qwen35-9b-run.md
+git add data/generated_workshop/qwen35-9b/C3-P*/ data/generated_workshop/qwen35-9b/C4-P*/ reports/qwen35-9b-run.md
 git diff --cached --stat
 git diff --cached --name-only
 git commit -m "data: add Sham's qwen35-9b workshop generation results"
@@ -396,12 +273,12 @@ Confirm the generated files and report are backed up outside the Pod and pushed 
 - [ ] Shared code is pulled, CPU preflight passes, and the GPU pilot environment is verified.
 - [ ] Metadata and two P2 examples pass the preflight check.
 - [ ] Development pilot is reviewed and production settings are frozen.
-- [ ] All six active C1/C2 conditions contain the same 50 production IDs.
-- [ ] Your 300 active conversations pass basic checks and sample review.
+- [ ] All eight C3/C4 conditions contain the same 50 production IDs.
+- [ ] Your 400 new C3/C4 conversations pass validation and sample review.
 - [ ] Your run report records versions, settings, failures, and cost.
 - [ ] Outputs are backed up and a pull request is open.
 - [ ] RunPod compute is shut down after backup.
-- [ ] No A3/C3 or A4/C4 GPU jobs run while the agent review is pending.
+- [ ] The 400 C3/C4 files pass the [shared agent validation](AGENT_RUNS.md#validate-and-report).
 
 ## References
 

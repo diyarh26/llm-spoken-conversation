@@ -10,6 +10,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 from analysis.swda import fewshot_examples, load_metadata, make_personas
 from generation.run_context import ROOT, atomic_json, package_versions
+from generation.runner import PROMPT_LEVELS
 from generation.sampling import load_manifest
 from prompts.templates import assign_cards, build_agent, build_c1, build_c2
 
@@ -57,7 +58,7 @@ def check_template(name, manifest, metadata):
     assign_cards(a, b, cno)
     history = [("ParticipantA", "Hello!"), ("ParticipantB", "Hello!")]
     counts = []
-    for level in ("P0", "P1", "P2"):
+    for level in PROMPT_LEVELS:
         views = [
             build_c1(level, a, b, topic, prompt, conversation_no=cno),
             build_c2(level, a, b, topic, prompt, history, "ParticipantA", 40, cno),

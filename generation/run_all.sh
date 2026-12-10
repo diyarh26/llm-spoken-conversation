@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Generation batch into a separate reproduction directory (never the released data).
-# C3/A3 and C4/A4 are paused; defaults run only C1/C2 across P0-P2.
+# Workshop C3/C4 runs use the model assignments in docs/AGENT_RUNS.md.
 #
 # Default order is PROMPT-OUTER (all four architectures at P0, then P1, then P2) — deliberately.
 # The run takes days; if it dies or we run out of time, a prompt-outer partial leaves a
@@ -20,7 +20,7 @@ MODEL_B=${MODEL_B:-mistralai/Mistral-7B-Instruct-v0.2}
 OUT_ROOT=${OUT_ROOT:-data/generated_reproduction}
 LOG=${LOG:-_private/logs/run_all.log}
 mkdir -p "$(dirname "$LOG")"
-CONDS=${CONDS:-"C1-P0 C2-P0 C1-P1 C2-P1 C1-P2 C2-P2"}
+CONDS=${CONDS:-"C1-P0 C2-P0 C3-P0 C4-P0 C1-P1 C2-P1 C3-P1 C4-P1 C1-P2 C2-P2 C3-P2 C4-P2"}
 
 for cond in $CONDS; do
   arch=$(echo "${cond%-*}" | tr '[:upper:]' '[:lower:]')
