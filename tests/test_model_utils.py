@@ -73,6 +73,7 @@ def test_native_template_disables_thinking_and_uses_neutral_sampling(backend):
     template = next(value for label, value in calls if label == "template")
     generated = next(value for label, value in calls if label == "generate")
     assert template["enable_thinking"] is False
+    assert template["tokenize"] is True
     assert generated["top_k"] == 0 and generated["min_p"] == 0.0
     assert info["raw_output"] == "Yeah."
 

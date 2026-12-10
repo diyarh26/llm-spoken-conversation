@@ -165,9 +165,7 @@ def _p1_style() -> str:
 
 # P3 (exploratory, INSTRUCTED — listener-gap test, outside the non-circular P0–P2 design):
 # P1 plus ONE sentence that explicitly permits a listener-only turn. It shows no example
-# and quotes no measured form, so P3−P1 isolates the effect of permission alone. If
-# listener turns stay near zero under P3, the gap is not a prompting artefact. Reported
-# as instructed, never as emergent.
+# and quotes no measured form, so P3−P1 estimates the effect of this instruction.
 P3_LISTENER_OPTION = (
     "Whenever someone would really just be listening while the other person talks, their "
     "turn can be nothing more than a brief listener response of a word or two, and then "
