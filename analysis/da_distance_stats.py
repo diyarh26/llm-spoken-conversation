@@ -46,7 +46,9 @@ def coarse_counts(fine_labels: list[str]) -> np.ndarray:
     return np.array([counts.get(act, 0) for act in COARSE_LABELS], dtype=float)
 
 
-def bootstrap_ci(values: list[float], reps: int = REPS, seed: int = SEED) -> tuple[float, float, float]:
+def bootstrap_ci(
+    values: list[float], reps: int = REPS, seed: int = SEED
+) -> tuple[float, float, float]:
     arr = np.asarray(values, dtype=float)
     rng = np.random.default_rng(seed)
     means = rng.choice(arr, size=(reps, len(arr)), replace=True).mean(axis=1)
@@ -54,28 +56,47 @@ def bootstrap_ci(values: list[float], reps: int = REPS, seed: int = SEED) -> tup
     return float(arr.mean()), float(lo), float(hi)
 
 
-def load_labels(cache_path: pathlib.Path, generated_root: pathlib.Path) -> tuple[list[dict], list[dict]]:
+def load_labels(
+    cache_path: pathlib.Path, generated_root: pathlib.Path
+) -> tuple[list[dict], list[dict]]:
     """Return (generated rows, human rows) with fine labels, matched to the files on disk."""
     cache = json.loads(cache_path.read_text(encoding="utf-8"))
-    by_key = {(row["condition"], int(row["conversation_no"])): row["fine_labels"] for row in cache["generated"]}
+    by_key = {
+        (row["condition"], int(row["conversation_no"])): row["fine_labels"]
+        for row in cache["generated"]
+    }
     generated = []
     for conv in load_generated(generated_root):
         labels = by_key.get((conv.condition, conv.conversation_no))
         if labels is None:
-            raise KeyError(f"cache has no labels for {conv.condition}/{conv.conversation_no}; rerun dialogue_acts.py")
-        generated.append({"condition": conv.condition, "conversation_no": conv.conversation_no, "labels": labels})
-    human = [{"condition": "SB", "conversation_no": int(r["conversation_no"]), "labels": r["fine_labels"]}
-             for r in cache["human"]]
+            raise KeyError(
+                f"cache has no labels for {conv.condition}/{conv.conversation_no}; rerun dialogue_acts.py"
+            )
+        generated.append(
+            {"condition": conv.condition, "conversation_no": conv.conversation_no, "labels": labels}
+        )
+    human = [
+        {
+            "condition": "SB",
+            "conversation_no": int(r["conversation_no"]),
+            "labels": r["fine_labels"],
+        }
+        for r in cache["human"]
+    ]
     return generated, human
 
 
 def eta_squared(table) -> dict[str, float]:
     total = float(table["sum_sq"].sum())
-    return {name: float(table.loc[name, "sum_sq"]) / total for name in table.index if name != "Residual"}
+    return {
+        name: float(table.loc[name, "sum_sq"]) / total for name in table.index if name != "Residual"
+    }
 
 
 def main(argv: list[str] | None = None) -> None:
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("--generated-root", type=pathlib.Path, required=True)
     ap.add_argument("--cache", type=pathlib.Path, required=True)
     ap.add_argument("--out-dir", type=pathlib.Path, required=True)
@@ -94,13 +115,20 @@ def main(argv: list[str] | None = None) -> None:
         if not r["labels"]:
             continue
         arch, _, prompt = r["condition"].partition("-")
-        rows.append({
-            "condition": r["condition"], "architecture": arch, "prompt": prompt or "-",
-            "conversation_no": r["conversation_no"], "n_units": len(r["labels"]),
-            "distance": js_divergence(coarse_counts(r["labels"]), reference),
-        })
+        rows.append(
+            {
+                "condition": r["condition"],
+                "architecture": arch,
+                "prompt": prompt or "-",
+                "conversation_no": r["conversation_no"],
+                "n_units": len(r["labels"]),
+                "distance": js_divergence(coarse_counts(r["labels"]), reference),
+            }
+        )
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    with (args.out_dir / "da_distance_per_conversation.csv").open("w", newline="", encoding="utf-8") as f:
+    with (args.out_dir / "da_distance_per_conversation.csv").open(
+        "w", newline="", encoding="utf-8"
+    ) as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0]))
         writer.writeheader()
         writer.writerows(rows)
@@ -110,9 +138,19 @@ def main(argv: list[str] | None = None) -> None:
     print(f"{'condition':10s} {'n':>5s} {'units':>6s} {'mean':>7s}  95% CI")
     for cond, group in sorted(df.groupby("condition"), key=lambda kv: (kv[0] != "SB", kv[0])):
         mean, lo, hi = bootstrap_ci(group["distance"].tolist(), args.reps)
-        summary.append({"condition": cond, "n": len(group), "median_units": float(group["n_units"].median()),
-                        "mean_distance": mean, "ci_lo": lo, "ci_hi": hi})
-        print(f"{cond:10s} {len(group):5d} {group['n_units'].median():6.0f} {mean:7.3f}  [{lo:.3f}, {hi:.3f}]")
+        summary.append(
+            {
+                "condition": cond,
+                "n": len(group),
+                "median_units": float(group["n_units"].median()),
+                "mean_distance": mean,
+                "ci_lo": lo,
+                "ci_hi": hi,
+            }
+        )
+        print(
+            f"{cond:10s} {len(group):5d} {group['n_units'].median():6.0f} {mean:7.3f}  [{lo:.3f}, {hi:.3f}]"
+        )
     with (args.out_dir / "da_distance_summary.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=list(summary[0]))
         writer.writeheader()
@@ -121,17 +159,24 @@ def main(argv: list[str] | None = None) -> None:
     design = df[(df["condition"] != "SB") & df["prompt"].isin(MAIN_PROMPTS)].copy()
     design["log_units"] = np.log(design["n_units"])
     results = {}
-    for name, formula in (("plain", "distance ~ C(architecture) * C(prompt)"),
-                          ("length_controlled", "distance ~ C(architecture) * C(prompt) + log_units")):
+    for name, formula in (
+        ("plain", "distance ~ C(architecture) * C(prompt)"),
+        ("length_controlled", "distance ~ C(architecture) * C(prompt) + log_units"),
+    ):
         table = anova_lm(smf.ols(formula, data=design).fit(), typ=2)
         eta = eta_squared(table)
-        results[name] = {"n": len(design), "formula": formula,
-                         "anova": {idx: {k: float(v) for k, v in row.items()} for idx, row in table.iterrows()},
-                         "eta_squared": eta}
+        results[name] = {
+            "n": len(design),
+            "formula": formula,
+            "anova": {idx: {k: float(v) for k, v in row.items()} for idx, row in table.iterrows()},
+            "eta_squared": eta,
+        }
         print(f"\n=== {name}: {formula}  (n={len(design)}, P0-P2) ===")
         print(table.to_string())
         print("eta^2:", {k: round(v, 3) for k, v in eta.items()})
-    (args.out_dir / "da_distance_anova.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
+    (args.out_dir / "da_distance_anova.json").write_text(
+        json.dumps(results, indent=2), encoding="utf-8"
+    )
 
 
 if __name__ == "__main__":
