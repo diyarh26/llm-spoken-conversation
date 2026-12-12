@@ -1,6 +1,6 @@
 # Dialogue-act structural signature
 
-This rerun compares 1,155 Switchboard conversations (223,606 gold utterance units) with 400 generated conversations. Generated turns are split into sentence units before tagging.
+This rerun compares 1,155 Switchboard conversations (223,606 gold utterance units) with 800 generated conversations. Generated turns are split into sentence units before tagging.
 
 ## Three views
 
@@ -20,4 +20,4 @@ DialogTag `distilbert-base-uncased` was retained after a timeboxed Hugging Face 
 
 The text-only cross-check is especially important for listener feedback: it finds 19.1% short lexical backchannels in humans, while generated conditions range from 0.0% to 4.1%. DialogTag assigns substantially more generated backchannels, so the deficit is not an artifact of relying on its labels.
 
-Noise floors use 1,000 seeded multinomial bootstrap draws from tagger-human units, matched separately to each condition's classified-unit count (seed 20260714). The label cache contains labels, IDs, fingerprints, and aggregate confusion only—never Switchboard or generated transcript text. This run created fresh predictions.
+Noise floors use 1,000 seeded multinomial bootstrap draws from tagger-human units, matched separately to each condition's classified-unit count (seed 20260714). The label cache contains labels, IDs, fingerprints, and aggregate confusion only—never Switchboard or generated transcript text. This run reused the cache.
