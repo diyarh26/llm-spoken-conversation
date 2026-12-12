@@ -1,0 +1,179 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3676,
+  "topic": "Movies",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER THOUGHT ABOUT THE LAST FEW MOVIES THEY SAW. WHAT MOVIES HAVE YOU SEEN LATELY?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 51,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey, how's it going? What have you seen lately?"
+    ],
+    [
+      "ParticipantB",
+      "Not too bad, thanks. Honestly? I haven't been to a theater in a while, but I just watched that new *Twisters* movie on cable. It was... alright. A bit loud, you know? What about you? Seen anything good?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, *Twisters*? That sounds intense. I saw that one a few weeks ago with my nephew, and honestly, it was way too loud for me. My ears were ringing for a day. How did you like it?"
+    ],
+    [
+      "ParticipantB",
+      "Right? I felt the same way. I mean, I like a good spectacle, but it felt like they were just cranking the volume to hide the plot. I didn't hate it, but I wasn't exactly blown away. You take a nephew, you probably had to keep an eye on him the whole time too, huh?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly! I had to keep upping the pace just to keep him awake, lol. Anyway, on a slightly lighter note, I finally watched *Dune: Part Two* last weekend. That one was actually pretty solid. Just epic visuals and some deep stuff about choices and destiny. Have you seen that one yet?"
+    ],
+    [
+      "ParticipantB",
+      "No, I haven't. I keep hearing about it, though. I'm not usually one for the heavy sci-fi stuff, but I do love a movie that actually looks like it cost a lot of money to make, you know? Like, real sets and not just everything being a green screen. Was it actually a good story, or just a lot of sand and shouting?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, the story was actually really good! It's got this whole vibe about family and responsibility that hits hard. Definitely not just sand, though\u2014there's a lot of emotional weight to it. You should probably check it out if you like big budgets."
+    ],
+    [
+      "ParticipantB",
+      "Hmm. Family and responsibility... yeah, that usually hits home. I might give it a shot then. I'm a sucker for a story that actually has some meat on the bones. You seen anything else lately, or just the big blockbusters?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, mostly the big stuff lately, but I also caught this weird little indie film called *The Last Station* that was playing in a theater downtown. Super quiet, slow, and really weirdly moving. Reminded me a bit of that time I got stuck in a small town during a snowstorm and just sat by a fireplace reading all night. Did you ever have a moment like that where a simple, low-key thing hit you harder than a blockbuster?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, absolutely. I remember watching this old black-and-white movie\u2014I think it was *12 Angry Men*\u2014years ago when my sister was going through a really rough patch with the law. Just people talking in a room, you know? No explosions, no fancy effects. But man, it just gutted me. It made me realize how much a person's perspective can change everything. Those quiet ones... they just stick with you longer."
+    ],
+    [
+      "ParticipantA",
+      "That sounds intense. Yeah, the quiet ones always hit harder in my experience. Reminds me of that time I watched a play in college and sat there crying for an hour after. Weird, huh? Anyway, *12 Angry Men* is a classic for sure. You ever see it, or just heard about it?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, I definitely saw it. I mean, I told you it gutted me\u2014I watched the whole thing. It's one of those movies where you don't even realize you're holding your breath until the credits roll. Not weird at all to cry after a play, by the way. Some stories just get under your skin."
+    ],
+    [
+      "ParticipantA",
+      "Totally makes sense. It's those quiet moments that really get under your skin. Anyway, since you're thinking of checking out *Dune*, I'll let you know if I hear any good news about it. Thanks for the chat!"
+    ],
+    [
+      "ParticipantB",
+      "Sounds good! I'll look forward to hearing if it's actually worth the time. It was nice talking to you. Take care!"
+    ],
+    [
+      "ParticipantA",
+      "You too, man. Catch ya later!"
+    ]
+  ],
+  "n_turns": 17,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2487666764,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

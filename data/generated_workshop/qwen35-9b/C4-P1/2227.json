@@ -1,0 +1,179 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Nice to hear your voice. So, what shows have you been watching lately? I'm trying to figure out what you like."
+    ],
+    [
+      "ParticipantB",
+      "Um, mostly just reality stuff and some procedurals. I'm kind of into those cooking competitions\u2014you know, the ones where they have like twenty minutes to make something fancy? It's just kind of relaxing after a long shift. How about you?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. Actually, I'm kind of into them too, mostly just to see the stress tests. But honestly, I don't really dig the \"fancy\" stuff that much; sometimes I feel like they're trying too hard. What exactly are you watching?"
+    ],
+    [
+      "ParticipantB",
+      "Right? Like, some of that stuff looks more like a science project than actual food. I've been watching *Chopped* lately. I love the chaos of it, but the judges can be so mean sometimes. It's kind of wild. What's your go-to show when you just want to zone out?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, the judges can be brutal. I actually went through a phase of watching that, but then I got bored. Now I mostly just zone out with something like *The Office* or maybe *Modern Family*\u2014just people making mistakes and trying to fix them. It feels more... real, you know? Less like a lab experiment and more like life. You?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, totally. I love *The Office*. I actually have this thing where I watch it whenever I'm stressed at work. Like, I'm a supervisor at a factory, and some days it's just... absolute madness. I remember this one time a conveyor belt jammed and everyone just started arguing instead of fixing it, and I literally thought, \"This is exactly like a scene from Dunder Mifflin.\" It's the only way to keep from losing it. Do you have a favorite character?"
+    ],
+    [
+      "ParticipantA",
+      "That's wild, man. I've seen things like that too. Sometimes I feel like I'm managing a whole economy, not just a factory. Jim is definitely my go-to for just laughing, but honestly, Dwight's the one I relate to. It's weird because he's so intense and obsessed with rules, just like me with my safety checks. Does Dwight's obsession with regulations annoy you, or do you kind of get it?"
+    ],
+    [
+      "ParticipantB",
+      "I mean, I get it. I really do. Like, if someone skips a safety step on my line, it's not just a rule\u2014it's a huge deal. But then there's the other side where he's just... a lot. I think I'm kind of split on it. Like, I love the order, but the intensity can be exhausting. Do you actually like the rules, or do you just feel like you have to be the one enforcing them?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I think I just feel like I have to be the one enforcing them. Sometimes I wonder if the rules are just excuses so I don't have to deal with people freaking out. But if I let stuff slide, accidents happen, and that's the last thing I want. Do you ever wish you could just relax on the rules, or do you need them to sleep at night?"
+    ],
+    [
+      "ParticipantB",
+      "I mean, honestly? Both. Like, some days I just want to tell everyone to chill and figure it out themselves, but then I think about the liability and I'm like... nope. I actually had a close call a few months back where someone ignored a lockout tag, and it was terrifying. I didn't sleep for a week after that. So now I'm kind of that person. Does that make me sound like a total buzzkill?"
+    ],
+    [
+      "ParticipantA",
+      "Not at all. Honestly, I think that makes you a hero. It's scary stuff you deal with every day. Sometimes I actually wish I had a little more leniency, but I guess I'm just too scared of the consequences. Anyway, enough about factory drama. What else do you watch besides *Chopped* and *The Office*?"
+    ],
+    [
+      "ParticipantB",
+      "Thanks, I appreciate that. Um... let's see. I've been getting into some of those true crime documentaries lately. The ones where they try to solve old cold cases? I don't know, there's something about the puzzle part of it that I like. Do you like that kind of stuff, or is it too heavy for you?"
+    ],
+    [
+      "ParticipantA",
+      "True crime? That's a bit dark for me, man. I'm too tired for that after a shift. I think I'll stick to my sitcoms and maybe a little bit of *Chopped* just to see the crazy."
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. I get it. Sometimes you just need something that doesn't make you think too hard, right? I'll probably stick to my documentaries, but I'm definitely going back to *The Office* tonight. It was nice chatting with you!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same here. You keep that stuff in your head, you'd never sleep. So, *The Office* it is for me tonight. Thanks for talking, man. Take care."
+    ]
+  ],
+  "n_turns": 17,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2421467246,
+  "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+  "run": {
+    "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:35:01.325496+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

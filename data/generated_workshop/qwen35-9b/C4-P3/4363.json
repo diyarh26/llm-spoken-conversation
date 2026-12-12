@@ -1,0 +1,175 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey, how's it going?"
+    ],
+    [
+      "ParticipantB",
+      "Pretty good. Just finishing up with a customer's car. You?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, just finished shelving some returns. Weird day for a librarian, huh?"
+    ],
+    [
+      "ParticipantB",
+      "Haha, I bet. Librarian, huh? That's cool. So, uh, did you get the prompt too? About the football stuff?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, yeah. Though I gotta admit, football? Kinda hits a weird spot for me. It's got the strategy and the history, but... the whole physical aspect? A little rough on the nerves sometimes. You know what I mean?\n\nAnyway, who are you rooting for this year? And honestly, where do you think they're headed? Are they going to make the playoffs?"
+    ],
+    [
+      "ParticipantB",
+      "I get that. I mean, I see people come into the shop with injuries from playing in beer leagues, so I get the \"rough\" part. But for me, that's kind of the point, you know?\n\nAs for who I'm rooting for... gotta go with the Steelers. Always have. Honestly? I think they're gonna struggle a bit this year, but I still think they'll scrape into the playoffs. They always find a way to just barely make it. What about you? You got a team, or do you just like the strategy side of it?"
+    ],
+    [
+      "ParticipantA",
+      "That's a tough call on the Steelers, honestly. I've never really cared much for Pittsburgh, so I'll just stick to the strategy side myself. I actually think they might stumble a bit harder than you said, maybe miss the playoffs entirely? What about you, how do you think they'll make it?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know, man... it's just a feeling. Like, they've always had that grit, you know? Even when they look like trash on paper, they just... figure it out. I can't really explain it, but they've just always been that way. \n\nBut hey, if you're into the strategy, who's a team you actually respect? Like, who do you think is actually running a smart game right now?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that grit thing... honestly, that's exactly why I made my choice years ago. You know who I'm watching? The Patriots. Not because they're undefeated, but because their offense is just... tight. Like, mathematically tight. It's all about the clock management and the situational stuff. I actually think they're going to be a dark horse this year. What do you think?"
+    ],
+    [
+      "ParticipantB",
+      "The Pats, huh? I mean, I get the math part, but I don't know. They feel a bit too... I don't know, robotic? I've always felt like they're missing that spark that makes a team actually dangerous when things go sideways. \n\nYou really think they're a dark horse? Like, actually contending for a title?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I think so. Maybe not a title shot, but definitely top 5? The young guys are just clicking better than I expected. Look, I gotta go, but I'm definitely with you on the Steelers having that something special, even if they struggle a bit."
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. It was cool chatting with you! Good luck with the books and all that. Take it easy."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same here. Nice talking to ya."
+    ],
+    [
+      "ParticipantB",
+      "Later. Bye."
+    ]
+  ],
+  "n_turns": 16,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2557284031,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

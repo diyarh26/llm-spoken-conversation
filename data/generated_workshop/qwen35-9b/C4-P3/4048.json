@@ -1,0 +1,195 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4048,
+  "topic": "Drug Testing",
+  "sb_prompt": "HOW DO YOU FEEL ABOUT THE PRACTICE OF SOME COMPANIES OR GOVERNMENT AGENCIES TESTING EMPLOYEES OR PROSPECTIVE EMPLOYEES FOR DRUGS?  IS RANDOM SPOT TESTING JUSTIFIED?  WHAT LIMITS SHOULD THERE BE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 28,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 40,
+    "education": "a college degree",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so I was thinking, I get tested at work sometimes, but honestly, it feels weird. Like, why do they care if I had coffee this morning?"
+    ],
+    [
+      "ParticipantB",
+      "Right? I mean, the \"coffee\" thing is funny, but I get what you mean about it feeling weird. It's just... invasive, you know? Like, it's a bit of a trust issue right out of the gate. Do you do the random kind, or is it just when you first started?"
+    ],
+    [
+      "ParticipantA",
+      "It's random. Mostly. Just feels like they're fishing for trouble, not really looking for safety."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. That's the part that gets me. Like, if you're doing your job well and you're not a danger to anyone, why does it matter? I'm a teacher, and we have our own set of rules, but I've always felt that the \"random\" approach just creates this atmosphere of suspicion. It doesn't actually help people who might be struggling with an addiction, either\u2014it just makes them hide it better. Do you feel like it actually makes your workplace safer, or is it just a box they're checking?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I dunno. My boss says it's for safety, but nobody ever gets fired for it. Feels like they just want to be seen as \"doing something."
+    ],
+    [
+      "ParticipantB",
+      "That's usually how it goes. Just corporate theater. It's like they're more worried about a potential lawsuit than they are about the actual people working for them. I actually had a close friend go through this a few years back\u2014he was dealing with some heavy stuff and tried to get help, but he was terrified the testing would catch him before he could even get into a program. It just... it pushes people into a corner. Do you think there's any version of it that actually makes sense, or is the whole thing just a waste of time?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, maybe spot testing makes sense for safety-critical jobs like truck driving, but for most of us? Nah, feels like a waste of time and just breeds fear."
+    ],
+    [
+      "ParticipantB",
+      "Totally. I'm with you. Like, if you're operating a crane or performing surgery, yeah, okay, I get it. But for an office job or a classroom? It's just overkill. It's like they're treating everyone like a liability instead of a person. Do you think there should be a law against it for certain types of jobs, or is that getting too far into it?"
+    ],
+    [
+      "ParticipantA",
+      "Probably shouldn't be banned outright, but maybe only for those high-risk jobs. If the company isn't going to take action when they find something, why bother testing at all?"
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, if the policy is \"we test you, but we don't actually do anything,\" then it's just a power trip. It's just... awkward. It makes the whole relationship between the boss and the employee feel transactional and cold. Have you ever actually seen someone get flagged, or is it all just a quiet thing where nobody talks about it?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, my ex-partner got flagged once when I worked at a bank. Nobody said anything, but they put her on a 6-month suspension. It was just... chilling. I never saw anyone fired, though. Just the quiet side-eye."
+    ],
+    [
+      "ParticipantB",
+      "Man, that's rough. The \"quiet side-eye\" is almost worse than just getting fired, honestly. It's that feeling of being judged by everyone without even knowing exactly what's going on. It just turns the workplace into this weird, judgmental environment. Did she ever feel like she could actually talk to them about it, or was it just \"take the suspension and shut up\"?"
+    ],
+    [
+      "ParticipantA",
+      "She tried talking to HR, but it was all, \"We can't discuss that.\" Feels like a dead end, honestly."
+    ],
+    [
+      "ParticipantB",
+      "Typical HR. \"We can't discuss it\" is basically their catchphrase for \"we're protecting the company, not you.\" It's so frustrating because it leaves the person just hanging there, totally powerless. It really just reinforces the idea that the whole process isn't about health or safety, it's about liability. Do you think things would be better if companies focused more on support and less on the \"gotcha\" aspect?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I guess that would be better. Like, if they just offered help without the testing, maybe people wouldn't feel so scared to ask."
+    ],
+    [
+      "ParticipantB",
+      "Right? Imagine if the first reaction was, \"Hey, you seem like you're struggling, how can we help?\" instead of \"Give us a sample and we'll tell you if you're in trouble.\" It would be a total shift in culture. But I guess that requires actually caring about the employees, which isn't always the priority. Anyway, I feel like we're pretty much on the same page with this. It's just a messy system."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, totally. Just... feels like we're both stuck in the same boat, huh?"
+    ],
+    [
+      "ParticipantB",
+      "Pretty much. It's one of those things where you just have to nod and go along with it, even if it feels completely wrong. Well, it was actually really nice chatting with you about this. Good luck with the next \"random\" test, whenever it happens."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same. Guess I'll just hope my next one clears me. Thanks for talking, man."
+    ]
+  ],
+  "n_turns": 21,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 22795543,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

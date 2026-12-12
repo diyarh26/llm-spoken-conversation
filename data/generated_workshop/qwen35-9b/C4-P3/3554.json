@@ -1,0 +1,191 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3554,
+  "topic": "Exercise And Fitness",
+  "sb_prompt": "DO YOU DO ANY EXERCISE REGULARLY TO MAINTAIN YOUR HEALTH OR FITNESS LEVEL?  IF SOOR DO IT AS A TASK?  COMPARE YOUR HABITS AND YOUR MOTIVES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a nurse",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, I was just wondering, do you do any exercise regularly? I know I do, mostly just walking the dog, but I always feel like I should be sweating a bit more than I am. What about you?"
+    ],
+    [
+      "ParticipantB",
+      "Not really, no. I mean, I'm on my feet all day at the hospital, so I get plenty of steps in, but as for like... actual workouts? Nah. Not really my thing."
+    ],
+    [
+      "ParticipantA",
+      "Ah, that makes sense. The constant movement must keep you pretty loose, I guess. I was actually thinking about that this morning\u2014I feel so stiff after sitting in front of a spreadsheet all day, I really want to do something to shake it out, but honestly, just the walk is the only thing I've managed to stick to for years. Do you ever feel that way, where you just need to move a bit more than you're currently doing?"
+    ],
+    [
+      "ParticipantB",
+      "Nah, not really. If anything, by the time I get home, I just want to crash. Like, totally out. I get the stiff feeling from sitting, sure, but for me, the idea of adding *more* activity on purpose just feels... I don't know, kind of pointless?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. Honestly, part of me thinks that's the healthiest option\u2014resting is rest. But then another part of me feels like I'm just building up this layer of tension and I'll pay for it later with back pain or something. It's such a mixed feeling, actually. I want to be fitter, but the idea of a gym or a strict schedule just feels so unappealing to me. What do you think? Do you ever worry that you're missing out on something by not doing anything?"
+    ],
+    [
+      "ParticipantB",
+      "Not really. I mean, I get why people do it, but I've seen people go way too far with it. Like, obsessing over every calorie and every mile... it just seems exhausting. I had someone close to me get really into that \"fitness\" lifestyle and it honestly just ended up making them miserable. So, yeah, I'm good just keeping it simple."
+    ],
+    [
+      "ParticipantA",
+      "That's fair. Honestly, hearing about your friend... that sounds like a nightmare. I can totally see where you're coming from. I suppose my walking just keeps me from getting totally sedentary, even if it's not exactly \"fitness\" in the traditional sense."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, walking the dog is actually doing something. It's just... natural, you know? Not some chore you have to check off a list."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. It's just natural stuff. No lists, no timers, no pressure. It's actually pretty nice when it's not a task."
+    ],
+    [
+      "ParticipantB",
+      "Right? Like, once you start tracking it or making it a \"goal,\" it just stops being enjoyable. It becomes work. And I already have enough of that."
+    ],
+    [
+      "ParticipantA",
+      "Totally agree. The moment it feels like homework, I bail. Just gotta breathe and move, I guess."
+    ],
+    [
+      "ParticipantB",
+      "Pretty much. Just keep it simple."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sounds like the perfect balance. No pressure at all, just keeping things loose."
+    ],
+    [
+      "ParticipantB",
+      "For sure. Anyway, it was cool chatting with you."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same. Thanks for chatting."
+    ],
+    [
+      "ParticipantB",
+      "No problem. Take it easy!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, you too. Bye!"
+    ],
+    [
+      "ParticipantB",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 884723102,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

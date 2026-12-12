@@ -1,0 +1,183 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2452,
+  "topic": "Middle East",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER THINKS ABOUT CURRENT US POLICY IN THE MIDDLE EAST. SHOULD US POLICY BE CHANGED OR NOT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 31,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 2,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so what's your take on what's actually happening out there?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know, man. Seems like a mess. I feel like we're just throwing money and people into a hole that never fills up, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sounds about right. I'm at a shop fixing cars, honestly, and I feel like the same thing happens here\u2014people are stuck in a system and we just keep trying to force it to work with band-aids. But I don't know if changing the policy is the answer, or if we just need to stop pretending it's working in the first place. What do you think?"
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, why keep doing the same thing and expecting it to go differently? I actually had a cousin who spent a year over there... he came back completely different. Just burned out. He told me it felt like they were just playing a game of whack-a-mole with the problems. So yeah, I'm skeptical that just \"tweaking\" the policy does anything. You think we should just pull out entirely?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I guess I'd rather see the troops come home and we focus on fixing things right here at home first. I mean, I'm just a mechanic, so I'm not an expert on foreign policy, but I see the same kind of burnout in my own town with the kids these days. Everyone's just stressed out. What about you? Did your cousin come back with any ideas on how we should actually handle it, or was he just pretty bummed out?"
+    ],
+    [
+      "ParticipantB",
+      "Mostly just bummed. He didn't really have a \"plan,\" if you know what I mean. He just kept saying that we don't understand the culture over there and we never will. Like, we're trying to build a house on a foundation that's already crumbled. So he didn't have any grand ideas, just... a lot of frustration."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's rough. It feels like throwing good money after bad sometimes. I mean, I've seen people get hurt fixing cars too, trying to fix things that aren't broken or just can't be fixed. What do you think we should do instead? Just pull the plug?"
+    ],
+    [
+      "ParticipantB",
+      "I mean, probably. I'm not saying we just flip a switch and disappear overnight, but... I don't know. Maybe just let them figure it out? It feels like the more we try to \"help,\" the more we just make things worse. Do you think we'd actually be safer if we just stepped back?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, maybe. I mean, if we just focus on fixing our own roads and bridges here instead of trying to fix everything everywhere, maybe we'd feel safer. But honestly, I'm not sure stepping back would make us safer if there's nothing else we do. I guess I just don't know the answer either."
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. I don't think anyone really does, honestly. The people in charge act like they've got it all figured out, but looking at it from where I'm standing... it just looks like a lot of guessing."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. It's like when you try to fix a car and you just guess at what's wrong instead of actually checking the engine. You end up wasting time and maybe making it worse. I guess I just hope someone actually knows what they're doing before they send people over there to start guessing."
+    ],
+    [
+      "ParticipantB",
+      "Right on. It's a hell of a way to run things. Anyway, I gotta get back to a job I'm working on, but it was cool talking to you."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, no problem. Thanks for calling, I'm glad we talked about it."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, for sure. Take it easy."
+    ],
+    [
+      "ParticipantA",
+      "You too, take care."
+    ],
+    [
+      "ParticipantB",
+      "Bye."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2787087674,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

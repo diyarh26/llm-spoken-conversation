@@ -1,0 +1,191 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2993,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so I was thinking about buying a car next. Maybe something a little more reliable than my current beat-up sedan. But I'm kind of torn between saving up for a nicer one or just keeping it simple. What about you?"
+    ],
+    [
+      "ParticipantB",
+      "I feel that. I'm in a similar spot, actually. I've got a truck right now, but it's starting to give me some trouble. I'm thinking about maybe getting another pickup\u2014something newer\u2014but man, the prices these days are just... they're crazy. I don't know if I can justify spending that much on something that's basically just a tool for work. What about you? You looking for something for commuting or just getting around?"
+    ],
+    [
+      "ParticipantA",
+      "I mean, mostly commuting, I guess. I don't have kids or anything, so I don't need the hauling power. But honestly, a sedan just seems so... vulnerable. Like, what if I hit a pothole? Or get into an accident? Then I feel so exposed. But then I also don't want to spend $50,000 on something I'll just drive to the bank and home. It feels like a waste, you know?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. The safety thing is a big deal. I actually had a cousin who got into a bad wreck in a smaller car a few years back, and it... well, it didn't go great. He's okay now, but it definitely changed how I look at it. Like, you want to feel solid on the road, right? But you're right about the waste. I mean, fifty grand is just insane for a daily driver. Do you think you'd consider something like a smaller SUV? Like a middle ground?"
+    ],
+    [
+      "ParticipantA",
+      "Maybe, yeah. Something smaller than a full-size truck but definitely safer than my old sedan. I just don't want to go too big or it'll be hard to park at the bank. I guess I'll look into that."
+    ],
+    [
+      "ParticipantB",
+      "Right, parking is a nightmare once you go too big. I've had a couple of close calls myself trying to squeeze into tight spots with the truck. So, uh... do you think you'd go for something brand new, or are you thinking used?"
+    ],
+    [
+      "ParticipantA",
+      "Used, definitely. I mean, if I'm just saving money, why pay full price for a car that's going to depreciate just as fast? But I'd want it to be in really good shape, not some lemon."
+    ],
+    [
+      "ParticipantB",
+      "That's the gamble, right? That's the part that gets me. I mean, I can fix most things myself since I'm a carpenter and I've got some tools, but you never really know what the last guy did to it. Or if they just ignored a weird noise until it became a huge problem. Do you have anyone who can look at a car for you, or are you just trusting the dealership?"
+    ],
+    [
+      "ParticipantA",
+      "I usually just trust the dealership. I mean, I don't know the first thing about engines. If I find a used one with a warranty, I'll probably stick with that to be safe. Though I guess if I saved enough for a down payment, maybe I'd look at a trusted mechanic? But that feels like a whole other hassle."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it is a hassle. I get that. But man, dealerships... I don't know. I've always had a bit of a weird feeling about 'em. Like they're just trying to push the one they can't sell. I mean, the warranty is a nice safety net, for sure, but it's usually just to make you feel better about the price. Do you feel like you're getting a fair deal when you go in there, or do you feel like you're being played?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I've been to a few different places. One guy was pretty honest, but then another one tried to upsell me on an extended warranty that I definitely didn't need just because I was a single woman buying a used car. It felt like they were counting on me not knowing much. So yeah, sometimes I feel played, sometimes I feel okay. It's just... hard to tell who's telling the truth until you look under the hood."
+    ],
+    [
+      "ParticipantB",
+      "That's just... that's garbage. Really. Like, just because you aren't a mechanic doesn't mean you're a pushover. That kind of stuff makes me want to avoid the lot entirely. It's a shame because you're just trying to get a reliable ride and some guy thinks he can play you. Did you end up calling him out on it, or did you just walk away?"
+    ],
+    [
+      "ParticipantA",
+      "I didn't buy it. I just walked away and called a different place. I think I'm lucky if I don't get stuck with a lemon. Honestly, I just want to drive home without thinking about it."
+    ],
+    [
+      "ParticipantB",
+      "Smart move. Honestly, just walking out is the only way to handle people like that. I'm with you though\u2014at the end of the day, you just want to turn the key and know it's gonna get you where you're going without any surprises. No drama, just... a ride."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's exactly it. I just want a reliable ride. No drama."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Well, I guess that's the dream, right? Hope you find something solid that doesn't break the bank. It was good talking to you."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same here. Thanks for chatting. Goodbye."
+    ],
+    [
+      "ParticipantB",
+      "You too. Take care. Bye."
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2412048682,
+  "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+  "run": {
+    "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T15:14:30.429534+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

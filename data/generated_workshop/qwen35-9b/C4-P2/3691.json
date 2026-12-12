@@ -1,0 +1,195 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3691,
+  "topic": "Pets",
+  "sb_prompt": "FIND OUT WHAT KIND OF PETS THE OTHER CALLER HAS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 52,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, uh, do you have any pets?"
+    ],
+    [
+      "ParticipantB",
+      "I do, yeah. I've got a cat. Just one. How about you?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, nice. Yeah, I've got one too, just a dog. But honestly... uh, I'm a little skeptical about them. My brother had one, and it... it really tore the place apart for a while. I just don't know if I'm ready for that kind of trouble myself. How's your cat doing?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, wow. Yeah, I get that. My sister actually tried to get into those \"holistic\" pet trainers for her dog\u2014you know, the kind that claim they can communicate with the animal's spirit or something\u2014and it was just a total mess. Like, it didn't actually fix the behavior, it just cost her a ton of money. So I kind of see where you're coming from. My cat is... well, he's fine. Pretty lazy, mostly just sleeps on my keyboard while I'm trying to do things."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sounds like a mess. I was thinking maybe I should get a cat... but then I remember my brother's one. He had this \"specialist\" come over too, trying to fix some biting issues, and it just cost a fortune and didn't really help. My dog's a little different, mostly just sleeps on the couch while I'm trying to work."
+    ],
+    [
+      "ParticipantB",
+      "Right? It's like they promise the world and then you're just out a couple hundred bucks and the pet is still doing the exact same thing. It's kind of wild. But hey, at least your dog's chill on the couch. That's the best part, really."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. Sometimes you just end up paying the bill and not the problem. But yeah, a dog on the couch is definitely the dream compared to biting you up. Do you work from home a lot, or does he just sleep when you're gone?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, I don't work from home. I'm a bank teller, so I'm out the door pretty early. He mostly just sleeps the whole time I'm gone... then he wakes up right when I walk in the door and decides he needs everything from me at once."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the worst. The \"morning greeting ceremony.\" My dog does that too, just jumps all over me before I can even put my coffee down. I hate it sometimes, honestly."
+    ],
+    [
+      "ParticipantB",
+      "Haha, yeah. I mean, I love him, but like... give me five minutes to breathe, you know? It's just a lot of energy the second you step inside."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. I totally get that feeling. Sometimes it feels like the whole day gets ruined because you can't even get a cup of coffee without being jumped on. It's a lot of responsibility, really. But hey, if you have to choose, I'd rather have the quiet cat than the crazy dog."
+    ],
+    [
+      "ParticipantB",
+      "True. Although, if my cat ever decides he's done being lazy, I'm pretty sure he'll just knock everything off my dresser while I'm sleeping. That's the trade-off, I guess."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the deal with them, huh? They either sleep like a rock or they destroy your whole room in one night. I've got the house covered with dog hair, but at least he doesn't knock stuff over. I just hope mine doesn't wake up tomorrow and decide he wants to chew the legs off my couch."
+    ],
+    [
+      "ParticipantB",
+      "Right? It's like a gamble every day. I just keep my breakables on the high shelves, just in case."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's smart. I try to keep the good things up there too. Honestly, I'm probably glad I'm not the one taking the risk. My brother's place was a total wreck after a few years. It was just... you know, the kind of mess you can't clean up. So I'm pretty relieved I'm just dealing with the dog hair for now."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I can imagine. Once they get into that destructive phase, it's just... it's a lot. I'll take the hair and the keyboard-napping any day over having to replace a couch."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sounds like a win. I'm just glad I didn't end up with the guy who chewed through his whole living room."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Total nightmare. Well, it was nice chatting with you!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same here. Thanks for chatting!"
+    ]
+  ],
+  "n_turns": 21,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2006975845,
+  "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+  "run": {
+    "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T15:14:30.429534+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
