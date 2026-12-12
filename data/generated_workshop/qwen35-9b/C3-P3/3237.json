@@ -1,0 +1,211 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 3237,
+  "topic": "Houses",
+  "sb_prompt": "FIND OUT ABOUT THE OTHER CALLER'S HOME.  IS IT A TYPICAL HOME FOR THE AREA?  HOW DOES IT COMPARE TO YOUR HOME?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so I'm calling 'cause my roommate in college asked me to call a stranger and ask about their house. I just moved to a small town in Wyoming, so it's pretty quiet here. What about you? Where do you live?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, wow, that's such a weird request! Yeah, it feels kind of random, but okay... I live in a little apartment complex just outside of town. It's not exactly a \"home\" in the traditional sense, you know? Just a studio with a tiny kitchen and a bathroom."
+    ],
+    [
+      "ParticipantA",
+      "Oh, right, I get that. That sounds way smaller than my place. I live in a big, old house out on the ranch; got a whole basement and a two-car garage."
+    ],
+    [
+      "ParticipantB",
+      "That sounds amazing! My place is just... bare bones. No basement, no garage, nothing like that. Does yours have a fireplace? I'm thinking of moving out actually; the apartment is getting pretty old on me."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, definitely got a fireplace, wood stove even. Honestly, it's a bit of a reach financially, though, so I spend a lot of time here just sleeping and driving. Sometimes I wonder if it's all that different from your situation."
+    ],
+    [
+      "ParticipantB",
+      "I guess it is different... I mean, you've got the whole ranch life and everything. I just pay my rent and order pizza. But sometimes I miss having a yard to sit in. Does your yard get a lot of snow?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it gets pretty deep. Maybe six or eight inches during the winter. I've got a small truck to handle it, so it's a bit of a chore, but at least the view is good. You ever think about buying a place with a yard?"
+    ],
+    [
+      "ParticipantB",
+      "I guess I have been thinking about it, but with my college degree and working as a server, it just feels like a huge stretch right now. Do you ever think about selling up and moving somewhere smaller?"
+    ],
+    [
+      "ParticipantA",
+      "Actually, no. I mean, I drive a truck and everything, so space is kind of a must. Besides, Wyoming's cheap, so I can probably stay here until I make more. Plus, I have some college on the side, so maybe I'll get a scholarship or something later?"
+    ],
+    [
+      "ParticipantB",
+      "That's cool, actually. I wish I had that kind of money, but honestly, I just can't see myself ever buying a house. The rent is tight enough as it is, let alone a mortgage. And you? You're definitely not just living there anymore if you're taking classes on the side. What do you study?"
+    ],
+    [
+      "ParticipantA",
+      "I'm just taking a few classes here and there, mostly just to keep my brain working, nothing specific. Honestly, I think I might move to a smaller town soon; Wyoming gets pretty lonely when you're just driving a truck all day."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds kind of lonely... I get that feeling sometimes even in the apartment. Do you think you'd want to move closer to somewhere with more people?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, maybe. I'm thinking of heading down to Nebraska next month, just to see if there's a bigger community there."
+    ],
+    [
+      "ParticipantB",
+      "Nebraska? That's kind of close, isn't it? I don't know, I guess I'd want something bigger than just a town, like a real city maybe? It feels like a huge change from here, though."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, probably. I just want to see if I can find a mechanic or two who aren't just guys in a truck. Maybe I'll even look for a place with a yard in Nebraska. What do you think?"
+    ],
+    [
+      "ParticipantB",
+      "That's a nice idea... maybe you'd find something more like a real neighborhood. But I still think I'd rather just keep my apartment for now; the landlord just renewed my lease, so I'm kinda stuck."
+    ],
+    [
+      "ParticipantA",
+      "Aw man, that sucks. Being stuck in a studio is tough when you want space. Well, good luck with the lease, at least you don't have to deal with snowplows!"
+    ],
+    [
+      "ParticipantB",
+      "Haha, true! At least I don't have to shovel the driveway every morning. Sometimes I just dream about having a little porch to sit on, though. It's nice to just look out at something green."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, green is hard to find up here sometimes. But hey, if you ever need to borrow a shovel or just want to escape the city for a weekend, feel free to stop by! I've got plenty of extra space."
+    ],
+    [
+      "ParticipantB",
+      "That's really sweet of you, but I probably wouldn't want to impose on you like that... honestly, just keeping my apartment clean for now feels like the better option. Maybe I'll just save up for a porch someday!"
+    ],
+    [
+      "ParticipantA",
+      "Haha, no worries, just thought I'd offer. Maybe you will someday! Anyway, sounds like we're both stuck in our little boxes for now. I gotta get back to the road, so... thanks for chatting!"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, totally get that. Thanks for talking, it was actually kind of nice to just chat with someone else. Take care out there!"
+    ],
+    [
+      "ParticipantA",
+      "You too, take care!"
+    ]
+  ],
+  "n_turns": 25,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3306798309,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

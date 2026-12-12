@@ -1,0 +1,151 @@
+{
+  "condition": "C3-P2",
+  "architecture": "C3",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 3294,
+  "topic": "Right To Privacy",
+  "sb_prompt": "FIND OUT WHAT EVERYDAY OCCURRENCES THE OTHER CALLER CONSIDERS TO BE AN INTRUSION OF PRIVACY.  WHAT CAN BE DONE TO PREVENT THEM?  DO YOU AGREE OR DISAGREE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 48,
+    "education": "a college degree",
+    "occupation": "a nurse",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. Thanks for calling. You know, I'm actually on a call like this about privacy right now. My sister deals with some serious health stuff, and it's made me think a lot about what counts as an intrusion. For me, it's not just stuff like someone looking at your junk mail, but more like when your phone auto-plays songs from a radio station you don't own, or when a store tracks exactly where you walk inside so they can target ads. It feels like they're reading your mind without asking. What about you? What's something everyday that feels like a violation to you?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, hi. Thanks for calling. That... that actually hits home for me too. My sister had some pretty scary tests last year, you know? The kind where you just feel like your whole life is being scanned. It's wild how fast things change. For me, it's not the junk mail, honestly. It's when the internet starts suggesting stuff based on what you're doing right now. Like if I'm searching for \"symptoms\" and then suddenly I'm getting ads for medicine I didn't even look up fully yet. It feels like they know exactly what you're thinking before you do. It's creepy. What about you? Do you think that's really happening, or is it just the way the algorithms work?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I totally get that. My sister's doctor actually has access to her records, which I guess is necessary, but it feels weird knowing someone can see everything she's ever said or had. And you know, the stuff on the internet... I don't think it's just the algorithms, I think it's actually people. Sometimes they just guess wrong, but other times they're so right it's scary. Like, did you ever feel like someone knew you were going to call me before I even dialed?"
+    ],
+    [
+      "ParticipantB",
+      "Oh my god, absolutely. Like, last week I was sitting at my desk thinking, \"I wonder if I should call this guy,\" and then my phone buzzed, and it was him calling me right then. It was like he was waiting for the perfect second to call. It was just... uncanny. How did you know I was going to call you? Did you feel that too?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, honestly? That's the scariest part. I can't explain it, but when I was thinking about my sister's situation, I suddenly felt a strong urge to call a friend I hadn't spoken to in months. And then, right after, she texted me out of nowhere. It feels like there's some invisible thread pulling us both, even if we're just strangers on the phone. It makes you wonder who's actually watching what. Do you ever feel like the universe is conspiring against you sometimes?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it is. Like, I feel like the universe is definitely watching, but not necessarily in a bad way. Just... intense. It's like we're all in this big, invisible room together. So, back to the original question\u2014what specific everyday thing do you think crosses the line for you? Is it the tracking, or maybe just knowing people are listening to your voicemails?"
+    ],
+    [
+      "ParticipantA",
+      "Right, the voicemails... yeah, that's a good point. I think hearing your own voicemail on hold sometimes is actually kind of weird, like it feels like I'm talking to myself. But the stuff that really bugs me is when a store sends me a text saying, \"Hey, we see you walked by the cereal aisle last week,\" even though I was just window shopping and didn't even touch anything. It feels like they're spying on my shopping habits without me knowing. Do you ever get those texts where they know exactly what you're buying before you even finish your cart?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's the one that gets me the most. Like, I walked into a grocery store just to look at prices, didn't touch anything, and then an hour later I get an email saying, \"We noticed you were interested in our organic almond milk.\" It's like they're reading my mind while I'm standing there. Do you think that's just bad marketing, or do you think someone is actually tracking us?"
+    ]
+  ],
+  "n_turns": 10,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 798865736,
+  "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+  "run": {
+    "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+    "identity": {
+      "condition": "C3-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:03:42.194622+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 3237,
+  "topic": "Houses",
+  "sb_prompt": "FIND OUT ABOUT THE OTHER CALLER'S HOME.  IS IT A TYPICAL HOME FOR THE AREA?  HOW DOES IT COMPARE TO YOUR HOME?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. I'm calling about houses. What kind of place do you live in?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, hey. Well, I don't live in a house exactly. Just an apartment. You know, like a typical place here in the city? Yeah, that's it. It's nothing fancy, just enough to get by."
+    ],
+    [
+      "ParticipantA",
+      "Oh, an apartment. Right. I get that. I drive a big semi-truck, so I don't really have a place to call my own. I just stay at a motel in different towns depending on where the load drops off. It's always the same setup: cheap, basic, kind of impersonal. No yard, nothing to really make it feel like home. How about you? Is your apartment in a nice neighborhood or just the run-of-the-mill city stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, honestly? It's the run-of-the-mill city stuff, pretty much. Nothing fancy. I just have a one-bedroom up a couple floors. The nice part is the view of the skyline, I guess? But yeah, it feels pretty standard. How do you live like that though? Driving a big truck... isn't that lonely sometimes? Just bouncing around in that box?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, lonely for sure. Sometimes I just want to get off the road and be somewhere real, you know? I drove a load out to Montana once, stopped at a little family place\u2014actually had a yard and a porch\u2014and it felt amazing. Just the opposite of this motel. But then the next day I'm back on the highway. Hard to say if it's \"typical\" for my area, since I'm moving through so many places, but the motel life is definitely my reality now."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds like a pretty cool escape from the routine. I guess everyone has a different idea of what \"home\" feels like, huh? I remember living in a house back in college, actually. It was this tiny rental with a really nice backyard and a big tree. I spent a lot of time just sitting there reading. But then I moved out and here we are. Sometimes I miss that quiet spot, but I'm used to the apartment now. Does that family place in Montana happen often, or was that just a one-time thing?"
+    ],
+    [
+      "ParticipantA",
+      "That was actually one of the few times I got to pull off the highway and stay somewhere that wasn't just a room. Usually, it's just the same few motels, or maybe a truck stop parking lot if the weather gets bad. But yeah, that place in Montana... it was a real treat. Just seeing the sunset over a yard with actual grass makes you realize how much you miss the quiet sometimes. How long have you been living in your apartment then?"
+    ],
+    [
+      "ParticipantB",
+      "I've been in this place for about a year now, since I started working at the restaurant downtown. It feels pretty stable, even if it's not a \"house.\" Though, to be honest, sometimes I do feel a little stuck there compared to the freedom you've got hitting the open road. Did you ever think about settling down somewhere permanent, like that family place? Or are you pretty committed to the truck life for a while?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I don't think I'd ever settle down permanently. Maybe I'd like to own a little place someday, but the road is just too much of a pull. I don't think I could ever get used to waking up in the same spot every day. It's nice meeting you, though. I gotta go make a delivery now."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. It sounds like you've got that freedom thing down pretty good. Well, good luck with that delivery, and thanks for chatting!"
+    ],
+    [
+      "ParticipantA",
+      "You too, thanks for talking it out with me."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, sure thing."
+    ],
+    [
+      "ParticipantA",
+      "Alright, take care. Bye."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, you too. Bye."
+    ]
+  ],
+  "n_turns": 16,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1252500195,
+  "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+  "run": {
+    "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T10:23:37.704620+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, what kind of stuff do you usually watch on TV?"
+    ],
+    [
+      "ParticipantB",
+      "Usually just the news or some reality shows... honestly, they're pretty wild sometimes. Why? What's your thing?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I'm kinda on the fence about TV myself. I guess I just don't see myself into that world much. My wife says I'm a boring husband or something. You know, I work at a factory, so I'm pretty busy. But you? Reality shows sound interesting."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I work in a factory too, actually. It's pretty intense sometimes. But honestly, the only reason I watch reality shows is to get away from it all for a bit. Speaking of which, I saw this show last night where they made people live in a tiny box for a week, and it was crazy... but I think I've seen people in my own neighborhood live like that too. It's kind of weird, isn't it?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sounds rough. I know the feeling. I just can't get used to the idea of people living in boxes like that. It's just... not natural, you know? Makes me wonder if they're happy. But yeah, definitely a break from the factory grind. What channel was it on?"
+    ],
+    [
+      "ParticipantB",
+      "Probably Cartoon Network, I think? I can't really remember off the top of my head."
+    ],
+    [
+      "ParticipantA",
+      "Cartoon Network? Man, I don't even think they have that stuff anymore. Just cartoons for kids, right? My wife would freak out if I was watching that. Maybe I should ask her to show me something once in a while, just to see what the fuss is about."
+    ],
+    [
+      "ParticipantB",
+      "Oh, totally different thing. I mean, I was thinking of that reality show with the people living in the tiny box. Maybe I'm mixing it up with a kids' show? Weird how my brain works sometimes. Anyway, does your wife have any shows she'd recommend? Something that isn't just for kids?"
+    ],
+    [
+      "ParticipantA",
+      "She usually just tells me to watch the news or something educational, but I rarely stick with it. Honestly, I kind of zone out half the time anyway. What about you? Do you ever get tired of the reality shows?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, honestly, sometimes I do. Like, last week I watched this one where they were baking bread and I was like, \"Wait, can I just make this at home?\" It was so stressful watching them mess up, you know? But then other times, seeing people just be real and not act... it's actually kinda nice. So I'm kinda torn on it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I guess you're right. Watching people struggle to make bread sounds exhausting. Honestly, sometimes I just want to see some actual skilled tradespeople at work\u2014like, real craftsmanship instead of just drama. But yeah, I totally get why you'd switch between the two. Does your wife ever watch the news with you?"
+    ],
+    [
+      "ParticipantB",
+      "Nah, she usually just sleeps by then. I guess she's not into the drama stuff. It's weird though, knowing people are out there trying to make bread or live in boxes and I'm just making sure the assembly line runs on time... sometimes I feel like I'm missing out on life, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, totally. It's wild how different our days are. I'm out here trying to keep machines from blowing up, and you're somewhere else living in boxes or baking bread. Makes me wonder if I'm missing out on something real, or if that stuff is just a little too much noise for my taste."
+    ],
+    [
+      "ParticipantB",
+      "I get that. Sometimes I feel like it's just noise too, honestly. But then again, seeing people just be themselves without filters... it's kinda refreshing. Like, no one's trying to sell me anything on the bread show. Anyway, I should probably head back to the line before my next shift. You good?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, take care. Don't let the line chew you up too bad. Catch you later."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, you too. Take care."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 255011310,
+  "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+  "run": {
+    "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T10:23:37.704620+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

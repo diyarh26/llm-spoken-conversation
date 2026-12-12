@@ -1,0 +1,223 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2283,
+  "topic": "Gardening",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER DOES IN THE WAY OF LAWN AND GARDEN WORK.DOES THE OTHER CALL ENJOY DOING IT?  COMPARE THIS TO YOUR OWN SITUATION.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 24,
+    "education": "a college degree",
+    "occupation": "a pharmacist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Oh, hi! I'm the grocery manager. My boss made us call random people to chat about gardening, which is weird. I don't really get it myself..."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that is a little weird. I'm a pharmacist, actually. My dad used to kill every single plant he owned."
+    ],
+    [
+      "ParticipantA",
+      "No way! That is so much worse than my dad. He'd just stare at his yard and say \"it's enough\" and never mow it."
+    ],
+    [
+      "ParticipantB",
+      "That's pretty relaxing though. I guess I just hate cleaning up the dead stuff. Do you ever even try to make your yard grow, or is it just about keeping it quiet?"
+    ],
+    [
+      "ParticipantA",
+      "Well, I actually tried growing some veggies last year... right next to the parking lot. They turned into brown dust within three days. So yeah, mostly just keeping it quiet and dead these days. Does that happen to you with your dad's plants?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, same story. They all turned to dust faster than I could wipe the soil off the counter. It was pretty sad, honestly. So you just leave it dead?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, mostly just mowing and raking the leaves. Honestly, I feel like it's just a chore to get the parking lot looked at by the city. What do you do now that your dad's plants are all gone?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, I just let the weeds take over. It's a lot less work than trying to save them."
+    ],
+    [
+      "ParticipantA",
+      "Oh wow, that's actually kind of freeing, right? At least you don't have to fight them. I'd rather just let the weeds win sometimes. It feels less like a battle."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, exactly. I just let nature take its course. It's way less stressful than fighting a losing battle."
+    ],
+    [
+      "ParticipantA",
+      "Totally makes sense. I tried planting flowers once, they looked great for a week, then got eaten by slugs before I even finished watering. Maybe it's just bad luck?"
+    ],
+    [
+      "ParticipantB",
+      "Probably just bad luck, or maybe we just aren't meant to be gardeners. Do you ever just stop and look at it, or does it always feel like a failure?"
+    ],
+    [
+      "ParticipantA",
+      "Sometimes I look at it and sigh. But honestly, seeing the weeds take over makes me feel like I'm doing my job better, somehow."
+    ],
+    [
+      "ParticipantB",
+      "Funny you say that. I actually feel that way too sometimes."
+    ],
+    [
+      "ParticipantA",
+      "It's kind of peaceful in a weird way. Does your dad ever come by to check on the dust piles?"
+    ],
+    [
+      "ParticipantB",
+      "No, he's been gone for years. I just keep the driveway clean so I don't look lazy to my boss."
+    ],
+    [
+      "ParticipantA",
+      "Oh, that's the real key, isn't it? Just keeping the driveway spotless. I do that too so the city inspector doesn't give me a ticket."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. It's just about surviving the inspection, not really gardening."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. I just want to avoid the fine. So, you work at a pharmacy?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I work at a pharmacy. It's weird coming from there sometimes, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, totally. It's like two opposite worlds. You're killing germs inside, I'm just keeping the grass from looking like a dead lawn outside. How's that work for you?"
+    ],
+    [
+      "ParticipantB",
+      "It's kind of a funny contrast, I guess. Inside I'm trying to save lives with meds, and out here I'm basically just trying to stop the weeds from taking over the whole street. Doesn't really feel like \"growing\" anything."
+    ],
+    [
+      "ParticipantA",
+      "That is ironic, isn't it? Saving lives inside while the yard outside just wants to die. Do you ever feel like the weeds are mocking you or something?"
+    ],
+    [
+      "ParticipantB",
+      "Haha, maybe a little. They just keep popping up in the cracks where I least expect them. It feels like they know I'm not going to bother killing them all."
+    ],
+    [
+      "ParticipantA",
+      "Haha, exactly! They definitely feel like a challenge I'm not up to. Anyway, I gotta run, I think I'm going to go mow the strip in front of the store. Talk later!"
+    ],
+    [
+      "ParticipantB",
+      "Got it, good luck mowing. I'll probably just leave the weeds alone too. Bye!"
+    ]
+  ],
+  "n_turns": 28,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 824965820,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

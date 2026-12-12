@@ -1,0 +1,179 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 4048,
+  "topic": "Drug Testing",
+  "sb_prompt": "HOW DO YOU FEEL ABOUT THE PRACTICE OF SOME COMPANIES OR GOVERNMENT AGENCIES TESTING EMPLOYEES OR PROSPECTIVE EMPLOYEES FOR DRUGS?  IS RANDOM SPOT TESTING JUSTIFIED?  WHAT LIMITS SHOULD THERE BE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 28,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 40,
+    "education": "a college degree",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hey. I was just about to call someone about this drug testing stuff. What's your take on it?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, it feels weird. Like, does a random spot check even make sense? My brother was in the plumbing business for a while, and he told me about this one place that did it. He said the guy got pulled over at 10 AM just for smelling faintly of mint. It seemed kinda harsh to him. But then he worked for a different company where they tested everyone at hire, and he said that felt fairer. What about you? Did you have a job where they did this stuff?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I worked at a firm downtown that did the pre-employment stuff, pretty much everyone got checked before we started. That made sense to me, kind of like a background check. But the random spot testing... that's the part that bugged me. I mean, you never really know who's clean and who's not until you ask. It feels like you're being treated like a criminal before you've even done anything wrong. Did your brother's situation ever actually lead to someone losing their job?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it actually did. The mint guy didn't lose his job, but a few months later, they found the guy who had been stealing from the company safe. He had been high as a kite every day, but they only caught him after a random test came back positive. It was ironic\u2014he got the job anyway, and then they fired him. Makes you wonder if the random stuff is actually just a waste of money, or if it's the only way to catch the bad apples. How do you feel about that? Does it sound too harsh to you?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it's kinda ironic. I mean, I know people who could pass the test every morning and still be struggling with it at work, so maybe the random checks do catch the actual problem. But it still feels like a slippery slope. If we start testing randomly for everything, where do we draw the line?"
+    ],
+    [
+      "ParticipantB",
+      "Exactly. And that's the thing, right? If you start testing for everything, you end up testing for everything. It feels like the government already knows what they're doing, don't they? Like, do they just keep expanding the list until they're checking for *everything*?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. It feels like once you open that door, you can't close it again. And honestly, does the government really know what they're doing? I mean, I've read some reports that say the testing just creates this whole mess of false positives and people losing jobs over something they didn't even do wrong. It just seems like a lazy way to cut costs or make an example of someone, doesn't it?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that false positive thing is a nightmare. My cousin got tested for marijuana and tested positive, even though he hadn't smoked in five years. He lost the job because of it. It just feels like a lazy way to cut costs or make an example of someone, doesn't it?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the scary part. My cousin-in-law went through it too\u2014he had a prescription for something, but the paperwork got lost or something, and suddenly he was out. It feels like a fishing trip. You just drag the whole ocean in the net and hope you catch the bad fish, but you end up throwing out the good ones just because of a glitch. Does your brother's plumbing company still use those random spot checks, or did they switch to just the pre-hire stuff after that happened?"
+    ],
+    [
+      "ParticipantB",
+      "My brother said they actually stopped the random stuff a couple years ago after that whole mess. Switched back to just the pre-hire tests. Figured they'd rather just wait and see than throw people out of nowhere. So it seems like they realized you can't really control the chaos if you keep fishing in the dark. What about your company? Did they ever get rid of the random checks too?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, they actually stopped it a couple years ago too. Seems like they realized it was more hassle than it was worth. Plus, having to defend yourself in front of HR just because of a messed-up lab report... man, that's a nightmare for your reputation. It's just not worth the fight."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. It's just too much drama. You spend all your time fighting the system instead of actually doing your job. Makes you wonder if we're just protecting the company from lawsuits or the employees from bad bosses. Either way, it feels like a losing battle. Anyway, I think I've rambled enough about this. Hope your call goes well."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, totally. It just feels like we're all wasting energy fighting the paperwork instead of doing actual work. Guess I'll stick with my gut on that one. Thanks for chatting, man!"
+    ],
+    [
+      "ParticipantB",
+      "No problem, glad we could talk it out. Yeah, my gut says keep it simple. Take care!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same here. Take care."
+    ]
+  ],
+  "n_turns": 17,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3555668071,
+  "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+  "run": {
+    "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T10:23:37.704620+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

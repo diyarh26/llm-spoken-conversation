@@ -1,0 +1,179 @@
+{
+  "condition": "C3-P2",
+  "architecture": "C3",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 4716,
+  "topic": "Gun Control",
+  "sb_prompt": "DISCUSS GUN CONTROL.  WHERE DO YOU AND THE OTHER CALLER STAND ON A SCALE FROM 1 TO 10",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. How's it going?\nSo, the thing about guns... where do you stand on it? Like, on a scale of one to ten, how much do you support control?"
+    ],
+    [
+      "ParticipantB",
+      "Man, honestly? I'm kind of sitting around a seven, maybe an eight. I guess I want people to be safe, but... well, my brother-in-law went through some stuff a while back where he ended up with a gun situation that really messed him up, and that made me rethink how much control is even useful. It's complicated. What about you? Where are you at?"
+    ],
+    [
+      "ParticipantA",
+      "Oh man, that is so rough. That really messed you up. I can't imagine dealing with that. My own stand on it is... I'm probably at a four. I guess I want people safe too, but I feel like too much control just kind of stops people from protecting themselves. It feels like you're taking away their right to defend their family. What about you? Did your brother-in-law actually have a gun, or was it something else?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it was definitely a gun situation. He had one in the house, and... honestly, I still don't know what I'm saying. It was just a mess.\n\nWhat makes you say four? Like, where do you draw the line? Do you think people should be able to carry them openly, or just keep them at home?"
+    ],
+    [
+      "ParticipantA",
+      "That's a tough question. Honestly, I think the line is more about who can have them and where. I'm not against people owning them for their own home defense, but I don't think random people should be walking around with them in public or at work. It just feels unsafe to me. I guess I'd say no open carry, but yes to a permit for home. What do you think? Do you think the law is too strict or too loose?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. Sounds like we're actually kind of close on this, honestly. My brother-in-law had a permit for home, but he let his brother borrow it for a \"quick favor\" and something went wrong. So yeah, I'm probably leaning toward that permit idea too. Just... make sure it's actually safe. Do you think most people would use it right if they had to go through the hassle?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I guess if they really wanted the gun, they'd go through the hassle. But you know what? I know some people who are really careful and would never touch it unless they needed to. And honestly, I've seen a few guys who aren't careful at all. I think most people would use it right if they had to go through the trouble, but there's always that risk of someone borrowing it or losing their mind. It's just... hard to say."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's the thing. It's like, you gotta trust people to do the right thing, but sometimes... well, sometimes trust gets you hurt. My brother-in-law was a good guy, actually. Just not careful with that specific situation.\n\nSo, are you mostly worried about people at work or just in public spaces? Like, would you ban them from school zones or just anywhere?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, schools and work? Yeah, those are the big ones for me. I work in the trades, and if you're on a job site, you're surrounded by strangers. Having guns there just adds another layer of danger you don't need. If I'm fixing a wiring panel next to someone, I don't want the chance of a sudden argument turning into a shooting. So, keeping them off the job site and out of schools feels like the safest bet to me. What about you? Do you feel the same about keeping them out of specific places, or do you think they should be allowed almost anywhere?"
+    ],
+    [
+      "ParticipantB",
+      "That makes a lot of sense, especially with your job. Yeah, I'd agree that schools and maybe even public buildings should be strictly no-go zones. But outside of those? I'm not so sure we should just ban them everywhere. It feels like we're taking away the only thing some families have to feel safe at home. It's just a hard balance to find."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the tough part. You don't want people feeling vulnerable in their own homes either. But yeah, if we can keep the high places safe\u2014schools, work, maybe even just public parks\u2014then maybe that's enough to keep the middle ground balanced out? I guess I'm hoping that's where the line ends, but... you know, it's just a thought."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds like a pretty reasonable middle ground honestly. If we keep them out of schools and workplaces, but let folks keep one at home for defense... maybe that's enough? I mean, it's not perfect, but it keeps everyone safer than the status quo, right? I don't know, maybe that's just what I'm hoping for. Thanks for talking about it, man. It was good hearing another perspective."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I guess that's a fair compromise. It's not perfect, but it's better than just saying \"no guns ever\" or \"no rules at all.\" I'm glad we could talk about it. Yeah, thanks for calling, man. It was good hearing your side."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, thanks. I appreciate you talking it out with me. Take care."
+    ],
+    [
+      "ParticipantA",
+      "You too, take care."
+    ]
+  ],
+  "n_turns": 17,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2458947686,
+  "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+  "run": {
+    "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+    "identity": {
+      "condition": "C3-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:03:42.194622+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2615,
+  "topic": "Auto Repairs",
+  "sb_prompt": "WHAT WAS THE LAST AUTO REPAIR YOU PERFORMED OR HAD DONE ON YOUR CAR? ARE THERE SOME TYPES OF REPAIRS OR MAINTENANCE TASKS YOU PREFER TO DO YOURSELF?  DISCUSS YOUR EXPERIENCES IN THIS AREA WITH THE OTHER CALLER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 41,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 50,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, last week I actually pulled the wheel alignment myself. Just adjusted the shims under the suspension arms. Weird, right? Most guys just send it to a shop. But I found the manual online and thought, \"Hey, why not?\" Saves about fifty bucks. How about you? Did you ever mess with your car?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds pretty impressive. I guess I did some stuff, mostly oil changes when I lived in an apartment, but honestly I just stopped after a while. It's just too much trouble compared to what the shops charge now."
+    ],
+    [
+      "ParticipantA",
+      "I get that, it is a pain. But honestly, I feel like the shops just want to make their numbers. Sometimes the parts are cheaper online too, so why pay double for labor? Plus, doing it yourself gives you a chance to check everything else while you're at it. Like, when you change the oil, you can look at the brake pads and see if they're wearing down. You never get that level of inspection at a shop unless you pay extra."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that makes sense. I guess I just never had the time or maybe I'm just too lazy to climb under there. Do you think a guy like me with a few college classes could actually figure out how to do those things?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, absolutely! You don't need a degree for that. Most manuals are pretty clear if you just take your time. Plus, there's tons of videos on YouTube showing exactly what to do. I watched a few before I did my alignment. It's just about being careful and maybe having the right tools, like a torque wrench. If you're careful, you'd be fine."
+    ],
+    [
+      "ParticipantB",
+      "That's a good point. I did watch a couple of those videos, but looking at the torque wrench, it just looked intimidating to me. I guess I just got scared of breaking something."
+    ],
+    [
+      "ParticipantA",
+      "It's totally normal to feel that way at first. But honestly, once you get used to the feel of it, it's just a tool. Think of it like using a hammer or a screwdriver. If you just follow the instructions on the manual, you won't break anything. You don't have to be perfect, just careful. Most people end up liking it once they try it once."
+    ],
+    [
+      "ParticipantB",
+      "I guess you're right, maybe I need to just take the first step. I still haven't done a brake job, though, that seems scary enough to send to a shop. Have you ever done brakes yourself?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I did that once, actually. Got my wife's sedan in last fall. Honestly, it wasn't *that* bad once I got the calipers off. Just a lot of cleaning and swapping the pads and rotors. But yeah, sending it to the shop is safer if you're really nervous about it. How's your current car doing? Any weird noises lately?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, weird noises? Actually, yeah, my sedan's been rattling a bit since I took it in for an oil change last month. Sounds like something's loose under there. Maybe I should look into that instead of the brakes. What kind of car is yours?"
+    ],
+    [
+      "ParticipantA",
+      "My old Honda Accord. That thing is basically a tank, barely rattles. The noise you're describing sounds like a loose exhaust hanger or maybe a heat shield touching the pipe. You can usually grab a flashlight and a wrench to check that out yourself. Don't you want to avoid calling the shop for that too?"
+    ],
+    [
+      "ParticipantB",
+      "That sounds doable, actually. I have a flashlight in my garage. Maybe I'll go take a peek tonight and see if I can feel around for it before I call the shop."
+    ],
+    [
+      "ParticipantA",
+      "That's a good start. Just don't forget to jack it up safely\u2014use those wood blocks under the frame, not just the jack stand. And yeah, if it's just a loose hanger, a zip tie or some self-tapping screws might hold it together until you get the part to swap it out. You got any of those tools, or do you have to buy a whole new set?"
+    ],
+    [
+      "ParticipantB",
+      "I actually have a set of stands already, but no zip ties... I guess I'd have to run to the hardware store for those."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, just grab a cheap roll at the store; don't buy the fancy ones unless you're doing a pro job. A dollar roll is all you need to keep things secure. Once you check that out tonight, let me know what you find!"
+    ],
+    [
+      "ParticipantB",
+      "Sounds good, I'll check it out tonight. If I find nothing, I guess I'll just let the shop handle it. Talk later!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, good call if you can't find the loose part. Just keep an ear out for it. Talk later, yeah!"
+    ]
+  ],
+  "n_turns": 19,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3808036777,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

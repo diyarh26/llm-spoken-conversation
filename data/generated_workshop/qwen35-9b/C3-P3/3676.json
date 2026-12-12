@@ -1,0 +1,199 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 3676,
+  "topic": "Movies",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER THOUGHT ABOUT THE LAST FEW MOVIES THEY SAW. WHAT MOVIES HAVE YOU SEEN LATELY?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 51,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hey. So, what have you been watching lately?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, just some stuff from Netflix. Actually, I saw \"The Holdovers\" a couple of weeks ago with Paul Giamatti. It was pretty good, a real slow burn, but the ending hit hard.\n\nHad you seen any good movies recently, or mostly the usual trashy stuff?"
+    ],
+    [
+      "ParticipantA",
+      "Actually, I saw that one a few months back. It's got this teacher in it who's stuck in the holidays at a boarding school, right? It felt really honest. Reminded me a bit of when I was in my early twenties, working at a community college. I was teaching English and Econ, trying to keep the kids on track, but some of them just... checked out. You know how it is. They'd sit there staring at the ceiling, and you'd just try to reach them."
+    ],
+    [
+      "ParticipantB",
+      "Oh yeah, totally. My brother was a teacher at a high school for a while, and I've seen that struggle firsthand\u2014kids just zoning out while you're trying to get them to care. It's tough. How'd you feel when you saw that movie compared to your time teaching?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it hit hard. There's this scene where the kid's just sitting there, and the teacher realizes he's never really had a family. It made me think of my own time teaching at the community college. I'd be trying to connect, and then there'd be this one student who just looked at me like I was some distant, irrelevant character. It was sad, but honestly, it felt real. You know, sometimes I'd just walk away and feel like I wasted an hour."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds rough. When my brother was teaching, he'd get that same look sometimes, and it made him want to quit, but he kept showing up anyway. Did you see \"Conclave\" or anything else recently?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, I haven't seen that one yet. Maybe next time I'll check it out. Did you like it, though?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it was really good. Just a different kind of real than what you're talking about, more like it was an old secret being finally told."
+    ],
+    [
+      "ParticipantA",
+      "That sounds fascinating. What was the big secret they were finally telling?"
+    ],
+    [
+      "ParticipantB",
+      "Well, it was about a Pope-elect and a long list of candidates vying for the job. It felt like the whole story was about how hard it is to get the right person into a small, closed circle when everyone has their own agenda. Kind of like how things work in any small town or tight group."
+    ],
+    [
+      "ParticipantA",
+      "Oh, right. So it's basically about power struggles and all that stuff. That sounds like the kind of drama you'd see in a high school board meeting or something. Do you think that movie was too dry though? It seemed like it dragged a bit for me."
+    ],
+    [
+      "ParticipantB",
+      "Oh, I get that. It was definitely slow, but I think the tension stayed high because of how quiet everyone was. My brother actually worked with a group of retired folks once, and it was the same vibe\u2014everyone holding their breath, waiting to see who'd finally crack. Did you watch the ending? Did it pay off?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I did watch the ending, and honestly it felt kind of quiet too, but in a satisfying way. It wasn't a loud explosion, just this moment where things settled down and everyone seemed to understand their place. It was a bit like that feeling in my own classroom sometimes, when the chaos just stops and the students actually get it. Though sometimes the silence just felt empty, you know?"
+    ],
+    [
+      "ParticipantB",
+      "That's the thing about silence, isn't it? It can be peace or it can be heavy, depending on who's in the room. My brother once told me a story about a student who finally asked the question he'd been too scared to ask all year, and the whole class just breathed out. It was like a weight lifting off everyone's shoulders. That's what I liked about the movie\u2014it felt like that moment."
+    ],
+    [
+      "ParticipantA",
+      "That's actually pretty cool. My quietest student is the one who wrote the essay last week about why he can't come to class anymore. He just didn't say anything, just handed it in. I guess for me, that's the kind of real that matters most. You know what, I'm gonna go grab a coffee. My head is full of these kids, and I need a break."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, get out of here and grab that coffee. You need it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, totally. Thanks for talking about it."
+    ],
+    [
+      "ParticipantB",
+      "No problem. Enjoy the coffee."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, will do. Take care."
+    ],
+    [
+      "ParticipantB",
+      "You too, talk soon."
+    ]
+  ],
+  "n_turns": 22,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1189431613,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

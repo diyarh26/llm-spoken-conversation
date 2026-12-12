@@ -1,0 +1,147 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2121,
+  "topic": "Air Pollution",
+  "sb_prompt": "PLEASE DISCUSS AIR POLLUTION.  FIND OUT WHAT SUBSTANCES THE OTHER CALLER THINKS CONTRIBUTE THE MOST TO AIR POLLUTION TODAY.  WHAT CAN INDIVIDUALS OR SOCIETY DO TO IMPROVE AIR QUALITY?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 54,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 33,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 1,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so I'm just calling about that air pollution thing. I did some reading before this call, you know. It's kind of a mess out there, honestly. I'm torn on what causes the worst of it, actually. Sometimes it feels like cars are the main culprit, but other times it seems like industrial stuff or even natural dust. What do you think contributes the most these days?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, cars for sure. I work on them. See, back in the day, we were just burning gas and thinking it was fine. Now, even the \"new\" electric stuff has this weird battery issue or something when they charge it, creates this little gray haze. But honestly? I think it's the old heavy trucks that never get taken care of, the diesel fumes. That thick black stuff, that's the real killer. Feels like the government just ignores it until it's too late. What about you, do you think it's the factories or the cars?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, the black smoke is definitely scarier than the gray haze. I remember driving past that old plant on 4th Street when I was a kid; the air would just taste like sulfur for days. That was real. But honestly, the cars... my own driveway looks like a parking lot of them now. My daughter's electric SUV, it makes so much noise when it charges up, kind of like a giant electric toaster going haywire, and the whole neighborhood gets that weird smell after a while. Do you think society should just force everyone to swap out their old trucks, or is there something else we should be doing?"
+    ],
+    [
+      "ParticipantB",
+      "Huh? Your electric SUV makes noise and smells? That's weird. I thought they were supposed to be quiet and clean. Anyway, forcing people to swap trucks is a start, but it costs a fortune. Just tellin' ya, I'd rather fix my old truck for parts than buy a new one I can't afford. What about society? Should they tax the big polluters more?"
+    ],
+    [
+      "ParticipantA",
+      "That's a fair point about the cost; honestly, if they taxed the heavy polluters way more, maybe that would push the big factories to clean up before they kill our air. I guess I just worry a little that my own car is doing more than I realize sometimes. Anyway, thanks for talking, I should let you go."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, good point on the taxes. Hey, good talk, have a good one."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, you too. Take care."
+    ]
+  ],
+  "n_turns": 9,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 479666461,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
