@@ -40,10 +40,12 @@ median of 7 turns, and 21 of its 50 conversations have fewer than 6.
 | Vicuna C4 | +0.092 / +0.094 / +0.093 | +0.078 / +0.073 / +0.068 | +0.054 / +0.044 / +0.056 |
 | Qwen C1 (P0/P1/P2/P3) | +0.077 / +0.081 / +0.076 / +0.079 | +0.070 / +0.070 / +0.068 / +0.070 | +0.027 / **+0.011 / +0.013 / +0.009** |
 | Qwen C2 | +0.042 / +0.047 / +0.039 / +0.052 | +0.053 / +0.043 / +0.037 / +0.048 | +0.017 / +0.023 / +0.017 / +0.028 |
+| Qwen C3 | +0.049 / +0.051 / +0.056 / +0.060 | +0.035 / +0.033 / +0.038 / +0.042 | +0.019 / **+0.009 / +0.012 / +0.008** |
+| Qwen C4 | +0.042 / +0.056 / +0.064 / +0.063 | +0.025 / +0.039 / +0.046 / +0.050 | **+0.011 / +0.004 / +0.006 / +0.009** |
 
-All differences are above zero with a 95% CI that excludes zero, except the three in bold
-(Qwen C1-P1/P2/P3 on similar-length pairs, CIs [-0.004, +0.027], [-0.002, +0.028],
-[-0.006, +0.024]). Full table with adjacent and baseline values:
+All differences are above zero with a 95% CI that excludes zero, except the ten in bold, all
+on similar-length pairs: Qwen C1-P1/P2/P3, Qwen C3-P1/P2/P3 and all four Qwen C4 conditions
+(their CIs include zero; e.g. C4-P1 +0.004 [-0.011, +0.019]). Full table with adjacent and baseline values:
 `alignment_baseline_summary.csv`; per conversation: `alignment_baseline_per_conversation.csv`.
 
 ## Reading
@@ -56,9 +58,11 @@ All differences are above zero with a 95% CI that excludes zero, except the thre
   often follows a long turn. LLM turns are more similar to the turn just before than to
   turns farther away.
 - The gap survives every correction in all 12 Vicuna conditions and in Qwen C2. For Qwen
-  C1 it survives full turns and the 15-word cut, but on similar-length pairs it shrinks to
-  about +0.01 at P1-P3 and is no longer distinguishable from humans.
+  C1, C3 and C4 it survives full turns and the 15-word cut, but on similar-length pairs it
+  shrinks to about +0.004 to +0.012 and is no longer distinguishable from humans (except
+  C1-P0 and C3-P0). So with Qwen, the strictest length check removes most of the extra
+  alignment for every architecture except C2.
 
 **Decision:** keep the figure and report the corrected numbers, with the note that the
-corrected effect is a fraction of the raw one. Under the strictest check it disappears for
-Qwen C1 at P1-P3.
+corrected effect is a fraction of the raw one. Under the strictest check it holds for every
+Vicuna condition but, for Qwen, mostly survives only in C2 (and C1-P0, C3-P0).
