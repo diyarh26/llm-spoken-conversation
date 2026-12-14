@@ -36,7 +36,7 @@ agent runs and the Map Task scoring.
 | 2 | Merge statement and opinion; check C1 is still closest and agents still farthest | **Done** (section 5) |
 | 3 | Error bars (per-conversation bootstrap) and one stats test with architecture and prompt | **Done**, for Vicuna and Qwen (section 6) |
 | 4 | Test the listener gap directly by giving permission for short listening turns | **Done**, for C1–C4 (section 7) |
-| 5a | Second domain: Map Task | **Partly done**: maps, prompts, scoring code, C1/C2 generated. Not done: C3/C4, route and move scoring (section 8) |
+| 5a | Second domain: Map Task | **Mostly done**: C1–C4 generated (32 each) and compared on loops and length. Route and move scoring was run but is not valid (worse than a straight line), so task success is still open (section 8) |
 | 5b | Check for memorisation | **Done** (section 9) |
 
 # 3. Data generated (all in the repo)
@@ -380,11 +380,50 @@ extra run with a repetition penalty can be reported as a sensitivity check.
   route scoring (about $0.60) would show how far off the routes are, not just that the
   dialogues did not end.
 
-**Not done:**
+**Not done at the time; see the update below:** C3/C4 (now done) and route/move scoring (tried, not valid).
 
-- **C3/C4**, the only setups where each speaker really does not know the other's map, and
-  so the real test of communication. About $8 (pilot first); needs a top-up and Diyar's OK.
-- **Scoring routes and dialogue moves** for C1/C2: about $0.60 on a GPU.
+## Update: Map Task C3/C4 and the route-scoring check (14 Dec)
+
+**What we ran.** The agents on the Map Task, 32 dialogues each, same models and settings as
+Switchboard: C3 = Qwen giver and Qwen follower; C4 = Qwen giver and Gemma 4 31B follower.
+Each agent sees **only its own map**, so this is the only setup with a real information gap.
+
+| | Mean turns | Median words/turn | Repeated turns | Hit the 126-turn limit |
+|---|---|---|---|---|
+| Humans | ~126 (median) | short | 0.1% | — |
+| C1 | 82 | 9 | 13.5% | 0 |
+| C2 | 105 | 28 | **17.8%** | **21** |
+| C3 | 44 | 49 | **0.2%** | 2 |
+| C4 | 34 | 38 | **0.3%** | 1 |
+
+**What it tells us.**
+
+- *The loops are a C1/C2 problem, not a Map Task problem.* Agents that answer each other
+  turn by turn almost never repeat, close to humans.
+- *The agents end far too early,* with 34–44 long turns against ~126 short human turns.
+- *They notice map differences and then paper over them.* Pilot example (C4, map 1):
+  "I don't have any baboons on my map… but okay, I'll just mark a spot in the bottom-left
+  corner. I'm there. What's next?", and the dialogue still ends "You made it. Great job!"
+  Real speakers spend most of the dialogue resolving exactly these differences.
+
+**Lotem's hypothesis** ("agents better on behaviour, all-at-once better on form"):
+
+- *Form:* partly yes. C1 has the shortest, most human-like turns (9 words), but it repeats.
+- *Behaviour:* mixed. The agents don't loop and do notice mismatches, but they cover them up
+  instead of resolving them.
+- *Task success:* **not measurable yet**, see below.
+
+**Route scoring: tried, not valid.** A model read each dialogue plus the follower's map and
+drew the route, which was compared with the real route (96 human dialogues + all 128
+generated). A straight line from start to finish scores better (22.3) than every source,
+humans included (32.5), and another map's true route scores about the same as humans (31.5).
+So the reader does not recover routes, and the differences (C1 29.7, C2 27.2, C3 26.0,
+C4 27.2) are noise. The move labels failed too (74–97% "uncodable"). Details:
+`results_workshop/maptask/README.md`.
+
+**Should we report it?** Report the loop numbers and the agents' turn counts and examples
+now. Do **not** report route scores or move percentages until the scorer beats the
+straight-line baseline on human dialogues.
 
 # 9. Item 5b — Memorisation
 
@@ -514,6 +553,12 @@ Then the last turns are the same two lines over and over:
 >
 > *(repeated until turn 126)*
 
+**A note on the repetition penalty.** None of our runs used one: `repetition_penalty` is
+1.0 (off) and there is no n-gram ban, in the published Vicuna run and in all Qwen runs. An
+older C2 version used 1.15 plus a 4-word-sequence ban; the team removed it before the final
+run (commit `d7426ff`), because it also suppressed the short repeated listener responses the
+study measures ("uh-huh", "yeah"). The only protection is the repeat guard described below.
+
 **Why it happens:**
 
 1. The model loses track of where the follower is on the route, even though in C2 it sees
@@ -539,14 +584,14 @@ who each see only their own map, also loop, and interesting in another way if th
 
 **To do:**
 
-1. **Score the routes and dialogue moves** for C1/C2 (about $0.60 on a GPU), to show how far
-   off the C2 routes are, not just that the dialogues didn't end.
+1. **Score the routes and dialogue moves.** *Tried on 14 Dec, not valid:* the automatic
+   reader scores worse than a straight line (see the section 8 update). Needs a better scorer
+   before route results can be reported.
 2. **Report the loop numbers** next to the human baseline (repeated turns, dialogues that hit
    the limit), with the map 12 example.
 3. **Optional, if a reviewer asks:** a small extra C2 run with a repetition penalty, reported
    as a sensitivity check, not as the main result.
-4. **Decide on C3/C4 for the Map Task** (about $8, after Diyar's OK and a top-up). They are
-   the real test of whether the loops come from losing track of the task or from the
-   turn-by-turn setup.
+4. **C3/C4 for the Map Task: done.** The agents almost never loop (0.2–0.3% repeated turns),
+   so the loops come from one model writing both sides (C1/C2), not from the task itself.
 5. **Caveat to state:** one model and 32 dialogues; the repeat measure counts only turns of
    8+ words, so the human rate is slightly underestimated.
