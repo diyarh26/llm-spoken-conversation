@@ -1,0 +1,183 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3040,
+  "topic": "Taxes",
+  "sb_prompt": "TALK ABOUT WHETHER AMERICANSY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 56,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a farmer",
+    "stance": 1,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about taxes. Kind of a weird way to start a conversation with a stranger, huh?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, tell me about it. Real romantic."
+    ],
+    [
+      "ParticipantA",
+      "Haha, exactly. I mean, I do this for a living\u2014I'm an accountant\u2014so for me, it's just... well, it's the day job. But even I get tired of it. You have a love-hate relationship with the IRS, or is it just hate?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, wow. An accountant. Well, that's a bit unfair to me, isn't it? I'm a farmer, so I've got a... well, it's complicated. I don't mind the idea of paying in, you know, for the roads and the schools, but some of the way they handle the agricultural side of things just feels wrong. I've felt that way for a long time, even if I can't quite put my finger on the exact reason why. What about you? You probably see the worst of it every day, right?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I definitely see the messy side. The paperwork, the loopholes... it can be a real headache. And you know, I'm with you on the \"paying in\" part. I don't mind the principle of it\u2014we need the infrastructure\u2014but the way the system is set up? It feels like it's designed to trip you up. I actually had a family member go through a real nightmare with an audit a few years back, and seeing how they were treated... it kind of changed how I look at the whole thing. It felt less like a civic duty and more like a shake-down."
+    ],
+    [
+      "ParticipantB",
+      "I hear that. Truly. I think that's where it gets sour for me, too. It stops being about the community and starts feeling like... I don't know, like they're just looking for a mistake to pounce on. Especially when you're dealing with equipment and land\u2014it's not like a simple paycheck. Did your family member end up sorting it out, or did they just give in?"
+    ],
+    [
+      "ParticipantA",
+      "They eventually sorted it, but it took forever. Honestly, they just gave in on a few things just to make the stress stop. It's exhausting. That's the thing, right? For some people, it's just a form you file once a year, but for others\u2014especially people like you with a farm\u2014it's this constant weight on your shoulder. Do you feel like you're always waiting for the other shoe to drop?"
+    ],
+    [
+      "ParticipantB",
+      "Pretty much. Exactly. It's like... you're always wondering if some rule changed while you were out in the field and now you're suddenly out of compliance. It's a nagging feeling. You ever feel like that in your own life, or does being the expert make you feel a bit safer?"
+    ],
+    [
+      "ParticipantA",
+      "You'd think so, right? But honestly... it kind of makes it worse. I know exactly how many ways the system can bend or break. I spend my whole day looking for the traps so my clients don't hit them, so when I'm doing my own stuff, I'm probably overthinking it twice as much as the average person. It's a bit of a curse, really."
+    ],
+    [
+      "ParticipantB",
+      "I bet. Kind of like knowing how the magic trick works\u2014it ruins the show. I've always just sort of accepted that it's a mess, but hearing that even the guy who knows the rules feels that way... well, that's a bit depressing, isn't it?"
+    ],
+    [
+      "ParticipantA",
+      "(laughs) Yeah, I guess it is. A little bit. But hey, maybe it's a relief? Like, if the guy with the degree thinks it's a mess, then you know it's not just you. It's the whole machine that's broken."
+    ],
+    [
+      "ParticipantB",
+      "That's one way to look at it. I guess it's a bit of a comfort, in a weird way. Like, we're all just swimming in the same muddy water."
+    ],
+    [
+      "ParticipantA",
+      "That's a good way to put it. Exactly. Just trying to keep our heads above water, right?"
+    ],
+    [
+      "ParticipantB",
+      "Right on. Exactly."
+    ],
+    [
+      "ParticipantA",
+      "So... well, I don't want to keep you all day, especially if you've got things to do on the farm. But it was actually kind of nice chatting. Better than I expected for a random phone call about taxes."
+    ],
+    [
+      "ParticipantB",
+      "I agree. It was a pleasure. Good luck with all those forms, and thanks for the talk."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 979372690,
+  "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+  "run": {
+    "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T18:30:50.465429+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

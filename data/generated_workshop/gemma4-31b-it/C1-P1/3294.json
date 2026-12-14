@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1608529338,
+  "conversation_no": 3294,
+  "topic": "Right To Privacy",
+  "sb_prompt": "FIND OUT WHAT EVERYDAY OCCURRENCES THE OTHER CALLER CONSIDERS TO BE AN INTRUSION OF PRIVACY.  WHAT CAN BE DONE TO PREVENT THEM?  DO YOU AGREE OR DISAGREE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 48,
+    "education": "a college degree",
+    "occupation": "a nurse",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: So, uh, I'm guessing you're the person I'm supposed to call for this exercise?\nParticipantB: I think so. Yeah.\nParticipantA: Great. I'm Mark.\nParticipantB: I'm Sarah. Nice to meet you, sort of.\nParticipantA: Haha, yeah. Over the phone. So, they wanted us to dive into the whole right to privacy thing. I'll be honest, I've got a lot of thoughts on it.\nParticipantB: Oh, really?\nParticipantA: Yeah. I work as a nurse, so I see the intersection of privacy and necessity every day. To me, the biggest intrusions aren't even the big government things\u2014it's the small, casual stuff. Like, people assuming they have a right to your medical history just because they're \"concerned.\"\nParticipantB: Right. Like boundaries.\nParticipantA: Exactly. I actually had a sister who dealt with a really chronic illness for years, and the way family members just... bulldozed over her privacy to \"help\" really changed how I look at it. It felt like her autonomy was gone. What about you? What hits your radar as an intrusion?\nParticipantB: Hmm. I'm a librarian, so I deal with data and records a lot. Honestly? I think people overstate how \"invaded\" they are by things like targeted ads or data tracking. It feels like a trade-off we already made.\nParticipantA: A trade-off?\nParticipantB: Yeah. Like, I get ads for books I actually want to read. It's a convenience. But... I guess for me, the real intrusion is when people dig into your personal life without asking. I had this experience a few years ago where a former coworker found my old home address through some public record site and just... showed up. Unannounced.\nParticipantA: Wait, they just showed up at your door?\nParticipantB: Yeah. Just to \"catch up.\" It was incredibly jarring.\nParticipantA: See, that's exactly it! That's a total violation. That's not a \"trade-off,\" that's a boundary being smashed.\nParticipantB: I mean, I agree that it was weird, but is it a \"right to privacy\" issue or just a \"this person is socially awkward\" issue?\nParticipantA: I think it's both. But the fact that the information was so easy to find is the problem. We've made everything too transparent. I think we need stricter laws on how personal data is aggregated by these third-party sites.\nParticipantB: I don't know. I'm a bit skeptical that laws actually fix that. Everything is online now. You can't really put the toothpaste back in the tube.\nParticipantA: Maybe not, but we can at least try to put a cap on it. I just feel like we've lost the ability to be private in our own homes.\nParticipantB: I get that. I really do. I still tell people about that coworker whenever the topic of \"digital footprints\" comes up, mostly as a warning.\nParticipantA: It's a scary story. So, do you think there's actually a way to prevent that kind of thing? Or are we just doomed to be an open book?\nParticipantB: I think... maybe just being more mindful about what we share? But honestly, the internet does the work for us.\nParticipantA: That's a pretty bleak outlook.\nParticipantB: Maybe. I'm just a realist, I guess.\nParticipantA: Well, as a nurse, I'm paid to be an optimist, or at least to try and fix things. I can't accept that we just lose that right.\nParticipantB: Fair enough. I respect that.\nParticipantA: Well, I think we've hit the prompt.\nParticipantB: Yeah, I think so too.\nParticipantA: It was nice talking to you, Sarah.\nParticipantB: You too, Mark. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 896,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

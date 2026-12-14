@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1517412166,
+  "conversation_no": 2485,
+  "topic": "Family Reunions",
+  "sb_prompt": "DISCUSS PLANNING A FAMILY REUNION.  DRAW ON YOUR EXPERIENCES AND THOSE OF THE OTHER CALLER FOR MAKING THE NEXT GET-TOGETHER SUCCESSFUL AND MEMORABLE.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 45,
+    "education": "a high-school education",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm not sure if you're the person I'm supposed to be talking to, but they told me to call about family reunions?\nParticipantB: Oh, yeah. That's me.\nParticipantA: Okay, great. I'm Brenda.\nParticipantB: I'm Sarah. Nice to meet you.\nParticipantA: Nice to meet you too. So, uh, do you do reunions? Like, does your family actually get together?\nParticipantB: Not really. Not for a while now.\nParticipantA: Oh, really?\nParticipantB: Yeah, I mean, we do the holidays, but a big organized reunion... no. Not in a long time.\nParticipantA: See, I love them. I think they're so important. I actually helped organize one for my side of the family about three years ago and we had people coming from three different states.\nParticipantB: Three states? Wow.\nParticipantA: Yeah! It was a lot of work, but so worth it. I think the key is just having a central spot, like a park or a rental house, where people can just... you know, drift in and out.\nParticipantB: I don't know. I always felt like those things just end up being a lot of stress for the people planning it.\nParticipantA: Well, it is a lot of work! But it's a good kind of work.\nParticipantB: Maybe. I just... my sister tried to organize one for our extended family about five years ago, and it was a total disaster.\nParticipantA: Oh no. What happened?\nParticipantB: Just, you know, old grudges. People who hadn't spoken in ten years suddenly being forced into a room together. It just made everything worse, honestly.\nParticipantA: I get that. I really do. I actually had a situation once\u2014this is why I'm so picky about the planning\u2014where my cousin and my aunt got into this huge fight over a recipe at the potluck. Like, a real shouting match.\nParticipantB: See?\nParticipantA: Right! But the thing is, we just moved the food table to the other side of the yard and kept the kids busy with a sprinkler, and it just... smoothed over. I think if you keep people moving and give them something to do, they can't fight as much.\nParticipantB: (laughs) A sprinkler. That's one way to do it.\nParticipantA: It works! So, if you were to do one, what do you think would make it actually... I don't know, tolerable for you?\nParticipantB: Probably keeping it short. Like, a one-day thing. No overnight stays.\nParticipantA: Oh, I disagree. I think the magic happens at 11 PM when everyone is tired and they actually start telling the truth and sharing old stories.\nParticipantB: Or they start arguing about who got the most inheritance.\nParticipantA: (laughs) Well, yeah, probably that too. But it's worth the risk. Do you think it's the planning that's the problem or just the people?\nParticipantB: Probably the people. I think some families just aren't meant to be in one place.\nParticipantA: I don't believe that. I think everyone wants to belong, they're just scared of the drama.\nParticipantB: Fair enough.\nParticipantA: I just think it's so sad when people lose that connection.\nParticipantB: I guess so. I just prefer the smaller gatherings.\nParticipantA: That makes sense. Well, I've probably talked your ear off.\nParticipantB: No, it's fine. It was an interesting conversation.\nParticipantA: Yeah, it was. Well, I'll let you go.\nParticipantB: Sounds good. Bye.\nParticipantA: Bye now.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 850,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

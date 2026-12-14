@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 9274773,
+  "conversation_no": 4346,
+  "topic": "Public Education",
+  "sb_prompt": "DISCUSS WITH THE OTHER CALLER WHETHER THERE IS SOMETHING SERIOUSLY WRONG WITH OUR PUBLIC SCHOOL SYSTEMS TODAYY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "a high-school education",
+    "occupation": "a plumber",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: So, uh, I think we're supposed to talk about public schools?\nParticipantB: Yeah, that's what the prompt said. I'm Mark.\nParticipantA: I'm Sarah. Nice to meet you.\nParticipantB: You too. So... do you think there's something seriously wrong with them?\nParticipantA: Honestly? I don't know. Like, some of it's fine. I mean, I went through it and I'm doing okay, but... yeah, some parts feel off.\nParticipantB: Right. I get that.\nParticipantA: What about you?\nParticipantB: I mean, I'm a bank teller, so I use the stuff they taught me, but I've always had this feeling that something was missing. Like, I don't know, it just felt like a factory.\nParticipantA: A factory. Yeah. I get that.\nParticipantB: Did you have a bad experience or something?\nParticipantA: Not really \"bad,\" just... I don't know. I decided a long time ago that it wasn't for me. I just felt it in my gut, I guess. I didn't see the point in a lot of the classes.\nParticipantB: Same here. I did some college, but even then, I felt like I was just checking boxes. I can't really put my finger on what exactly is wrong with the system, but I've just always felt skeptical about it.\nParticipantA: Exactly. It's hard to explain. Like, I'm a plumber, right? And I think the trade schools should be a bigger deal. But then I think, okay, kids still need to know how to read and write, so the basics are good.\nParticipantB: True.\nParticipantA: It's just... I don't know. It feels like they're trying to force everyone into the same mold.\nParticipantB: Yeah, that's the factory thing. I've felt that way since I was fifteen, probably. I can't even tell you why I think it, I just do.\nParticipantA: I'm the same. I just woke up one day in tenth grade and was like, \"This is pointless.\"\nParticipantB: (Laughs) Right.\nParticipantA: You think it could actually be fixed?\nParticipantB: Maybe? I don't know. It feels like it's too big to actually change.\nParticipantA: Yeah. Probably.\nParticipantB: Well, I think we covered it.\nParticipantA: Yeah, I think so too.\nParticipantB: It was nice talking to you, Sarah.\nParticipantA: You too, Mark. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 606,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

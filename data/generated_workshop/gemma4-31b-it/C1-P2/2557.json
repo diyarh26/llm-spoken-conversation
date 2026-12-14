@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1536642070,
+  "conversation_no": 2557,
+  "topic": "Recycling",
+  "sb_prompt": "WHAT IS BEING DONE IN YOUR COMMUNITY OR AREA ABOUT RECYCLING WASTE MATERIALS?  DO YOU THINK MORE SHOULD BE DONE?  DO YOU HAVE ANY IDEAS ON HOW TO ENCOURAGE MORE RECYCLING OR ON WHAT OTHER MATERIALS SHOULD BE INCLUDED?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 55,
+    "education": "a high-school education",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 46,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, the person who was asked to call you about the recycling thing.\nParticipantB: Oh, right! Yeah, I was wondering when the phone would ring. I'm ready.\nParticipantA: (Laughs) Okay. So, uh, I guess we just start?\nParticipantB: Sure, go for it.\nParticipantA: Well, where I live, they've got the curbside pickup, you know, the blue bins. It's pretty standard. I think it's fine for the most part, but I don't know. I just feel like half the time it all ends up in the same landfill anyway.\nParticipantB: See, I actually think about this a lot. I work as a mechanic, so I see the waste side of things\u2014especially with oils and tires and scrap metal. In my town, they've started these specialized drop-off days for electronics and chemicals, and I think it's great. Like, actually useful.\nParticipantA: Oh, electronics?\nParticipantB: Yeah, old monitors, batteries, that kind of stuff. Most people just throw them in the trash, which is crazy because of the lead and all that.\nParticipantA: Yeah, I get that. My sister actually used to work for the waste management company a few years back, and she told me some stories about what people put in the bins that just ruins the whole batch. Like, putting greasy pizza boxes in with the paper. She said it just makes the whole load useless.\nParticipantB: Right! Contamination. That's the biggest hurdle. I honestly think people just aren't educated enough on what actually goes where.\nParticipantA: That's the thing. I don't mind the bins, but I hate how they change the rules every year. Like, one year this plastic is okay, the next year it's not. It gets frustrating.\nParticipantB: It does. I think they should just simplify it. Like, maybe have a community center where you can actually bring things and someone tells you, \"this goes here, that goes there.\" Make it a bit more interactive.\nParticipantA: Maybe. I just don't know if people have the time to drive somewhere.\nParticipantB: True. But for the big stuff\u2014like the stuff I deal with at the shop\u2014you have to. You can't just dump motor oil in the street.\nParticipantA: No, definitely not.\nParticipantB: Do you think more should be done? Like, in your neighborhood?\nParticipantA: I don't know. I mean, I'm okay with what we have, but I guess maybe they could make the companies that make the plastic bottles pay for the cleanup? I don't know if that's realistic.\nParticipantB: Oh, absolutely. I'm a big believer in that. The manufacturers should be responsible for the lifecycle of the product. Like, if you make a plastic bottle, you should have a way to get it back.\nParticipantA: That would be something.\nParticipantB: Yeah. I mean, I've got a friend who started a small business composting in our area, and it's wild how much organic waste just gets tossed. That should be mandatory, in my opinion.\nParticipantA: Composting... I tried that once. It just smelled too much.\nParticipantB: (Laughs) You gotta do it right!\nParticipantA: I'm sure you did. I just... I don't know, I guess I'm just neutral on it. It's good that we do it, but I don't want it to become a whole chore.\nParticipantB: I get that. But I just feel like we're running out of places to put the trash, you know?\nParticipantA: Yeah, that's fair.\nParticipantB: Anyway, I think I've rambled enough.\nParticipantA: No, it was nice talking to you.\nParticipantB: You too. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 888,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

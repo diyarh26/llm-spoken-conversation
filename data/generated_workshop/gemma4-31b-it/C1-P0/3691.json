@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3125499950,
+  "conversation_no": 3691,
+  "topic": "Pets",
+  "sb_prompt": "FIND OUT WHAT KIND OF PETS THE OTHER CALLER HAS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 52,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I think I might have the wrong number, but I was told this was the line for the community hobby group?\nParticipantB: Oh, no, you have the right number! I'm the new coordinator for the local animal lovers' circle.\nParticipantA: Ah, my apologies. I'm just getting settled into the neighborhood and wanted to see who else is around.\nParticipantB: No worries at all. It's always nice to meet a new neighbor. I'm Sarah, by the way.\nParticipantA: Nice to meet you, Sarah. I'm Jim.\nParticipantB: Nice to meet you, Jim. So, since you're calling the animal lovers' group, I have to ask\u2014do you have any pets of your own?\nParticipantA: I do, actually. I've got a golden retriever named Buster.\nParticipantB: Oh, I love goldens! They have such great personalities. Is he a puppy or an older dog?\nParticipantA: He's about five years old, so he's still got plenty of energy, but he's calmed down a bit from the chewing phase.\nParticipantB: That's the best age. They're still playful but they actually listen to you sometimes.\nParticipantA: Exactly. He's a great companion for walks around the park. How about you? Do you have any furry friends at home?\nParticipantB: I do! I have two cats. A Siamese mix and a tabby.\nParticipantA: Two cats, huh? Do they get along well, or is it a constant battle for the sofa?\nParticipantB: It's mostly a truce. They tolerate each other, though the tabby definitely thinks he owns the living room.\nParticipantA: I can imagine. Cats have a way of making us feel like guests in our own homes.\nParticipantB: That is the most accurate description of cat ownership I've ever heard.\nParticipantA: I tried having a cat years ago, but Buster didn't take too kindly to it.\nParticipantB: Oh, did they have a rough start?\nParticipantA: He was just too excited. He tried to play with the cat like it was a chew toy. It didn't end well for the cat's patience.\nParticipantB: I've seen that happen. Some dogs just don't understand the \"leave me alone\" signal from a cat.\nParticipantA: Exactly. So now it's just me and the dog. Do your cats have names?\nParticipantB: The tabby is named Oliver and the Siamese is Luna.\nParticipantA: Luna is a pretty name. Very celestial.\nParticipantB: Thank you! We thought it fit her because she's very mysterious and likes to wander the house at night.\nParticipantA: I bet. Buster just wanders to the kitchen to see if something fell off the counter.\nParticipantB: Typical retriever behavior. Do you have any other pets, or just Buster?\nParticipantA: No, just the dog. I don't think I have the patience for anything else. What about you? Just the cats?\nParticipantB: Actually, I have a small aquarium with a couple of Betta fish.\nParticipantA: Now that's interesting. I've always admired the colors on those fish, but I'm not sure I could keep them alive.\nParticipantB: They're actually pretty hardy once you get the tank set up right. It's very relaxing to watch them.\nParticipantA: I can see that. It sounds like you've got a full house.\nParticipantB: It's a bit chaotic, but it's never boring.\nParticipantA: I know the feeling. Well, it was great chatting with you, Sarah.\nParticipantB: You too, Jim! I'll send you the details for our next meetup.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 836,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

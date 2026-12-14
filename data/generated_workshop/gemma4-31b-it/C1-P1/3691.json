@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1906052966,
+  "conversation_no": 3691,
+  "topic": "Pets",
+  "sb_prompt": "FIND OUT WHAT KIND OF PETS THE OTHER CALLER HAS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 52,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there. I'm\u2014well, I guess we're the ones doing the call?\nParticipantB: Right. Yeah. I think so.\nParticipantA: Cool. I'm Jim.\nParticipantB: Sarah. Nice to meet you, Jim.\nParticipantA: You too. So, uh... I think the prompt was to talk about pets?\nParticipantB: Yeah, that's what I got.\nParticipantA: Right. So, do you have any?\nParticipantB: I do. I've got a golden retriever. He's a handful, but he's great. You?\nParticipantA: Just a cat. An old tabby. He mostly just sleeps on the radiator these days.\nParticipantB: Oh, I love cats, but I can't do them. My allergies are a nightmare.\nParticipantA: Fair enough. Dogs are more work, though. I can't imagine doing the walking every day in the winter.\nParticipantB: Trust me, it's a struggle. But he's worth it.\nParticipantA: I get that.\nParticipantB: Do you have any other pets? Or just the cat?\nParticipantA: No, just him. I actually thought about getting a bird a while back\u2014one of those parrots\u2014but I backed off.\nParticipantB: Really? Why?\nParticipantA: I don't know. My sister had one for years, and honestly, it was like living with a screaming toddler that never grows up. It just seemed... I don't know, a bit much.\nParticipantB: (Laughs) I get that. I actually had the same thought about getting a rabbit.\nParticipantA: Oh yeah?\nParticipantB: Yeah. My cousin had a couple, and she always talked about how they're \"low maintenance,\" but then she was constantly stressing over their diets and the chewing. Like, they chewed through her baseboards.\nParticipantA: No way.\nParticipantB: Seriously. It sounded more like a project than a pet.\nParticipantA: Exactly. That's how I felt about the bird. Like, why make your life harder?\nParticipantB: Right? Like, if I'm getting a pet, I want it to be relaxing, not a second job.\nParticipantA: Exactly. That's why the cat works for me. He doesn't ask for anything but food and a warm spot.\nParticipantB: Sounds like the dream.\nParticipantA: It is. Mostly.\nParticipantB: Well, it was nice chatting with you, Jim.\nParticipantA: You too, Sarah. Take care.\nParticipantB: Thanks. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 592,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

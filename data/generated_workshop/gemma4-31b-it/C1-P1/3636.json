@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2438331075,
+  "conversation_no": 3636,
+  "topic": "Camping",
+  "sb_prompt": "FIND OUT FROM THE OTHER CALLER WHAT KIND OF CAMPING THEY HAVE DONE.  HOW DOES IT COMPARE WITH YOUR OWN EXPERIENCES?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 49,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: So, uh, I guess we're the ones talking about camping?\nParticipantB: I think so. I'm Susan.\nParticipantA: I'm Mike. Nice to meet you, Susan.\nParticipantB: You too. So, do you... do you actually camp?\nParticipantA: Oh, man, all the time. I love it. Mostly backcountry stuff, hiking in with everything on my back. You?\nParticipantB: No, nothing like that. I've done some state park stuff. You know, the kind where you park the car right next to the site?\nParticipantA: Ha, the \"drive-in.\" I get that. It's easier.\nParticipantB: It is. I don't know, I've always had a weird relationship with it. I like the idea of being in the woods, but the actual... the sleeping part? I'm not a fan.\nParticipantA: Really? What is it? The ground?\nParticipantB: I guess. It just feels... unsettled. I can't really explain it. I just decided a long time ago that I'm not a \"tent person.\"\nParticipantA: I get that. I used to be the same way until my brother took me up to the High Sierras about ten years ago. He's a total gear-head. He showed me how to actually set up a proper camp\u2014not just throwing a tarp over some brush. Once I felt secure in the spot, it changed everything for me.\nParticipantB: See, I tried the fancy gear once. Still didn't do it for me.\nParticipantA: You just gotta get away from the roads. That's the secret. When you're miles from the nearest pavement, you stop worrying about the \"unsettled\" feeling because you're actually *in* it.\nParticipantB: I don't know if I'd call that relaxing. Sounds a bit stressful to me.\nParticipantA: It's a different kind of stress! Like, \"did I pack enough fuel\" stress, not \"did I leave the oven on\" stress. It clears your head.\nParticipantB: I'll stick to my mattress, thanks. But I do like the campfires. And the quiet.\nParticipantA: Now that I can agree with. Nothing beats a fire after a twelve-mile trek.\nParticipantB: I bet. I just... I can't do the bugs. Or the dampness.\nParticipantA: (Laughs) Fair enough. The damp is brutal.\nParticipantB: Exactly.\nParticipantA: Well, hey, at least we both like the outdoors in some capacity.\nParticipantB: I suppose so.\nParticipantA: Anyway, it was nice chatting with you, Susan.\nParticipantB: You too, Mike. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 636,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

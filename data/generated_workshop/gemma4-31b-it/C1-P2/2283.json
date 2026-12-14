@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2839269298,
+  "conversation_no": 2283,
+  "topic": "Gardening",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER DOES IN THE WAY OF LAWN AND GARDEN WORK.DOES THE OTHER CALL ENJOY DOING IT?  COMPARE THIS TO YOUR OWN SITUATION.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 24,
+    "education": "a college degree",
+    "occupation": "a pharmacist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, I guess we're the two strangers who were supposed to talk about gardening?\nParticipantB: Oh, right. Yeah. I'm here.\nParticipantA: Great. So, uh... do you do much? Like, do you have a yard or anything?\nParticipantB: I do, yeah. A small one. Mostly just grass and a couple of flower beds that I try to keep up with.\nParticipantA: Oh, nice.\nParticipantB: I mean, I try. It's a lot of weeding. Do you garden?\nParticipantA: A little. I've got some pots on my porch and a tiny patch in the back where I try to grow tomatoes.\nParticipantB: Tomatoes are the worst, aren't they?\nParticipantA: Oh, absolutely. Everything kills them. I don't know if it's the soil or just bad luck.\nParticipantB: (Laughs) Probably both.\nParticipantA: Do you actually enjoy it? Like, the whole process?\nParticipantB: Honestly? Not really. I feel like I have to do it so the neighbors don't think I'm a slob. But the actual... you know, the digging and the bugs? Not a fan.\nParticipantA: I get that. I'm kind of the same way. I like the idea of it\u2014the \"farm to table\" thing\u2014but then I'm out there for three hours and I'm just exhausted.\nParticipantB: Exactly. It feels like a second job.\nParticipantA: It really does. I actually tried this organic, no-till thing a few years back\u2014you know, where you don't dig up the earth?\nParticipantB: Yeah, I've heard of that.\nParticipantA: I spent a whole summer doing it, thinking it was some miracle method, but my yield was basically zero. I think some of those \"natural\" trends are just... I don't know, a bit overblown.\nParticipantB: I'm with you on that. I'm a pharmacist, so I tend to look at things from a more... I guess, a scientific side. I have a cousin who got really into those \"holistic\" garden treatments\u2014like using weird concoctions instead of actual fertilizer\u2014and his whole crop just rotted.\nParticipantA: Right? Like, just use the stuff that works.\nParticipantB: Exactly. Why make it harder than it needs to be?\nParticipantA: (Laughs) Exactly. So, do you do the lawn yourself or do you have someone?\nParticipantB: I do it. Just a push mower. It's a workout, I guess.\nParticipantA: I can't even deal with the mower. I just pay a kid down the street to do it. I manage a grocery store, so by the time I get home, the last thing I want to do is push a machine around.\nParticipantB: That's fair. I'm usually on my feet all day at the pharmacy too, so I get it.\nParticipantA: Yeah. It's just a lot.\nParticipantB: It is.\nParticipantA: Well, I think we've pretty much covered it. We both kind of hate it but do it anyway.\nParticipantB: (Laughs) Pretty much.\nParticipantA: Alright then. Nice talking to you.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 759,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

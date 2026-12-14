@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2701992526,
+  "conversation_no": 3554,
+  "topic": "Exercise And Fitness",
+  "sb_prompt": "DO YOU DO ANY EXERCISE REGULARLY TO MAINTAIN YOUR HEALTH OR FITNESS LEVEL?  IF SOOR DO IT AS A TASK?  COMPARE YOUR HABITS AND YOUR MOTIVES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a nurse",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we're doing that study where we talk to a stranger about fitness?\nParticipantB: Oh, yeah. I'm Leo. Nice to meet you.\nParticipantA: Nice to meet you too. So, uh... do you actually exercise regularly?\nParticipantB: I mean, I try to. I'm a nurse, so I'm on my feet like twelve hours a day, which feels like a workout in itself, but I hit the gym maybe twice a week. You?\nParticipantA: I do a lot of Pilates. Twice a week, usually. And I walk my dog.\nParticipantB: Pilates, huh? Is that like... a hobby for you, or more of a \"have to do it\" thing?\nParticipantA: Honestly? A bit of both. I like the feeling of it, but it definitely feels like a task sometimes. Like, if I don't go, I feel like I'm failing some invisible health checklist.\nParticipantB: I get that. For me, the gym is purely a chore. I hate the environment. But I have a sister who got really into the \"fitness influencer\" side of things\u2014like, extreme dieting and six-day-a-week training\u2014and she just burnt out completely. Like, physically and mentally.\nParticipantA: Yeah, I can see that.\nParticipantB: It made me kind of skeptical of the whole \"no pain, no gain\" mentality. Like, is it actually healthy if you're miserable?\nParticipantA: Exactly. I have mixed feelings about the whole industry. Like, staying active is great, obviously. But the way people talk about \"optimization\" and \"biohacking\" their bodies... I don't know. I just don't vibe with it.\nParticipantB: Right?\nParticipantA: I actually decided years ago that I wasn't going to do the hardcore gym thing. I can't really explain why, I just... I decided it wasn't for me. And I've stuck to that.\nParticipantB: That's fair. I think I'm the same. I just want to be able to do my job without my back hurting.\nParticipantA: (Laughs) That's a very practical motive.\nParticipantB: It's the only one that works for me. Do you find the Pilates actually helps with the stress of accounting? I imagine that's a lot of sitting.\nParticipantA: Oh, god, it's so much sitting. If I didn't do it, I think my spine would just fuse together. So it's a task, but a necessary one.\nParticipantB: Yeah, the \"maintenance\" phase of life.\nParticipantA: Exactly. Just keeping the machine running.\nParticipantB: (Pause) Well, I think we've pretty much covered it.\nParticipantA: Yeah, I think so too.\nParticipantB: It was nice chatting with you, Sarah.\nParticipantA: You too, Leo. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 669,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

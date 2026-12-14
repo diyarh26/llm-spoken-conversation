@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1744985555,
+  "conversation_no": 4876,
+  "topic": "Child Care",
+  "sb_prompt": "FIND OUT WHAT CRITERIA THE OTHER CALLER WOULD USE IN SELECTING CHILD CARE SERVICES FOR A PRESCHOOLER.  IS IT EASY OR DIFFICULT TO FIND SUCH CARE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 55,
+    "education": "some college",
+    "occupation": "an insurance adjuster",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 42,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, I guess we're the two strangers assigned to talk about child care. I'm Jim.\nParticipantB: Hi Jim, I'm Sarah. Nice to meet you.\nParticipantA: Nice to meet you too. So, uh, the prompt was about preschools and how you'd pick one. You want to start?\nParticipantB: Sure. I mean, for me, it's all about the environment. Like, do they actually let the kids play and explore, or is it just... I don't know, like a mini-classroom where they're sitting at desks? I think that's a huge mistake for that age.\nParticipantA: Yeah, I get that.\nParticipantB: Do you think that matters?\nParticipantA: I mean, sure. I think it does. But I also worry about the... you know, the structure. I don't like the idea of it being a total free-for-all.\nParticipantB: Right, but there's a difference between structure and being rigid.\nParticipantA: (Laughs) Fair enough. I have mixed feelings about the whole thing, honestly. Like, the idea of professional care is great because it's safe and there's a curriculum, but then you wonder if they're just... processing kids.\nParticipantB: Processing. Yeah, that's a good word for some of them.\nParticipantA: Exactly. I actually had a bit of a situation with my own kid years ago. I put him in one of those high-end academies\u2014very fancy, very expensive\u2014and it turns out the \"curriculum\" was basically just keeping them quiet for six hours. He stopped talking for a while. Just... shut down.\nParticipantB: Oh wow. Really?\nParticipantA: Yeah. We had to pull him out. It's a weird feeling, you know? You pay someone to help your kid grow and they end up stifling them.\nParticipantB: That's awful. I have a sister who went through something similar with her daughter, but it was more about the staff turnover. She was at this place where the teachers changed every three months. For a preschooler, that's devastating. They need that attachment. That's why for me, the biggest criterion would be the tenure of the teachers. If they've been there five years, I'm in.\nParticipantA: That makes sense. I didn't even think about the turnover.\nParticipantB: It's everything.\nParticipantA: So, do you think it's actually easy to find a good one? Or is it a nightmare?\nParticipantB: Honestly? A nightmare. I'm a store manager, I see parents coming in all the time complaining about the waitlists. It's like trying to get into Harvard for a three-year-old.\nParticipantA: (Chuckles) I believe it. I remember it being tough, but maybe it's worse now.\nParticipantB: Oh, it's definitely worse. Everything is so corporate now.\nParticipantA: See, that's where I struggle. I like the corporate side for the safety regulations\u2014the background checks, the insurance, all that. I do insurance adjusting, so I see the liability side of things. If a place is too \"mom and pop,\" I worry they're cutting corners on the fire exits or something.\nParticipantB: I see that. So you're torn between the safety of the big places and the soul of the small ones?\nParticipantA: Pretty much.\nParticipantB: I think I'd lean toward the small one and just... I don't know, go in and smell the place. You can tell if a place is happy or if it's stressed just by walking in the door.\nParticipantA: I guess that's the part they can't put in a brochure.\nParticipantB: Exactly.\nParticipantA: Well, I think we've pretty much covered it.\nParticipantB: Yeah, I think so.\nParticipantA: It was nice talking to you, Sarah.\nParticipantB: You too, Jim. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 922,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

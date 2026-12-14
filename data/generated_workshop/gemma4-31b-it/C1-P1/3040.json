@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1732120897,
+  "conversation_no": 3040,
+  "topic": "Taxes",
+  "sb_prompt": "TALK ABOUT WHETHER AMERICANSY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 56,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a farmer",
+    "stance": 1,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Jim. I think we were both signed up for this... conversation about taxes?\nParticipantB: Yeah, I'm Dave. I got the prompt.\nParticipantA: Right. So, uh, I'll start by saying I'm an accountant, so I probably look at this through a different lens than most.\nParticipantB: Figures. I'm a farmer.\nParticipantA: Oh, nice.\nParticipantB: Yeah. So, you want to dive in?\nParticipantA: Sure. I mean, generally, I get the point of it. Infrastructure, schools... the basics. But the way the code is written? It's a mess. It feels like it's designed to reward people who can afford the best loopholes.\nParticipantB: See, I've felt that way for a long time. I don't know, I just... I decided years ago that a lot of it is just wasteful.\nParticipantA: Wasteful in what sense?\nParticipantB: Just... you see where the money goes sometimes, and you think, \"Why is that happening?\" I can't really put my finger on the specific laws, but it just feels off.\nParticipantA: I get that. For me, it's personal, too. My brother tried to start a small consulting firm about ten years ago, and the tax burden just crushed him before he could even get off the ground. He spent more time worrying about the IRS than his actual clients.\nParticipantB: That's the thing. It's the paperwork, isn't it?\nParticipantA: Exactly. The complexity is a tax in itself.\nParticipantB: I agree with that. But then, I don't know, I don't mind the idea of paying into the pot for the roads and the stuff that actually works.\nParticipantA: Right. It's a balance.\nParticipantB: Yeah. Do you think it could actually be simplified, or is it too far gone?\nParticipantA: Honestly? I think it's too far gone. There are too many special interest groups fighting for their own little carve-outs.\nParticipantB: Sounds about right.\nParticipantA: Yeah.\nParticipantB: Well, I reckon that's about as much as we can agree on without getting a headache.\nParticipantA: (laughs) Probably so.\nParticipantB: It was nice talking to you, Jim.\nParticipantA: You too, Dave. Take care.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 559,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2453474577,
+  "conversation_no": 3124,
+  "topic": "Weather Climate",
+  "sb_prompt": "DISCUSS THE WEATHER.   WHAT HAS IT BEEN LIKE IN YOUR AREA?   HAS IT BEEN TYPICAL FOR THIS TIME OF YEAR?  COMPARE IT WITH THE OTHER CALLER'S WEATHER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 39,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 38,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, so, I guess we're supposed to talk about the weather?\nParticipantB: Right, yeah. I think that was the prompt.\nParticipantA: Okay. Um, I'm in the suburbs of Chicago, so... it's just been gray. Really gray.\nParticipantB: Oh, wow. Chicago. I'm over in Georgia.\nParticipantA: Georgia? Oh, I bet it's a lot different there.\nParticipantB: It is. I mean, it's been weirdly warm for this time of year. Like, almost too warm. I actually had to turn my AC on a couple of times this week.\nParticipantA: Really? In the fall?\nParticipantB: Yeah, it's crazy. I actually think it's a sign of a bigger shift. Like, we're seeing these patterns where the seasons just... they don't really line up anymore.\nParticipantA: Uh-huh.\nParticipantB: I remember a few years back, I had a garden that completely failed because we had a freak frost in November, and then it was 70 degrees in December. It just felt like the climate was totally confused. Do you feel like it's been different where you are?\nParticipantA: I don't know. I mean, it's always been moody in the Midwest.\nParticipantB: You think so?\nParticipantA: Yeah. I mean, my sister is really into the whole climate change thing\u2014she's a scientist\u2014and she's always telling me how the patterns are shifting, but... I don't know. I feel like it's always just been unpredictable.\nParticipantB: I get that, but I feel like there's a definite trend. Like, the humidity here is just... it's different than it used to be. I'm an accountant, so I like data, and when you look at the averages, it's pretty wild.\nParticipantA: Right. I guess.\nParticipantB: You don't think it's getting worse?\nParticipantA: I mean, maybe. I just think people tend to overreact to it. Like, we have a bad storm and suddenly the world is ending.\nParticipantB: (Laughs) Well, maybe not the world ending, but it's definitely changing. I mean, I've lived here a while, and the heat waves are just... they're more intense.\nParticipantA: I hear you. It's just... I don't know. I'm skeptical about how much we can actually do about it.\nParticipantB: Fair enough.\nParticipantA: Yeah. But anyway, at least you aren't dealing with the slush. It's that miserable time where it's too cold for a jacket but too wet for nothing.\nParticipantB: Oh, I hate that.\nParticipantA: Exactly.\nParticipantB: Well, hopefully you get some sun soon.\nParticipantA: Me too.\nParticipantB: Yeah. It was nice talking to you.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 681,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

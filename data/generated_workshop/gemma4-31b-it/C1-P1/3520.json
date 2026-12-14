@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3486431576,
+  "conversation_no": 3520,
+  "topic": "Elections And Voting",
+  "sb_prompt": "WHY DO YOU THINK THAT ONLY ABOUT HALF OF ELIGIBLE VOTERS IN AMERICA TAKE PART IN NATIONAL ELECTIONS",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 43,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 52,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 1,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Mark. I think we were both signed up for this... you know, the conversation project?\nParticipantB: Oh, right! Yes. I'm Sarah. Nice to meet you, Mark.\nParticipantA: Nice to meet you too. So, uh, they gave us a prompt. Did you see it?\nParticipantB: I did. About the voter turnout. Why only about half the people show up.\nParticipantA: Right. It's a big question. I guess... I don't know. I'm looking at it and I have mixed feelings. Like, I get why people stay home, but it also bothers me.\nParticipantB: I'm kind of in the same boat. I mean, I've felt a certain way about it for years. I can't even really tell you why, exactly, but I just... I don't know. I'm conflicted.\nParticipantA: That makes sense. For me, it's kind of personal. My sister actually tried to get really involved in local politics a few years back, and she just got burnt out. Totally disillusioned. Seeing her go through that... it made me feel like, okay, maybe the system is just broken.\nParticipantB: I can see that. It's exhausting.\nParticipantA: It is. But then I think, if we all just give up, then the people we *don't* like are the only ones deciding everything. So that part doesn't sit right with me.\nParticipantB: Exactly. That's the part that gets me. Like, I'm a real estate agent, so I see how things change in a neighborhood based on a few zoning laws or a local election. It matters. But then I look at the national level and I just think, \"Does my one vote actually move the needle?\"\nParticipantA: Right. The scale of it is just... it's too big.\nParticipantB: Yeah. I've just always felt that it's a bit of a wash. I can't explain it, but I just settled on that feeling a long time ago.\nParticipantA: Do you think it's more about the candidates or just the process? Like, the actual act of voting?\nParticipantB: Probably both. I mean, some people can't get off work. I have clients who work two jobs, they can't just take a Tuesday off to stand in line for four hours.\nParticipantA: Oh, definitely. I work a front desk, so I see people coming and going all day. Some of them just seem so disconnected from the whole thing. Like it's a different world.\nParticipantB: It really is.\nParticipantA: I guess I just wish there was a middle ground. Like, I want to believe it matters, but seeing my sister's experience... it's hard to be 100% on board.\nParticipantB: I get that. I think most of us are just hovering somewhere in the middle, wondering if it's worth the energy.\nParticipantA: Yeah. That's a good way to put it.\nParticipantB: Well, I think we've pretty much covered it.\nParticipantA: Yeah, I think so too.\nParticipantB: It was nice talking to you, Mark.\nParticipantA: You too, Sarah. Take care.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 752,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

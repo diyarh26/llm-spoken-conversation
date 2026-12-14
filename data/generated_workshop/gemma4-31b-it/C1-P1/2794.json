@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3762359886,
+  "conversation_no": 2794,
+  "topic": "Federal Budget",
+  "sb_prompt": "WHAT SHORT AND LONG-TERM STEPS DO YOU AND THE OTHER CALLER THINK SHOULD BE TAKEN TO IMPROVE THE US BUDGET?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 37,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Uh, hi. I'm guessing you're the other person for this... budget call?\nParticipantB: Yeah, that's me. \nParticipantA: Cool. I'm Mark.\nParticipantB: I'm Leo. Nice to meet you.\nParticipantA: Nice to meet you too. So, uh... the federal budget. Big topic for a random phone call, huh?\nParticipantB: Right? Like, where do we even start?\nParticipantA: Honestly, I don't know if it's even \"fixable\" in the way people think it is.\nParticipantB: Oh, really? You a skeptic?\nParticipantA: A bit. I mean, I work at a library, right? I see the grants come in and then I see them get slashed or shifted every few years based on who's in office. It feels like a giant guessing game.\nParticipantB: I get that. I'm a carpenter, so I see it more on the infrastructure side. Like, we'll get these huge federal pushes for certain projects, but then the funding is all over the place. It's like they're building a house without a blueprint.\nParticipantA: That's a good way to put it.\nParticipantB: I actually think, short term, we just need to stop the emergency spending bills. Just... stop the band-aids. We need a hard ceiling.\nParticipantA: A ceiling. Right. But who decides where the ceiling is?\nParticipantB: Someone with a calculator, I guess. I mean, I\u2019ve always felt that if you can't afford the lumber, you don't start the deck. It's just basic math.\nParticipantA: See, that's where I struggle. I had this thing a few years back where I tried to get a small federal grant for a community literacy program\u2014really small scale\u2014and the bureaucracy was so bloated that by the time the money actually arrived, half of it had been eaten up by administrative costs. It felt like the budget isn't the problem, it's the plumbing.\nParticipantB: Exactly! That's my point. The plumbing is leaked. I had a similar thing with a local zoning contract that was federally funded. The paperwork was a nightmare, and the actual work\u2014the actual building\u2014was the last priority.\nParticipantA: So you think the long-term fix is more about streamlining?\nParticipantB: Yeah. I think we need to automate the allocation. Get the politicians out of the \"who gets what\" part of it as much as possible.\nParticipantA: (Laughs) Man, I wish I shared your optimism. I think the \"who gets what\" is the only part they actually like.\nParticipantB: Fair point. But you don't think anything would work?\nParticipantA: I don't know. Maybe just... transparency? Like, actually being able to see where every cent goes in real-time. Not these 2,000-page PDFs that no one reads.\nParticipantB: I'm with you on that. Like a public ledger. \nParticipantA: Yeah.\nParticipantB: Well, I feel like we've basically agreed that it's a mess.\nParticipantA: (Chuckles) Yeah, I think that's the consensus.\nParticipantB: Well, it was cool talking to you, Mark.\nParticipantA: You too, Leo. Take it easy.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 770,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

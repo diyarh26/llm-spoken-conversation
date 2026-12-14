@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 119434083,
+  "conversation_no": 4868,
+  "topic": "Family Finance",
+  "sb_prompt": "DOES YOUR FAMILY KEEP A MONTHLY BUDGETCAN YOU GIVE A GENERAL DESCRIPTION OF YOUR PROCEDURES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 55,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 56,
+    "education": "some college",
+    "occupation": "a farmer",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, uh, I'm calling for that... you know, the study? About the family finance thing.\nParticipantB: Oh, right. Yeah. I was expecting a call.\nParticipantA: Great. So, uh, I guess we're just supposed to talk about budgeting.\nParticipantB: Right. \nParticipantA: So, I'll just jump in. Do you... does your family keep a monthly budget?\nParticipantB: (Laughs) Well, not really. Not in the way people usually mean, I guess. I mean, I keep track of the big stuff for the farm, obviously, but for the house? Not so much. You?\nParticipantA: No, not really. I mean, I know what my bills are, so I know what's coming out, but a formal budget... no. I never really got into it.\nParticipantB: See, I've tried it before. My sister, she's really big into it. Like, every penny accounted for in a spreadsheet. She's always trying to get me to do it, but... I don't know. It just feels like a lot of work for not much payoff.\nParticipantA: Yeah. I'm with you there. I just... I don't know, I've always felt like it's a bit of a waste of time. I can't even tell you why, really. It just never felt right to me.\nParticipantB: Exactly. It's kind of... stifling?\nParticipantA: Right. Stifling is a good word for it.\nParticipantB: I mean, I know it's supposed to help you save, but with the farm, things just happen. A fence goes down or a pump breaks and suddenly your \"budget\" for the month is gone.\nParticipantA: Oh, I get that. I'm a dental hygienist, so my pay is pretty steady, but still. I just don't like the idea of mapping everything out. It feels like you're just waiting for something to go wrong so you can be annoyed that it wasn't in the plan.\nParticipantB: (Laughs) That's exactly it.\nParticipantA: So, do you just... do you just wing it then? Mostly?\nParticipantB: Pretty much. I just make sure the taxes are set aside and the mortgage is paid. The rest... we just manage.\nParticipantA: Yeah. Me too. I mean, we're doing fine, so I figured why mess with it?\nParticipantB: Right. If it ain't broke.\nParticipantA: Exactly.\nParticipantB: Well, I guess that's pretty much the gist of it then?\nParticipantA: Yeah, I think so. Not much of a \"procedure\" to describe when you don't have one.\nParticipantB: (Laughs) True.\nParticipantA: Well, it was nice talking to you.\nParticipantB: You too. Take care.\nParticipantA: Thanks. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 672,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

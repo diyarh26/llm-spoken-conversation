@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 4118931540,
+  "conversation_no": 2469,
+  "topic": "Hobbies And Crafts",
+  "sb_prompt": "WHAT HOBBIES DO YOU HAVE IN YOUR SPARE TIME?  DO THEY INCLUDE ANY HANDICRAFTSWOODWORKING?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a pharmacist",
+    "stance": 1,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi! Um, I think we're supposed to be doing that social experiment thing? Talking about hobbies?\nParticipantB: Oh, right. Yeah. I just got the email.\nParticipantA: Cool. I'm Sarah.\nParticipantB: I'm Jen. Nice to meet you, Sarah.\nParticipantA: You too. So, uh... do you have any hobbies? Like, in your spare time?\nParticipantB: Honestly, not as many as I'd like. I'm a pharmacist, so by the time I get home, I'm kind of fried. I do some gardening. A bit of reading. You?\nParticipantA: I'm a librarian, so reading is kind of my life, both on and off the clock. But I've really gotten into woodworking lately.\nParticipantB: Oh, wow. Woodworking? Like, furniture?\nParticipantA: A little bit. Mostly small things. Boxes, picture frames. I just love the feel of it.\nParticipantB: That's impressive. I can't even put together IKEA stuff without getting a headache.\nParticipantA: (Laughs) I get that. But there's something about working with actual wood... I don't know, it just feels right. I've always felt like it was the \"correct\" way to make things, if that makes sense.\nParticipantB: The correct way?\nParticipantA: Yeah. Like, I can't really explain it, but I just decided years ago that handmade wooden things have a soul that plastic or metal just doesn't. I'm just firmly in the \"wood is best\" camp.\nParticipantB: Interesting. I have mixed feelings about that kind of thing.\nParticipantA: Oh really? How so?\nParticipantB: Well, I like the aesthetic. I do. But my brother actually tried to go full-time with a woodworking business a few years back. He turned the garage into a shop.\nParticipantA: Oh, wow. Did it work out?\nParticipantB: Not really. It became this obsession. Like, he spent more time obsessing over the grain of a piece of walnut than actually finishing the project. It created a lot of tension at home.\nParticipantA: I can see how that would happen.\nParticipantB: Yeah. So now, when I see those really high-end, handcrafted pieces, I think they're beautiful, but I also think... is the stress of making that actually worth it?\nParticipantA: I guess it depends on why you're doing it. For me, it's the only time my brain actually shuts up.\nParticipantB: (Chuckles) I get that. I feel the same way when I'm planting my perennials. Just... digging in the dirt.\nParticipantA: Exactly! It's that tactile thing. Do you do any other crafts?\nParticipantB: Not really. I tried knitting once, but I hated the feeling of the yarn. It felt itchy.\nParticipantA: Fair enough.\nParticipantB: Yeah. So, do you have a whole workshop or just a few tools?\nParticipantA: Just a small corner of the basement. It's a mess, but it's my mess.\nParticipantB: (Laughs) I feel that.\nParticipantA: Well, I should probably let you get back to your evening. It was really nice chatting with you, Jen.\nParticipantB: You too, Sarah. Good luck with the woodworking.\nParticipantA: Thanks! Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 773,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

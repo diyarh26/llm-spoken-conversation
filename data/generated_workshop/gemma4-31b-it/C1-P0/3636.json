@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3819409278,
+  "conversation_no": 3636,
+  "topic": "Camping",
+  "sb_prompt": "FIND OUT FROM THE OTHER CALLER WHAT KIND OF CAMPING THEY HAVE DONE.  HOW DOES IT COMPARE WITH YOUR OWN EXPERIENCES?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 49,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there, I'm calling to touch base about the outdoor hobby group. I'm Mark.\nParticipantB: Oh, hi Mark! I'm Sarah. I saw your post in the forum. It's nice to finally connect.\nParticipantA: Likewise. I figured it would be easier to just chat on the phone to see if we have similar interests in camping.\nParticipantB: I agree. So, to get us started, what kind of camping do you usually do? Are you a tent person or something else?\nParticipantA: I'm definitely a tent person, but I mostly do \"car camping.\" You know, driving to a designated site and setting up right there.\nParticipantB: I've done plenty of that in my time. Do you usually go to state parks or more remote areas?\nParticipantA: Mostly state parks. I like having a fire ring and a picnic table nearby. It keeps things simple. How about you?\nParticipantB: I started out with car camping years ago, but for the last decade, I've moved mostly into backpacking.\nParticipantA: Oh wow, really? So you carry everything on your back?\nParticipantB: I do. I prefer hiking a few miles into the wilderness and finding a spot to pitch a lightweight tent.\nParticipantA: That sounds a bit more intense than what I'm used to. Do you go alone or with a group?\nParticipantB: A mix of both. I love the solitude of a solo trip, but I do group treks once or twice a year. What about your trips?\nParticipantA: I usually go with a couple of friends. We bring a big cooler and a heavy-duty four-person tent.\nParticipantB: See, that's the big difference. My gear is all about weight. I use a small stove and a sleeping bag that weighs almost nothing.\nParticipantA: I've seen those tiny stoves. I'm still using a two-burner propane stove. I can't give up a real breakfast!\nParticipantB: Haha, I can respect that. There is something to be said for a full pancake breakfast in the woods.\nParticipantA: Exactly. But I've always wondered, do you ever feel unsafe going into the backcountry alone?\nParticipantB: Occasionally, but I carry a satellite messenger and always leave my itinerary with a friend. It's a different kind of peace.\nParticipantA: I think I'd be too nervous. I prefer knowing there's a paved road within a few hundred yards of my tent.\nParticipantB: That's fair. It sounds like you enjoy the comfort and social aspect, while I'm chasing the silence.\nParticipantA: That's a good way to put it. Have you ever done any \"glamping,\" or is that too fancy for you?\nParticipantB: I tried a yurt once a few years back. It was nice for a weekend, but I felt like I was cheating at camping.\nParticipantA: I'm the opposite! I'd love to try a yurt. I think I'd enjoy the luxury of a real bed after a long day.\nParticipantB: It is definitely more relaxing. But for me, the reward is the effort of getting to the spot.\nParticipantA: I get that. I guess my \"effort\" is mostly just packing the car and fighting the traffic to get to the park.\nParticipantB: Well, we all have our own version of a challenge. Do you do any winter camping, or just summer?\nParticipantA: Only late autumn. Once it gets below forty degrees, I'm happy to be in my own living room.\nParticipantB: I'm the same, though I've done a few overnight trips in the snow. It's brutal, but the stars are clearer.\nParticipantA: I can imagine. I think I'll stick to my car camping for now, but maybe I'll try a shorter hike-in trip.\nParticipantB: You should! Maybe we can coordinate a group trip that's a middle ground\u2014something like a short hike to a primitive site.\nParticipantA: That actually sounds like a great compromise. I'd be open to trying that.\nParticipantB: Perfect. It sounds like we have different styles, but we both love being outside.\nParticipantA: Definitely. It was great chatting with you, Sarah.\nParticipantB: You too, Mark. I'll talk to you soon!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 963,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

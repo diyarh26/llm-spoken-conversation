@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3628296475,
+  "conversation_no": 4048,
+  "topic": "Drug Testing",
+  "sb_prompt": "HOW DO YOU FEEL ABOUT THE PRACTICE OF SOME COMPANIES OR GOVERNMENT AGENCIES TESTING EMPLOYEES OR PROSPECTIVE EMPLOYEES FOR DRUGS?  IS RANDOM SPOT TESTING JUSTIFIED?  WHAT LIMITS SHOULD THERE BE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 28,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 40,
+    "education": "a college degree",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hey, so, uh, I think we're supposed to talk about drug testing?\nParticipantB: Right, yeah. I got the prompt.\nParticipantA: Cool. Um... I guess I'll start? I don't know.\nParticipantB: Go for it.\nParticipantA: So, yeah. Drug testing. Honestly, I'm not really for it.\nParticipantB: Oh, really?\nParticipantA: Yeah. I mean, I just... I don't know, I've always felt like it's kind of an overreach.\nParticipantB: Interesting. Do you mean like for the initial hiring process, or the random stuff?\nParticipantA: Both, I guess. Just the whole idea of it.\nParticipantB: See, I'm a bit different. I'm a high school teacher, so I'm always thinking about safety and liability. I actually think it's pretty necessary in a lot of fields.\nParticipantA: I mean, sure, for like... a pilot. Or a surgeon.\nParticipantB: Exactly. But even beyond that. I actually had a close friend\u2014a former colleague\u2014who dealt with a situation where a staff member was really struggling with substance abuse, and it was affecting the kids. It was a mess.\nParticipantA: Right, but...\nParticipantB: Yeah?\nParticipantA: I just feel like if the work is getting done, it shouldn't matter. I'm an accountant, right? I spend my day with spreadsheets. As long as the numbers are right, what I do on my own time... I don't know. It just feels wrong.\nParticipantB: I get that. I do. But do you think random spot testing is fair?\nParticipantA: Not really. No.\nParticipantB: Why not?\nParticipantA: It just feels... invasive? Like, you're just assuming everyone is guilty until they pee in a cup. I've just always felt that way. I can't really put my finger on it, but it just feels like a boundary is being crossed.\nParticipantB: I see where you're coming from. I do. But I think there's a middle ground. Like, maybe not random testing for everyone, but definitely for roles where people's lives are at stake.\nParticipantA: Uh-huh.\nParticipantB: I mean, do you think there should be any limits at all? Or just a total ban on it?\nParticipantA: I don't know if I'd say a total ban. But maybe just... keep it to the high-risk jobs?\nParticipantB: Right. That's a fair point. I guess the question is who decides what \"high-risk\" is.\nParticipantA: Exactly. That's the problem.\nParticipantB: (laughs) Yeah, that's usually where it gets complicated.\nParticipantA: Yeah.\nParticipantB: Well, I think I see your side of it. Even if I'm not totally convinced, I get the privacy aspect.\nParticipantA: Yeah. I appreciate that.\nParticipantB: No problem.\nParticipantA: So... yeah. I think that's pretty much it.\nParticipantB: I think so too.\nParticipantA: All right.\nParticipantB: Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 741,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

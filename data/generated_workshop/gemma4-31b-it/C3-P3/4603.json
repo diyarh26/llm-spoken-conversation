@@ -1,0 +1,191 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4603,
+  "topic": "Universal Pblic Serv",
+  "sb_prompt": "SEE HOW THE OTHER CALLER FEELS ABOUT THE PROPOSAL THAT ALL YOUNG AMERICANS SHOULD SPEND A YEAR OR TWO DOING SOME KIND OF PUBLIC SERVICE",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about this public service idea? The one where every young person does a year or two of work for the government or something?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's the one. I saw that."
+    ],
+    [
+      "ParticipantA",
+      "Right. So... what do you think? You for it?"
+    ],
+    [
+      "ParticipantB",
+      "Eh, not really. I don't know. I'm kind of against it."
+    ],
+    [
+      "ParticipantA",
+      "(Chuckles) Well, look at that. I'm with you. I'm not really feeling it either."
+    ],
+    [
+      "ParticipantB",
+      "(Laughs) Oh, for real? Nice. I mean, I'm not trying to be a jerk about it, but just... I don't know, it feels off. Like, why the government?"
+    ],
+    [
+      "ParticipantA",
+      "Exactly. That's the thing. I mean, I've got a degree, I've been managing a store for years... and I just... I don't know. It just feels like a reach, you know? Like, who decides what \"service\" even is?"
+    ],
+    [
+      "ParticipantB",
+      "Right? Exactly. Like, who's the boss of that? I drive a bus for the school district, so I deal with the government side of things every day, and believe me... it's a lot of red tape for not much."
+    ],
+    [
+      "ParticipantA",
+      "(Sighs) Tell me about it. I deal with corporate and city inspectors at the store... it's the same thing. Just a lot of boxes to check that don't actually help anyone. Imagine forcing every twenty-year-old into that. It'd be a mess."
+    ],
+    [
+      "ParticipantB",
+      "Total mess. Like, you've got kids who just want to get into trade school or whatever, and now they're stuck filling out forms in some office for a year? Just seems wrong."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. It's just... it doesn't sit right with me. I can't quite put my finger on the whole thing, but it just feels wrong to force it. Like, if you want to help, you should just do it on your own, right?"
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, if you're forced to do it, is it even \"service\" anymore? Or is it just... a job you didn't ask for?"
+    ],
+    [
+      "ParticipantA",
+      "Right. Exactly. It's just... a chore at that point. Not service."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Just a chore."
+    ],
+    [
+      "ParticipantA",
+      "(Pause) Yeah. Honestly, I think we've pretty much hit the nail on the head here. Not much else to say, really."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think so too. Pretty much summed it up."
+    ],
+    [
+      "ParticipantA",
+      "Well, it was nice talking to someone who actually gets it. Good luck with the bus route tomorrow."
+    ],
+    [
+      "ParticipantB",
+      "Thanks, man. Appreciate that. Take it easy."
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 724115354,
+  "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+  "run": {
+    "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-14T00:41:10.756699+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

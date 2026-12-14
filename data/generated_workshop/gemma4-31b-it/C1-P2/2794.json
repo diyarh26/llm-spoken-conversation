@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3398598243,
+  "conversation_no": 2794,
+  "topic": "Federal Budget",
+  "sb_prompt": "WHAT SHORT AND LONG-TERM STEPS DO YOU AND THE OTHER CALLER THINK SHOULD BE TAKEN TO IMPROVE THE US BUDGET?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 37,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, uh, I'm calling about the prompt... the federal budget thing. I'm not sure if you got the same instructions?\nParticipantB: Yeah, I got it. I'm all set.\nParticipantA: Great. Uh, I guess I'll just start? I'm a bit of a skeptic when it comes to this stuff, honestly. Like, the idea that we can just \"fix\" the budget with a few steps.\nParticipantB: Oh, really? Why's that?\nParticipantA: I don't know. I work at a library, and I see how the local funding gets slashed every year while the federal numbers just... climb. It feels like a game they play in D.C. that doesn't actually touch the ground.\nParticipantB: I get that. I'm a carpenter, so I see it differently. Like, if the government actually put more into infrastructure\u2014long term, I mean\u2014it would create so many jobs that the tax revenue would probably just cover itself.\nParticipantA: Maybe. But that's the thing, right? They always say it's an \"investment,\" but then the money disappears into some consulting firm.\nParticipantB: True. But like, look at the roads. I've got clients who can't even get their materials delivered on time because the bridges are crumbling. That's a real cost.\nParticipantA: Fair point.\nParticipantB: So, like, short term... I don't know. Maybe just cutting the corporate loopholes? That seems like an obvious win.\nParticipantA: (laughs) Yeah, the \"obvious\" ones. I had a cousin who worked for the IRS for a few years, and he used to tell me stories about how the biggest companies just... they have accountants who make the money vanish. He said it's basically legal magic. So I feel like \"closing loopholes\" is just a phrase they use to sound like they're doing something.\nParticipantB: That's wild. But it's gotta be better than just printing more money, right?\nParticipantA: Oh, definitely.\nParticipantB: I mean, I'm a big believer in just... simplifying the whole thing. Like, a flat tax or something. Just make it transparent so we know where the leaks are.\nParticipantA: See, that's where I get skeptical. A flat tax usually just helps the people at the top.\nParticipantB: Maybe. I guess.\nParticipantA: I don't know. I feel like the long-term fix is just... spending less? Which sounds boring, but like, actually cutting the defense budget.\nParticipantB: Now we're talking. I'm with you there. We spend way too much on things we don't use.\nParticipantA: Right.\nParticipantB: I mean, do we really need a trillion-dollar budget for... whatever they're doing over there?\nParticipantA: Exactly. It's just... I don't think they want to. It's a business for them.\nParticipantB: Yeah. It kind of is.\nParticipantA: Anyway, I feel like I've just been complaining.\nParticipantB: (laughs) No, it's a good conversation. It's a mess, man.\nParticipantA: It really is.\nParticipantB: Well, I think that pretty much covers it.\nParticipantA: Yeah. All right.\nParticipantB: Nice talking to you.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 776,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

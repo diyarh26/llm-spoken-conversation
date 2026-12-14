@@ -1,0 +1,175 @@
+{
+  "condition": "C3-P2",
+  "architecture": "C3",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4868,
+  "topic": "Family Finance",
+  "sb_prompt": "DOES YOUR FAMILY KEEP A MONTHLY BUDGETCAN YOU GIVE A GENERAL DESCRIPTION OF YOUR PROCEDURES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 55,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 56,
+    "education": "some college",
+    "occupation": "a farmer",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about family finance? Budgeting and all that?"
+    ],
+    [
+      "ParticipantB",
+      "Right. Yeah. Budgeting. Uh... I guess so."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. Well, to be honest... I don't really do it. Not for a long time now. I mean, I know where my money goes, but I don't really sit down and, you know, map it all out on a spreadsheet or anything. How about you? Do you keep a strict budget?"
+    ],
+    [
+      "ParticipantB",
+      "Nah, not really. Not strict, anyway. I mean, I've got a general idea of the bills and what the farm needs\u2014you know, feed and seed and all that\u2014but I don't do the whole spreadsheet thing either. Just seems like a lot of fuss."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. A lot of fuss. I mean, I tried it way back, years ago... but it just never felt right. Like you're just stressing yourself out over pennies. Plus, life happens, right? You can't exactly budget for everything."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. That's it. I mean, you can't plan for a fence going down or a piece of equipment just quitting on you in the middle of a job. It just... happens. Plus, I had a sister who was obsessed with it\u2014like, every single cent had a place\u2014and it just seemed to make her miserable. Always worrying about the numbers instead of just living."
+    ],
+    [
+      "ParticipantA",
+      "Right. That's exactly it. I mean, why spend your free time worrying about the numbers? It just feels... I don't know, unnatural, I guess. Like you're trying to control things you can't actually control. I'm a dental hygienist, so I spend all day in a very structured environment, you know? When I get home, the last thing I want to do is keep track of every little thing."
+    ],
+    [
+      "ParticipantB",
+      "I hear that. I can't imagine spending all day in a clinic and then coming home to a ledger. I'm the same way\u2014once I'm off the tractor, I just want to be done with the \"work\" part of the day. I just keep a bit extra in the bank for when things go sideways, and that's about as far as I go. You just... you just eyeball it, right?"
+    ],
+    [
+      "ParticipantA",
+      "Pretty much. I just, you know, check the balance every now and then to make sure I'm not in the red, and that's about it. If the bills are paid and there's something left over, I'm good. It's just simpler that way."
+    ],
+    [
+      "ParticipantB",
+      "Mhm. Simpler. I think that's the way to do it. I mean, if you're making enough to cover the basics, why torture yourself?"
+    ],
+    [
+      "ParticipantA",
+      "Right. Exactly. No point in making your life harder than it has to be."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Well, I reckon that's about as much as there is to say on that. We're both pretty much on the same page."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I think so. It was nice chatting with you. Take care."
+    ],
+    [
+      "ParticipantB",
+      "You too. Take care now. Bye."
+    ]
+  ],
+  "n_turns": 16,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 4132425346,
+  "run_id": "3e672bd51ea7c7954033da84e246d8310798f562b491f4ce360d5fec666453e5",
+  "run": {
+    "run_id": "3e672bd51ea7c7954033da84e246d8310798f562b491f4ce360d5fec666453e5",
+    "identity": {
+      "condition": "C3-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T21:45:21.469804+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

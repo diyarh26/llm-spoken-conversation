@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2532515416,
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Uh, hi. I think you're the person I'm supposed to call about... football?\nParticipantB: Yeah, that's me. I got the same prompt.\nParticipantA: Right. Okay. Well, I'm not exactly a die-hard, but I can play along.\nParticipantB: Haha, fair enough. You a fan of any particular team?\nParticipantA: I mean, I guess the Steelers. I grew up around it.\nParticipantB: Nice. Pittsburgh. You think they're actually going anywhere this year or just coasting?\nParticipantA: I don't know. Some of it feels fine, you know? Like the defense. But other parts just don't sit right with me.\nParticipantB: What do you mean?\nParticipantA: I don't know. I just... I decided a few years back that I wasn't really feeling the way they're running things. I can't really put my finger on why, it's just a vibe.\nParticipantB: I get that. I'm the same way with the Eagles. I just knew a while ago they were heading the right way, even if I couldn't explain the logic at the time.\nParticipantA: You're an Eagles fan?\nParticipantB: Yeah. Born and raised.\nParticipantA: Oh, boy.\nParticipantB: Hey, we're good! I think we're headed for a deep run this year. Definitely playoffs.\nParticipantA: I don't know if I agree. They seem a bit volatile.\nParticipantB: Maybe. But the energy is there. You can just tell.\nParticipantA: See, that's the thing. I feel like people just say that. I'm a librarian, I deal with facts and archives all day, so the \"energy\" argument doesn't usually work for me.\nParticipantB: (Laughs) I'm a mechanic. I spend my day under cars. I don't care about the stats as much as how the machine actually runs. Football is just a big machine, right?\nParticipantA: I guess that's one way to look at it.\nParticipantB: So, if you're not feeling the Steelers, who would you actually root for?\nParticipantA: Honestly? Probably nobody. I like the idea of the game, but the actual professional side of it... it just feels off.\nParticipantB: That's a shame. It's the best part of the fall.\nParticipantA: I get that. I do. I just can't get fully on board.\nParticipantB: Well, we can agree to disagree.\nParticipantA: Definitely.\nParticipantB: Anyway, I should probably get back to the shop.\nParticipantA: Yeah, me too. I've got a stack of returns waiting.\nParticipantB: Cool. It was nice talking to you.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 655,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

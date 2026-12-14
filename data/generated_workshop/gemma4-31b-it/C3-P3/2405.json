@@ -1,0 +1,191 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2405,
+  "topic": "Computers",
+  "sb_prompt": "FIND OUT THE OTHER CALLERS' PREFERENCE AND LEVEL OF INTEREST IN PERSONAL COMPUTERS.  HOW DOES IT COMPARE TO YOUR INTEREST AND PREFERENCE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 28,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, I guess we're supposed to talk about computers? Like, our preferences and all that?"
+    ],
+    [
+      "ParticipantB",
+      "Right, yeah. I saw that. Honestly, I'm kind of curious to see who else got this prompt. So, uh, where do you stand? Like, are you a total tech person or do you just use one because you have to?"
+    ],
+    [
+      "ParticipantA",
+      "Hmm. I'd say... somewhere in the middle? I mean, I use one for work at the bank, obviously, and I have a laptop at home, but I wouldn't call myself a \"techie.\" I like them, but I don't like how they kind of... take over everything, you know? What about you?"
+    ],
+    [
+      "ParticipantB",
+      "I totally get that. Like, everything is an app now, it's kind of exhausting. For me, I'm definitely more on the \"use it because I have to\" side. I mean, I love my phone for the obvious stuff, but I'm not really into the whole... hardware side of things? I've always been more of a people person. Which makes sense since I serve tables, haha. I can barely get my printer to work half the time."
+    ],
+    [
+      "ParticipantA",
+      "Haha, I feel that! Printers are honestly the worst. Like, why are they still so glitchy? I'm a people person too, which is why I like the teller side of the bank, but I actually have a bit of a soft spot for computers. My younger brother was really into building his own rigs\u2014like, the whole custom cooling and lighting thing\u2014and he used to show me how it all worked. It actually made me appreciate them more, even if I'm not an expert. Do you just use your laptop for basic stuff, or do you use it for anything specific?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, wow, building a whole rig? That sounds like a lot of work. I can't even imagine. Honestly, I mostly just use mine for... I don't know, browsing, paying bills, and like, looking up recipes or stuff for school. I took a few classes a while back, so I use it for that. But yeah, pretty basic. Do you ever try to do the custom stuff your brother did, or do you just stick to the pre-made ones?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, god, no. I'm definitely a \"buy it from the store\" kind of person. I'm way too scared I'd plug something in wrong and just... fry the whole motherboard or something. I'll leave the surgery to my brother, haha. I'm happy just as long as it turns on and doesn't freeze when I'm halfway through something. Do you find that you're just not interested in how it works, or is it more that it just feels like a chore to deal with?"
+    ],
+    [
+      "ParticipantB",
+      "I think it's a bit of both? Like, the idea of it is cool, but actually doing it just feels like a chore. Plus, I had this one time in college where I tried to install some software for a class\u2014I don't even remember what it was\u2014and I somehow messed up the settings so bad that my screen just went black. I panicked and thought I'd killed the whole computer. I ended up having to pay a guy at a repair shop to fix it, and it was honestly so embarrassing. After that, I was just like... okay, I'm staying in my lane."
+    ],
+    [
+      "ParticipantA",
+      "Oh man, that is the worst feeling. That total panic when the screen goes black and you're just like... \"did I just destroy this?\" I've been there! I once tried to update a driver on an old laptop and it just started making this loud beeping noise. I practically threw it across the room. I think that's why I'm so glad my brother is the expert in the family; I can just point at the screen and say \"it's broken\" and let him handle it."
+    ],
+    [
+      "ParticipantB",
+      "Haha, exactly! That's the dream. Just having that one person you can call so you don't have to stare at a beeping machine for three hours. It's like... why suffer through the stress when you have a built-in tech support person? Honestly, it's a lifesaver."
+    ],
+    [
+      "ParticipantA",
+      "Right? It's the best. Like, I don't even feel bad about it anymore, I just assume it's part of the sibling deal. He gets to feel like the genius, and I get a computer that actually works. Total win-win."
+    ],
+    [
+      "ParticipantB",
+      "Totally. It's a perfect system. I mean, honestly, that's how I handle everything. If I can't figure it out in five minutes, I just assume it's a \"computer problem\" and not a \"me problem\" and give up."
+    ],
+    [
+      "ParticipantA",
+      "Haha, exactly! That's the only way to stay sane. If you start blaming yourself, you'll just end up staring at the screen for hours getting more and more frustrated. Just call it a \"glitch\" and walk away."
+    ],
+    [
+      "ParticipantB",
+      "Right? Exactly. It's way better for your mental health. Just walk away and pretend it never happened until someone else can fix it."
+    ],
+    [
+      "ParticipantA",
+      "Totally. Seriously. Honestly, I think we've pretty much solved the computer puzzle, haha. Just ignore it until it's fixed."
+    ],
+    [
+      "ParticipantB",
+      "Haha, exactly. That's the golden rule right there. Well, I think we've officially covered the prompt! It was actually pretty cool talking to you."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, me too! It was a lot more chill than I thought it would be. Take care!"
+    ],
+    [
+      "ParticipantB",
+      "You too! Bye!"
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3134024955,
+  "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+  "run": {
+    "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-14T00:41:10.756699+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4716,
+  "topic": "Gun Control",
+  "sb_prompt": "DISCUSS GUN CONTROL.  WHERE DO YOU AND THE OTHER CALLER STAND ON A SCALE FROM 1 TO 10",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're the two strangers tasked with talking about gun control. Weird way to meet, right? Anyway, I'll just dive in. On a scale of one to ten, I'm probably at an eight or nine\u2014meaning I'm very much in favor of stricter laws. How about you?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, definitely a weird way to start a conversation. Uh... I don't know. I'm probably more like a four? Maybe a five. I'm kind of on the fence about it."
+    ],
+    [
+      "ParticipantA",
+      "Oh, really? Like, totally middle of the road? I mean, I get being on the fence, I guess. What's keeping you there? Like, is there something specific that makes you hesitate on the stricter stuff?"
+    ],
+    [
+      "ParticipantB",
+      "I guess it's just... I don't know, I feel like the laws that are already there are usually ignored by the people actually doing the crimes, you know? Plus, a cousin of mine used to be really into the whole \"rights\" side of it, and seeing how he felt about it... it just made me skeptical that more rules actually fix the root of the problem. Does that make sense?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. I totally do. Like, the \"criminals don't follow laws\" argument, right? I've heard it a million times. But I don't know... I just feel like it's better to have the hurdles there. Even if it doesn't stop every single person, it's gotta make it harder for some of 'em. Do you think there's *anything* that would actually work, or do you think it's all just pointless?"
+    ],
+    [
+      "ParticipantB",
+      "I don't think it's totally pointless. Like, obviously common sense stuff makes sense. But I just... I don't know. I feel like people get really passionate about it and then the laws end up being these weird compromises that don't actually help anyone and just annoy the people who are actually following the rules. Do you think there's a specific law that would actually move the needle?"
+    ],
+    [
+      "ParticipantA",
+      "I mean, for me, it's the background checks. Like, universal ones. No loopholes, no \"private sale\" stuff where you just hand a gun to some guy in a parking lot. That feels like a no-brainer, right? I don't know... it just feels like a basic safety thing. Like how I wouldn't let just anyone mess with a main breaker panel without knowing what they're doing. Does that feel too extreme, or do you think that's fair?"
+    ],
+    [
+      "ParticipantB",
+      "I mean, on paper, it sounds fair. It's a no-brainer. But I just wonder how it actually works in reality. Like, if you're just selling a family heirloom to a neighbor, does it really make sense to make that a legal production? I don't know. I guess I just trust the government to implement things efficiently... about as much as I trust them to do anything else."
+    ],
+    [
+      "ParticipantA",
+      "Haha, fair point. I mean, the government is usually a disaster at actually *doing* things, I get that. But like... I don't know. I just feel like the risk of some random person getting a gun they shouldn't have is way worse than the annoyance of some paperwork for a family heirloom. I've just always felt that way. I can't even tell you exactly why, it's just a gut thing. Do you think you'd ever move to a six or seven, or are you pretty set on that middle ground?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know. Maybe. I think if I saw actual proof that a specific rule worked without just being a headache for normal people, I'd move. But for now... yeah, I think I'm just stuck in that middle spot. It's like, I want it to be safer, but I'm just not convinced the current \"solutions\" are the right ones."
+    ],
+    [
+      "ParticipantA",
+      "I hear you. It's kind of like... if the tools aren't working, you don't just keep buying more of the same broken ones, right? I guess we're just looking at it from different angles. But hey, it's actually kind of refreshing to talk to someone who isn't just screaming at me or trying to win an argument."
+    ],
+    [
+      "ParticipantB",
+      "Right? Same here. Usually, this stuff just turns into a shouting match on the internet or something. It's actually nice to just... talk about it normally."
+    ],
+    [
+      "ParticipantA",
+      "Totally. It's way less stressful. Honestly, I feel like we could talk for an hour and still be at a four and an eight, but that's fine. It's just... nice to be heard, you know?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, for sure. It's a weird topic, but it's cool we could actually just chat about it without it getting ugly."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, definitely. Well, I should probably get going soon\u2014got some stuff I gotta take care of. It was really cool chatting with you, though. Thanks for being chill about it."
+    ],
+    [
+      "ParticipantB",
+      "No problem, man. I enjoyed it too. Take it easy!"
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 102760710,
+  "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+  "run": {
+    "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T18:30:50.465429+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

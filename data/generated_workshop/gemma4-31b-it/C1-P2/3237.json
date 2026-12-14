@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2825072795,
+  "conversation_no": 3237,
+  "topic": "Houses",
+  "sb_prompt": "FIND OUT ABOUT THE OTHER CALLER'S HOME.  IS IT A TYPICAL HOME FOR THE AREA?  HOW DOES IT COMPARE TO YOUR HOME?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 1,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we were supposed to talk about... houses?\nParticipantB: Oh, right. Yeah. I'm Jen. \nParticipantA: Nice to meet you.\nParticipantB: You too. So, uh, do you want to start?\nParticipantA: Sure. I'm just... I'm actually in my truck right now, just parked for a bit. I live in a small rental, just a one-bedroom apartment over in the suburbs of Ohio. Pretty standard, you know? Beige walls, carpet that's seen better days.\nParticipantB: (laughs) Yeah, I know that feeling.\nParticipantA: What about you?\nParticipantB: I'm in a little cottage. Well, it's a duplex, but it feels like a cottage. I'm over in Pennsylvania. It's got a porch and everything, which is kind of typical for my neighborhood, but it's old. Like, really old.\nParticipantA: Oh, I bet that's a pain to keep up.\nParticipantB: Total nightmare. The plumbing is basically a suggestion at this point. But I like the character of it.\nParticipantA: I get that. I mean, I like the idea of \"character,\" but usually that just means things are broken.\nParticipantB: Exactly.\nParticipantA: My place is just... boring. It's a complex. Everything looks the same. I don't know, I've always been a little skeptical about the whole \"dream home\" thing. Like, the way people talk about owning a home as this ultimate goal.\nParticipantB: Yeah?\nParticipantA: I don't know. I had a cousin who put everything into this big mortgage for a place that looked amazing on paper, and then the foundation cracked and the whole thing became a money pit. He ended up losing a lot. So I'm just like... maybe renting is safer.\nParticipantB: I hear that. I actually have mixed feelings about it myself. I love that I have my own space, but the stress of it? It's a lot. I remember when I first moved in, I found out the previous owner had just patched over some major water damage with wallpaper. I spent my first three months just peeling stuff off the walls and crying.\nParticipantA: (laughs) Oh man.\nParticipantB: Yeah. But then, you know, there's the pride of it. Like, I painted the kitchen this bright teal and it actually feels like *mine*.\nParticipantA: I guess. I just don't know if the stress is worth the teal paint.\nParticipantB: Fair point.\nParticipantA: Is it a big house?\nParticipantB: Not really. Two bedrooms, but one is basically just where I keep my laundry and a bunch of boxes.\nParticipantA: (laughs) That's my \"office.\"\nParticipantB: Right?\nParticipantA: Yeah. Well, I should probably get back on the road soon.\nParticipantB: Oh, for sure.\nParticipantA: It was nice chatting with you, Jen.\nParticipantB: You too, Sarah. Take care.\nParticipantA: Thanks. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 706,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

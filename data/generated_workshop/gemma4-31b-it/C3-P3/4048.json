@@ -1,0 +1,187 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4048,
+  "topic": "Drug Testing",
+  "sb_prompt": "HOW DO YOU FEEL ABOUT THE PRACTICE OF SOME COMPANIES OR GOVERNMENT AGENCIES TESTING EMPLOYEES OR PROSPECTIVE EMPLOYEES FOR DRUGS?  IS RANDOM SPOT TESTING JUSTIFIED?  WHAT LIMITS SHOULD THERE BE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 28,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 40,
+    "education": "a college degree",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about drug testing? For work and stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's the one. Kind of a weird way to start a conversation with a stranger, right? But anyway... I've got some pretty strong thoughts on it. What about you? You into it or against it?"
+    ],
+    [
+      "ParticipantA",
+      "I don't know. I guess I'm against it. Like, I'm just not a fan of it. I've felt that way for a while now, though I can't really put my finger on exactly why. Just feels... off, you know? What about you?"
+    ],
+    [
+      "ParticipantB",
+      "I totally get that. It just feels like an invasion, right? For me, it's a bit more complicated. I'm a high school teacher, so I see the \"safety\" argument all the time\u2014like, obviously, you don't want someone impaired in a classroom or driving a bus. But the random spot tests? I can't stand those. It's like they're treating you like a criminal before you've even done anything. Plus, I had a brother-in-law who went through a really rough patch with prescriptions, and the way his job handled the testing... it just made everything worse. It felt more about catching him than actually helping him. You ever have a bad experience with it, or just a general gut feeling?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. Especially with the random stuff... it's just weird. I haven't really had a \"horror story\" like your brother-in-law, thank god. I'm an accountant, so my world is pretty... dry, I guess. But I remember when I was applying for a few places after some college, and seeing that \"drug screen\" requirement on the application just... I don't know, it always rubbed me the wrong way. Like, why do they care what I do on my own time if I can do the job?"
+    ],
+    [
+      "ParticipantB",
+      "Exactly! That's the core of it, right? Like, as long as you're hitting your numbers and the work is getting done, who cares? It\u2019s that boundary between your professional life and your private life. Especially for something like accounting... I mean, unless you're hallucinating the spreadsheets, does it really matter? It just feels so paternalistic, you know? Like the company is acting like your parent instead of your employer."
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) Right? \"Unless you're hallucinating the spreadsheets.\" That's a good way to put it. Yeah, exactly. Paternalistic is a good word for it. Just... condescending, I guess."
+    ],
+    [
+      "ParticipantB",
+      "Right? Totally condescending. And the irony is, they usually say it's for \"safety\" or \"productivity,\" but then they don't actually provide any support if they *do* find something. It's just: \"You're out.\" No help, no conversation, just gone. It's a very binary way of looking at people. Do you think there are *any* jobs where it actually makes sense? Like, I don't know, surgeons or pilots?"
+    ],
+    [
+      "ParticipantA",
+      "I mean... I guess. Like, pilots, yeah. I'm not exactly trying to be on a plane with someone who's out of it. But I feel like even then, it's a slippery slope. Like, once you say \"this job needs it,\" then suddenly every job needs it. It just keeps expanding."
+    ],
+    [
+      "ParticipantB",
+      "That's the scary part. The \"mission creep.\" It starts with the pilot, then it's the bus driver, then it's the guy in the warehouse, and before you know it, the person filing papers in an office is getting a drug test. It just keeps rolling downhill. I wonder where the line is supposed to be... or if there even is a line anymore."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. I don't think there is a line. Once they start doing it, they just want to do it for everyone because it's easier for them. Just a blanket rule so they don't have to think about it."
+    ],
+    [
+      "ParticipantB",
+      "Right. It's just lazy management. \"Check the box, move on.\" Instead of actually knowing their employees or noticing if someone is actually struggling or impaired, they just rely on a lab report. It strips all the humanity out of it. Honestly, it's kind of depressing that we've just accepted that as a normal part of getting a job."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. Totally. It's like we just... accepted it. Which is crazy when you think about it. Just totaly dehumanizing."
+    ],
+    [
+      "ParticipantB",
+      "It really is. Like you're just a biological sample in a cup to them. I mean, we've spent the last twenty minutes talking about this, and I think we're pretty much on the same page. It's just a mess."
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) Yeah, I think we are. It's kind of a relief, actually, to find someone who feels the same way about it. Most people I know just kind of shrug and say \"that's just how it is."
+    ],
+    [
+      "ParticipantB",
+      "Right? That \"that's just how it is\" attitude is the worst. It's how things never change. Anyway, I feel like we've pretty much covered all the bases here. It was actually really nice chatting with you."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, me too. Glad we got to talk. Take it easy!"
+    ]
+  ],
+  "n_turns": 19,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1626258480,
+  "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+  "run": {
+    "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-14T00:41:10.756699+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

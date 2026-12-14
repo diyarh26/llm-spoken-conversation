@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 341443097,
+  "conversation_no": 3186,
+  "topic": "Restaurants",
+  "sb_prompt": "WHAT KIND OF DINING OUT DO YOU ENJOY? WHAT THINGS DO YOU LOOK FOR IN A RESTAURANT THAT WOULD GET YOU TO GO BACK AGAIN?  SEE WHETHER THE OTHER CALLER'S PREFERENCES ARE SIMILAR TO YOURS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 58,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "an insurance adjuster",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, uh, I'm not sure if you got the instructions, but I think we're supposed to talk about... restaurants?\nParticipantB: Oh, yeah. I got it. \nParticipantA: Okay. Great. \nParticipantB: Yeah.\nParticipantA: So, uh... I guess I'll start. I'm not much of a fancy eater. I usually just like a place where I can get a burger or maybe some fried fish, you know? Nothing too dressed up.\nParticipantB: Right. I'm kind of the same way, actually. I don't really do the whole \"fine dining\" thing.\nParticipantA: No?\nParticipantB: No, not really. I mean, I've tried it, but it always feels a bit... I don't know, staged? Like they're trying too hard.\nParticipantA: (laughs) Yeah. I get that. I went to one of those places once, for an anniversary, and they had these tiny portions. I felt like I was paying fifty bucks for a garnish.\nParticipantB: Exactly.\nParticipantA: So, what about you? What makes you actually go back to a place?\nParticipantB: For me, it's the consistency. Like, if I order a sandwich today and it tastes the same as it did three months ago, that's a win. I don't like surprises with my food.\nParticipantA: I'm with you there. Though, for me, it's the service. If the waitress is grumpy or acts like she's doing me a favor by taking my order, I'm done. I don't care how good the food is.\nParticipantB: Yeah, that's fair.\nParticipantA: I actually had this thing happen a few years back\u2014I went to this local diner, real nice place, but the manager comes over and starts telling me how their \"farm-to-table\" organic beef is superior. And I'm just sitting there thinking, it's a burger, pal. Just cook it.\nParticipantB: (laughs) Right.\nParticipantA: It just felt like a sales pitch. I don't need a lecture on where the cow lived.\nParticipantB: I totally get that. I've always felt that way about those places that describe the \"concept\" of the restaurant. I just want to know if the food is hot and if the seat is comfortable.\nParticipantA: Exactly.\nParticipantB: I don't know why, I just decided a long time ago that the more \"concept\" a place has, the worse the food usually is.\nParticipantA: Probably right about that.\nParticipantB: Yeah.\nParticipantA: So, you prefer the smaller, kind of hole-in-the-wall spots then?\nParticipantB: Definitely. Usually the ones where the owner is actually in the kitchen.\nParticipantA: Me too. That's where you get the real stuff.\nParticipantB: Yeah.\nParticipantA: Well, I think we're pretty much on the same page then.\nParticipantB: Yeah, it seems like it.\nParticipantA: All right.\nParticipantB: Alright.\nParticipantA: Take care.\nParticipantB: You too. Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 719,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 4256150122,
+  "conversation_no": 3883,
+  "topic": "Clothing And Dress",
+  "sb_prompt": "THE TOPIC IS CLOTHING.  PLEASE FIND OUT HOW THE OTHER CALLER TYPICALLY DRESSES FOR WORK.  HOW MUCH VARIATION IS THERE FROM DAY TO DAY?  HOW MUCH VARIATION IS THERE FROM SEASON TO SEASON?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 30,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 57,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, so, I think we're supposed to talk about clothing?\nParticipantB: Right. Yes. I got the prompt.\nParticipantA: Great. Um, I'll start? I guess? I'm a factory supervisor, so my dress code is... well, it's pretty strict for safety. I'm usually in steel-toed boots, heavy denim, and a high-vis vest.\nParticipantB: Oh, wow.\nParticipantA: Yeah. Not exactly high fashion. How about you?\nParticipantB: Well, I'm a dental hygienist, so it's mostly scrubs. Just scrubs and comfortable shoes.\nParticipantA: Do you have to wear a specific color?\nParticipantB: Usually light blue or grey. It depends on the day, but mostly blue.\nParticipantA: Do you find that it gets boring? Like, wearing the same thing every day?\nParticipantB: A little. But it's easy. I don't have to think about it in the morning.\nParticipantA: I get that. I mean, for me, there's not much variation day to day, but I actually love the \"uniform\" aspect of it. I think there's something really powerful about dressing for a specific role. Like, when I put on the vest, I'm in \"boss mode,\" you know?\nParticipantB: (laughs) I see what you mean.\nParticipantA: Yeah! I actually used to work in a retail boutique years ago\u2014totally different vibe, like skirts and heels\u2014and I hated it. I felt like I was wearing a costume. I remember this one day I tripped in these four-inch pumps and almost took out a display table. I just remember thinking, \"I can't live like this.\" Now, the boots are my sanctuary.\nParticipantB: Right.\nParticipantA: Do you change much for the seasons?\nParticipantB: Not really. The office is climate-controlled, so I just throw a cardigan over my scrubs if it's winter.\nParticipantA: See, for me, it's a huge shift. In the summer, I'm hunting for the thinnest moisture-wicking shirts I can find because the floor gets roasting. Then in the winter, it's all about layering thermal gear under the denim. It's like a whole different wardrobe.\nParticipantB: I guess that makes sense.\nParticipantA: Do you ever feel like people judge you based on the scrubs? Like, do you think the \"look\" affects how patients treat you?\nParticipantB: Hmm. Maybe. I mean, my sister is a doctor and she wears the full white coat, and I've noticed people react differently to her. I don't know... I'm always a little skeptical about the idea that clothes change how people perceive your actual skill. I think if you're good at your job, it doesn't matter if you're in a suit or a potato sack.\nParticipantA: Oh, I disagree! I totally think it matters. I've found that if I dress a little \"sharper\"\u2014like, if I wear a crisp button-down instead of a t-shirt under my vest\u2014the crew listens to me more. It's a psychological thing.\nParticipantB: I don't know. I think it's more about the personality.\nParticipantA: Maybe. But I'm a big believer in \"dressing for the job you want.\"\nParticipantB: (pause) I suppose so.\nParticipantA: Well, it sounds like we both have it pretty easy in the morning, at least. No fighting with a wardrobe.\nParticipantB: Definitely.\nParticipantA: Well, I think that covers it!\nParticipantB: Yeah. It was nice talking to you.\nParticipantA: You too! Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 838,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

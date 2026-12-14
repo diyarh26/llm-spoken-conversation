@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 99365926,
+  "conversation_no": 2405,
+  "topic": "Computers",
+  "sb_prompt": "FIND OUT THE OTHER CALLERS' PREFERENCE AND LEVEL OF INTEREST IN PERSONAL COMPUTERS.  HOW DOES IT COMPARE TO YOUR INTEREST AND PREFERENCE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 28,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there, I believe we were connected to discuss our interests in technology and computers. I'm Sarah.\nParticipantB: Oh, right! Nice to meet you, Sarah. I'm Maya.\nParticipantA: Nice to meet you too, Maya. So, to get us started, do you consider yourself a \"computer person\"?\nParticipantB: Honestly, I'd say I'm moderately interested. I use one for work and some hobbies, but I'm not obsessed with it. How about you?\nParticipantA: I'm actually quite similar. I use a laptop for everything, but I don't spend my free time reading tech blogs or anything like that.\nParticipantB: That's funny. I thought I might be talking to a hardcore gamer or a coder.\nParticipantA: Definitely not! I did some college courses that required a lot of software use, so I'm comfortable with it, but that's about it.\nParticipantB: I can relate to that. I had a few computer science electives in college too, which gave me a foundation, but I don't use that knowledge daily.\nParticipantA: Since we're both \"moderate,\" I'm curious\u2014do you have a preference for a specific brand or operating system?\nParticipantB: I've always been a Windows user. It just feels more versatile for the things I need to do. Do you prefer Mac or PC?\nParticipantA: I actually switched to a Mac a couple of years ago. I found the interface a bit more intuitive for my workflow.\nParticipantB: I've heard that. I've thought about switching, but I'm worried about the learning curve.\nParticipantA: It took me about a week to get used to it, but it was pretty seamless. Do you use your computer more for productivity or entertainment?\nParticipantB: Mostly productivity. I do a lot of spreadsheets and writing. When I want to relax, I usually switch to my phone or tablet.\nParticipantA: I'm the same way. I feel like if I'm sitting at a desk, my brain is in \"work mode,\" so I avoid the computer when I'm trying to unwind.\nParticipantB: Exactly! Though I do use my PC for some light photo editing. Do you do anything creative on yours?\nParticipantA: I dabble in digital sketching occasionally. That's actually one of the reasons I prefer my current setup.\nParticipantB: That sounds cool. I wish I had the patience for digital art. I'm more of a \"data\" person.\nParticipantA: It's funny how we both have some college background in this but ended up using computers for such different things.\nParticipantB: True. Do you think your level of interest has grown over the last few years, or has it stayed the same?\nParticipantA: I think it's grown slightly because everything is becoming so integrated. I'm more interested in how the hardware works now.\nParticipantB: I feel the opposite. I think I'm becoming more tired of screens in general. I find myself wanting to step away from the PC more often.\nParticipantA: I totally get that. Digital fatigue is real.\nParticipantB: It really is. So, if you had to rate your interest in personal computers on a scale of one to ten, where would you put yourself?\nParticipantA: Hmm, probably a six. I appreciate the tool, but it's not a passion. You?\nParticipantB: I'd say a five. I'm content knowing just enough to make it work without getting bogged down in the technical details.\nParticipantA: So we are very closely aligned. We both view the computer as a utility rather than a hobby.\nParticipantB: Precisely. I think we're both in that \"functional user\" category.\nParticipantA: I agree. It's interesting that we aren't polar opposites in this conversation.\nParticipantB: It is! I was expecting one of us to be a total tech-phobe or a total expert.\nParticipantA: It makes for a very relaxed conversation, though.\nParticipantB: Definitely. Well, I think we've pretty much covered our preferences and interests!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 914,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

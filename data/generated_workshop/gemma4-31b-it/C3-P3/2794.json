@@ -1,0 +1,191 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2794,
+  "topic": "Federal Budget",
+  "sb_prompt": "WHAT SHORT AND LONG-TERM STEPS DO YOU AND THE OTHER CALLER THINK SHOULD BE TAKEN TO IMPROVE THE US BUDGET?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 37,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about the federal budget? Kind of a weird way to start a conversation with a stranger, huh?"
+    ],
+    [
+      "ParticipantB",
+      "Right? Totally random. I mean, I'm down to talk about it, but yeah, definitely a weird icebreaker."
+    ],
+    [
+      "ParticipantA",
+      "Haha, yeah. I mean, I'll play along. Honestly, though... I don't know. I'm always a little skeptical when people talk about \"fixing\" the budget. Like, does anyone actually have a plan that isn't just... I don't know, wishful thinking?"
+    ],
+    [
+      "ParticipantB",
+      "I feel that. Like, you hear these guys on the news talking about \"balancing the books\" and it always sounds like they're just guessing, you know? It's like they're trying to build a house without a blueprint. Just winging it."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. Like, totally winging it. I actually had a bit of a run-in with that a few years back\u2014I tried to get into some local civic planning, thinking we could actually tighten things up, but it was just a mess of people ignoring the math to look good for voters. Totally disillusioned me, honestly. What about you? You think there's actually a realistic way to handle the long-term stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Man, that sounds frustrating. I get that. For me, I think the long-term stuff has to be about where the money's actually going. Like, I'm a carpenter, right? And I see so much waste in how infrastructure gets handled. I remember this one job where we were doing a renovation and the city had basically double-funded the same sewage project because two different departments didn't talk to each other. Just... thousands of dollars gone. If they could just cut that kind of redundancy, it'd be a start. But I don't know, maybe that's too small-scale. What do you think?"
+    ],
+    [
+      "ParticipantA",
+      "No, I don't think that's too small-scale. I mean, if that's happening at the city level, you just know it's ten times worse at the federal level, right? It's like... bureaucracy for the sake of bureaucracy. I'm a librarian, so I see a lot of that with grants and funding\u2014just endless paperwork and overlapping programs. It's wild. Do you think there's a short-term fix, though? Or is the whole thing just too far gone?"
+    ],
+    [
+      "ParticipantB",
+      "A librarian, huh? That's cool. And yeah, I bet you see the paperwork nightmare first-hand. As for a short-term fix... I don't know. Maybe just a hard freeze on some of the fluff? Like, stop the new projects for a second and actually audit the ones that are already running. Just... stop the bleeding, you know? But I guess that's the \"wishful thinking\" part we were talking about. Do you think there's anything that could actually happen in, like, a year?"
+    ],
+    [
+      "ParticipantA",
+      "Hmm. A hard freeze... sounds good on paper. But honestly? I feel like they'd just find a way to rename the \"fluff\" so it doesn't look like a cut. I don't know. Maybe if they actually forced some kind of transparency? Like, a real-time audit that people could actually understand? But knowing how things go, they'd probably just make the audit so complicated that nobody could read it. Which... brings me back to the library, I guess. Just more pages of nonsense."
+    ],
+    [
+      "ParticipantB",
+      "Haha, exactly. They'd probably just hire a firm to write a five-hundred-page report that basically says \"everything's fine\" while they're still spending money on the same useless stuff. It's like when a contractor tells you the foundation is \"settling\" when you can clearly see a giant crack in the wall. Just... corporate speak to hide the mess."
+    ],
+    [
+      "ParticipantA",
+      "Right? \"Settling.\" That's the perfect word for it. Just a fancy way of saying \"it's falling apart but we're pretending it's normal.\" I feel like we're just talking in circles because the scale of it is so huge, it feels impossible to actually touch."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it's overwhelming. Like, it's a mountain of a problem and we're just... talking about it on the phone. I guess that's why most people just tune it out until it hits their own wallet."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. Until you're the one paying for the \"settling\" foundation, it's just noise. Honestly, this was way more interesting than I thought it'd be, but yeah... I don't think we're solving the national debt tonight."
+    ],
+    [
+      "ParticipantB",
+      "Haha, yeah, probably not. I think we've officially hit the limit of what two strangers on a phone call can do for the economy."
+    ],
+    [
+      "ParticipantA",
+      "True. I think we did our part for the day. Anyway, it was good talking to you!"
+    ],
+    [
+      "ParticipantB",
+      "You too! Take it easy."
+    ],
+    [
+      "ParticipantA",
+      "You too. Bye."
+    ],
+    [
+      "ParticipantB",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1295121392,
+  "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+  "run": {
+    "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-14T00:41:10.756699+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

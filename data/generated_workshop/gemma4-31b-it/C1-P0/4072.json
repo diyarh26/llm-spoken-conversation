@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 4052876128,
+  "conversation_no": 4072,
+  "topic": "News Media",
+  "sb_prompt": "DISCUSS HOW YOU AND THE OTHER CALLER KEEP UP ON CURRENT EVENTS.      DO YOU GET MOST OF YOUR NEWS FROM TVOR PEOPLE YOU KNOW?  ARE YOU SATISFIED WITH THE QUALITY OF COVERAGE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 24,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 25,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we were set up to chat about how we stay updated on the news?\nParticipantB: Yeah, I'm Mark. Nice to meet you. I'm definitely down to talk about that.\nParticipantA: Cool. So, to start off, how do you usually keep up with current events?\nParticipantB: Honestly, it's a bit of a mix, but I'd say I get most of it from social media and a few newsletters. What about you?\nParticipantA: I'm pretty similar. I mostly use my phone. I have a few apps I check in the morning, and then I just see stuff on Twitter or Instagram throughout the day.\nParticipantB: Do you ever actually watch the news on TV, or is that just not your thing?\nParticipantA: Not really. My parents have the news on in the living room all the time, so I hear it in the background, but I don't actually sit down to watch a broadcast. You?\nParticipantB: Same here. I feel like TV news is a bit too slow for me. By the time they report something, I've usually already seen it on my feed twenty times.\nParticipantA: Exactly! It feels redundant. Do you ever get your news just from talking to people you know, like friends or coworkers?\nParticipantB: Sometimes. I have a friend who is really into politics and he always sends me links to articles he finds interesting. I trust his taste in sources.\nParticipantA: I do that too. I feel like getting a recommendation from a friend is better than just trusting an algorithm to show me what's happening.\nParticipantB: That's a good point. But do you ever feel like you're just getting one side of the story when you get news from friends?\nParticipantA: Definitely. That's the danger, right? Like we're just in an echo chamber. That's why I try to follow a few different outlets.\nParticipantB: I struggle with that. I try to diversify, but it's hard. Are you satisfied with the quality of the coverage you get these days?\nParticipantA: Not really. I feel like everything is so polarized now. It's hard to find a source that just tells you the facts without adding a ton of opinion.\nParticipantB: I totally agree. It feels like every headline is designed to make you angry or scared just to get a click. It's exhausting.\nParticipantA: Right? The \"clickbait\" culture is the worst. I miss when news felt more objective, if that was ever even a thing.\nParticipantB: I wonder if it ever was. Maybe we're just noticing it more now because the internet makes it so obvious.\nParticipantA: That's possible. Do you ever read long-form articles or magazines, or is it mostly just short snippets for you?\nParticipantB: I try to read a few long-form pieces a week, maybe from a site like The Atlantic or something similar, just to get some depth.\nParticipantA: I should do that more. I think I've developed a habit of just reading the headlines and the first paragraph and calling it a day.\nParticipantB: It's the same for me mostly. It's just hard to find the time when you're juggling work and everything else.\nParticipantA: For sure. Do you think the quality of coverage would be better if we stopped relying on social media for news?\nParticipantB: Maybe? But then we'd be back to relying on a few big TV networks, which have their own set of problems.\nParticipantA: True. It's like a trade-off between convenience and accuracy.\nParticipantB: Exactly. I guess I'm just looking for something that feels honest and comprehensive.\nParticipantA: Me too. I sometimes try to look up the original source of a story if it seems too wild to be true.\nParticipantB: That's a smart move. I probably don't do that enough. I usually just take the headline at face value unless it's really shocking.\nParticipantA: It's a habit we both probably need to work on then!\nParticipantB: Haha, definitely. It's a bit of a minefield out there.\nParticipantA: It really is. Well, it was interesting hearing how you handle it.\nParticipantB: Yeah, it was cool chatting with you, Sarah.\nParticipantA: You too, Mark! Have a good one.\nParticipantB: You too! Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 987,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

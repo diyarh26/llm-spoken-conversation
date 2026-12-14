@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1521758932,
+  "conversation_no": 2924,
+  "topic": "Trial By Jury",
+  "sb_prompt": "DISCUSS POSSIBLE CHANGES IN THE WAY TRIALS BY JURY ARE CONDUCTED.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 26,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Um, hi. I'm guessing you're the person I'm supposed to call for this... the study?\nParticipantB: Yeah, I think so. I'm Sarah.\nParticipantA: Cool. I'm Mark.\nParticipantB: Nice to meet you, Mark. So, uh, the prompt? Trial by jury?\nParticipantA: Right. Yeah. Honestly, I don't even know where to start. It's a weird topic to just jump into.\nParticipantB: Totally.\nParticipantA: Like, I have some thoughts on it, but they're kind of all over the place. I mean, the whole idea of a peer group deciding your fate... that seems right, in theory. But then you think about how it actually works.\nParticipantB: Right. Like, do they actually understand the evidence?\nParticipantA: Exactly. I've just... I don't know, I feel like I made up my mind about it a few years back, but if you asked me why, I couldn't really give you a straight answer. I just feel like some parts of it are broken.\nParticipantB: I get that. I'm kind of skeptical about the whole thing myself.\nParticipantA: Really?\nParticipantB: Yeah. I mean, I'm an accountant, so I'm used to, like, hard numbers and logic. The idea that twelve random people can just... decide based on a \"feeling\" or something? It feels a bit shaky.\nParticipantA: That makes sense.\nParticipantB: Plus, I have a cousin who went through a trial a few years ago. Not for anything crazy, but just a civil thing. And seeing how the jury handled it... it just felt like they were guessing. Like they didn't really get the technical side of the case.\nParticipantA: That's the thing, right? The technical stuff. I work at a bank, and we have all these strict protocols. If you just \"winged it\" with a bank account, you'd be fired instantly. But with a jury, it's like... \"well, you're just a citizen, so it's fine.\"\nParticipantB: Exactly. Do you think it should be changed? Like, maybe more professional jurors?\nParticipantA: Maybe. But then I worry about that. Like, if you make it too professional, does it stop being a \"jury of your peers\"?\nParticipantB: I guess.\nParticipantA: I don't know. I'm torn. Some of it sits fine with me, but other parts just feel... off.\nParticipantB: I think I'd prefer a judge or a smaller, more vetted group. Just feels less like a lottery.\nParticipantA: Yeah. A lottery is a good way to put it.\nParticipantB: (Laughs) Right?\nParticipantA: Yeah. I mean, I don't have a great solution, but I agree it feels a bit outdated.\nParticipantB: Definitely.\nParticipantA: Well... I feel like we've pretty much hit the nail on the head.\nParticipantB: Yeah, I think so too.\nParticipantA: Alright then. It was nice talking to you, Sarah.\nParticipantB: You too, Mark. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 724,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 964828714,
+  "conversation_no": 3810,
+  "topic": "Music",
+  "sb_prompt": "PLEASE DISCUSS MUSIC.  CAN YOU FIND MUSICIANSOR TYPES OF MUSIC THAT BOTH YOU AND THE OTHER CALLER LIKE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 39,
+    "education": "a college degree",
+    "occupation": "a pharmacist",
+    "stance": 1,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: So, uh, I think we're supposed to just... talk about music?\nParticipantB: Right. Yeah. I got the same prompt.\nParticipantA: Cool. I'm Sarah, by the way.\nParticipantB: I'm Elena. Nice to meet you, Sarah.\nParticipantA: Nice to meet you too. So, do you... like, listen to a lot of music?\nParticipantB: I do. Mostly in the car or while I'm getting ready for work. I'm a pharmacist, so it's kind of my way to wind down after a shift. You?\nParticipantA: Oh, I've got it playing in the office all day. I'm in real estate, so it just fills the silence between clients. I'm a huge fan of the classics, though. Like, the 70s and 80s.\nParticipantB: Oh, really? Like rock or more of the pop stuff?\nParticipantA: Definitely the rock. Fleetwood Mac, Eagles... that stuff. I just feel like music peaked then, you know?\nParticipantB: Peaked? That's a bold take.\nParticipantA: I know! I can't really explain it, but everything now just sounds... I don't know, processed? Like it's made by a computer. The old stuff just felt real.\nParticipantB: I get that. I do. But I don't know if I agree that it *peaked*. I think there's still a lot of great songwriting happening.\nParticipantA: Maybe. Do you listen to anything modern?\nParticipantB: A bit. I like some of the indie stuff. I actually really like Hozier.\nParticipantA: Hozier... I've heard of him. Is he good?\nParticipantB: Yeah, he's great. He has this soulfulness to him. Actually, my younger brother is a musician\u2014well, he tries to be\u2014and he's really into that style. It's kind of why I started listening to it.\nParticipantA: Oh, that's cool. Does he play an instrument?\nParticipantB: Guitar. He struggled for a few years with the industry side of it, the networking and the labels... it was pretty draining for him. It kind of made me skeptical of the \"music business\" part of it.\nParticipantA: I totally get that. That's actually why I love the old stuff. It feels like they just... played.\nParticipantB: True. But then you have the 70s stars who were just as obsessed with the fame and the image.\nParticipantA: Fair point.\nParticipantB: So, besides the classics, is there anything else you're into?\nParticipantA: Honestly? I've been getting into a lot of old country lately. Like Dolly Parton.\nParticipantB: Now we're talking. I love Dolly.\nParticipantA: Right?! She's a legend.\nParticipantB: Absolutely. I think the storytelling in country is where it really wins for me.\nParticipantA: Exactly! That's what I mean. It's a story. Now everything is just a beat for a TikTok video.\nParticipantB: Haha, yeah, that's a fair criticism.\nParticipantA: I just can't stand the auto-tune. I can't.\nParticipantB: See, that's where I'm torn. I hate it when it's obvious, but sometimes it's just... part of the modern sound? Like, it's a tool.\nParticipantA: I don't know. I just can't get behind it.\nParticipantB: Fair enough.\nParticipantA: So, we've got Dolly and maybe some indie soul. Not a bad start for two strangers.\nParticipantB: Not bad at all.\nParticipantA: Well, I actually have a showing in about twenty minutes, so I should probably get going.\nParticipantB: Oh, no problem. It was nice chatting with you, Sarah.\nParticipantA: You too, Elena! Take care.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 912,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

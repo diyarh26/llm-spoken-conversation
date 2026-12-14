@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1795653505,
+  "conversation_no": 2897,
+  "topic": "Job Benefits",
+  "sb_prompt": "WHAT DO YOU CONSIDER THE MOST IMPORTANT BENEFITS BESIDES SALARY IN A JOB WITH A LARGE ORGANIZATION?  HOW SATISFIED ARE YOU WITH THE CURRENT BENEFITS OF YOUR JOB?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 50,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I believe we were connected through the research coordinator for the study on workplace satisfaction? I'm Mark.\nParticipantB: Yes, that's right. I'm Sarah. It's nice to meet you, even if it is over the phone.\nParticipantA: Nice to meet you too. So, the moderator mentioned we're discussing benefits in large organizations. Do you currently work for a big company?\nParticipantB: I do. I've been with a national healthcare corporation for about twelve years now. How about you?\nParticipantA: I'm at a large logistics firm. Been there for about four years.\nParticipantB: Interesting. To start off, besides the actual paycheck, what would you say is the most important benefit for you in a role like that?\nParticipantA: For me, it's definitely flexibility. Like, being able to work from home a few days a week or adjusting my hours if something comes up.\nParticipantB: I can see that. For me, at this stage in my career, it's more about the comprehensive health insurance and the retirement matching.\nParticipantA: That makes sense. I guess when you've been there longer, the long-term stuff feels more urgent. But is the health coverage actually good, or is it just \"available\"?\nParticipantB: It's actually quite good, which is why I value it. Low deductibles make a huge difference. Do you feel like your company offers enough in terms of growth or tuition reimbursement?\nParticipantA: They do, actually. I have some college credits, and they've been paying for me to take a few certification courses. I think that's a huge benefit\u2014getting paid to learn.\nParticipantB: That's a smart way to look at it. I think professional development is often overlooked as a \"benefit\" because people think of it as just more work.\nParticipantA: Exactly. It's an investment in me. But let me ask you, how satisfied are you actually with your current package? On a scale of one to ten?\nParticipantB: I'd say a seven. The insurance and 401k are great, but the work-life balance has slipped lately. I feel like I'm \"on call\" even when I'm not.\nParticipantA: I totally get that. I'm probably at a six. The flexibility is there, but the \"perks\" they brag about\u2014like the free snacks in the breakroom\u2014feel kind of meaningless.\nParticipantB: Oh, the \"free fruit\" trap! I've seen that. They give you a bowl of apples and call it a wellness program.\nParticipantA: Right? I'd rather have an extra three days of paid time off than a snack bar.\nParticipantB: I agree. Paid time off is the ultimate currency. Does your company offer a decent amount of vacation time?\nParticipantA: It's okay, but it takes a long time to accrue more. I feel like I'm always waiting for the next year to start just so I can take a week off.\nParticipantB: That's the downside of some of these large corporate structures. They have a rigid \"tier\" system for everything.\nParticipantA: Definitely. Do you think your company cares about mental health benefits? Like EAPs or counseling?\nParticipantB: They have an Employee Assistance Program, but honestly, nobody uses it because it feels impersonal. It's just a phone number to call.\nParticipantA: Same here. I think if they actually invested in a culture where you could take a \"mental health day\" without feeling guilty, that would be a real benefit.\nParticipantB: You've hit the nail on the head. The *policy* exists, but the *culture* doesn't support it.\nParticipantA: That's the gap, right? The handbook says one thing, but the manager says another.\nParticipantB: Exactly. If I had to change one thing about my benefits, I'd push for a shorter work week or more flexible Fridays.\nParticipantA: I'm lucky I have some of that, but I'd trade a bit of it for better job security or a clearer path to a promotion.\nParticipantB: It sounds like we're looking for different things based on where we are in our lives, but we both want more genuine respect for our time.\nParticipantA: I think that's a fair summary. It's less about the \"extras\" and more about the quality of life.\nParticipantB: Well, this was an interesting conversation. It's nice to know I'm not the only one who finds the \"corporate perks\" a bit hollow.\nParticipantA: Same here. It was great talking to you, Sarah.\nParticipantB: You too, Mark. Have a good day!\nParticipantA: You too. Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1051,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

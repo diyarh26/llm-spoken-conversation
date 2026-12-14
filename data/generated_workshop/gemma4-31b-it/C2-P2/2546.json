@@ -1,0 +1,200 @@
+{
+  "condition": "C2-P2",
+  "architecture": "C2",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_no": 2546,
+  "topic": "Capital Punishment",
+  "sb_prompt": "COMPARE YOUR OPINIONS AND THOSE OF THE OTHER CALLER ON CAPITAL PUNISHMENT.  DO EITHER OF YOU THINK IT SHOULD BE RESTRICTED TO CERTAIN CRIMES OR CIRCUMSTANCES?  HOW DO THE POLICIES AND PRACTICES OF YOUR STATE FIT WITH YOUR OPINIONS?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 41,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 38,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 1,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're the ones who were supposed to call each other about, you know, the death penalty?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's right. I think so. Uh, I'm... I'm Mike."
+    ],
+    [
+      "ParticipantA",
+      "Nice to meet you, Mike. I'm Jim."
+    ],
+    [
+      "ParticipantB",
+      "Nice to meet you, Jim. So, uh... I guess we're just jumping right into it? What do you think about the whole thing?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah. I don't know... it's a tough one. I mean, in some cases, it feels right, you know? Like there's just some things people do that... well, they deserve it. But then there's the whole idea of the government doing it, and the chance of getting it wrong. That's the part that gets to me."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. I mean, I've felt the same way for a long time now. I'm not even sure exactly why, really, but I just... I don't know, I've always kind of landed on the side of being against it, mostly. But then you hear about some of these crimes, and you think, \"Okay, maybe for those specific things it makes sense.\" It's a weird middle ground to be in."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. It's a weird spot. I actually... I had a cousin who went through the system, not for the death penalty, but he was in for a long time. And seeing how the whole legal process actually works, you know, the mistakes that get made... it just made me lean more toward the \"be careful\" side of things. Even if the crime is horrible."
+    ],
+    [
+      "ParticipantB",
+      "Right, yeah. That's a fair point. Like, once it's done, you can't exactly take it back if they find out later it was the wrong guy. Do you think there's any crime, though... I don't know, any specific kind of thing where you'd still say it's okay?"
+    ],
+    [
+      "ParticipantA",
+      "I don't know... maybe if it's something truly monstrous, like kids or something. That's where I struggle. Like, part of me says that's the only time it's actually fair, but then I think about my cousin and the lawyers and the way the system just... messes up. So I guess I'm still torn on it. What about you? You think there's a line somewhere?"
+    ],
+    [
+      "ParticipantB",
+      "Hmm. I mean, I've always kind of felt like there shouldn't be a line, you know? Like, just across the board. But then, like I said, when you see something truly heinous... I don't know. I can't really put my finger on why I feel that way, I just always have. It's like this gut feeling that it's wrong, but then the logic of \"some people deserve it\" kicks in and it just gets muddy."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. The gut feeling. I think that's how it is for a lot of people. I mean, where you live... does your state still do it? Like, do you feel like the way they handle it there actually fits with what you believe?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, they still do. I mean, it's legal here, but they hardly ever actually do it, you know? It's like it's on the books, but it just sits there. I don't know... I guess that actually works out okay for me, since I'm not entirely sure where I stand. It's kind of like it's there if it's really needed, but not happening all the time. How about where you are?"
+    ],
+    [
+      "ParticipantA",
+      "Same here, mostly. I mean, it's legal, but it's like... it's just a lot of appeals and waiting. I don't know if that's a good thing or a bad thing, really. On one hand, it gives them a chance to fix a mistake, but on the other, it's just... it's a long time for the families to be waiting for something to happen. It feels kind of stuck in the middle."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's a good point. The families... I guess we don't always think about that part. Like, they're just stuck in this limbo for years. It's a mess, really."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it really is. It's like... nobody's actually happy with how it works. Either you're against the whole thing, or you're frustrated that it takes forever. There's no real \"right\" way to do it, I guess."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think that's a pretty fair way of putting it. Just a mess."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. I mean... I think that's pretty much it. It's just one of those things where you can't really find a perfect answer."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I agree. I don't think there's a perfect answer. Anyway, it was good talking to you, Jim."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, you too, Mike. Take it easy."
+    ],
+    [
+      "ParticipantB",
+      "Thanks. Bye."
+    ],
+    [
+      "ParticipantA",
+      "Bye."
+    ]
+  ],
+  "n_turns": 23,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 603476722,
+  "run_id": "c3bfb631c310b027f636c4802455edbfba38a36b5e93984d8bb0f94ea2f4a123",
+  "run": {
+    "run_id": "c3bfb631c310b027f636c4802455edbfba38a36b5e93984d8bb0f94ea2f4a123",
+    "identity": {
+      "condition": "C2-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T12:00:09.737658+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

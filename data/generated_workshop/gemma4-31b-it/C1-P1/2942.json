@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1606296154,
+  "conversation_no": 2942,
+  "topic": "Choosing A College",
+  "sb_prompt": "WHAT ADVICE OR EXPERIENCE CAN YOU OFFER TO A PARENT ON HOW TO HELP A SON OR DAUGHTER CHOOSE A COLLEGE TO ATTEND?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 44,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Leo. I think we're doing that study where we talk about picking a college?\nParticipantB: Right, yeah. I'm Mark. Nice to meet you.\nParticipantA: You too. So, uh, did you get the prompt? About giving advice to parents?\nParticipantB: I did. Yeah.\nParticipantA: Cool. I'll just jump in\u2014I feel like the biggest mistake parents make is pushing the \"prestige\" thing. Like, go to the biggest name school regardless of the cost.\nParticipantB: Hmm.\nParticipantA: I mean, I get it, they want the best for their kids, but the debt isn't worth it if the kid hates the environment. I had a cousin who went to a top-tier university because his parents insisted, and he absolutely miserable. He ended up transferring to a state school and finally actually started liking his major.\nParticipantB: I can see that. I mean, I'm not totally against the name brand thing, but... I don't know.\nParticipantA: You think it matters?\nParticipantB: A little. I think it opens doors for the first job. But, look, I actually went to a small private college\u2014basically a liberal arts thing\u2014and honestly, I felt like I paid for a fancy experience that didn't really translate to the real world.\nParticipantA: Really?\nParticipantB: Yeah. I tell people sometimes that I basically paid for a four-year vacation with some books. By the time I got my first office job, I realized the \"prestige\" of my small school didn't mean anything to the hiring manager.\nParticipantA: Exactly! That's what I'm saying. I think parents need to encourage their kids to look at the actual utility of the degree. Like, does this school have a good placement rate for this specific career?\nParticipantB: True. Though, I guess some kids aren't mature enough to know what they want at eighteen.\nParticipantA: Oh, definitely. Most of them have no clue.\nParticipantB: Right. So if the kid is clueless, is the parent's job to steer them, or just... let them fail?\nParticipantA: I think a bit of both. Like, give them a few options that are practical, but let them pick the one they actually like. If you force them into a pre-med track and they hate it, you're just paying for a degree they'll never use.\nParticipantB: Fair point.\nParticipantA: What about you? If you were talking to a parent right now, what would you actually tell them?\nParticipantB: I'd probably tell them to look at the cost-benefit ratio. I think we've over-sold the idea that you *need* a specific kind of degree to be successful. I mean, I'm a receptionist, I have a degree, but I don't use it every day. I don't regret it, but I do wonder if I could've just gone to a community college and saved twenty grand.\nParticipantA: Totally. I feel the same way. I manage a store now, and while my degree helped me get the management track, I learned more about the actual business in six months on the floor than I did in four years of classes.\nParticipantB: (Laughs) Yeah, that's usually how it goes.\nParticipantA: Right? It's just... it's a lot of pressure on the kid, too.\nParticipantB: It is. It's a huge decision.\nParticipantA: Yeah. Well, I think we've pretty much covered the bases.\nParticipantB: Yeah, I think so too.\nParticipantA: Cool. It was nice talking to you, Mark.\nParticipantB: You too, Leo. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 854,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

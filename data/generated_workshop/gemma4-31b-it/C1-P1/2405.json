@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3797907708,
+  "conversation_no": 2405,
+  "topic": "Computers",
+  "sb_prompt": "FIND OUT THE OTHER CALLERS' PREFERENCE AND LEVEL OF INTEREST IN PERSONAL COMPUTERS.  HOW DOES IT COMPARE TO YOUR INTEREST AND PREFERENCE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 28,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we're both doing that study where we have to call a stranger and talk about computers?\nParticipantB: Oh, yeah! I'm Maya. I was wondering if the phone would actually ring.\nParticipantA: Right? It's a little weird. But anyway, so, uh... do you actually like computers? Or are you just doing this for the credit?\nParticipantB: Haha, no, I actually do. I mean, I'm not a pro or anything, but I love them. I'm definitely a PC person.\nParticipantA: Oh, really? I'm the opposite. I'm strictly a Mac user.\nParticipantB: No way. Why?\nParticipantA: Honestly, it's just easier. I work at a bank, so I spend all day staring at these clunky, old corporate PCs that freeze every five minutes. When I get home, I just want something that... I don't know, actually works and looks nice.\nParticipantB: I get that. I serve at a restaurant, so I don't really use a computer at work except for the POS system, which is basically a glorified calculator. But for me, I love that you can actually fix a PC.\nParticipantA: Fix it yourself?\nParticipantB: Yeah! A few years ago, my laptop totally died, and instead of buying a new one, I actually watched some videos and replaced the hard drive and upgraded the RAM. It felt like I'd built a Lego set or something. I still tell people about it because I'm honestly surprised I didn't break it.\nParticipantA: That's impressive. I would be terrified. I'm more of a \"take it to the store and hope for the best\" kind of person.\nParticipantB: It's not as scary as it looks! Do you use yours for work stuff or just fun?\nParticipantA: Mostly just organizing my life and some freelance writing. Actually, my sister is a software engineer, and she's the one who really pushed me toward Mac. She used to be obsessed with Linux, but she told me that for what I do, the ecosystem is just smoother.\nParticipantB: Linux is a whole different beast. I've tried it, but it's a bit much for daily use.\nParticipantA: See, that's what she said. She's very opinionated about it. She thinks if you aren't customizing your own OS, you're just \"renting\" your computer.\nParticipantB: That's a pretty intense way to look at it. I just like that I can plug in whatever monitor or keyboard I want without the computer complaining.\nParticipantA: Fair enough. I guess it comes down to control versus convenience.\nParticipantB: Exactly.\nParticipantA: So, like, on a scale of one to ten, how \"into\" them are you? Like, do you read tech blogs and stuff?\nParticipantB: Maybe a six? I like knowing about new GPUs and stuff, but I don't want it to be my whole personality. You?\nParticipantA: Probably a four. I like them, but I try to unplug. Especially after a day at the bank, I feel like if I see another screen, my eyes will bleed.\nParticipantB: I feel that. I spend my shifts on my feet, so by the time I get home, I actually look forward to sitting down at my desk.\nParticipantA: It's funny how different it is.\nParticipantB: Yeah. Well, I think we've pretty much covered the prompt!\nParticipantA: I think so too. It was actually a pretty nice conversation.\nParticipantB: Same here!\nParticipantA: Nice chatting with you, Maya.\nParticipantB: You too, Sarah. Bye!\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 840,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

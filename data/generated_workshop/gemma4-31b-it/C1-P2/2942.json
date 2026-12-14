@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1728081872,
+  "conversation_no": 2942,
+  "topic": "Choosing A College",
+  "sb_prompt": "WHAT ADVICE OR EXPERIENCE CAN YOU OFFER TO A PARENT ON HOW TO HELP A SON OR DAUGHTER CHOOSE A COLLEGE TO ATTEND?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 44,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, so, uh, I think we're supposed to talk about, you know, giving advice to parents on picking a college for their kids?\nParticipantB: Right. Yeah. I saw that.\nParticipantA: Cool. So, I don't know if you have kids or anything, but I feel like the biggest thing is just... not pushing them into a place just because of the name, you know? Like the prestige thing.\nParticipantB: Yeah. I mean, I get that.\nParticipantA: I had a cousin who went to this really top-tier school, like a huge state university, and he absolutely hated it. He felt like a number, just totally overwhelmed. He actually dropped out after a year because he was so miserable. It really changed how I look at it, like, the \"best\" school isn't actually the best if it doesn't fit the person.\nParticipantB: See, I'm not so sure. I mean, I feel like the name does matter for the first job.\nParticipantA: Really?\nParticipantB: Well, yeah. I mean, I went to a smaller college, a real quiet place. And for years, I felt like I had to explain where I went when I was interviewing. Like, \"No, it's a real college, it's just small.\" I kind of felt like I missed out on that... I don't know, that immediate respect you get with a big name.\nParticipantA: I guess that makes sense. But do you think the actual education was different?\nParticipantB: Not really. Probably not.\nParticipantA: Right. So I always tell people, if you're a parent, just look at the environment. Like, does the kid want a city? A campus? Do they actually like the program? Because if they're miserable, they aren't going to learn anything anyway.\nParticipantB: True. That's true.\nParticipantA: Yeah. What about you? Like, if you were talking to a parent right now, what would you tell them?\nParticipantB: I don't know. Maybe to be realistic about the money? I think people get too caught up in the dream and then they're just... buried in debt. I've known people who spent way too much for a degree they didn't even use.\nParticipantA: Oh, for sure. Especially now.\nParticipantB: Yeah.\nParticipantA: I mean, I manage a store now, and I have employees with degrees from everywhere. The ones who are successful aren't necessarily the ones from the fancy schools, they're just the ones who actually liked what they studied.\nParticipantB: Hmm. I guess.\nParticipantA: Yeah. I just think it's more about the fit than the rank.\nParticipantB: Yeah, I can see that. I just... I still wonder if it would've been easier for me if I'd gone somewhere bigger.\nParticipantA: Maybe. But you can't know for sure, right?\nParticipantB: True.\nParticipantA: Yeah.\nParticipantB: So, yeah. I guess that's the gist of it.\nParticipantA: Yeah, pretty much.\nParticipantB: Well, it was nice talking to you.\nParticipantA: You too. Take care.\nParticipantB: Thanks. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 741,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 39902975,
+  "conversation_no": 2121,
+  "topic": "Air Pollution",
+  "sb_prompt": "PLEASE DISCUSS AIR POLLUTION.  FIND OUT WHAT SUBSTANCES THE OTHER CALLER THINKS CONTRIBUTE THE MOST TO AIR POLLUTION TODAY.  WHAT CAN INDIVIDUALS OR SOCIETY DO TO IMPROVE AIR QUALITY?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 54,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 33,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 1,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, uh, I'm calling for that... you know, the study? About the air pollution?\nParticipantB: Oh, right. Yeah. I was wondering if the phone was gonna ring.\nParticipantA: (laughs) Yeah, here we are.\nParticipantB: So, uh... I guess we're just supposed to talk about it. Air pollution.\nParticipantA: Right. Yeah. I mean, it's a big topic. Where do you even start?\nParticipantB: I don't know. I guess... what do you think is the main thing? Like, what's causing the most of it?\nParticipantA: Hmm. I mean, obviously cars, right? The exhaust. But I think people forget about the industrial stuff. The factories.\nParticipantB: Yeah, for sure. I work as a mechanic, so I see the car side of it every day. I mean, I'm not against people driving\u2014we gotta get to work\u2014but some of these older engines, man, they just pump out gunk.\nParticipantA: Right. I get that. I'm an accountant, so I spend most of my day in a cubicle, but I actually grew up in a town that had a huge chemical plant right on the edge of the residential area.\nParticipantB: Really?\nParticipantA: Yeah. I remember when I was a kid, some days the air just... it had a taste to it. Like metal. My dad used to say it was the smell of progress, but I don't know. I still think about it. It felt wrong, even then.\nParticipantB: Yeah, I get that. It's weird. Like, I'm okay with the industry side of things, generally. Like, we need the stuff they make. But there's a point where it's just... too much.\nParticipantA: Exactly. That's where I'm at. I'm not saying we shut everything down, but there's gotta be a balance.\nParticipantB: Right. I've just... I don't know, I decided a long time ago that we're probably just doing it wrong. I can't really put my finger on why, but it just feels like we're fighting a losing battle.\nParticipantA: (pause) Yeah. I feel that. So, do you think there's anything individuals can actually do? Or is it all on the big guys?\nParticipantB: I mean, people buy electric cars now, which is something. But then you wonder where the batteries come from, right? It's like you're just moving the pollution somewhere else.\nParticipantA: That's a good point. I've thought about that. I think maybe it's more about the city planning. Like, if we didn't have to drive ten miles to get a gallon of milk.\nParticipantB: Uh-huh.\nParticipantA: But then you've got people complaining about zoning laws and... it's a mess.\nParticipantB: It really is. I mean, I try to keep the cars I work on running clean, you know? Like, making sure the emissions are actually working. But it's a drop in the bucket.\nParticipantA: True. A drop in the bucket.\nParticipantB: Yeah.\nParticipantA: Well... I feel like we've kind of hit the nail on the head. It's a problem, it's complicated, and nobody really knows how to fix it without making someone else unhappy.\nParticipantB: (laughs) Pretty much.\nParticipantA: Anyway, it was nice talking to you.\nParticipantB: You too. Take it easy.\nParticipantA: Thanks. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 821,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

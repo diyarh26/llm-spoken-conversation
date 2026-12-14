@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3229085026,
+  "conversation_no": 2405,
+  "topic": "Computers",
+  "sb_prompt": "FIND OUT THE OTHER CALLERS' PREFERENCE AND LEVEL OF INTEREST IN PERSONAL COMPUTERS.  HOW DOES IT COMPARE TO YOUR INTEREST AND PREFERENCE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 28,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, so, uh, I think we're supposed to talk about computers?\nParticipantB: Oh, yeah. Right. I remember.\nParticipantA: Haha, yeah. So, um... I don't know. Do you like them? Like, are you into computers?\nParticipantB: I mean, I like them. I wouldn't say I'm a pro or anything, but I definitely use mine for everything. I'm kind of a power user for things that aren't actually for work, you know?\nParticipantA: Oh, really? Like what?\nParticipantB: Just, you know, gaming and some digital art stuff. I actually tried to build my own PC a few years back. It was a total disaster at first, like, I plugged something in wrong and I thought I fried the motherboard. I actually tell people about it at parties because it was so embarrassing.\nParticipantA: Oh god, no. Did you fix it?\nParticipantB: Eventually. I had to buy a new part, but I got it running. What about you?\nParticipantA: See, I'm the opposite. I use one for work\u2014I'm a teller, so it's just that clunky bank software all day\u2014and I honestly can't stand looking at a screen when I get home.\nParticipantB: Really?\nParticipantA: Yeah. I mean, I know they're useful, but I feel like they just... suck the life out of you? \nParticipantB: I get that. Especially for work.\nParticipantA: Exactly. And, uh, my sister actually went through this thing where she became totally obsessed with her computer. Like, she just stopped leaving the house. She'd spend fourteen hours a day on these forums and just... drifted away from everything else. Seeing that really turned me off the whole \"tech\" lifestyle.\nParticipantB: Wow. Yeah, that's the dark side of it for sure.\nParticipantA: It's scary. I feel like we're just too connected now.\nParticipantB: I agree with that. I mean, I love my games, but I do feel like I can't just... turn it off. Even when I'm not on the computer, I'm on the phone, which is just a tiny computer.\nParticipantA: Right! It's all the same thing.\nParticipantB: Yeah. So, like, do you even have a laptop or something? Or do you just avoid them entirely?\nParticipantA: I have one for taxes and stuff, but it mostly just sits in a drawer. I prefer a book.\nParticipantB: (Laughs) I wish I could do that. I think I'd get bored.\nParticipantA: I don't know, I think I'd just be peaceful.\nParticipantB: Fair enough. \nParticipantA: Yeah.\nParticipantB: Well, I guess we're pretty different on it then.\nParticipantA: Definitely. But it's interesting.\nParticipantB: Yeah.\nParticipantA: Well, I think that's probably it then?\nParticipantB: Yeah, I think so.\nParticipantA: Cool. Nice talking to you.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 718,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

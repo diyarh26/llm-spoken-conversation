@@ -1,0 +1,147 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2615,
+  "topic": "Auto Repairs",
+  "sb_prompt": "WHAT WAS THE LAST AUTO REPAIR YOU PERFORMED OR HAD DONE ON YOUR CAR? ARE THERE SOME TYPES OF REPAIRS OR MAINTENANCE TASKS YOU PREFER TO DO YOURSELF?  DISCUSS YOUR EXPERIENCES IN THIS AREA WITH THE OTHER CALLER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 41,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 50,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, the prompt said we're supposed to talk about auto repairs. You get this kind of thing often? Like, do you do your own work or do you take it to a shop?"
+    ],
+    [
+      "ParticipantB",
+      "Ha, no, never done a call like this before. As for the car... well, I mostly take it to the shop. I'm an accountant, so I spend my day with numbers, not grease. But I'll do the basic stuff, you know? Oil changes, air filters. I just can't stand the idea of some guy overcharging me for a ten-minute job. How about you? You a DIY type?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. I can't stand the rip-offs either. I'm a manager at a grocery store, so I'm on my feet all day, but I've always preferred doing my own work. I mean, as much as I can. I'll do the brakes, plugs, all that... I just can't stand the idea of handing my keys over to some guy and hoping he's actually doing what he says he's doing. I just don't trust shops. Not really. What was the last thing you actually had to take it in for?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, man, I'm with you on the trust thing. It's a nightmare. Last time I went in... uh, it was for the alternator. Totally shot. I tried to look into doing it myself, but I just didn't have the tools for it, you know? Plus, I didn't want to spend my whole weekend staring at an engine bay. Ended up at the local place downtown. Took 'em two days, which felt like a rip-off in itself. You ever have a time where you tried to fix something and it just... didn't go as planned?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, man... all the time. I tried doing a water pump on an old Ford a few years back. Thought I had it all figured out, but I ended up snapping a bolt right off. Just... *snap*. I spent four hours drilling that thing out. I was cursing the day I was born, honestly. I just sat there in the driveway staring at it for a while. But you know, even with the headache, I'd still rather do that than pay some guy a hundred and fifty bucks an hour to tell me it's a \"complex job.\" You ever get that feeling where you just *know* they're lying to you when they hand you the bill?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, absolutely. Every single time. You look at the itemized list and you're like, \"Wait, why is there a 'shop supply fee' for ten dollars?\" What is that, a handful of rags and some spray cleaner? It's a racket. I can't put my finger on exactly why, but I've just always felt like the second you walk through those sliding glass doors, they see you as a paycheck instead of a customer. It's just... the way it is. Did you ever get that bolt out on the Ford, or did you just end up calling it a day?"
+    ],
+    [
+      "ParticipantA",
+      "I got it out. Took me forever, and I probably chewed up some of the threading, but I got it. I'm stubborn like that. I just couldn't leave it sitting there unfinished. It's like... if I can't fix it, then the car won. You know? Anyway, those shop fees are the worst. It's just a total scam. Do you do your own oil changes still, or do you use those quick-lube places?"
+    ]
+  ],
+  "n_turns": 9,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2109353919,
+  "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+  "run": {
+    "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T18:30:50.465429+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

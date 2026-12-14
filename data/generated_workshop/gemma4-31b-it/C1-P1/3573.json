@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3994408138,
+  "conversation_no": 3573,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 67,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 0,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hey there. I'm guessing you're the person I'm supposed to talk to about cars?\nParticipantB: That's right. I believe so.\nParticipantA: Cool. I'm Mike.\nParticipantB: Arthur. Nice to meet you, Mike.\nParticipantA: You too. So, uh, the prompt asked what we're looking for in the next ride. You want to go first or should I?\nParticipantB: Go ahead. I'm curious.\nParticipantA: Alright. Well, I'm driving a beat-up Silverado right now, but for the next one, I'm thinking a heavy-duty diesel. Something with a lot of torque. I do a lot of hauling for work, and I'm just tired of pushing my current engine to the limit.\nParticipantB: A diesel, huh?\nParticipantA: Yeah. I mean, I know the fuel is pricier, but the longevity is where it's at. You ever have one of those?\nParticipantB: Years ago. A big old Buick. But honestly, I've moved away from that. I'm looking at something smaller next. Maybe a sedan, something reliable and quiet.\nParticipantA: A sedan? You're not worried about the space?\nParticipantB: Not really. I don't haul anything these days. I just want to get to the plant and back without a fuss.\nParticipantA: I get that. But man, I can't imagine giving up the height. I had this one time, a few years back, where I was driving through a flooded stretch of road in Ohio\u2014totally accidental, mind you\u2014and if I'd been in a sedan, I would've been swimming. That's when I realized I can never go back to a low car.\nParticipantB: (Laughs) Well, I hope you don't plan on driving through any more floods.\nParticipantA: Fair point. But what about the brand? You got a preference?\nParticipantB: Toyota. Definitely.\nParticipantA: Really? I always figured the older crowd liked the domestic stuff.\nParticipantB: I did. For thirty years. But about ten years ago, I just... decided. I don't know. I just felt like the domestic quality wasn't where it used to be. I can't put my finger on exactly when it happened, but I just stopped trusting them.\nParticipantA: I hear you on that. I still like Ford, but the electronics in the new ones? Total nightmare. I don't want a tablet for a dashboard. I want buttons. Actual buttons you can feel without looking.\nParticipantB: Exactly! Now you're talking. Why do they make everything a screen? It's ridiculous.\nParticipantA: Right? I'm paying forty thousand dollars for a truck and I have to scroll through three menus just to turn on the seat heaters. It's stupid.\nParticipantB: It's a fad. A bad one.\nParticipantA: Totally. So, for you, is it just about the reliability, or you looking for some luxury too?\nParticipantB: Just reliability. And a good seat. My back isn't what it was.\nParticipantA: I feel that. I spend ten hours a day in a cab, so if the lumbar support is off, the whole week is ruined.\nParticipantB: It really is.\nParticipantA: So, sounds like we're on opposite ends of the size spectrum, but we both hate the new tech.\nParticipantB: I suppose so.\nParticipantA: (Laughs) Well, it was good talking to you, Arthur.\nParticipantB: You too, Mike. Take care.\nParticipantA: You too. Bye.\nParticipantB: Goodbye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 826,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
