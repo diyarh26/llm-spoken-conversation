@@ -489,3 +489,64 @@ For comparison, humans use a median of 6 words per turn and end 6% of turns with
 | Error bars and stats (item 3) | `results_workshop/qwen35-9b/da_distance_stats/`, `results/da_distance_stats/` |
 | Checklist with evidence | `results_workshop/advisor_checklist.md` |
 | Short status PDF for Diyar | `results_workshop/advisor_status_for_diyar.pdf` |
+
+# 14. To handle: the Map Task C2 loops
+
+**The issue.** In the Map Task, turn-by-turn generation (C2) gets lost and then repeats itself
+until it hits the 126-turn limit. 21 of 32 C2 dialogues never finish, and 17.8% of C2 turns
+almost repeat an earlier turn, against 0.1% in the 128 real Map Task dialogues.
+
+**Example (map 12).** The giver first contradicts itself:
+
+> Giver: … turn north again until you see the old mill on your right.
+>
+> Giver: no wait, turn south along the meadow…
+>
+> Giver: no, you are going the wrong way, turn east along the meadow again.
+>
+> Follower: i am confused, if i turn east i will go back towards the caravan park and the start…
+
+Then the last turns are the same two lines over and over:
+
+> Giver: keep going west along the meadow until you see the picket fence on your right
+>
+> Follower: i'm still going west along the meadow and i'm looking for the picket fence on my right
+>
+> *(repeated until turn 126)*
+
+**Why it happens:**
+
+1. The model loses track of where the follower is on the route, even though in C2 it sees
+   both maps. So it is a failure to keep track of the task, not a lack of information.
+2. There is no natural ending: the dialogue should end when the route is done, and a lost
+   model never decides that.
+3. LLMs copy what is already in the context, so each repeat makes the next one more likely.
+4. The repeat guard can't stop it: in map 12 it re-generated 75 turns, and 67 of the new
+   versions were near-copies again.
+
+**Options:**
+
+| Option | Pros | Cons |
+|---|---|---|
+| **A. Report it as a finding (recommended)** | Honest, comparable with every other condition, and a clear contrast with humans | Needs route scoring to be convincing |
+| B. Fix it with a repetition penalty or stricter repeat rejection | Fewer loops | Different decoding settings from every other condition, so not comparable; the model still doesn't know where the follower is |
+| C. Add a stop rule after a few repeats | Shorter, cheaper dialogues | Only cuts the dialogue; hides the problem |
+
+**What it can tell us.** In a task that needs keeping track of shared progress, turn-by-turn
+LLM dialogue breaks down, even with full information. That extends the Switchboard result
+(C2 is the least human-like) to a task setting. It becomes stronger if the agents (C3/C4),
+who each see only their own map, also loop, and interesting in another way if they don't.
+
+**To do:**
+
+1. **Score the routes and dialogue moves** for C1/C2 (about $0.60 on a GPU), to show how far
+   off the C2 routes are, not just that the dialogues didn't end.
+2. **Report the loop numbers** next to the human baseline (repeated turns, dialogues that hit
+   the limit), with the map 12 example.
+3. **Optional, if a reviewer asks:** a small extra C2 run with a repetition penalty, reported
+   as a sensitivity check, not as the main result.
+4. **Decide on C3/C4 for the Map Task** (about $8, after Diyar's OK and a top-up). They are
+   the real test of whether the loops come from losing track of the task or from the
+   turn-by-turn setup.
+5. **Caveat to state:** one model and 32 dialogues; the repeat measure counts only turns of
+   8+ words, so the human rate is slightly underestimated.
