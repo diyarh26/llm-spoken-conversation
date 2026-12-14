@@ -1,0 +1,23 @@
+========================================================================
+STATISTICS REPORT
+generated convs: 50   Switchboard convs: 50   prompt levels: ['P3']
+========================================================================
+
+[1] WORDS / TURN  -  DV ~ Corpus*Section + (1|ConvID)
+  C3-P3 vs SB  -  words ~ Corpus*Section + (1|ConvID)
+    C(corpus)[T.LLM]                 beta=   35.85  p=5.13e-81
+    C(section)[T.Later]              beta=   -0.99  p=0.0487
+    C(corpus)[T.LLM]:C(section)[T.Later] beta=  -13.96  p=1.35e-33
+
+[2] MARKER RATES per 100 words vs SB  (Mann-Whitney; SB ref oh/okay/uh-huh = 0.57/0.16/1.03)
+  C3-P3:  oh 0.21 vs 0.66 (p=2.6e-07)  okay 0.04 vs 0.22 (p=1.7e-08)  uh-huh 0.00 vs 1.03 (p=1.3e-19)
+
+[3] ALIGNMENT (cosine_semanticL)
+  P1: SB=0.472  C3=0.789
+  P3: SB=0.472  C3=0.755
+
+[4] INDEPENDENCE GRADIENT  C1->C2->C3->C4  (words/turn, per prompt level)
+    rho<0: w/turn falls along the gradient; dist = abs(mean - SB mean)
+  P3: <2 architectures present, skipping trend
+
+Note: each condition uses whatever convs are present. Markers for P2 are omitted as circular.
