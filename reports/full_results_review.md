@@ -1,6 +1,6 @@
 ---
 title: "Results review: Elotem's checklist and Qwen3.5-9B C1–C4"
-subtitle: "Status on 12 December 2026, for review with Sham"
+subtitle: "Status on 14 December 2026, for review with Sham"
 ---
 
 # 1. Summary
@@ -56,20 +56,42 @@ agent runs and the Map Task scoring.
 - **Cost of C3/C4:** $19.43 in total (pilot $3.03, C3 $7.75, C4 $8.65). It was more than the
   $14 estimate, mainly because stopped pods waited for free GPUs and one pod idled.
 
+# How to read sections 4–9
+
+Each item follows the same five steps:
+
+- **Before:** what the paper had or claimed before the check.
+- **The problem:** why that was not enough, or what a reviewer could object.
+- **What we did:** how we tested it.
+- **What we got:** the numbers.
+- **Should we report it?** What the result tells us, and how to use it in the paper.
+
 # 4. Item 1 — Is alignment just turn length?
 
-**Why:** LLM turns are much longer than human turns, and long turns look similar to *any*
-other turn. So a high alignment score could come from length alone.
+**Before.** The paper measures *alignment*: how much a speaker reuses the meaning and words
+of the turn just before. It scores how similar each turn is to the previous one, and the
+LLM conversations scored much higher than humans. The paper presented this as "LLMs align
+more than people".
 
-**What we did (Elotem's exact steps):**
+**The problem.** LLM turns are much longer than human turns (often 40–100 words against
+about 6). Long turns look similar to *any* other turn, because they share many common words
+and their average meaning drifts toward "generic English". So the high score could come
+from length alone, not from responding to the previous turn. Elotem noticed that the most
+"aligned" setups were also the ones with the longest turns.
+
+**What we did** (Elotem's exact steps):
 
 1. *Baseline:* in each conversation, the similarity between turns of the two speakers that
-   are at least 5 turns apart.
-2. *Real alignment:* similarity of neighbouring turns minus that baseline.
-3. *Length check:* repeated with every turn cut to its first 15 words, and again using only
-   pairs of similar length (the shorter turn at least half the longer).
+   are at least 5 turns apart. These turns are not responding to each other, so their
+   similarity is "background" similarity.
+2. *Real alignment:* similarity of neighbouring turns minus that baseline. What is left is
+   the extra similarity that comes from answering the previous turn.
+3. *Length check:* everything repeated with every turn cut to its first 15 words, and again
+   using only pairs of similar length (the shorter turn at least half the longer).
 
-**Result: corrected alignment, LLM minus humans** (positive = LLMs align more):
+We did this for humans and for every condition, Vicuna and Qwen.
+
+**What we got.** Real alignment, LLM minus humans (positive = LLMs align more):
 
 | | Full turns | First 15 words | Similar-length pairs |
 |---|---|---|---|
@@ -79,14 +101,19 @@ other turn. So a high alignment score could come from length alone.
 | Qwen C3 | +0.049 to +0.060 | +0.033 to +0.042 | P0 +0.019; P1–P3 about +0.01 (not different) |
 | Qwen C4 | +0.042 to +0.064 | +0.025 to +0.050 | +0.004 to +0.011 (not different) |
 
-**How to read it:** without correction, LLMs look 0.1–0.4 above humans. After the
-correction, the gap is 0.01–0.11. So most of the raw difference was length, but a real part
-remains: LLM turns are closer to the previous turn than to the rest of the conversation,
-and human turns are not.
+Without the correction, LLMs looked 0.1–0.4 above humans. After it, the gap is 0.01–0.11.
+For humans, neighbouring turns are no more similar than distant ones; for LLMs they are a
+little more similar.
 
-**Decision:** keep the alignment figure and report the corrected numbers. Add the caveat
-that under the strictest check (similar-length pairs), the extra alignment disappears for
-Qwen C1, C3 and C4 at most prompt levels; it holds for every Vicuna condition and for Qwen C2.
+**Should we report it? Yes, with corrected numbers.**
+
+- *What it tells us:* most of the old alignment gap was an artefact of long turns. A small
+  real effect remains: LLM turns echo the previous turn a bit more than people do.
+- *How strong:* robust for Vicuna (all 12 conditions, all three versions) and for Qwen C2.
+  For Qwen C1, C3 and C4 it mostly disappears under the strictest length check.
+- *In the paper:* keep the alignment figure, but replace the raw numbers with the corrected
+  ones and add the caveat. This also protects the paper: a reviewer who raises the length
+  objection is already answered.
 
 **Suggested wording:** "After subtracting a non-adjacent baseline, LLM conversations still
 align more than human ones, but the gap is a fraction of the raw one, and for Qwen it
@@ -96,50 +123,88 @@ Files: `results_workshop/alignment_baseline/`, script `analysis/alignment_baseli
 
 # 5. Item 2 — Dialogue acts with statement and opinion merged
 
-**Why:** the tagger separates statements and opinions less reliably than any other pair of
-categories. If the main ranking only held because of that split, it would be fragile.
+**Before.** One of the paper's main results is about *dialogue acts*: the job each piece of a
+turn does. Examples: a statement ("We have two dogs"), an opinion ("Dogs are great
+company"), a question, a backchannel ("yeah", "uh-huh"), agreement. For each condition we
+count how often each act appears, and measure how far that mix is from the human mix (the
+Jensen–Shannon distance: 0 means identical, higher means less human-like). The paper's
+result: **C1 (one model writes the whole conversation) is the most human-like**, and the
+agents are farthest.
 
-**Distance from human dialogue-act use** (Jensen–Shannon; lower = more human-like),
+**The problem.** The labels come from an automatic tagger, and its weakest point is telling
+a **statement** from an **opinion**. In everyday talk the line is blurry ("it's pretty hot
+here in the summer" could be either), and the tagger often mixes them up. So a reviewer
+could say: maybe C1 only wins because the tagger mislabels statements and opinions
+differently in different conditions, and the ranking is an artefact of the tagger.
+
+**What we did.** We merged the two labels into one category, "statement or opinion", for
+both the humans and the LLMs. Then we recomputed every distance and checked whether the
+ranking stays the same. (Before merging, our recomputation gives exactly the paper's
+published numbers, so the comparison is fair.)
+
+**What we got.** Distance from human dialogue-act use (lower = more human-like),
 original / merged:
 
 | Vicuna | P0 | P1 | P2 |
 |---|---|---|---|
-| C1 | 0.131 / 0.117 | 0.123 / 0.110 | 0.129 / 0.115 |
+| C1 | 0.131 / **0.117** | 0.123 / **0.110** | 0.129 / **0.115** |
 | C2 | 0.244 / 0.158 | 0.167 / 0.122 | 0.188 / 0.149 |
 | C3 | 0.189 / 0.143 | 0.153 / 0.115 | 0.198 / 0.144 |
 | C4 | 0.183 / 0.149 | 0.223 / 0.163 | 0.185 / 0.162 |
 
 | Qwen | P0 | P1 | P2 | P3 |
 |---|---|---|---|---|
-| C1 | 0.100 / 0.081 | 0.057 / 0.057 | 0.038 / 0.038 | 0.054 / 0.053 |
+| C1 | 0.100 / **0.081** | 0.057 / **0.057** | 0.038 / **0.038** | 0.054 / **0.053** |
 | C2 | 0.208 / 0.170 | 0.161 / 0.142 | 0.152 / 0.140 | 0.120 / 0.107 |
 | C3 | 0.179 / 0.148 | 0.123 / 0.120 | 0.111 / 0.105 | 0.104 / 0.100 |
 | C4 | 0.177 / 0.148 | 0.110 / 0.104 | 0.104 / 0.097 | 0.095 / 0.089 |
 
-**Result:**
+- **C1 is still closest to humans at every prompt level,** for both models, merged or not.
+- **All distances get smaller,** because one source of difference is gone. C2 drops the
+  most: a big part of its gap was using far too many opinions (Vicuna C2-P0: 47% of its
+  units, against 14% for humans). Its repeated turns are not the cause; removing them only
+  changes 0.158 to 0.147.
+- **"Agents are farthest" only partly holds.** With Vicuna, the agents (C4) are farthest on
+  average and at P1–P2; at P0, C2 and C4 are about equal. With Qwen, C2 is farthest and the
+  agents are in between.
+- Qwen is about twice as close to humans as Vicuna (C1 about 0.06 against 0.13).
 
-- **C1 is closest at every prompt level, for both models, merged or not.** This part of the
-  claim is solid.
-- **Which setup is farthest depends on the model.** With Vicuna, the agents (C4) are
-  farthest on average and at P1–P2; at P0, C2 and C4 are about equal. With Qwen, C2 is
-  farthest and the agents are in between.
-- Vicuna C2-P0's distance is not caused by its repeated turns (removing them changes 0.158
-  to 0.147). It comes from over-using opinions: 47% of its units, against 14% for humans.
-- Qwen is about twice as close to humans as Vicuna (C1 mean about 0.06 vs 0.13).
+**Should we report it? Yes, as a robustness check, and it changes one claim.**
 
-**Decision:** report that the result holds when statement and opinion are merged, but make
-the claim "C1 is closest", not "agents are farthest".
+- *What it tells us:* the main result ("C1 is the most human-like") does not depend on the
+  tagger's weakest distinction. That makes it robust.
+- *What changes:* the claim "agents are farthest" is not robust. It depends on the model
+  (true for Vicuna, not for Qwen). The paper should lead with "C1 is closest" and describe
+  the order of the others as model-dependent.
+- *Extra insight:* part of what makes LLM talk unlike human talk is opinion over-use: the
+  models state opinions far more often than people do in casual calls.
 
 **Suggested wording:** "The result holds even when statement and opinion are merged: C1
 remains closest to human dialogue-act use at every prompt level, for both models."
 
 # 6. Item 3 — Error bars and one statistical test
 
-**What we did:** computed the dialogue-act distance *per conversation*, a 95% bootstrap
-interval for each condition (10,000 resamples), and one model on the main design (P0–P2):
-distance ~ architecture × prompt.
+**Before.** The paper gave one distance number per condition (all 50 conversations pooled
+together), with no error bars and no statistical test. It claimed that "architecture matters
+more than prompting" by looking at the numbers.
 
-**Qwen, mean distance per conversation [95% CI]** (humans: 0.035 [0.034, 0.036]):
+**The problem.** Without error bars, we can't tell whether a difference between two
+conditions is real or just noise from which 50 conversations we happened to get. And
+"architecture matters more than prompting" is a claim about two factors at once; it needs a
+test that compares them directly.
+
+**What we did.**
+
+1. Computed the dialogue-act distance **per conversation** (not pooled), so each condition
+   has 50 values.
+2. **Bootstrap 95% interval** for each condition: resample the 50 conversations 10,000 times
+   and see how much the average moves.
+3. **One statistical model** on the main design (P0–P2): distance ~ architecture × prompt.
+   It tells us what share of the differences each factor explains.
+4. Refitted the model with conversation length as an extra factor, because short
+   conversations give noisier distances.
+
+**What we got.** Qwen, mean distance per conversation [95% interval] (humans: 0.035 [0.034, 0.036]):
 
 | | P0 | P1 | P2 | P3 |
 |---|---|---|---|---|
@@ -148,7 +213,7 @@ distance ~ architecture × prompt.
 | C3 | 0.225 [0.203, 0.248] | 0.146 [0.136, 0.156] | 0.137 [0.126, 0.148] | 0.128 [0.118, 0.138] |
 | C4 | 0.218 [0.199, 0.238] | 0.134 [0.123, 0.145] | 0.125 [0.116, 0.134] | 0.123 [0.113, 0.132] |
 
-**Vicuna, mean distance per conversation [95% CI]:**
+Vicuna, mean distance per conversation [95% interval]:
 
 | | P0 | P1 | P2 |
 |---|---|---|---|
@@ -157,7 +222,7 @@ distance ~ architecture × prompt.
 | C3 | 0.299 [0.265, 0.336] | 0.244 [0.215, 0.274] | 0.293 [0.258, 0.329] |
 | C4 | 0.264 [0.237, 0.293] | 0.271 [0.244, 0.300] | 0.256 [0.234, 0.278] |
 
-**The statistical test (share of the variation each factor explains):**
+Share of the differences each factor explains:
 
 | | Qwen (600 conversations) | Vicuna (600 conversations) |
 |---|---|---|
@@ -166,27 +231,45 @@ distance ~ architecture × prompt.
 | Architecture × prompt | 2% (p = 0.001) | 1% (p = 0.31, not significant) |
 | Same, controlling for conversation length | 32% vs 17% | 9% vs 2% |
 
-**Result:** architecture explains about twice as much as the prompt for Qwen, and about
-four to five times as much for Vicuna. This directly supports "architecture matters more
-than prompting".
+Per-conversation distances are larger than the pooled ones in section 5, because one short
+conversation has few units and is noisier. The ranking and the conclusion are the same.
 
-**Note:** per-conversation distances are larger than the pooled ones in section 5, because
-a single short conversation has few units and its distribution is noisier. That is why the
-model was refitted with conversation length as a control; the conclusion did not change.
+**Should we report it? Yes, this is the strongest support for the paper's main message.**
+
+- *What it tells us:* C1's interval does not overlap any other architecture at P1 and P2, so
+  "C1 is closest" is not noise. And the generation architecture explains about twice as
+  much as the prompt for Qwen, and four to five times as much for Vicuna.
+- *Practical meaning:* if you want more human-like LLM conversations, **how** you generate
+  them (all at once vs turn by turn vs agents) matters more than **what** you write in the
+  prompt.
+- *Also visible:* better prompts help every architecture (P0 is always worst), so prompting
+  matters, just less.
+
+**Suggested wording:** "Architecture explains about twice as much of the variation in
+dialogue-act distance as prompting does (Qwen: 34% vs 15% of the variance; Vicuna: 9% vs
+2%), and this holds when conversation length is controlled."
 
 Files: `results_workshop/qwen35-9b/da_distance_stats/`, `results/da_distance_stats/`,
 script `analysis/da_distance_stats.py`.
 
 # 7. Item 4 — The listener gap
 
-**Why:** in real calls, about a quarter of turns are pure listening. LLMs produce almost
-none. A reviewer could say the model simply didn't know it was allowed.
+**Before.** The paper observed that LLM conversations have almost no pure listening turns.
+In real calls about a quarter of turns are just "uh-huh", "yeah", "right" while the other
+person talks. LLMs almost never produce them.
 
-**What we did:** P3 is P1 plus one sentence: *"Whenever someone would really just be
-listening while the other person talks, their turn can be nothing more than a brief
-listener response of a word or two, and then the other person carries on."* It gives no
-example words, so the model is not told what to say. P3 minus P1 isolates the effect of
-the permission.
+**The problem.** A reviewer could say this is just the prompt's fault: the model was asked to
+write a conversation, and nobody told it that a turn can be only "uh-huh". Then the gap
+would be about our instructions, not about LLMs.
+
+**What we did.** We added a new prompt, P3: identical to P1 plus one sentence:
+*"Whenever someone would really just be listening while the other person talks, their turn
+can be nothing more than a brief listener response of a word or two, and then the other
+person carries on."* It gives no example words, so the model is not told what to say, only
+that it is allowed. Because P3 differs from P1 by only this sentence, P3 minus P1 shows the
+effect of the permission alone. We ran it for all four architectures.
+
+**What we got:**
 
 | | Listener-only turns, P1 | Listener-only turns, P3 (permission) |
 |---|---|---|
@@ -196,9 +279,14 @@ the permission.
 | Qwen C3 | 0.0% | 0.0% |
 | Qwen C4 | 0.0% | 0.0% |
 
-**Result:** even with explicit permission, the models almost never just listen, in all four
-architectures, including the agent setups where each speaker really waits for the other.
-The gap is not caused by the prompt. This is the cleanest finding of the project.
+**Should we report it? Yes, it is the cleanest finding of the project.**
+
+- *What it tells us:* the gap is not caused by the prompt. Even with explicit permission,
+  the models almost never just listen. It holds in every architecture, including the
+  agents, where each speaker really is waiting for the other.
+- *Why it matters:* backchannels are a basic part of how people talk on the phone. They show
+  the listener is following. LLMs skip this completely: every turn is a "real" turn with
+  content. This is a concrete, easy-to-explain difference between LLM and human dialogue.
 
 **Suggested wording:** "About a quarter of human turns are pure listener responses; LLM
 conversations contain almost none (≤ 0.1%), in every generation architecture, even when
@@ -206,35 +294,115 @@ the prompt explicitly allows such turns."
 
 # 8. Item 5a — Second domain: the Map Task
 
-**Why:** it answers "do the findings only hold for Switchboard chit-chat?". In the Map
-Task, one speaker has a route on a map and the other must draw it on a slightly different
-map, so they have to communicate to succeed, and success can be measured.
+**Before.** All results came from one corpus, Switchboard: casual phone calls between
+strangers about a given topic.
 
-**Done:**
+**The problem.** A reviewer could say the findings only hold for chit-chat. Elotem suggested
+a second, very different domain: the HCRC Map Task. One speaker (the giver) has a map with a
+route; the other (the follower) has a similar map without the route and must draw it. The
+maps differ slightly, so they have to communicate, ask and correct each other. And success
+can be measured: how close the drawn route is to the real one.
 
-- all 16 maps converted to text and checked by hand;
-- prompts where each agent sees only its own map;
-- route-reconstruction scoring, with 27 automated tests;
-- C1 and C2 generated, 32 dialogues each.
+**What we did:**
 
-**Finding so far:** turn-by-turn generation (C2) gets stuck. 15% of its turns repeat an
-earlier turn almost word for word, 27 of 32 dialogues contain such repeats, and 21 of 32
-run to the 126-turn limit instead of finishing. (Map Task instructions naturally repeat some
-phrases, so part of this is expected.)
+- converted all 16 maps to text and checked them by hand;
+- wrote prompts where each agent sees only its own map;
+- wrote route-reconstruction scoring, with 27 automated tests;
+- generated C1 and C2, 32 dialogues each (Qwen).
+
+**What we got: turn-by-turn generation (C2) gets stuck in loops.** A real example (map 12).
+It starts normally:
+
+> Giver: keep going west until the caravan park is on your left.
+>
+> Follower: wait, is the caravan park on my left now?
+>
+> Giver: no, it's on your right, keep going west past it until you see the old mill on your right.
+
+Then the giver contradicts itself (turns 44–51):
+
+> Giver: … turn north again until you see the old mill on your right.
+>
+> Giver: no wait, turn south along the meadow…
+>
+> Giver: no, you are going the wrong way, turn east along the meadow again.
+>
+> Follower: i am confused, if i turn east i will go back towards the caravan park and the start…
+
+And it ends in a loop until the 126-turn limit:
+
+> Giver: keep going west along the meadow until you see the picket fence on your right
+>
+> Follower: i'm still going west along the meadow and i'm looking for the picket fence on my right
+>
+> Giver: keep going west along the meadow until you see the picket fence on your right
+>
+> Follower: i'm still going west along the meadow and i'm looking for the picket fence on my right
+>
+> *(the same two lines, again and again)*
+
+| | Repeated turns | Dialogues that hit the 126-turn limit |
+|---|---|---|
+| Humans (128 real Map Task dialogues) | **0.1%** | — |
+| Qwen C1 (whole dialogue at once) | 13.5% | 0 of 32 |
+| Qwen C2 (turn by turn) | 17.8% | **21 of 32** |
+
+(The measure counts turns of 8+ words that almost repeat an earlier turn. Humans use many
+short turns, so the human number is a little low, but the difference is still huge.)
+
+**Why it happens:**
+
+1. *The model loses track of the route.* It has to remember where the follower is now, and
+   it cannot; it contradicts itself and never reaches the finish. In C2 the model sees both
+   maps, so this is not a lack of information. It is a failure to keep track of the task.
+2. *There is no natural ending.* A phone call ends with "bye". A Map Task dialogue ends when
+   the route is done, and a lost model never decides that.
+3. *Copying feeds on itself.* LLMs tend to copy what is already in the context. After one
+   repeat, the next becomes more likely.
+4. *The repeat guard cannot stop it.* In map 12 it re-generated 75 turns, but 67 of the new
+   versions were near-copies again and had to be kept. In Switchboard the same guard worked
+   (only 2 repeats kept in 400 conversations).
+
+**Could we fix it?** Technically yes: a repetition penalty, stricter rejection of repeats, or
+a stop rule. But not for the main results: it would change the decoding settings only for
+this condition, so it would no longer be comparable, and it hides the problem rather than
+fixing it (the model still does not know where the follower is). If a reviewer asks, a small
+extra run with a repetition penalty can be reported as a sensitivity check.
+
+**Should we report it? Yes, as a finding, once the routes are scored.**
+
+- *What it tells us:* in a task that needs keeping track of shared progress, turn-by-turn
+  LLM dialogue breaks down: two-thirds of C2 dialogues never finish, and they repeat
+  themselves about 150 times more than people do. That extends the Switchboard story (C2 is
+  the least human-like) to a task setting.
+- *Why it is convincing:* the model sees everything, yet cannot follow a simple route.
+- *What it cannot claim yet:* one model and 32 dialogues, and the routes are not scored. The
+  route scoring (about $0.60) would show how far off the routes are, not just that the
+  dialogues did not end.
 
 **Not done:**
 
-- **C3/C4**, the only setups where each speaker really doesn't know the other's map. Cost
-  about $8 (pilot first), needs a top-up and Diyar's OK.
-- **Scoring routes and dialogue moves** for the dialogues we have: about $0.60 on a GPU.
+- **C3/C4**, the only setups where each speaker really does not know the other's map, and
+  so the real test of communication. About $8 (pilot first); needs a top-up and Diyar's OK.
+- **Scoring routes and dialogue moves** for C1/C2: about $0.60 on a GPU.
 
 # 9. Item 5b — Memorisation
 
-**Why:** Switchboard is public, so a model may have memorised it, and P2 shows the model two
-real excerpts. If the conversations were copied, "human-like" would mean little.
+**Before.** The paper compared LLM conversations with Switchboard and concluded how
+human-like they are.
 
-**What we did:** checked every 8-word sequence in the generated conversations against all
-1,155 Switchboard calls. As a baseline, the same check on real calls against all other calls.
+**The problem.** Switchboard has been public for decades, so it is probably in the models'
+training data. A model might reproduce memorised calls instead of producing new
+conversation. And the P2 prompt even shows the model two real Switchboard excerpts, which it
+could copy. In either case, "human-like" would partly mean "copied from humans".
+
+**What we did.** We took every sequence of 8 words in each generated conversation and checked
+whether it appears anywhere in the 1,155 Switchboard calls. 8 words in a row rarely match by
+chance, except for very common phrases. As a baseline, we ran the same check on real calls
+against all the other calls, because people also share phrases. Separately, we checked
+whether P2 conversations copy from the two excerpts shown in their prompt.
+
+**What we got:**
 
 | | Mean overlap | Max |
 |---|---|---|
@@ -244,9 +412,17 @@ real excerpts. If the conversations were copied, "human-like" would mean little.
 | Qwen C3/C4 | 0.01–0.02% | – |
 | Copying from the P2 excerpts | 0.00% | 0.00% |
 
-**Result:** the matches are everyday phrases ("what do you think about the idea of"), not
-memorised passages. Vicuna is slightly above the human level in some conditions, but still
-under half a percent.
+The matches are everyday phrases ("what do you think about the idea of"), not memorised
+passages.
+
+**Should we report it? Yes, briefly.**
+
+- *What it tells us:* the models are not reproducing Switchboard, and they do not copy the
+  examples in the prompt. So their human-likeness (where it exists) is their own.
+- *Nuance:* Vicuna is slightly above the human level in some conditions, but still under
+  half a percent and made of common phrases.
+- *In the paper:* one or two sentences, or a short table in the appendix. It removes an
+  obvious reviewer objection.
 
 **Suggested wording:** "Generated dialogues share almost no 8-word sequences with
 Switchboard (at most 0.4%, comparable to the overlap between real calls) and none with the
