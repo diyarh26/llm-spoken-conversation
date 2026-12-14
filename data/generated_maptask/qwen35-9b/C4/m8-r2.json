@@ -1,0 +1,126 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m8",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2686999567,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, listen. I'm at the START near the bottom left, right by the telephone kiosk. Let's start by walking left a bit and then turning down towards the very bottom edge of the map. Keep going until you hit the stone circle on the left side, then turn right and head straight up to the very bottom corner. From there, turn left and follow that edge up until you see the farmer's gate on your right. Pass that, keep going up and left a bit, then head straight up again towards the top left corner of the map. Once you get there, turn right and go across to the top edge. Follow that top edge all the way to the right until you reach the east lake, then turn left and head down towards the ruined monastery. Pass the stile on your right, then keep going down and left a bit to find the dead tree on your left. Turn left there and head down towards the great viewpoint on the left side. Pass it, then head down and left towards the west lake, but stop before you get there and turn right. Head up towards the ruined monastery again, but this time stay on the left side of it, then head up and right towards the great viewpoint near the top. Once you're past that, head left towards the east lake, then turn up and head right across to the FINISH near the top. Are you with me so far?"
+    ],
+    [
+      "Follower",
+      "Whoa, hold on. You're going way too fast. I'm trying to keep up, but some of these things aren't even on my map. Like, you mentioned a stone circle and a farmer's gate, and a dead tree... I don't see any of those. And wait, you said the great viewpoint is on the left, but then you said it's near the top? I'm totally lost. Can we start over?"
+    ],
+    [
+      "Giver",
+      "Whoa, sorry, I went too fast. Let's start over properly.\n\nOkay, look, you're at the START at the bottom left. First, walk left to the very edge, then go all the way down to the bottom corner. Once you hit that bottom corner, turn left and walk along the very bottom edge until you see the farmer's gate on your right. Pass the gate, keep going up the left side until you reach the top left corner.\n\nFrom the top left, turn right and go straight across the very top edge to the right side. Walk right until you see the east lake. Don't go past it; turn left and head down towards the ruined monastery. You should find the stile on your right side just before the monastery. Pass the stile, then go down and left until you see the dead tree on your left.\n\nTurn left at the tree and go down towards the great viewpoint on the left. Once you pass it, head down and left towards the west lake. Stop just before the lake and turn right. Head up towards the ruined monastery again, but stay on the left side of it. Then head up and right to the great viewpoint near the top.\n\nOnce you're past that viewpoint, head left towards the east lake, then turn up and go right across to the FINISH near the top. Does that make more sense? Can you find the farmer's gate now?"
+    ],
+    [
+      "Follower",
+      "No, I still don't have a farmer's gate. Or a west lake. Or a dead tree. Like I said, some of these things just aren't on my map. Can we just stick to the landmarks I actually have? For example, I've got the START, the telephone kiosk, and the broken gate down there. Maybe use those?"
+    ],
+    [
+      "Giver",
+      "Ah, okay, my bad. You've got a broken gate down there instead of a farmer's gate, and no west lake? Got it.\n\nLet's try again, just using what we both see. Okay, start at the START. Walk left to the edge, then go down to the very bottom corner. Turn left and walk along that bottom edge until you hit the **broken gate**.\n\nOkay, now at the broken gate, turn **right** and head straight up towards the top of the map. Walk up the right-hand side all the way to the top edge. Once you hit the top, turn **left** and follow that top edge across until you see the **east lake**.\n\nStop right next to the east lake. Turn **left** and head down. Keep going down until you see the **ruined monastery**. Pass that, keep going down, then turn **left** again. Follow that line down towards the bottom left corner. Once you get back near the bottom left, turn **right** and head back towards the START.\n\nAre you with me? Walk up the right side to the lake, down to the monastery, and back?"
+    ],
+    [
+      "Follower",
+      "Wait, I'm confused. You said go down to the bottom corner, then turn left to the broken gate... but the broken gate is to the right of the START, not way over on the bottom edge. And if I go from the broken gate straight up the right-hand side, I'm crossing the whole map. Are you sure we're looking at the same thing? Let me check... yeah, the broken gate is kind of in the bottom left area."
+    ],
+    [
+      "Giver",
+      "Right, you're right about that. My bad.\n\nOkay, let's try one more time, very slowly. You're at the START.\n\nFirst, look at the **telephone kiosk**. It's just to the right of the START. Walk past it a little bit, then turn **left** and head towards the **bottom left corner** of the map. Keep walking along that bottom edge until you hit the **broken gate**.\n\nOkay, once you're at the broken gate, don't go up yet. Turn **left** and walk along the very bottom edge until you reach the very bottom-left corner. Now turn **up** (North).\n\nWalk straight up along the left side of the map. Ignore anything on the right side for now. Keep going up past the top-left corner until you see the **east lake**.\n\nStop when you're next to the east lake. Turn **left** and start walking down. Keep going down along the left side until you see the **ruined monastery**.\n\nPass the monastery on your left, keep going down, and you should hit the **FINISH** line at the bottom.\n\nDoes that work better? Start at the kiosk, go left to the bottom corner, then up the left side to the lake, then down to the finish?"
+    ],
+    [
+      "Follower",
+      "Wait, wait, wait. The telephone kiosk is *below* the START, not to the right. And the east lake is way over on the right side of the map, not the left! If I walk up the left side, I'm never going to hit the lake. I think we're completely mixed up on where things are. Can we just... let's just try one step at a time? Tell me where to go from the START, and I'll tell you when I've got it."
+    ],
+    [
+      "Giver",
+      "Okay, slow down. I'm sorry, I messed up the directions earlier. Let's start fresh and go one tiny step at a time.\n\nYou are at the START. Look at the map you have. Do you see a small kiosk icon just **below** the START cross? That's the telephone kiosk. Walk straight down from the START to that kiosk. Tell me when you get there."
+    ],
+    [
+      "Follower",
+      "Okay, got it. I'm at the telephone kiosk. What's next?"
+    ],
+    [
+      "Giver",
+      "Okay, good. Now, from the telephone kiosk, just take a tiny step **left** and a tiny step **down** until you hit the very bottom-left corner of the map. That's the first bit of the route. Are you there at the corner now?"
+    ],
+    [
+      "Follower",
+      "Yep, I'm in the bottom-left corner. Ready."
+    ],
+    [
+      "Giver",
+      "Great. Now turn **right** and walk along the bottom edge towards the right. Keep going until you hit that **broken gate** on your right. Tell me when you see it."
+    ],
+    [
+      "Follower",
+      "Got it, I'm at the broken gate. What now?"
+    ],
+    [
+      "Giver",
+      "Good. Now turn **left** and walk straight **up** along the left side of the map. Keep going up until you see the **great viewpoint** on your left. Tell me when you pass it."
+    ],
+    [
+      "Follower",
+      "Okay, just passed the viewpoint. I'm heading up. What's next?"
+    ],
+    [
+      "Giver",
+      "Keep going straight up. Don't stop at the next viewpoint\u2014that one's not on our route. Keep walking up past it until you see the **FINISH** cross near the top right. That's the end!"
+    ],
+    [
+      "Follower",
+      "Wait, the FINISH is in the top right? I'm way over on the left side of the map. If I just keep walking straight up, I'll hit the top edge, but I won't be anywhere near the right side. Do I need to turn right at some point?"
+    ],
+    [
+      "Giver",
+      "Oh! You're right, I forgot to tell you about the twist in the middle. My bad.\n\nYou just passed the viewpoint on the left. Now, instead of keeping going straight up, turn **right** sharply. Walk across towards the middle-right of the map. Keep going right until you see the **east lake** on your left side.\n\nOnce you pass the lake, keep heading right until you reach the **FINISH** cross near the top right corner. Does that make sense? Turn right at the viewpoint, walk past the lake, and you'll hit the finish!"
+    ],
+    [
+      "Follower",
+      "Okay, let me try that... so I turn right from the viewpoint, go across the map, pass the east lake on my left... and then I'm at the FINISH. Got it! I've drawn it all in. We're done, right?"
+    ],
+    [
+      "Giver",
+      "Yes! Done. That's the whole route from the START, down to the corner, up the left side past the viewpoint, across to the lake, and finishing at the top right. Thanks for sticking with me, it was a bit of a scramble but we got there!"
+    ],
+    [
+      "Follower",
+      "No problem! Glad we finally figured it out. Talk to you later!"
+    ],
+    [
+      "Giver",
+      "You too!"
+    ]
+  ],
+  "n_turns": 23,
+  "ended_by": "closing"
+}

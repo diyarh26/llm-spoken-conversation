@@ -1,0 +1,194 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m3",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3317668743,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm at the start near the cliffs. Can you find the cliffs on your map? They're pretty close to the starting cross."
+    ],
+    [
+      "Follower",
+      "Yeah, I see the sandstone cliffs just a bit down from the starting cross on my side. Do you see them too?"
+    ],
+    [
+      "Giver",
+      "Perfect. Okay, so we start there. From the cliffs, just move a bit down and left towards the forge. Can you see the forge on your map? It's right next to the cliffs. If you can spot it, go to it."
+    ],
+    [
+      "Follower",
+      "Wait, forge? I don't see anything called a forge near the cliffs. Is it maybe the old pine or the bakery? Those are the only other spots close by. Can you tell me more about what the forge looks like or what it's next to?"
+    ],
+    [
+      "Giver",
+      "Ah, okay, that's weird. The forge isn't next to the cliffs on your map then. It's actually down further, near the old pine tree. Let me trace the route... okay, so from the cliffs, go down and left a bit, then turn right towards the old pine. The forge is right there, just to the left of the old pine. Can you see the old pine? It's a tall, thin tree. Go to it, and the forge should be right next to it."
+    ],
+    [
+      "Follower",
+      "Gotcha, okay. I see the old pine down there a bit. I'll head down towards it and look for that forge to the left of it."
+    ],
+    [
+      "Giver",
+      "Okay, go down a bit more, then turn right towards the pine forest. Pass the old pine and keep going right until you hit the pine forest. Once you're at the forest, turn left and head straight down. That's where the forge is. Just make sure you go all the way to the old pine first before heading down."
+    ],
+    [
+      "Follower",
+      "Wait, hold on. If I pass the old pine and go to the pine forest, that's way over to the right. But the forge you said was to the *left* of the old pine. That's confusing, because going down from the pine forest doesn't seem to match where the forge is supposed to be relative to the pine. Did I mix up left and right? Are we talking about the forest stream down there instead?"
+    ],
+    [
+      "Giver",
+      "No, no, wait, you're getting confused. The forge isn't near the pine forest at all. It's actually *between* the cliffs and the old pine, closer to the old pine than the cliffs.\n\nSo, from the cliffs, just go straight down a bit. Don't turn right yet. Keep going down until you reach the old pine. Then, the forge is just to the *left* of that old pine.\n\nOkay, find the old pine first, then look just left of it for the forge. Once you're there, turn right towards the pine forest. Can you find the old pine now?"
+    ],
+    [
+      "Follower",
+      "Okay, found the old pine. Looking just to the left of it... yeah, there's the forge. Got it! Heading over now."
+    ],
+    [
+      "Giver",
+      "Perfect, great. Okay, now that you're at the forge, just keep going down and slightly left. You'll hit the pine forest next\u2014that's the big cluster of trees. Once you're there, turn right and head straight down towards the wheatfields. Can you see the wheatfields down below?"
+    ],
+    [
+      "Follower",
+      "Yeah, I'm heading down into the pine forest now... okay, I'm here. Looking right... wait, looking down... I don't see any wheatfields. There's nothing marked there on my map at all. Did you mean the wheatfields are somewhere else, or maybe I'm missing a whole chunk of the map?"
+    ],
+    [
+      "Giver",
+      "Oh, that's because your map is missing the wheatfields down there! They're actually way further down, near the bottom edge, past the pine forest. Just keep going straight down through the pine forest... you'll hit the river first, then keep going down and you'll find the wheatfields on the left side near the bottom. Once you pass them, head right towards the crane bay. Okay?"
+    ],
+    [
+      "Follower",
+      "Oh, right, my map is missing the wheatfields entirely! Okay, I'll just keep going straight down through the pine forest. I see the forest stream coming up now. I'll follow it down... wait, the stream ends at the cave on my map. Do I just keep going past the cave to find the imaginary wheatfields? And once I'm there, I head right towards the crane bay?"
+    ],
+    [
+      "Giver",
+      "No, don't go to the cave! That's a dead end. You need to ignore the stream ending. Just keep walking straight down past the pine forest until you hit the big canal. You'll see it clearly on your map. Turn left onto the canal and walk along it until you reach the bakery on the right. That's the spot. Can you see the canal now?"
+    ],
+    [
+      "Follower",
+      "Wait, canal? I only see a little stream ending at the cave. There's no big canal here. And the bakery isn't near the stream either, it's way up near the top of my map. Are you saying the bakery is somewhere else on your map too? Where exactly do I find this canal?"
+    ],
+    [
+      "Giver",
+      "Okay, hang on, I need to describe the canal really clearly. It's not the stream ending at the cave. It's a long, straight waterway that runs horizontally across the middle of your map, kind of like a river but wider. On my map, it's at (35, 43). It's to the left of the bakery.\n\nWait, let me re-check... on my map, the route goes *past* the pine forest, then heads right towards the bakery, passing the canal on the right side of the route. But you said the bakery is near the top.\n\nActually, let's just skip the canal for a second. From the pine forest, look for the bakery. It's a building, probably near the top right area of your map if that's where you see it. Once you find the bakery, tell me where it is. We'll figure out the canal and wheatfields from there."
+    ],
+    [
+      "Follower",
+      "Wait, what? You just said the bakery is near the top right? But on my map the bakery is way down at the bottom, near the center! It's totally in a different spot on your map than it is on mine. Do you see the bakery anywhere near the top on your end? I only see it down here."
+    ],
+    [
+      "Giver",
+      "Oh, my bad! I got confused on my end. You're right, the bakery is right there near the center on your map. Ignore the top for now. Just head straight down from the pine forest and keep going down until you hit that bakery building. Once you're at the bakery, we'll head back left towards the canal. Okay, go find the bakery now?"
+    ],
+    [
+      "Follower",
+      "Okay, heading down through the forest... wait, I just reached the pine forest edge. Looking down from there... oh! There it is, right below me. The bakery. I can see it clearly. Okay, got it. Now what?"
+    ],
+    [
+      "Giver",
+      "Great! Okay, from the bakery, just head down a bit and then turn left. You'll see a long, straight waterway cutting through the fields\u2014that's the canal. Walk along the left edge of that canal until you reach the wheatfields on the left side. Once you're at the wheatfields, head right towards the crane bay. Can you spot the wheatfields now?"
+    ],
+    [
+      "Follower",
+      "Okay, heading down from the bakery... wait, hold on. I don't see any waterway cutting through fields at all. Just straight down to the cave at the bottom. Is the canal maybe hidden behind something, or is it just a tiny ditch I'm missing? And the wheatfields? I only see this cave down here. Where exactly are the wheatfields supposed to be?"
+    ],
+    [
+      "Giver",
+      "Wait, forget the canal for a sec. The wheatfields are actually right here, right next to the cave you found. It's a patch of yellow/golden fields just *above* the cave entrance. Go up a tiny bit from the cave, you'll see them. Once you're at the wheatfields, turn right and head straight down towards the big crane bay at the bottom. Can you see the crane bay?"
+    ],
+    [
+      "Follower",
+      "Okay, I'm near the cave now. I'll just move up a little bit above it... okay, there's a patch of yellow fields right there. Got the wheatfields. Now I'm heading straight down towards the bottom... wait, the crane bay isn't visible from my cave area. It seems like it's way up near the top on my map, but you said it's at the bottom. Can you tell me what it looks like or what's next to it so I can find it?"
+    ],
+    [
+      "Giver",
+      "Hold on, wait. That's weird. You said the bakery was at the bottom, but the crane bay is at the top on *your* map? And on mine, the crane bay is way down at the bottom, right next to the finish line?\n\nLet me re-check my notes... ah, okay. On my map, the route goes down from the bakery, passes the wheatfields, then goes *down* to the crane bay. But on your map, it looks like the crane bay is way up high near the top edge?\n\nIf that's the case, we might be going in the wrong direction. Let's pause for a second. Can you tell me exactly where the bakery is on your map? Is it near the top or the bottom? That will help me know if I'm describing the wrong side of the map to you."
+    ],
+    [
+      "Follower",
+      "Wait, you're asking me about the bakery now? I just told you I found it down below! It's right there near the bottom edge of my map, above the cave. Are you sure the route isn't supposed to go up to the crane bay which is way up near the top on my end? Did we mix up the direction?"
+    ],
+    [
+      "Giver",
+      "Yeah, you're right, I got confused. The crane bay isn't up top on your map. Let's try again. From the wheatfields (those yellow fields above the cave), just keep going straight down. Keep going until you hit the big crane bay at the very bottom edge of your map. That's the one. Can you see the crane bay now?"
+    ],
+    [
+      "Follower",
+      "Okay, holding the phone... I'm looking down from those yellow fields. Yep, there it is right there at the bottom edge. I see the big crane structure. It looks like the finish line is right next to it. I think I'm done!"
+    ],
+    [
+      "Giver",
+      "Phew! Actually, wait one sec. You're almost there, but you need to keep going *past* the crane bay just a tiny bit left, then head straight down to the very bottom edge. That's where the old lighthouse is, and right next to it is the finish line. Can you see the lighthouse at the bottom left now?"
+    ],
+    [
+      "Follower",
+      "Okay, past the crane... yeah, I see a tower sticking up on the left side right there. That must be the lighthouse. I'm walking down to it now... okay, I'm at the bottom left corner! Finish line right there. Done!"
+    ],
+    [
+      "Giver",
+      "Yay! Done!"
+    ],
+    [
+      "Follower",
+      "Great! I'm standing right next to the finish line. Thanks for the help drawing that route!"
+    ],
+    [
+      "Giver",
+      "Awesome! You did great even with the missing spots. We're finished!"
+    ],
+    [
+      "Follower",
+      "Yeah, glad we got it sorted out! Thanks for walking me through all those missing spots and confusing landmarks. It was definitely tricky trying to picture it without the numbers, but we made it!"
+    ],
+    [
+      "Giver",
+      "No problem! Just glad we figured it out before the call got too confusing. You did awesome!"
+    ],
+    [
+      "Follower",
+      "Glad to hear it! Thanks for sticking with me, it was a real brain teaser trying to guess where things were on my blank map. I'm heading back to the start now, ready for the next one!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Good luck with the next one!"
+    ],
+    [
+      "Follower",
+      "Sounds good, see ya!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ],
+    [
+      "Follower",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 40,
+  "ended_by": "mutual_closing"
+}

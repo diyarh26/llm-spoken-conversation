@@ -1,0 +1,158 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m4",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2057572453,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Right, we're starting. You've got the START cross here, up at the top left corner. Okay, first thing you need to draw is a line going straight up from the cross to the very top edge of your map. Once you get there, turn left and run along that top edge all the way to the far left corner. From there, head straight down the very left edge until you hit the bottom edge of the map. Turn right and go along the bottom edge across to the right-hand corner. Then, head straight up the right edge until you hit the top edge again. Turn left and go across the top edge back to your original start point. So, you've got a big square box drawn around the whole map. Now, look at the bottom left corner of that box. That's where we need to be. From that corner, draw a line straight up until you hit the bottom edge of the map, about halfway up from the bottom. Then, from that point, draw a line diagonally up and to the right, aiming for the middle of the map."
+    ],
+    [
+      "Follower",
+      "Wait, sorry, I'm a bit confused. You said start at the bottom left corner of the box and draw a line straight up until I hit the bottom edge... but the bottom corner *is* the bottom edge? Do you mean draw a line straight up from that corner into the map?"
+    ],
+    [
+      "Giver",
+      "Yeah, exactly. From that bottom-left corner, draw a line going straight *up* into the map, not down. Go until you hit the bottom edge of the map, about halfway up from the bottom. Then from there, draw a diagonal line up and to the right, aiming for the middle of the map."
+    ],
+    [
+      "Follower",
+      "Okay, I think I see what you mean. But wait, \"halfway up from the bottom\" while still being on the \"bottom edge\"? Are you talking about the left edge of the map, or the bottom?"
+    ],
+    [
+      "Giver",
+      "No no, my bad, that was confusing. Forget the box for a second.\n\nJust find the START cross. That's your start. From there, draw a line straight *up* until you hit the very top edge of the map. Then turn left and go all the way across the top edge to the left-hand corner. From that corner, go straight down the left edge until you hit the bottom edge.\n\nTurn right and go across the bottom edge to the right-hand corner. Then go straight up the right edge to the top edge. Finally, go left across the top edge back to the START.\n\nThat makes a big square. Now, from the START, draw a line straight up to the top edge, then left to the corner, down the left side, across the bottom, up the right side, and back to the start. Got that? Okay, now from that START point, draw a line going left and slightly down, just a tiny bit, until you hit the left edge."
+    ],
+    [
+      "Follower",
+      "Okay, got it. I've got the big box and now I'm drawing that short little line from the START cross over to the left edge. Done. What's next?"
+    ],
+    [
+      "Giver",
+      "Good. Now from where that line ended on the left edge, draw a line straight down to the bottom edge, just a little bit, until you hit the very bottom of the map."
+    ],
+    [
+      "Follower",
+      "Got it. Straight down to the bottom edge. Done."
+    ],
+    [
+      "Giver",
+      "Okay, now from that point at the bottom, draw a line straight *up* until you hit the bottom-left corner again. Then, from that corner, draw a line diagonally up and to the right, aiming for the middle of the map."
+    ],
+    [
+      "Follower",
+      "Wait, I'm lost again. You're having me go from the bottom edge back to the corner, then diagonal? Just to be sure, when you say \"middle of the map,\" are you aiming for something specific, like the quarry or maybe the playground?"
+    ],
+    [
+      "Giver",
+      "Yeah, exactly! You're aiming for the granite quarry. Keep going diagonal up and right until you get close to it, then make a small turn left to follow the route towards the waterfall."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Diagonal up towards the quarry, then a slight left turn to head toward the waterfall. I'm on it."
+    ],
+    [
+      "Giver",
+      "Okay, once you're near the waterfall, just draw a straight line going down and slightly left until you hit the waterfall itself. Then, keep going straight down from the waterfall to a spot below it. From there, draw a line diagonally up and to the left until you reach the fallen cairn."
+    ],
+    [
+      "Follower",
+      "Wait, the fallen cairn is way over on the right side of my map, and the waterfall is on the left. If I go diagonally up and left from the waterfall, I'm just heading toward the edge of the map. Are you sure it's the fallen cairn?"
+    ],
+    [
+      "Giver",
+      "Yes, definitely the cairn! It's near the center of the map, just a bit to the right of the waterfall's position. Forget the diagonal left\u2014once you hit the waterfall, turn straight right, follow that line across, and then turn up to hit the cairn. Keep going until you see it."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Straight right from the waterfall, then a turn up to the cairn. Done. What's after that?"
+    ],
+    [
+      "Giver",
+      "Good. Now from the cairn, draw a line straight down until you hit the limestone cliffs on the right side. Then, go up slightly and right a bit to reach the east lake. Once you're past the lake, turn left and head towards the corn fields."
+    ],
+    [
+      "Follower",
+      "Wait, I don't have any limestone cliffs on my map. But I can see the east lake. So, from the cairn, I'll just go straight down, then over to the lake, and from there head left toward the corn fields?"
+    ],
+    [
+      "Giver",
+      "Yeah, skip the cliffs if they're not there. From the cairn, just go down a bit, then swing right to hit the east lake. Once you're past it, turn left and head straight for the corn fields. Get there?"
+    ],
+    [
+      "Follower",
+      "Yeah, I've got it. Just passed the lake and headed over to the corn fields. Okay, what's next?"
+    ],
+    [
+      "Giver",
+      "Good. Now from the corn fields, just keep going left until you hit the train crossing. From there, draw a line straight down to the next train crossing you see."
+    ],
+    [
+      "Follower",
+      "Wait, I only have one train crossing on my map. Are you sure there's another one? Maybe it's just a line going straight down from the one I've got?"
+    ],
+    [
+      "Giver",
+      "Yeah, no second crossing\u2014just follow that line straight down from the one you have. Keep going until you hit the picnic site on your left. Once you pass it, turn right and head back up towards the adventure playground. Draw a line to it, then go down from there to the site of the forest fire."
+    ],
+    [
+      "Follower",
+      "I don't have a picnic site on here. So, from that train crossing, I'll just go straight down a bit, then turn right and head up to the adventure playground? And then from the playground, straight down to the forest fire site?"
+    ],
+    [
+      "Giver",
+      "Right, just keep going down from the playground until you hit the bottom edge, then turn left and head straight for the forest fire site. Once you're there, turn right and head back up towards the adventure playground. Then from the playground, go right across to the farmyard."
+    ],
+    [
+      "Follower",
+      "Wait, I'm a bit confused. You just had me go from the playground down to the forest fire, but the fire is actually *above* the playground on my map. And now you want me to go back up to the playground and then over to the farmyard? Let me just double check... okay, I'll draw the line from the playground over to the farmyard. Got it. What's next?"
+    ],
+    [
+      "Giver",
+      "Yeah, that's it. Now from the farmyard, go straight down until you hit the bottom edge of the map, then turn left and follow the very bottom edge across to the left corner. From there, go straight up the left edge until you're level with where you started, then turn right and follow the left edge over to the START cross. You're done!"
+    ],
+    [
+      "Follower",
+      "Wait, the START cross is on the left side, but not on the edge. So from the left edge, I'll just turn right and head straight into the map to hit the cross. Okay, I think I've got it all. We're finished!"
+    ],
+    [
+      "Giver",
+      "Perfect, that's the FINISH cross! You've got the whole route drawn now."
+    ],
+    [
+      "Follower",
+      "Awesome. Thanks for the help! Bye!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Have a safe trip. Bye!"
+    ]
+  ],
+  "n_turns": 31,
+  "ended_by": "mutual_closing"
+}

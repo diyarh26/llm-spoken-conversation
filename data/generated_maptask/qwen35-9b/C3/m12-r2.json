@@ -1,0 +1,74 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m12",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1012765060,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Right, I'm looking at my map. Okay, so I'm starting down here at the caravan park, just to the left of the start cross. I need you to draw a line from the start cross towards the caravan park first."
+    ],
+    [
+      "Follower",
+      "Okay, draw a line from the cross over to the caravan park below it."
+    ],
+    [
+      "Giver",
+      "Good, now from the caravan park, head down to the bottom left corner of the map, then swing up along the left edge almost to the top.\nFrom there, move right across the top, then drop down on the left side again, but stop before you hit the lakes.\nThen go right across the top of the western lake, and down its right side.\nKeep going right until you reach the abandoned cottage on the left side, just above the middle.\nFrom the cottage, go down, then right, then down again to the fenced meadow on the left.\nGo right across that meadow, then up a bit to the trig point on the right.\nNow go down from the trig point, then right towards the middle-right of the map.\nKeep going right, then up to the nuclear test site on the right.\nGo down from the test site, then right, then up past the old mill on the right.\nNow go left towards the east lake on the right.\nGo around the top of the east lake, then down its right side to the finish cross.\nAre you following this? Start at the caravan park and trace that path I just described."
+    ],
+    [
+      "Follower",
+      "Wait, hold on. You said start at the caravan park, but the start is the cross above it. Okay, I'll go from the caravan park down to that bottom left corner first. Then up along the left edge, but stop before the west lake. Right, okay... moving right across the top, then down the left side again, but stopping before the lake. Got it. Now right across the top of the west lake and down its right side. Keep going right until the abandoned cottage, which is above the middle on the left. From there, down, then right, then down to the fenced meadow on the left. Right, across that meadow, then up a bit to the trig point. Down from the trig point, then right towards the middle-right. Keep going right, then up to the nuclear test site. Down from the test site, then right, then up past the old mill on the right. Left towards the east lake. Around the top of the east lake, then down its right side to the finish cross. Okay, I'm tracing it now..."
+    ],
+    [
+      "Giver",
+      "Yes, that's the bit about going up past the old mill on the right side. From the nuclear test site, go down a bit, then right, then up past the old mill, then swing left towards the east lake. Go around the top of the east lake and down its right side to the finish cross. Are you there yet?"
+    ],
+    [
+      "Follower",
+      "Yeah, I'm there at the finish cross. The route is done."
+    ],
+    [
+      "Giver",
+      "Great, that's it then!"
+    ],
+    [
+      "Follower",
+      "Alright, thanks for that!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Have a good one."
+    ],
+    [
+      "Follower",
+      "You too!"
+    ]
+  ],
+  "n_turns": 10,
+  "ended_by": "closing"
+}

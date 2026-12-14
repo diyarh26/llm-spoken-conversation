@@ -1,0 +1,190 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m2",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 732426639,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Alright, let's get this done. I'm at the START cross over here. First, head south for a bit, then turn left and go up until you hit the diamond mine on your left."
+    ],
+    [
+      "Follower",
+      "Okay, head south a bit... left... up. Do I see the diamond mine on your left?"
+    ],
+    [
+      "Giver",
+      "Wait, keep going straight up a little more, then turn left again. Head towards the wagon wheel. You need to pass it on the left side. Are you near it now?"
+    ],
+    [
+      "Follower",
+      "Wait, what? There's no wagon wheel on my map. Did you just make it up? Okay, forget that. Just keep going straight up a bit more... yeah, I'm heading north. Do you want me to turn left now?"
+    ],
+    [
+      "Giver",
+      "Yeah, turn left now, okay? Head towards that rocky area. You need to get to the rift valley, that's the one thing you *do* have on your map. It's up there near the top right, kind of near the edge. Keep going until you see it, then we'll head back down."
+    ],
+    [
+      "Follower",
+      "Okay, turning left now. I'm heading towards the top right... wait, there's a cactus there. Keep going north until you hit the rocks at the top, then turn left towards the rift valley. Are you seeing it now?"
+    ],
+    [
+      "Giver",
+      "No no no, wait! You're going the wrong way. The rift valley isn't at the top. You came from the START, went up to the wagon wheel, then kept going right to the rift valley. You have to pass the wagon wheel *before* you reach the rift valley. Turn left now, head towards the wagon wheel, pass it on your left, then go right again to find the rift valley. Can you see it now?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on... you keep saying there's a wagon wheel, but I don't see anything like that on my map at all. I only see the START, the cactus, and the rocks up there. Did you mean one of the landmarks I can see? Like the cactus? Or maybe you're talking about the cactus and just calling it a wagon wheel?\n\nOkay, let's try this again. I'm heading north from the START. I pass the cactus on the left... okay, now I'm going to head right towards the rocks. Once I'm past the rocks, I'll turn left again. Is that the direction you want me to go?"
+    ],
+    [
+      "Giver",
+      "Yeah, that's right! Forget the wagon wheel, I'm talking about the **cactus**. You passed it on the left, good. Now keep going right until you hit those **rocks** at the top (the ones near the edge), then turn left immediately and head down towards the rift valley. Can you see the rocks now?"
+    ],
+    [
+      "Follower",
+      "Okay, passing the cactus on the left... heading right now towards those rocks near the edge. Yeah, I see the rocks up there. I'll turn left immediately and head down towards the rift valley. Do you see it there?"
+    ],
+    [
+      "Giver",
+      "Yes! Okay, keep going down past the rocks. You should see the rift valley right there on the right side. Once you pass it, turn left and head straight down towards the swamp. Are you near the swamp now?"
+    ],
+    [
+      "Follower",
+      "Yeah, I'm passing the rocks now... okay, I see the rift valley on the right! I'll head down past it... wait, I see the rapids on the left side now. Do you want me to turn left immediately towards the rapids or keep going straight first?"
+    ],
+    [
+      "Giver",
+      "Wait, the rapids? That's not right. Keep going straight down past the rift valley. You need to find the **swamp** on your left side, that's the one you're looking for. Once you see the swamp on the left, turn towards it but don't go in yet, just head towards the stone creek. Can you spot the swamp now?"
+    ],
+    [
+      "Follower",
+      "Wait, I'm heading down past the rift valley... okay, I see it on the right. Now I'm going straight down a bit more. Ah, there it is! The swamp is on my left, yeah. Should I turn towards it now?"
+    ],
+    [
+      "Giver",
+      "Yes! Turn left towards the swamp. Head right up into it, then come back out and keep going right until you hit the stone creek. Can you see the creek now?"
+    ],
+    [
+      "Follower",
+      "Okay, turning left into the swamp... yeah, that's the muddy patch. I'm heading up into it a bit, then coming back out... heading right now. Ah, there's the stone creek on the right side of the swamp!"
+    ],
+    [
+      "Giver",
+      "Perfect! Now follow the creek down. Keep going straight until you hit the white water on your left. Once you pass the white water, turn left and head towards the outlaws hideout. You should see it soon. Can you find it?"
+    ],
+    [
+      "Follower",
+      "Wait, straight down the creek? I don't see any white water on my map. Do you mean the rapids I saw earlier near the top? I passed them way back up. I'm just heading down... uh, I'm heading down towards the gold mine now, it looks like. Is that where you want me to go? Wait, did you say outlaws hideout? That's way up near the cactus. Are you sure we're not already there?"
+    ],
+    [
+      "Giver",
+      "No, no, no! Calm down. The gold mine isn't there. Forget the cactus and the top of the map entirely. We are way down south now, past the swamp.\n\nLook, ignore everything you saw up high. Just look at the water flowing down the creek on your right. Keep following that water line down. Don't turn left yet. Just keep going with the creek. You need to find a place where the water gets rough and foamy on your left side\u2014that's the white water. Once you see that foam, *then* you turn left towards the outlaws hideout. Can you see the foamy part of the stream now?"
+    ],
+    [
+      "Follower",
+      "Okay, hold on. I'm looking at my map... I see the stone creek running down the right side of the swamp. But when I follow it down, the water just looks normal. I don't see any white water or foam on my map at all. It's just a quiet creek the whole way down.\n\nWait, are you talking about the rapids I passed way back up near the top? Or is there some hidden section of the creek I'm missing? Because I can't find the foamy part anywhere down here. Should I just keep going straight down the creek until I hit the bottom?"
+    ],
+    [
+      "Giver",
+      "Whoa, slow down. You're missing the whole point of the creek! It's not just a quiet line. There's a specific spot where the water crashes over rocks and turns white and foamy\u2014that's the white water. It's on the left side of the path.\n\nLook closely at the creek coming down from the swamp. Is there a jagged section where the water gets turbulent? That's it! Once you hit that foamy part, you turn left towards the outlaws hideout. Are you seeing that turbulent spot on your map now?"
+    ],
+    [
+      "Follower",
+      "Okay, looking closer at the creek coming down from the swamp... I see a jagged bit there where the water looks rougher. That must be the white water. I'm gonna turn left from there towards the outlaws hideout. Hopefully that's the right spot!"
+    ],
+    [
+      "Giver",
+      "Great! Turn left now. Head towards the hill just past the creek. You'll see the outlaws hideout up there on the left side of that slope. Go up there and stop once you're close to it."
+    ],
+    [
+      "Follower",
+      "Okay, turning left now... heading up that hill past the creek. Yeah, I see the outlaws hideout up on the left side of that slope. I'm heading towards it... almost there."
+    ],
+    [
+      "Giver",
+      "Good, keep going up right up to it. Once you're next to the outlaws hideout, turn right and head down towards the noose. Can you see the noose hanging there on your map?"
+    ],
+    [
+      "Follower",
+      "Okay, right up to the hideout... turning right now. Heading down... wait, I see the gold mine down here on the right side. Is the noose down near the gold mine? Because I see that too, but I'm not sure where the noose is relative to the hideout. Are we supposed to go through the gold mine area first?"
+    ],
+    [
+      "Giver",
+      "No, don't go to the gold mine! That's wrong. Look to the right of the outlaws hideout, just a little further down, past the creek. You should see a little loop hanging from a branch\u2014that's the noose. Head straight for that loop. Once you're right next to it, turn left and head towards the swan pond. Can you see the pond down there?"
+    ],
+    [
+      "Follower",
+      "Wait, a swan pond? I don't see a swan pond anywhere on my map! I only see the gold mine down there, the noose (which you say is next to the hideout), and then... nothing else down there. Is the swan pond maybe hidden behind the gold mine? Or is it just not on my map at all?\n\nOkay, I'll head towards that noose loop you mentioned. Once I'm right next to it, I'll look for the swan pond. Do you see it down there?"
+    ],
+    [
+      "Giver",
+      "Oh, the swan pond is right there! Look just below the noose, slightly to the left. It's a nice circular spot with a swan in it. You have to go *past* the noose to get to it. Once you're next to the pond, turn right and keep going down towards the bottom edge of your map. That's where we need to head next. Can you see that pond now?"
+    ],
+    [
+      "Follower",
+      "Wait, really? There's a swan pond *below* the noose? I thought the gold mine was the only thing down there... oh, okay, I see a little circular spot with a swan just below that loop. Okay, turning right now and heading down towards the bottom edge. What's next after the bottom?"
+    ],
+    [
+      "Giver",
+      "Keep going straight down past the swan pond. You'll hit the FINISH line pretty soon, it's marked with a cross. Just head towards the bottom left corner of your map. Are you seeing the cross yet?"
+    ],
+    [
+      "Follower",
+      "Okay, going straight down past the swan pond... yeah, I see the cross right at the bottom left corner. Almost there! I'm heading towards it now."
+    ],
+    [
+      "Giver",
+      "Almost there! Just keep going straight down a bit more to the left until you hit that cross. That's the FINISH line! You did it!"
+    ],
+    [
+      "Follower",
+      "Yep, there it is! The cross is right in front of me. I'm going to draw the line here and mark the finish!"
+    ],
+    [
+      "Giver",
+      "Perfect! Great job. Call me if you need anything else, but I think we're done here."
+    ],
+    [
+      "Follower",
+      "Awesome! I'm going to draw the whole line on my map now. Thanks for helping me find the route!"
+    ],
+    [
+      "Giver",
+      "You got it! Take it easy now."
+    ],
+    [
+      "Follower",
+      "You too! Bye."
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 39,
+  "ended_by": "mutual_closing"
+}

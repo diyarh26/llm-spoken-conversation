@@ -1,0 +1,142 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m6",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3974058207,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm starting at the top left, near the left edge, up by the desert. There's a little diamond mine just down and right from me. Can you find that first?"
+    ],
+    [
+      "Follower",
+      "Yeah, got it. I see the diamond mine."
+    ],
+    [
+      "Giver",
+      "Okay, from the mine, head a bit down and left towards the middle-left area. There's a graveyard down there, but don't stop there\u2014keep going left and down past it until you hit a fast flowing river on the right side. Once you see the river on your right, turn left and head down towards the bottom of the map, passing close to an apache camp on your left."
+    ],
+    [
+      "Follower",
+      "Wait, hold on. I don't have a graveyard on my map. And a river on the right? I've got a fast running creek up top, but not really... where it is. Let me try to follow you. Okay, so from the mine, I'm going down and left... and then over to the right for the creek? And then down past the apache camp?"
+    ],
+    [
+      "Giver",
+      "Oh, right, my bad. I'll describe it by landmarks we both have. From the diamond mine, head down and left until you hit the walled city. Once you're right next to the city, turn left and head down towards the flat rocks. Got it?"
+    ],
+    [
+      "Follower",
+      "Okay, got it. Down to the walled city, then over to the flat rocks. Done."
+    ],
+    [
+      "Giver",
+      "Okay, great. Now from the flat rocks, keep going down and left. You'll hit the stone creek, then keep moving left and down until you reach the carved wooden pole. Are you there?"
+    ],
+    [
+      "Follower",
+      "Yep, just reached the pole. I'm there."
+    ],
+    [
+      "Giver",
+      "Perfect. Now from that pole, head down and right until you hit the buffalo. Once you see the buffalo, turn left and keep going down towards the cattle ranch. Got it?"
+    ],
+    [
+      "Follower",
+      "Wait, cattle ranch? I don't have a cattle ranch on here. I've got a fort way down at the bottom left, but no ranch. Where is the ranch relative to the buffalo?"
+    ],
+    [
+      "Giver",
+      "Oh, I'm sorry, I mixed up the names. Forget the ranch. From the pole, head down and right to the buffalo. Once you're at the buffalo, turn left and head straight down towards the fort at the bottom left corner. Got it?"
+    ],
+    [
+      "Follower",
+      "Got it. Down and right to the buffalo, then cutting across to the fort. Okay, I'm at the fort now."
+    ],
+    [
+      "Giver",
+      "Okay, great job! We're almost there. The fort is marked with a cross. Once you reach it, you're actually at the finish line!"
+    ],
+    [
+      "Follower",
+      "Wait, the fort has a cross? My cross is way up at the top. But okay, if that's the finish, I'm done!"
+    ],
+    [
+      "Giver",
+      "Whoops, my bad on the finish location! Okay, listen: I meant for you to keep going from the fort, head slightly down and right, then make a sharp left turn towards the top left corner of your map. Keep going up and left until you hit the very top left edge where the desert meets the border. That's where the real finish cross is on my map!"
+    ],
+    [
+      "Follower",
+      "Whoa, that's a huge jump. So from the fort, I go down and right a bit, then just... head all the way back up to the top left by the desert? Got it. Okay, I'm there."
+    ],
+    [
+      "Giver",
+      "Alright, wait, I think I got confused too. Let me restart from the very beginning since my instructions were a mess. Start at the top left cross. Go right and down to the diamond mine. Then keep going right and down until you hit the fast flowing river on the right side. Once you see the river, turn left and head down towards the carved wooden pole on the right side of the path. Can you get to the pole?"
+    ],
+    [
+      "Follower",
+      "Okay, starting over. Top left cross... over to the diamond mine... then right and down to the creek. Now, from the creek, I'm heading down and left to get to the pole. Got it, I'm at the pole."
+    ],
+    [
+      "Giver",
+      "Wait, hold on, I'm confused. The pole on my map is on the left side of the route, but you said you found it heading down and left from the creek? Can you tell me, is the pole to your left or right of the creek on your map? Because if it's on the left, we need to go back up a bit to the graveyard area first before we head down to it."
+    ],
+    [
+      "Follower",
+      "Yeah, on my map the pole is definitely to the left and down from the creek. But like I said before, I really don't have a graveyard on my map at all. Maybe just skip that part and tell me where to go from the pole?"
+    ],
+    [
+      "Giver",
+      "Okay, just from the pole. Head down and right a bit to find the buffalo. Once you see the buffalo, turn left and keep going down straight until you hit the fort. That's the next stop."
+    ],
+    [
+      "Follower",
+      "Got it. Down and right to the buffalo, then straight down to the fort. Done."
+    ],
+    [
+      "Giver",
+      "Okay, one last thing\u2014I think I messed up the finish spot again. The real finish isn't at the fort; it's way up in the top left corner, right next to where the desert starts. From the fort, you actually need to head back up and left towards that desert edge until you find the cross. Are you near the top left corner now?"
+    ],
+    [
+      "Follower",
+      "Yeah, I'm heading all the way back up. Okay, I'm at the top left by the desert. I see the cross! I'm there."
+    ],
+    [
+      "Giver",
+      "Awesome! You made it! We're done."
+    ],
+    [
+      "Follower",
+      "Sweet. Glad we finally figured it out! Bye."
+    ],
+    [
+      "Giver",
+      "You too! Talk soon."
+    ]
+  ],
+  "n_turns": 27,
+  "ended_by": "mutual_closing"
+}

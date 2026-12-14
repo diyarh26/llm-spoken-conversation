@@ -1,0 +1,126 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m13",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1366276313,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, can you find the START on your map? It's the cross near the bottom. It's right next to the extinct volcano, which is also a cross further down. Can you find that volcano on your map?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see them. The volcano's just below the start. Got it."
+    ],
+    [
+      "Giver",
+      "Okay, great. Now, from the START, walk straight up a bit, then turn left. Keep going left until you see the tribal settlement on your right\u2014that's a little village with huts. Walk past it, then turn right again and head towards the white mountain. Do you see that big snowy peak?"
+    ],
+    [
+      "Follower",
+      "Wait, I don't have a tribal settlement on my map. But I see the white mountain over to the left. Should I just head straight there from the start?"
+    ],
+    [
+      "Giver",
+      "Oh, hold on. The tribal settlement is way down south, near the bottom edge. You don't need that yet.\n\nForget the village for now. From the start, just head straight up. Keep going until you reach that big snowy peak on the left side\u2014that's the white mountain. Once you hit that peak, turn right and head down towards the middle of the map. Do you see the slate mountain near the top edge? Aim for that."
+    ],
+    [
+      "Follower",
+      "Okay, got it. I'm heading from the white mountain across to the slate mountain at the top. I'm there now."
+    ],
+    [
+      "Giver",
+      "Perfect, keep going down from the slate mountain. Head straight down until you hit that sandy spot with the golden beach on the left side. That's the next stop. Once you're there, turn left and head west until you find the pelicans on the right. Got that bit?"
+    ],
+    [
+      "Follower",
+      "I'm at the golden beach, but... I don't see any pelicans. Nothing like that on my map. What's near them?"
+    ],
+    [
+      "Giver",
+      "Right, the pelicans are right next to that same golden beach you just found. They're a bit lower down, near the bottom edge of the map. Can you find the beach first? Once you're there, just head slightly down and left, and you'll see the pelicans sitting right there on the sand. Once you're past them, keep going left until you hit that rope bridge crossing a river. That's the next spot."
+    ],
+    [
+      "Follower",
+      "I'm still not seeing any pelicans, but I can see the rope bridge way over on the left. I'll just go from the beach straight across to the bridge. I'm there."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from the rope bridge, turn right and head straight up towards the middle. Keep going until you see the saxon barn on your right side\u2014that's an old farm building. Once you pass it, head up and left until you reach the secret valley near the top. Do you see that valley on your map?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see it. Just past the barn and then up to the valley. Got it."
+    ],
+    [
+      "Giver",
+      "Great. Now from that secret valley, just head straight down a bit, then turn left towards the slate mountain. Walk along until you reach the FINISH line, which is right next to the slate mountain. Are you there?"
+    ],
+    [
+      "Follower",
+      "Wait, I don't see a finish line. I'm at the slate mountain, but I don't see any mark for the finish. Is it right on top of the mountain or just next to it?"
+    ],
+    [
+      "Giver",
+      "Ah, the finish isn't *on* the mountain. It's actually a bit lower down, just below the valley. Let's backtrack a sec. From the valley, head straight down until you hit that little ruined hut on the right side\u2014that's the collapsed shelter. Once you're past that, turn left and follow the river down. Keep going until you reach the FINISH cross, which is right next to the extinct volcano on your left. Can you find that cross now?"
+    ],
+    [
+      "Follower",
+      "Okay, let me see... I see the collapsed shelter. Heading down from there... wait, the volcano is way at the bottom. So the finish is right by the volcano? Near the start?"
+    ],
+    [
+      "Giver",
+      "Yeah, basically. The finish is right next to the start, just above it. So after the collapsed shelter, head straight down past the rope bridge, keep going down past the white mountain... wait no, that's wrong. Let's try again.\n\nFrom the secret valley, head down. You'll see the saxon barn on your right. Keep going down past the barn. Then head left towards the rope bridge. Once you cross the bridge, head up slightly then turn right. You'll hit the collapsed shelter. From there, head down again, past the pelicans on your right. Keep going straight down until you hit the extinct volcano. That's it! The finish is right there, just above the volcano. Are you there?"
+    ],
+    [
+      "Follower",
+      "I'm a bit lost now. I'm at the shelter, but I still don't have pelicans on my map. If I just go straight down from the shelter, I'll hit the start and the volcano. Is the finish just right there at the bottom?"
+    ],
+    [
+      "Giver",
+      "Oh, I'm sorry, I confused you! The pelicans are actually way up near the top left, next to the golden beach. The route goes *around* them, not past the start.\n\nLet's try this again. From the secret valley, go down to the saxon barn on the right. Then turn left and keep going down the path. You'll see the rope bridge crossing a river on your left. Cross it, then turn right immediately. Keep going down a bit, then turn left again and head straight down. That's the pelicans area (you might not see them, but keep that direction in mind). Keep going down until you hit the collapsed shelter on the right. From there, just keep going straight down. The finish is right there at the bottom, right next to the extinct volcano. Are you at the bottom now?"
+    ],
+    [
+      "Follower",
+      "Yeah, I've got it. I just went straight down from the shelter to the volcano area. I'm at the bottom now. I'm at the finish!"
+    ],
+    [
+      "Giver",
+      "Yay! That's it! You made it to the finish line. We're done!"
+    ],
+    [
+      "Follower",
+      "Awesome. Thanks for the help! Bye!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Good luck!"
+    ]
+  ],
+  "n_turns": 23,
+  "ended_by": "closing"
+}

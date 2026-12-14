@@ -1,0 +1,111 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m10",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3246624463,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 1,
+    "multi_turn_emissions": 0,
+    "dup_resamples": 1
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hi, can you find the Start? It's marked with a cross up near the west edge, about one-third down from the top."
+    ],
+    [
+      "Follower",
+      "Yeah, I see the cross. It's way up near the west edge, definitely not near the top though\u2014more like a third of the way down from the top. That's where I'm starting. Where do we go first?"
+    ],
+    [
+      "Giver",
+      "Okay, first just go straight down a bit, then turn left a little. There's a diamond mine on the left, you'll pass it close. Keep going down past that, then swing right past some springboks on the left. Head up a bit to the highest viewpoint on the right, then cut left. Keep going down towards the bottom left corner, but don't go too far left. Turn right and head up towards the middle, passing a field station on the right. Then go left past a banana tree on the left, then right again past a gold mine on the left. Keep going down, you'll hit a rope bridge on the left. From there, head right towards the edge, passing giraffes on the right. Finally, head left and down to the Finish near the bottom left corner. Alright, start walking!"
+    ],
+    [
+      "Follower",
+      "Straight down a bit... okay, I'm heading down. Turn left a little... yeah, I see the diamond mine on the left there. Keep going down past it... swinging right now. Wait, I don't see any springboks on my map, only the diamond mine and then... oh, I see something on the left now, looks like a rockfall way down. Head up a bit to the highest viewpoint on the right... found it! Cut left... okay, going down towards the bottom left corner. Turn right... heading up towards the middle now. Passing a field station on the right... yeah, that's over there on the left side of my map. Go left past a banana tree... found it! Then right again... hmm, I don't see a gold mine here, just the banana tree. Keep going down... I see a rope bridge on the left! From there, head right towards the edge... passing giraffes on the right... yeah, those are over there. Finally, head left and down to the Finish near the bottom left corner... okay, I'm heading there now. Just a bit more... done!"
+    ],
+    [
+      "Giver",
+      "Wait, hold on! You went to the wrong field station! I said \"right\" but you found one on the left side of your map. Also, I never mentioned the rockfall\u2014that's just a landmark on my map, don't go there yet. You missed the gold mine too! We have to retrace. Can you go back to that first field station on your map?"
+    ],
+    [
+      "Follower",
+      "Oh no, you're right, I'm at the wrong one! That one I found is way over on the left side of my map. Let me backtrack... okay, heading back up towards the middle. Found the highest viewpoint again? Yeah, cut left, going down. Okay, now I'm passing a field station... wait, no, that's still the wrong one. I need to find the right field station that you said was on the right. Wait, looking at your instructions again... \"passing a field station on the right\". Hmm, on my map, the only field station is on the left side. Where did I go wrong? Oh, maybe I misinterpreted \"right\". Do you mean right of the path, or on the right side of the map? Wait, I don't see a field station on the right side of my map at all. Where is it? Oh, wait. Maybe I need to go further down first? Let me try going down past the banana tree again... found it. Now right past the banana tree... I don't see a gold mine there either. Just trees and rocks. Did I miss a landmark completely? Wait, the rope bridge is there. Okay, let's try again from the highest viewpoint. Cut left, go down. Okay, turn right... heading up towards the middle... I see the field station now! Wait, no, that's still on the left. I'm confused. Hold on, let me check the map again. Start is here... diamond mine... viewpoint... gully... field station... ah! Maybe I went the wrong way at the gully? Let's retrace to the gully. Okay, back at the highest viewpoint. Cut left... go down towards the bottom left. Turn right... heading up... wait, I see a field station on the left again. Is there another one? Oh! Maybe I need to go to the disused warehouse first? No, that's way down. Wait, you said \"passing a field station on the right\". On my map, everything I see is on the left side relative to the center. Maybe you mean the field station is to the right of the path? Let's try that. From the viewpoint, go down... turn right... now I'm moving away from the field station on the left. Wait, that's not right. Okay, let's restart from the start. Start... down a bit... turn left... diamond mine... keep going down... swing right"
+    ],
+    [
+      "Giver",
+      "Wait, stop! I think I explained it badly. Let's try again, simpler. From the highest viewpoint on the right, don't go all the way down to the bottom left yet. Instead, go straight left towards the middle of the map. Once you hit the middle, turn right and head up towards the top edge. There, on the right side of that upward path, you'll see a building\u2014that's the field station I meant. Don't go to the one on the left yet! Go up past that building, then head left towards the banana tree. Do you see it now?"
+    ],
+    [
+      "Follower",
+      "Oh, okay, I see where I messed up. From the viewpoint, I'll go straight left to the middle instead of down. Heading left now... there it is! That building on the right side of the path, just above the middle. Got it. Going up past that building now... then left towards the banana tree. Found the banana tree!"
+    ],
+    [
+      "Giver",
+      "Great! Now from the banana tree, just keep going left a tiny bit, then turn sharply down. You'll pass the gold mine on your left (it looks like a little cave or hole). Keep going down straight, then curve left again to hit the rope bridge. Once you're on the rope bridge, look right and you'll see the giraffes way down below. Ignore them for now, just keep walking left along the bridge. Once you cross it, head right towards the far right edge of the map, keeping the great lake on your right as you go. Once you reach the right edge, turn left and head all the way down to the bottom left corner to find the Finish! Go!"
+    ],
+    [
+      "Follower",
+      "Left a tiny bit from the banana tree... now turning sharply down. Passing the gold mine on the left\u2014oh, I see a little cave/hole there, looks right! Keep going down straight... curving left again... oh, I hit a rope bridge! Looks like a rope line. Looking right... those giraffes way down below... ignoring them for now. Walking left along the bridge... crossing it now. Heading right towards the far right edge... keeping the great lake on my right. Found the lake! Okay, reaching the right edge now... turning left and heading all the way down to the bottom left corner. Almost there... found the Finish! Done!"
+    ],
+    [
+      "Giver",
+      "Wait, hold on! You got the Finish wrong! I said bottom left corner, but you found it near the top left edge! The real Finish is way down near the bottom. You went too early! Let's retrace to the rope bridge. From there, head right, find the giraffes on your right (they're near the bottom), then go all the way down past them to the Great Lake on your right, then keep going down to the actual Finish at the bottom left. Start over from the rope bridge!"
+    ],
+    [
+      "Follower",
+      "Wait, okay, I'm back at the rope bridge now. You said head right... so I'm heading right along the bridge. Looking down... there are giraffes way down below on the right side, near the bottom! Okay, ignoring them for now, just crossing the bridge. From here, I'm heading right towards the far edge... keeping the Great Lake on my right... okay, I see the lake over there! Keeping it on my right as I go... now I turn left and head all the way down... way down past the giraffes... yeah, that's the real Finish near the bottom left corner! Got it!"
+    ],
+    [
+      "Giver",
+      "Perfect! You found it! That's the Finish. Stop now."
+    ],
+    [
+      "Follower",
+      "Got it, I'm stopping right there at the bottom left corner. Thanks for the help!"
+    ],
+    [
+      "Giver",
+      "No problem! Glad we got it right the second time. You're all set!"
+    ],
+    [
+      "Follower",
+      "Awesome, thanks! Guess I should have listened to the \"keep going down\" part better the first time. Map is done, call ending now!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Have fun exploring!"
+    ],
+    [
+      "Follower",
+      "You too! Bye!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 19,
+  "ended_by": "mutual_closing"
+}

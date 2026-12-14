@@ -1,0 +1,150 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m11",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2245186175,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, can you just draw a line starting from the cross in the top left corner? Head down a little, then swing right towards the green bay on the left side. Once you're near the bay, turn left towards the haystack, but don't go all the way there, just stop before it. Then swing right towards the carpenter, but again, stop short of him. From there, head left towards the seven beeches, but don't reach them. Then turn right towards the chapel, but stop before you hit it. Keep going left to the reclaimed fields, but don't go that far. Now head right towards the crane bay, but don't get all the way there. Then turn left towards the vast meadow, but stop before it. Head right towards the attractive cliffs, but don't reach them. Finally, turn left towards the chestnut tree in the bottom left corner, but stop just before it and draw a cross there. That's it."
+    ],
+    [
+      "Follower",
+      "Wait, sorry, you're moving me all over the place. Just to check... you said \"green bay\" first, but I don't have a green bay on my map. Do you mean the crane bay? Also, you mentioned a chapel, but I don't see one here either. Are you sure we're looking at the same map?"
+    ],
+    [
+      "Giver",
+      "Oh, right, my bad. Let me clear that up. There are *two* bays on my map, so let's start with the one on the left side near the top, the green one. And then down a bit further, there's another one on the left called the crane bay. You don't have the green one, so we'll skip past it for now and head straight for the crane bay. And about the chapel... yeah, that's on my map near the middle-right, but since you don't have it, we'll just ignore that landmark entirely. I'll describe the path by using the spots that *are* on your map, so we won't get confused. Okay, try this again: From the start cross, head down and right towards that crane bay on the left side. Just stop before you hit it, then turn left and head up towards the top edge of your map. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, got it. Starting at the cross, heading down and right towards crane bay, stopping just before it, and then turning left and heading up towards the top. Done. What's next?"
+    ],
+    [
+      "Giver",
+      "Okay good, that bit is done. Now from where you stopped, head down and right towards the haystack. Stop just before you hit it. Then swing right towards the carpenter, but stop short of him. From there, head left towards the seven beeches, but don't reach them. Then turn right towards the chapel, but stop before you hit it. Keep going left to the reclaimed fields, but don't go that far. Now head right towards the crane bay, but don't get all the way there. Then turn left towards the vast meadow, but stop before it. Head right towards the attractive cliffs, but don't reach them. Finally, turn left towards the chestnut tree in the bottom left corner, but stop just before it and draw a cross there. That's it."
+    ],
+    [
+      "Follower",
+      "Wait, you're still mentioning the chapel! You just said we'd ignore it. And honestly, you're jumping all over the map\u2014you had me go up to the top, and now you're sending me back down to the haystack? I'm getting lost. Can we just take this one step at a time? Where am I going after the haystack?"
+    ],
+    [
+      "Giver",
+      "Oh, you're right, I jumped the gun. My apologies. Okay, let's stick to just this next step. You are currently near the top left, heading up towards the edge. From there, just head down and slightly right until you hit the small clump of grass\u2014that's the **haystack**. Stop right next to it, don't go past it. Tell me when you've drawn that little bump on your map."
+    ],
+    [
+      "Follower",
+      "Okay, I've got it. I'm at the haystack. What now?"
+    ],
+    [
+      "Giver",
+      "Alright, from the haystack, just turn right and head straight down towards the **carpenter**. Stop just before you reach him. Tell me when you've drawn that line down to the carpenter."
+    ],
+    [
+      "Follower",
+      "Wait, the carpenter is to the right of the haystack, not down. I'm heading right towards him now... okay, I've stopped just before him. Ready."
+    ],
+    [
+      "Giver",
+      "Perfect, good. Now from the carpenter, turn left and head straight across towards the **seven beeches**. Stop just before you get there. Tell me when you've drawn that line to the trees."
+    ],
+    [
+      "Follower",
+      "Got it. Heading right from the carpenter toward the seven beeches... okay, stopped just before them. What's next?"
+    ],
+    [
+      "Giver",
+      "Good. Now from the seven beeches, turn right and head down towards the **chapel**. Stop just before you hit it. Tell me when you've got that bit done."
+    ],
+    [
+      "Follower",
+      "You're doing it again! You keep saying the chapel, but I told you I don't have a chapel on my map. Is there something else there? Or can we just skip it and go to the next landmark?"
+    ],
+    [
+      "Giver",
+      "Oh, you're right, I'm getting confused myself. Let's just skip the chapel entirely. From where you stopped near the seven beeches, just keep heading right... wait, no, actually, looking at my map, you need to head *down* and left a little bit, past the beeches, towards the **reclaimed fields**. Stop just before you reach those fields. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, heading down and left from the beeches towards the reclaimed fields... okay, I've stopped just before them. What's the next move?"
+    ],
+    [
+      "Giver",
+      "Good. Now from those reclaimed fields, turn left and head down towards the **crane bay**. Stop just before you hit the water there. Tell me when you've done that bit."
+    ],
+    [
+      "Follower",
+      "Alright, heading down and left toward crane bay... okay, I'm there, stopped just before the water. What's left?"
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from there, just turn left and head straight down towards the **vast meadow**. Stop just before you reach it. Tell me when you've drawn that line."
+    ],
+    [
+      "Follower",
+      "Wait, the vast meadow is way up north of where I am. I'm down by crane bay, and the meadow is much further up the map. Are you sure?"
+    ],
+    [
+      "Giver",
+      "Oh, I see my mistake! My bad. You're way too low down for that. From the crane bay, you need to turn **right** and head **up** a bit towards the **vast meadow**. Stop just before you hit the grassy patch. Okay, try that again?"
+    ],
+    [
+      "Follower",
+      "Still feels weird going back up, but okay. Heading right and up from crane bay towards the vast meadow... alright, I've stopped just before it. Now what?"
+    ],
+    [
+      "Giver",
+      "Good, that's done. Now turn right again and head down towards the **attractive cliffs**. Stop just before you reach them. Tell me when you've got that bit."
+    ],
+    [
+      "Follower",
+      "Okay, heading right and then down towards the cliffs... got it, I've stopped just before them. What's the final step?"
+    ],
+    [
+      "Giver",
+      "Almost there! From the cliffs, just turn left and head down towards the **chestnut tree** right near the bottom left corner. Stop just before you hit it, and then draw the final cross there. That's the finish!"
+    ],
+    [
+      "Follower",
+      "Alright, heading left and down from the cliffs towards the chestnut tree... okay, I'm there. I've drawn the cross. All done!"
+    ],
+    [
+      "Giver",
+      "Fantastic! You've got it! Great job navigating that tricky route."
+    ],
+    [
+      "Follower",
+      "Thanks! Glad we finally got there. Talk to you later!"
+    ],
+    [
+      "Giver",
+      "You too!"
+    ]
+  ],
+  "n_turns": 29,
+  "ended_by": "closing"
+}

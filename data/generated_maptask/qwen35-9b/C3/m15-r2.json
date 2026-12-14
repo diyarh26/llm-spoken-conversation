@@ -1,0 +1,182 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m15",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3333805339,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, can you see the cross marked START near the top left of your map? It's at the very edge. Once you find that, tell me what you see immediately next to it, maybe a bit to the south-east. I'm going to start walking you through the line."
+    ],
+    [
+      "Follower",
+      "Yeah, I see the cross at the top left edge. Right next to it, a bit down and to the right, I see the sandy shore. Are we starting there?"
+    ],
+    [
+      "Giver",
+      "No, not there yet. The sandy shore is a bit further down. You need to go first south, then turn right to go east, and keep going until you hit the shore. It's just a small stretch of sand. Once you reach it, stop and tell me."
+    ],
+    [
+      "Follower",
+      "Okay, heading south from the cross... yep, I see the shore now. I'm stopping there."
+    ],
+    [
+      "Giver",
+      "Great. Now from that spot on the shore, turn left and head west, then immediately turn right and go south. Keep walking south until you pass a little gap in the line to your right\u2014that's the well. Stop just before you hit the well."
+    ],
+    [
+      "Follower",
+      "Wait, hold on. I don't see a well or any gap in the line there. I just have a straight line going south from the shore until I hit the Iron Bridge. Is that the right spot? Maybe the line doesn't go to the well, or maybe I'm looking at the wrong part. Can you describe the line near the shore again? I see the Iron Bridge down there, but no well."
+    ],
+    [
+      "Giver",
+      "Hold on, I might have given you the wrong landmark. The well is actually further down, way past the Iron Bridge, near the bottom left. Let's backtrack a bit. From the shore, go south again, but turn left to head west. Keep going west until you pass a wooden fence on your right\u2014that's the local residents. Stop right after you pass the fence. Does that make sense?"
+    ],
+    [
+      "Follower",
+      "Okay, I'm heading south from the shore now... I see the Iron Bridge, and past that, I see a spot marked \"local residents\" on my right side. I'll keep going west past it and stop there. Did I stop in the right place?"
+    ],
+    [
+      "Giver",
+      "Yes, that's the spot. Now, from there, turn right and head east. Keep going until you pass a large area of green fields on your right\u2014that's the farmed land. Stop just before you hit the fields."
+    ],
+    [
+      "Follower",
+      "Heading east from there... I see the Woodland on my left, but I don't see any green fields on my right. Is that the farmed land? Or maybe I'm not facing the right way? Can you describe what's on the right of the line I'm drawing now?"
+    ],
+    [
+      "Giver",
+      "Wait, are you sure you turned right? If you keep going east from the residents, you'll end up in the wood, but that's on your left, not your right. You need to turn right at the residents first. Once you're heading east, look to your right side\u2014that's where the fields are. If you don't see fields, you might be too far north. Try heading east from the residents again, but make sure you're looking at the area to your right hand side."
+    ],
+    [
+      "Follower",
+      "Oh right, I see now! I was heading east but the wood was on my left. If I turn right at the residents and head east, then the farmed land is on my right. Okay, I'm drawing that line now, heading east past the residents until I reach the edge of those fields."
+    ],
+    [
+      "Giver",
+      "Perfect, that's the spot. Now, from the edge of those fields, turn left and head south. Keep going down until you reach a big patch of trees on your right\u2014that's the wood. Stop just before you hit the trees."
+    ],
+    [
+      "Follower",
+      "Okay, turning left at the edge of the fields to head south... I see the Woodland appearing on my right side now. I'll stop just before I hit those trees. Did I stop right there?"
+    ],
+    [
+      "Giver",
+      "Yes, that's it. Now, from that spot, turn right and head east, keeping the wood on your left. Walk along the edge of the trees until you hit a forked stream on your right. Stop right there at the fork."
+    ],
+    [
+      "Follower",
+      "Heading east along the edge of the woodland... okay, I see a stream splitting into two branches on my right. I'm stopping right at that fork."
+    ],
+    [
+      "Giver",
+      "Good job. Now, from that fork, turn right and head south. Keep going down until you pass a section of land that looks like it's being farmed on your right side\u2014that's the farmed land again. Stop just before you reach it."
+    ],
+    [
+      "Follower",
+      "Heading south from the fork... I'm passing the farm on my right. I see the farmed land again further down. Okay, I'm stopping just before I reach it."
+    ],
+    [
+      "Giver",
+      "Perfect. Now from that spot, turn left and head west. Keep going until you pass a dead tree on your right\u2014look for a lonely, bare trunk sticking up. Stop just before you hit it."
+    ],
+    [
+      "Follower",
+      "Heading west from the fork... I see the dead tree ahead on my right side. I'm stopping just before I hit it."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from there, turn left and head north. Keep going up until you reach the lagoon on your right\u2014look for a curved water feature. Stop just before you get to the water."
+    ],
+    [
+      "Follower",
+      "Heading north from the dead tree... okay, I see the lagoon curving up on my right. I'm stopping just before I hit that water."
+    ],
+    [
+      "Giver",
+      "Great. Now from the lagoon, turn left and head west, keeping the water on your right. Keep going until you hit a steep, rocky slope on your left\u2014look for jagged lines going up. That's the rockfall. Stop right at the base of it."
+    ],
+    [
+      "Follower",
+      "Heading west along the lagoon... wait, I don't see any jagged rocky slope on my left. I just see open water and then the shoreline. Did you mean a different part? I'm just seeing the lagoon and the shore to the west."
+    ],
+    [
+      "Giver",
+      "Wait, maybe you're looking at the wrong lagoon or not going far enough west? From the dead tree, you head north to the lagoon, but then you need to keep going west *along* it until you hit a steep, jagged rocky cliff on your left side. If you don't see that cliff, you might be too close to the water or not heading far enough west. Can you check if there's a big drop-off or rocky face on your left-hand side a bit further along? That's the rockfall. Once you find it, stop at the base."
+    ],
+    [
+      "Follower",
+      "Heading west along the lagoon... okay, I see the shoreline now. Looking to my left, there's a steep, jagged rocky slope rising up. That must be the rockfall. I'm stopping at the base of it."
+    ],
+    [
+      "Giver",
+      "Perfect. Now from there, turn right and head north. Keep going up the side of the rockface until you reach the green bay on your left\u2014look for a curved coastline dipping down. Stop just before you hit that water."
+    ],
+    [
+      "Follower",
+      "Heading north up that rocky slope... okay, I see the coastline curve to my left now, dipping down into the water. That looks like the green bay. I'm stopping just before I hit that water."
+    ],
+    [
+      "Giver",
+      "Okay, great. Now from that spot, turn left and head south-west. Keep going down the coast until you hit a pirate ship icon on your left\u2014look for a little ship with a skull and crossbones or something similar. Stop right next to it."
+    ],
+    [
+      "Follower",
+      "Heading south-west along the coast... okay, I see the pirate ship icon on my left now, looks like a little ship with a skull. I'm stopping right next to it."
+    ],
+    [
+      "Giver",
+      "Perfect. Now from the pirate ship, head straight south along the coast. Keep going down until you reach the bottom edge of the map where you see a spot marked with a cross\u2014this is the FINISH. Once you hit that cross, you're done!"
+    ],
+    [
+      "Follower",
+      "Heading south along the coast... okay, I'm reaching the bottom edge now and there's a cross marking the spot. I see the FINISH!"
+    ],
+    [
+      "Giver",
+      "Yeah! You made it! Well done."
+    ],
+    [
+      "Follower",
+      "Phew! That was a long trek. Thanks for walking me through it!"
+    ],
+    [
+      "Giver",
+      "No problem! Glad we got it sorted. Safe travels!"
+    ],
+    [
+      "Follower",
+      "You too! See you next time."
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 37,
+  "ended_by": "mutual_closing"
+}

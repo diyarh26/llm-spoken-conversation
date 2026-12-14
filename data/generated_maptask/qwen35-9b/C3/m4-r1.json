@@ -1,0 +1,134 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m4",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3319740653,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Alright, I'll guide you to the finish. Start at the marked cross at the bottom left. First, head straight left to the edge, then go all the way up. From there, turn right and head straight towards the picnic site on the far left. Keep going past the picnic site until you see the adventure playground on your right. Turn left there and head straight for the granite quarry. Once you reach the quarry, turn right and go straight towards the train crossing. Keep going past the crossing until you hit the waterfall on your right. Turn left at the waterfall and head straight for the fallen cairn. Go past the cairn and turn right towards the limestone cliffs. Once you reach the cliffs, turn left and head straight to the east lake. After the lake, turn left again and head straight for the corn fields. Finally, turn right and head straight to the finish cross. That's the route."
+    ],
+    [
+      "Follower",
+      "Wait, I don't see a picnic site on my map, but okay, I'll keep going up the left edge until I hit the edge, then I'll look for the adventure playground on my right... oh, I see it. I turn left there and head for the granite quarry. Got it."
+    ],
+    [
+      "Giver",
+      "Okay, good. Just keep going straight until you hit the granite quarry on your left. Once you're right next to it, turn sharp right and head straight towards the train crossing. Keep going past that crossing until you see the waterfall on your right. Turn left at the waterfall and head straight for the fallen cairn. Go past the cairn and turn right towards the limestone cliffs. Reach the cliffs, turn left, and head straight to the east lake. After the lake, turn left again and head straight to the corn fields. Finally, turn right and head straight to the finish cross. That's it."
+    ],
+    [
+      "Follower",
+      "Got it, straight for the quarry. I see a big open space on my left though, not a quarry yet. I'll keep going until I find something that looks like rocks or a dug-out spot. Okay, I see a jagged line on the left now, looks like the quarry. I'm right next to it, so I'll turn sharp right and head straight for the train crossing. Hmm, I don't see a crossing on my map. I'll keep going straight past where I think it would be until I see a waterfall on my right. Okay, I see water on the right, looks like a waterfall. I turn left there and head straight for the fallen cairn. Oh, I see a pile of stones on my map, that must be the cairn. I'll go past it and turn right towards the cliffs. I don't see any cliffs marked on my map, but I see a straight stretch of open space on my right, maybe that's it? I'll head there, turn left, and look for the east lake. Okay, I see a blue patch on my map, that must be the lake. I'll go past it, turn left, and head straight for the corn fields. I see a block of yellow on my left, looks like corn. I'll head there, turn right, and go straight to the finish cross. That's where I started, right? Wait, no, the finish is at the bottom left. Okay, I'll head straight there. Done?"
+    ],
+    [
+      "Giver",
+      "Wait, hold on! You went way too far! You passed the waterfall and cairn, but you skipped the granite quarry completely\u2014you walked right past it! And you didn't find the train crossing either. You went too far up past the quarry and ended up at the east lake instead of the corn fields. You missed the whole middle section. Start over from the quarry: when you turn right from the quarry, go straight until you see the train crossing on your *left*, then turn left there. Don't go past it! Then head straight for the waterfall on your right, then left to the cairn, then right to the cliffs. You missed the lake and corn fields entirely. Try again!"
+    ],
+    [
+      "Follower",
+      "Oh crap, I'm sorry! I went past the quarry way too fast. Okay, I'm back at the quarry now. I turn right and head straight... wait, I see a cross on the left now! That must be the train crossing. I turn left there. Now I head straight for the waterfall on my right. Okay, I see the water on the right. I turn left at the waterfall and head straight for the fallen cairn. There's the pile of stones. I go past it and turn right towards the cliffs. I don't see cliffs, but I see a blank space on the right, so I'll head there. Turn left and head straight for the east lake. Oh, I see the blue patch! I go past it and turn left for the corn fields. There's the yellow block on my left. I head there, turn right, and head straight to the finish cross. Got it!"
+    ],
+    [
+      "Giver",
+      "Wait, again?! You missed the cairn! When you turned right from the waterfall, you went straight for the cliffs, but you skipped the fallen cairn which is right before the cliffs. You also skipped the train crossing\u2014you turned left at the crossing, but you should have gone *straight* past it first before turning left! And the finish isn't where you started; it's somewhere in the middle of the map, not back at the bottom left. Start over: from the quarry, go straight, then turn left at the crossing, keep going, turn right to find the cairn, then right again for the cliffs, then left for the lake, then left for the corn, then right to the finish. Try again!"
+    ],
+    [
+      "Follower",
+      "Okay, my bad, I missed the cairn again. Let me try this: from the quarry I turn right and go straight past the crossing (which is on my left now), keep going until I see the waterfall on my right, turn left at the waterfall, head straight for the cairn... oh, I see it now, a pile of stones. I go past it, turn right for the cliffs, then left for the lake, then left for the corn fields. There's the yellow block. I head there, turn right, and go straight to the finish cross. Done?"
+    ],
+    [
+      "Giver",
+      "Actually, wait. You went past the cairn and the cliffs too early again. You didn't get close enough to the finish. From the corn fields (the yellow block), don't turn right immediately! You have to head *up* first, then turn right at the very last second to hit the finish cross which is just above and slightly right of the corn. You're still not at the cross yet. Try heading up from the corn one more time, then make that final right turn!"
+    ],
+    [
+      "Follower",
+      "Got it, heading up from the corn fields... okay, I'm past the yellow block now. Looking up... there it is! The cross is right there above and slightly right. I'm turning right now. That's the finish."
+    ],
+    [
+      "Giver",
+      "Perfect! You made it to the finish cross! Great job figuring out the route even with the missing landmarks. You're done!"
+    ],
+    [
+      "Follower",
+      "Phew! Okay, I'm standing right at the cross, so the route is done. Thanks for guiding me!"
+    ],
+    [
+      "Giver",
+      "Great! You did it. Just to double-check, you're standing on the marked cross at the finish spot, right? Yeah? Okay, then you're all set."
+    ],
+    [
+      "Follower",
+      "Yeah, absolutely. I'm standing right on top of the cross here. I can't see any other markers around me, but since we reached the end of the route and I'm on the cross, I guess that's the finish line. Thanks for walking me through that!"
+    ],
+    [
+      "Giver",
+      "You're all good! Since you're standing right on the cross, you've completed the route. Call it a day!"
+    ],
+    [
+      "Follower",
+      "Alright, I'm here at the cross, so I think we're done!"
+    ],
+    [
+      "Giver",
+      "Perfect! You're right on the finish cross. Route complete!"
+    ],
+    [
+      "Follower",
+      "Awesome, thanks! I guess that's it then."
+    ],
+    [
+      "Giver",
+      "You got it!"
+    ],
+    [
+      "Follower",
+      "Yep, looks like we're all set! Thanks for the help."
+    ],
+    [
+      "Giver",
+      "You're welcome! Glad we got it sorted."
+    ],
+    [
+      "Follower",
+      "Cheers! I'll hang up now."
+    ],
+    [
+      "Giver",
+      "You too! Good luck next time."
+    ],
+    [
+      "Follower",
+      "Alright, bye!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 25,
+  "ended_by": "mutual_closing"
+}

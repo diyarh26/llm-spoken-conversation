@@ -1,0 +1,182 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m14",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1150730131,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, can you draw the START mark first? It's a cross in the top left corner, about a third of the way down from the left edge and just above the very top. Once you've put that down, I'll tell you where to go next."
+    ],
+    [
+      "Follower",
+      "Got it. I've got the cross right there. Ready when you are."
+    ],
+    [
+      "Giver",
+      "Okay, now imagine you're walking down a bit from that cross, then turn left and keep going straight until you hit the top edge of the map. You should see a little diamond shape on your left side, kind of near the top left corner. Keep going past it, curving right a little bit, until you reach the top left corner of the map again. That's your first turn. Go for it."
+    ],
+    [
+      "Follower",
+      "Wait, I'm a bit confused. You said go down, then left to the top edge, but then you mentioned a diamond shape? I see a diamond mine just below and to the right of my start cross. Are we going towards that, or away from it?"
+    ],
+    [
+      "Giver",
+      "Right, sorry about that. Let's restart. From the cross you drew, walk straight down until you're a little below it. Then turn left and keep going straight until you hit the very top edge of the map. That's where you should be now. Once you're there, turn right and walk diagonally down towards the left, stopping just before you'd hit the left edge. Do that and let me know."
+    ],
+    [
+      "Follower",
+      "Okay, got it. So, down a bit, left to the top edge, then diagonal down towards the left edge. Done. What's next?"
+    ],
+    [
+      "Giver",
+      "Good. Now, from where you stopped, turn right and head diagonally down and to the right. Walk past the diamond mine I mentioned earlier, keep going until you hit the left edge of the map again, then turn right and head straight down. Stop just before you'd hit the bottom edge, but leave some space for the next spot. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on. If I'm going diagonally down and right from the left edge, I'll be moving away from the edge, not toward it. And heading straight down from there would put me way past the bandit territory and the great rock. Are you sure about that?"
+    ],
+    [
+      "Giver",
+      "Oh sorry, I'm getting mixed up in my head. Let's try that again, simpler.\n\nFrom that spot you just made, turn right and head straight **down**. Go all the way to the bottom of the map, then turn left and walk straight across until you hit the left edge again. That's your next turn. Does that sound right?"
+    ],
+    [
+      "Follower",
+      "Wait, that's a huge jump. If I go all the way to the bottom and then across to the left edge, I'm basically just tracing the outer border of the map. Is that really where the route goes?"
+    ],
+    [
+      "Giver",
+      "Yeah, okay, my bad. I was confusing you with the wrong landmarks. Let's go back to the spot you just made near the top left.\n\nFrom there, turn **right** and walk **diagonally down and to the right**. Keep going until you hit the **top edge** of the map again. Then turn **left** and walk straight down the left side of the map until you're about a third of the way down from the top.\n\nOnce you're there, turn **right** and head straight **across** to the right side of the map. Stop just before you'd hit the right edge. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, if I'm at the top edge and I turn left to go down the left side, then turn right and go all the way across... I'd be passing right over the gallows and the diamond mine. Is that right? I've drawn it, but it feels like a long line across the top."
+    ],
+    [
+      "Giver",
+      "Yeah, you're right, I mixed up the directions again. Let's try one more time, slow and simple.\n\nFrom the spot you just made near the top left, turn **left** (not right) and walk straight **down**. Stop just before you hit the bottom edge. That brings you past the diamond mine on your left side. Does that make sense?"
+    ],
+    [
+      "Follower",
+      "Wait, if I'm at the top left and I go straight down, the diamond mine is on my *right*, not my left. Also, that's a really long line. Are you sure we're not just going from one side of the map to the other?"
+    ],
+    [
+      "Giver",
+      "Oops, my bad again. You're totally right, the diamond mine is on the right side.\n\nSo, from that spot near the top left cross, turn **right** and walk straight **down** towards the bottom of the map. Keep going until you pass the diamond mine on your right, but stop before you hit the bottom edge. That's the first leg. Got it?"
+    ],
+    [
+      "Follower",
+      "Okay, so basically just a straight line down from the top left, passing the diamond mine on the right. Got it. I've drawn that. What's next?"
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from where you stopped, turn slightly left and head diagonally down and to the left until you hit the left edge of the map again. Then go straight up that edge a little bit, then turn right and head diagonally down and to the right. Keep going until you pass the graveyard on your left side. Stop just before you'd hit the great rock. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, I don't have a graveyard on my map. I have a great rock, and a totem pole above it, and a gold mine further up. Where is this graveyard? Maybe it's the gallows? Or maybe it's just not on mine. Regardless, I'm not sure where to stop if I can't see the graveyard."
+    ],
+    [
+      "Giver",
+      "Ah, right! On my map the graveyard is there, but you don't have it. Never mind, let's just use the landmarks you *do* have.\n\nFrom where you stopped, keep going diagonally down and to the left until you hit the left edge. Then, instead of going up, just go straight **down** along that left edge until you pass the **gallows** on your left. That's your next spot. Can you draw that line down?"
+    ],
+    [
+      "Follower",
+      "Wait, if I'm going down the left edge, the gallows should be on my *right*, not my left. The gallows are at the edge of the map, and I'm walking along that same edge. I've drawn the line down to the gallows, though. What now?"
+    ],
+    [
+      "Giver",
+      "Okay, so you're at the gallows now. From there, turn right and head straight **down**. Keep going until you hit the big **great rock** on your right side. Stop just before you'd hit the bottom of that rock. Got it?"
+    ],
+    [
+      "Follower",
+      "Wait, the gallows are way up high, and the great rock is much further down. If I go straight down from the gallows, I'll be walking along the left edge of the map, and the rock will be to my right. I've got it, I'm drawing that line now. Done."
+    ],
+    [
+      "Giver",
+      "Great, perfect. Now from that great rock, turn left and head diagonally down and to the left until you hit the left edge of the map. Then go straight up that edge a little bit, then turn right and head diagonally down and to the right. Keep going until you pass the trout farm on your left side. Stop just before you'd hit the cavalry. Okay?"
+    ],
+    [
+      "Follower",
+      "Hold on, I don't have a cavalry on my map. And if I'm at the great rock and go down to the left edge, then back diagonally right... I'd be heading towards the trout farm, but it's actually way over to the right. I think we're getting lost. Where exactly is the cavalry on your map?"
+    ],
+    [
+      "Giver",
+      "Yeah, you're right, I keep mixing up left and right in my head. Let's try again, super simple.\n\nFrom that great rock you just hit, turn **right** and walk straight **down** along the right side of the map. Keep going until you see the **cattle stockade** on your left. Once you pass that, stop just before you'd hit the very bottom edge. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, if I'm at the great rock and I go straight down, I'm still on the left side of the map. The cattle stockade is way over on the right. To get there, I'd have to go across the whole map. Do you mean go right and then down?"
+    ],
+    [
+      "Giver",
+      "Right, you're absolutely right, I'm confusing myself again. Let's fix it.\n\nFrom that great rock, turn **left** and walk straight **across** the map towards the right edge. Keep going until you hit the right border. Then turn **down** and walk straight along that right edge until you pass the **cattle stockade** on your left side. Stop just below it. Got it?"
+    ],
+    [
+      "Follower",
+      "Okay, that makes more sense. Across to the right edge, then straight down past the stockade. Got it, just drew that. What's the last part?"
+    ],
+    [
+      "Giver",
+      "Alright, from where you just stopped, turn **right** and walk straight **down** along that right edge all the way to the very bottom corner. Then turn **left** and walk straight across the bottom edge until you hit the **bandit territory** on your right. Stop right there, just before you'd keep going left towards the finish. You're basically done! Just draw a line to the cross at the start of that bottom-left stretch and you're good to go."
+    ],
+    [
+      "Follower",
+      "Wait, I'm confused. If I'm at the bottom right corner and I walk left along the bottom edge, the bandit territory is definitely on my right, but it's not a cross. The only cross is the START mark at the very top. Did you mean draw a line to the FINISH mark? Because I don't see a finish mark on my map."
+    ],
+    [
+      "Giver",
+      "Yeah, you're right, I forgot to tell you to draw the FINISH mark first! That's actually the cross you're supposed to draw at the end.\n\nSo, forget about the bandit territory for a second. From where you stopped near the cattle stockade, just keep going straight **down** along that right edge until you hit the very bottom corner of the map. Then turn **left** and walk straight across the bottom until you hit the **bandit territory** on your right.\n\nStop there. Now, look at the very bottom left corner of your map. Imagine a cross right there. Draw a line from where you are (at the bandit territory) to that imaginary cross at the bottom left. That's the route! You're done."
+    ],
+    [
+      "Follower",
+      "Okay, I've got it. Down to the bottom right corner, across to the bandit territory, and then a final line over to the bottom left corner where the finish cross is. All done!"
+    ],
+    [
+      "Giver",
+      "Phew! Okay, just one last tiny check to make sure we didn't skip anything. Did you draw that little dot for the **gold mine** somewhere along the way? It's the one I mentioned earlier that you passed on the left side of that first long diagonal line. If you missed it, just add a small diamond shape there. If everything looks right, we're officially done!"
+    ],
+    [
+      "Follower",
+      "I didn't put a dot there, but looking back at my lines... I don't think the route actually goes through the gold mine. But since you're asking, I'll just pop a little diamond there to be safe. Alright, I think we're all set!"
+    ],
+    [
+      "Giver",
+      "Perfect! You've got it. Thanks for hanging out and mapping this out with me, even though my directions were a bit all over the place. I'll mark the gold mine on my side too. We're done!"
+    ],
+    [
+      "Follower",
+      "No worries, it happens! Glad we figured it out. Thanks for your patience. Bye!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Take care. Bye!"
+    ]
+  ],
+  "n_turns": 37,
+  "ended_by": "mutual_closing"
+}
