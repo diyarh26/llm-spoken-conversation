@@ -12,7 +12,7 @@ Each category is reported both per 100 eligible analyzed turns pooled across cal
 
 ## Exact overlap
 
-The initial comparison uses 4-, 8-, 12-, and 20-word windows after NFKC normalization, lowercasing, apostrophe normalization, and punctuation removal. Generated turns are concatenated without speaker labels. Each window is counted at most once per reference. The exact two deterministic P2 examples are compared with the same-ID outputs at P0, P1, and P2. A second reference uses the matched Switchboard call. The example windows never cross from one example to the other. Rates divide matching windows by all generated windows for the indicated n. The full-corpus screen and manual scrutiny of candidate spans remain pending. Text matches do not establish training-data memorisation.
+The initial comparison uses 4-, 8-, 12-, and 20-word windows after NFKC normalization, lowercasing, apostrophe normalization, and punctuation removal. Generated turns are concatenated without speaker labels. Each window is counted at most once per reference. The exact two deterministic P2 examples are compared with the same-ID outputs at P0, P1, and P2. A second reference uses the matched Switchboard call. The example windows never cross from one example to the other. Rates divide matching windows by all generated windows for the indicated n. The full-corpus screen compares the 450 main-condition calls with all 1,155 Switchboard calls at n=8, 12, and 20. It found one twelve-word window and no twenty-word window. Manual scrutiny of candidate spans remains pending. Text matches do not establish training-data memorisation.
 
 ## Corrected ALIGN
 
