@@ -1,0 +1,191 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2993,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Thanks for calling. I'm actually in the middle of something else, just looking for a new car. I'm a bank teller, so I've been thinking about what I might buy next. What do you think?"
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. I'm a carpenter, so my needs are a bit different from yours, I guess. I've been leaning toward another truck, probably something with a decent bed, but I'm still weighing it. What about you? You looking for something for the commute or more of a weekend thing?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, mostly commute, but I'd like something a little nicer than my current sedan. Maybe a nice crossover with some leather seats? You mentioned a truck, so what kind of things are you looking for in one?"
+    ],
+    [
+      "ParticipantB",
+      "Mostly just durability, honestly. I need something that can actually haul lumber and tools without me worrying about scratching the paint every five minutes. Though... I don't know, I've been thinking about getting something with a better interior this time. My brother had this high-end model a few years back\u2014lots of tech, fancy screens\u2014and he loved it, but he ended up hating how expensive it was to keep up. So I'm kind of torn between just getting a basic work horse or actually treating myself for once. Does that make sense?"
+    ],
+    [
+      "ParticipantA",
+      "That actually makes a lot of sense. I've been in that spot too; I want the leather seats and the nice interior, but I know my budget is tight. I guess I'll have to figure out how to make it work without blowing my savings. How are you going to decide? Are you going for the cheap workhorse or splurge on the tech?"
+    ],
+    [
+      "ParticipantB",
+      "I'm still on the fence. I keep telling myself I don't need the bells and whistles, but then I spend all day in my current rig and it just feels... clunky, you know? I think I'll probably look for something in the middle. Maybe a mid-trim where I get the comfort stuff but not the fancy electronics that'll break in three years. What about you? You think you'll stick to the crossover, or are you still open to other things?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's a really smart middle ground. Actually, I was just thinking the same thing\u2014maybe I'll look for a crossover with the nice leather but keep the tech simple. Just something reliable for the daily grind. Oh, and my sister just bought one last month; she says she loves how easy it is to get in and out of."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's a big one. Especially as you get older, or if you're hauling stuff. My back's been giving me a bit of trouble lately, so I'm starting to realize that climbing into a high cab every morning isn't as easy as it used to be. That's actually why the crossover idea sounds pretty good. You thinking of going with a specific brand, or just seeing what's on the lot?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that makes sense. Maybe I'll look for one with a lower profile after all. I'm thinking Toyota or Honda, something reliable? Or do you have a brand you're sticking with?"
+    ],
+    [
+      "ParticipantB",
+      "Can't go wrong with those two. Real steady. I usually stick with Ford or Chevy\u2014mostly 'cause I know how to fix 'em and the parts are everywhere. But honestly, I've been looking at some of the newer GMCs. They've got a bit more of that \"nice\" feel without being totally over the top. You think you'll go new or look for something used?"
+    ],
+    [
+      "ParticipantA",
+      "New, probably. Used ones have a lot of wear and tear, and I just want to make sure it doesn't break down in the middle of my shift at the bank. Do you think the GMCs hold their value well?"
+    ],
+    [
+      "ParticipantB",
+      "They do, yeah. Pretty well actually. But going new... man, the payments these days are just wild. I get the peace of mind part, though. Especially if you're relying on it for work every single day. You thinking of financing it or just paying cash?"
+    ],
+    [
+      "ParticipantA",
+      "Probably financing, honestly. I don't have a huge chunk of cash sitting around to throw at a down payment. Though, I will say, I'm trying to make sure the monthly payment isn't too high so it doesn't eat up my whole paycheck."
+    ],
+    [
+      "ParticipantB",
+      "I hear that. It's a trap, right? You get the fancy car but then you're just working to pay for the car. I'm probably gonna do a mix\u2014put some down and finance the rest\u2014but I'm definitely capping my monthly payment. Otherwise, I'm just stressing myself out. You think you'll go test drive a few this weekend?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I'm thinking I might swing by the dealership on Saturday to take a few for a spin. See if the leather feels right and if the engine runs smooth. How about you? You gonna hit the lot anytime soon?"
+    ],
+    [
+      "ParticipantB",
+      "Maybe next week. I gotta finish up a framing job first, so I'm pretty tied up until then. But yeah, I'll probably head over and just poke around. See if anything feels right."
+    ],
+    [
+      "ParticipantA",
+      "Gotcha, sounds like you've got some work to finish first. Well, good luck with it\u2014hope you find a ride that feels just right. Talk soon!"
+    ],
+    [
+      "ParticipantB",
+      "Thanks, I appreciate that. Good luck to you too! Take care."
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2773138082,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

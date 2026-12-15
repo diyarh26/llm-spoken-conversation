@@ -1,0 +1,155 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2942,
+  "topic": "Choosing A College",
+  "sb_prompt": "WHAT ADVICE OR EXPERIENCE CAN YOU OFFER TO A PARENT ON HOW TO HELP A SON OR DAUGHTER CHOOSE A COLLEGE TO ATTEND?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 44,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 2,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, I was just getting ready to call someone about this... you know, helping a kid pick a college? That stuff actually hit home pretty hard for me. My sister went through it all last year. It was... well, it was a lot of stress. She wanted to be an art historian or something, but then she saw how expensive it got, and she started talking about community college. I ended up kind of forcing her to look at a few different places, just to get her thinking straight. You know, sometimes you just want the school that fits, but the money part... that's the kicker, isn't it? It's like trying to find a car that's both a convertible and an SUV. Do you have kids, or is this just for your own family?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it's definitely the money that's the real kicker. My own daughter wanted to go to a private school out of state, but we couldn't swing it without going into debt I didn't think we could ever pay back. I kind of had to tell her that maybe a smaller, state school was better for her career anyway. Do you have any kids right now, or is this mostly for your sister?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, it's mostly for my sister. I don't have kids of my own yet, but watching her panic over the costs was... well, it was pretty much my first real lesson in what college is actually like. She was so set on that fancy private school, you know? Like, \"It's just better because of the name.\" And I'm like, \"Wait a minute, what's the degree gonna be?\" Turns out, she wanted to study something that didn't even need a four-year degree to start. So yeah, I told her to look at local options first. Sometimes the best fit isn't the prettiest one. What about your daughter? Did she ever change her mind about the state school stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, she actually did change her mind. She kept coming home upset, saying she didn't want to \"settle,\" but then we looked at the job market for her major, and she realized the state school had way more connections for what she actually wanted to do. It was a relief for her, honestly. Sometimes the pressure to go to the fancy one makes you forget to look at where the jobs actually are. Did she end up picking somewhere local, or did you guys find a middle ground?"
+    ],
+    [
+      "ParticipantA",
+      "That's good to hear, honestly. My sister ended up picking a state school too, actually. She's still an art historian, just at a different one. It's funny, I thought she'd never let go of the \"prestige\" thing, but once we started talking about internship opportunities and who actually hires in that field, she seemed relieved. You know, the other thing I keep telling her is, don't just look at the rankings. Look at the student-to-faculty ratio. I mean, if you're there to learn, you want someone who knows your name, right? But yeah, she's going local for now. How's the whole \"middle ground\" thing working out for your daughter?"
+    ],
+    [
+      "ParticipantB",
+      "It's working pretty well actually. She's enjoying the smaller campus a bit more than she thought she would. You know, her professor already knows her by first name now. That's the kind of thing that makes the difference. Anyway, my turn is pretty much done, and I think yours has been too. Good luck helping her out!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sounds great. Being known by your name is everything, right? Anyway, I guess I'm gonna let you go. Thanks for chatting!"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, no problem! Good luck with everything. Take care."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, thanks. Take care."
+    ]
+  ],
+  "n_turns": 11,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3884596576,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

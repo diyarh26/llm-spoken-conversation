@@ -1,0 +1,182 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m10",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 122239376,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 1,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, let's get started. I'll describe the path to you as we go. First, start at the cross marked START. From there, go straight down for a bit, then turn right and head diagonally down towards the left side of the map. Keep going down until you pass a little spot where you should turn left again and head straight down the western edge. Once you hit the left edge, turn right and go across until you reach the bottom. Then turn left, go straight down to the bottom-left corner, and finally turn right and follow that line back up towards the top-left. Keep going until you hit the FINISH cross near the top left. Does that sound right? Let me know as you draw it."
+    ],
+    [
+      "Follower",
+      "Wait, sorry, you're going a bit fast. Let me try to follow... okay, starting at the cross. Straight down, then diagonal down-left... where am I passing? You said a \"little spot\" to turn left\u2014is there a landmark there? Because I'm just seeing a diamond mine and a field station."
+    ],
+    [
+      "Giver",
+      "Right, hold on. The \"little spot\" I mentioned isn't a specific landmark like a mine or station\u2014those are just points on the map. You don't have them on your map, so don't look for them. Just keep going straight down from the start until you feel like you've gone about a third of the way down the left side of the map. Then make a sharp turn right, heading towards the middle-left area. Keep going diagonally down and right until you hit the western edge again. Once you hit that edge, turn right and go all the way across to the right side. Then head down the right side almost to the bottom. Finally, turn left and go back up towards the top-left corner to find the finish. Try that and let me know if you're on the right track."
+    ],
+    [
+      "Follower",
+      "Hold on, I'm getting really confused now. You just said go \"down the left side\" then turn right \"towards the middle-left\" but then \"hit the western edge again\"? If I'm already on the left, I can't really hit the western edge again by going right. And wait, you're telling me to go all the way across to the right side of the map? That's a huge jump. Can we just take this one step at a time?"
+    ],
+    [
+      "Giver",
+      "Right, sorry, I was rushing. Let's start fresh from the very beginning. You are at the START cross. Just walk straight down from there. Keep going down until you are just past the top area, about a quarter of the way down the map. Then turn sharply right. Don't go to the middle yet, just turn right and head towards the right edge of the map. Go all the way across to the right side, then turn down and follow the bottom edge all the way to the left side. Once you hit the left corner, turn up and go straight up the left edge. Does that make more sense? Start by walking down from the cross."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Starting at the cross... walking straight down. I'm passing the diamond mine... okay, I'm about a quarter of the way down. Now I turn right and head all the way across to the right edge?"
+    ],
+    [
+      "Giver",
+      "Wait, hold on! You can't go all the way across yet. You mentioned you're passing the diamond mine on the left... that's actually the *first* thing you pass going down. Don't turn right yet. Keep going down past the diamond mine. Just keep heading straight down the left side until you pass a couple of little spots and you're about a third of the way down the map. Then, and only then, turn right. Don't go to the right edge yet, just turn right and head towards the middle area. Okay, keep going down."
+    ],
+    [
+      "Follower",
+      "Okay, so I'm still going down... past the diamond mine... okay, I'm further down now. I've passed the field station too. Am I at that third-of-the-way mark yet? If I turn right now, I'm heading toward the middle of the map. Is that it?"
+    ],
+    [
+      "Giver",
+      "Yes, exactly! Keep going straight down a little bit more past that field station, and then you'll see the banana tree on your left. Once you pass the banana tree, make that sharp turn to the right. Don't go all the way to the edge yet, just head diagonally down and right towards the middle of the map. Are you near the banana tree now?"
+    ],
+    [
+      "Follower",
+      "Actually, the banana tree is to my right if I'm going down the left side... wait, no, it's definitely to my right. But okay, I'm at the tree. Turning right now... heading diagonally down and right into the middle. I'm moving. Where to next?"
+    ],
+    [
+      "Giver",
+      "Keep going diagonally down and right! You're moving the right way. Just keep heading in that direction until you reach the gold mine on your left. Once you pass the gold mine, turn sharply right again and head straight across towards the bottom edge of the map. Don't stop until you hit that bottom edge. Okay? Go!"
+    ],
+    [
+      "Follower",
+      "Wait, a gold mine? I don't have a gold mine on my map. I have a diamond mine, but I already passed that at the start. Are you sure it's a gold mine? Or maybe it's something else?"
+    ],
+    [
+      "Giver",
+      "Whoops, my bad! There is no gold mine on your map. That was just a marker on *my* map. Forget the mine.\n\nJust keep going in that diagonal direction down and right until you hit the rope bridge. The rope bridge is on your left side, near the middle-bottom area of the map. Once you pass the rope bridge, turn sharply right and head straight across towards the bottom-right corner. Okay, keep going!"
+    ],
+    [
+      "Follower",
+      "Okay, I see the rope bridge. I'm passing it now... and turning sharply right. I'm heading straight across toward the bottom-right corner. Got it. I'm moving... okay, I've hit the bottom edge. Now what?"
+    ],
+    [
+      "Giver",
+      "Great! Now that you're on the bottom edge, turn left and follow that line straight up the western edge of the map. Keep going up until you reach the top-left corner, then turn right and head diagonally down towards the bottom-left. Once you hit the bottom-left corner, turn right again and follow that line all the way to the right side. Finally, go up the right side until you hit the FINISH cross near the top-left. Are you on the track now?"
+    ],
+    [
+      "Follower",
+      "Hold on, you're losing me again. You said to follow the western edge *up* to the top-left, but then go *down* to the bottom-left, then *right* across the bottom, and then suddenly the finish is at the top-left? That's like circling the whole map. And how can I go up the right side to get to the top-left? I think we need to slow down. I'm at the bottom edge right now... where exactly do I go from here?"
+    ],
+    [
+      "Giver",
+      "Right, okay, let's slow way down. You are at the bottom edge. Don't go all the way around yet.\n\nFrom where you are on the bottom edge, just turn left immediately. Walk straight along that bottom edge towards the left corner. Keep going until you hit the very bottom-left corner of the map. Stop there for a second. Let me know once you are at that corner."
+    ],
+    [
+      "Follower",
+      "Okay, I'm turning left... following the bottom edge... okay, I've hit the bottom-left corner. I'm stopped. What now?"
+    ],
+    [
+      "Giver",
+      "Perfect! Now from that bottom-left corner, turn sharply up and walk straight along the western edge (the left side) heading towards the top. Keep going up until you reach the very top-left corner of the map. Let me know once you're there!"
+    ],
+    [
+      "Follower",
+      "Alright, I'm heading straight up the left side... okay, I've hit the top-left corner. I'm there. What's the final move?"
+    ],
+    [
+      "Giver",
+      "Almost there! From that top-left corner, just turn slightly right and follow that little line back diagonally down towards the finish. The finish is right here at the cross near the bottom-left, marked with an 'X'. You've passed the springboks and the viewpoint on your way, so just keep going until you hit that final cross. You did it!"
+    ],
+    [
+      "Follower",
+      "Wait, what? The finish is at the bottom-left? You just had me walk all the way up to the top-left corner! And I don't have any springboks or viewpoints on my map... wait, I have a \"highest viewpoint\" but it's way over on the right. Are you sure the finish is at the bottom-left? I thought you said it was near the top-left earlier."
+    ],
+    [
+      "Giver",
+      "Oh no, I apologize! I completely mixed up the directions in my head just now. Let me start over again, very slowly.\n\nYou are at the top-left corner. Now, instead of turning right, you need to turn **down** and follow the left edge back down. Keep going down until you hit the **bottom-left corner** of the map. That is the spot marked **FINISH**.\n\nJust walk straight down the left side until you hit the very bottom corner. That's it!"
+    ],
+    [
+      "Follower",
+      "But wait, the start was at the top left! Why am I walking all the way back down to the bottom left for the finish? And you're saying the bottom-left corner is the finish, but my map doesn't have a finish cross there. It's just a blank corner. Are you sure you're looking at the right map?"
+    ],
+    [
+      "Giver",
+      "Oh no, I think I've been giving you the wrong instructions or describing it backwards! Let me stop and start over properly.\n\nYou are at the **START** cross (the one you started with). From there, walk **down**. Keep going down. Don't turn right yet. Just go straight down the left side of the map.\n\nKeep going down past the diamond mine (if you could see it). Keep going down past the field station. Keep going down past the banana tree. Keep going down past the gold mine (again, that was on my map, ignore it).\n\nKeep going down until you see the **rope bridge** on your left. Once you pass the rope bridge, keep going down to the bottom edge. Then, turn **left** and follow that bottom edge all the way to the **bottom-left corner**.\n\nWait... actually, looking at my notes, the route goes *way* down to the bottom, across, and then back up the left side? Let me re-read the line I gave you.\n\nOkay, here is the real path step-by-step:\n1. Start at the cross (**START**).\n2. Go **down** straight.\n3. Turn **right** (diagonal down-right).\n4. Keep going diagonally down-right until you hit the **rope bridge** (which is on the *left* of the path, so the path goes to the right of it). Wait, the rope bridge is at (46, 49).\n5. Okay, let's try again. From START, go down. Pass the diamond mine. Pass the field station. Pass the banana tree. Pass the gold mine.\n6. At the gold mine area, turn right and go diagonally down-right.\n7. You will pass the **rope bridge** on your left.\n8. Keep going down-right until you hit the bottom right area.\n9. Then go **down** to the bottom edge.\n10. Turn **left** and follow the bottom edge to the **bottom-left corner**.\n11. Turn **up** along the left edge.\n12. Go up past the rockfall? No, that's too low. Go up past the great lake? No.\n13. Go up the left edge until you reach the **top-left corner**.\n14. Wait, the finish is at (5, 77). That is **not**"
+    ],
+    [
+      "Follower",
+      "Wait, stop! Stop right there. You just said the finish is at (5, 77). I don't have coordinates on my map, but if we're talking about the left side, that's way down near the bottom-left, not the top-left corner. You've had me walking in circles for ten minutes! Let's just be clear: where exactly is the FINISH cross on your map? Is it near the bottom-left or the top-left?"
+    ],
+    [
+      "Giver",
+      "You are right to be confused, I messed up the description! Let me look at my map again carefully.\n\nThe **START** is at the very top-left (near the top edge).\nThe **FINISH** is actually way down near the bottom-left corner, but not at the very bottom edge. It's a bit up from the bottom, on the left side.\n\nSo, we don't go all the way up to the top for the finish.\nHere is the real path:\n1. Start at the cross (**START**) at the top-left.\n2. Walk **down** straight.\n3. Turn **right** (diagonal down-right).\n4. Keep going diagonally down-right. You will pass the **rope bridge** on your left side.\n5. Keep going until you reach the bottom-right area of the map.\n6. Then go **down** to the bottom edge.\n7. Turn **left** and follow the bottom edge across to the left side.\n8. Turn **up** along the left edge.\n9. Keep going up past the **rockfall** and the **great lake**.\n10. Stop just before the top. The **FINISH** is there, about halfway up the left edge from the bottom corner.\n\nOkay? So, from the bottom-left corner, turn up and walk along the left edge. Walk up past the lake and the rockfall, but don't go all the way to the top. Stop when you see the cross marked **FINISH**. Does that make sense now? Start walking up from that bottom-left corner!"
+    ],
+    [
+      "Follower",
+      "Okay, I'm starting at the bottom-left corner... turning up... walking along the left edge. I've passed the great lake... now I'm passing the rockfall... okay, I'm keep going up. I don't see a finish cross yet. How much further up do I go? I'm getting close to the field station again."
+    ],
+    [
+      "Giver",
+      "Hold on, I think I've been giving you the wrong landmarks again! You don't need to go past the rockfall or the lake to find the finish.\n\nThe **FINISH** is way up near the **top-left**, just below the very top edge. It's right next to where you started, but a little bit lower down.\n\nSo, keep walking up the left edge! Don't stop at the lake or the rockfall. Keep going all the way up until you pass the **field station** (the one on the left side, near the top). Once you pass that station, keep going up just a tiny bit more, and you'll hit the **FINISH** cross almost immediately. It's basically right under the top-left corner of your map. Keep going up!"
+    ],
+    [
+      "Follower",
+      "Okay, I'm still going up... passed the rockfall, passed the lake... okay, I just passed the field station. I'm heading up a tiny bit more... and... there it is! I hit the FINISH cross. Done!"
+    ],
+    [
+      "Giver",
+      "Excellent! You made it! That was a tricky one because my descriptions kept flipping between the top and bottom, but you managed to stick to the path and find the finish cross near the top-left. You did great!"
+    ],
+    [
+      "Follower",
+      "Yeah, we finally got there! That was a bit of a rollercoaster, but I've got the line drawn. Thanks for sticking with me!"
+    ],
+    [
+      "Giver",
+      "Great job! Just to recap quickly: we started at the top-left cross, went down the left side, zigzagged across to the right, looped back down the right side, came all the way up the left edge past the lake and stations, and landed right on the finish cross just below the top corner. You nailed it!"
+    ],
+    [
+      "Follower",
+      "Exactly. Glad we finally sorted it out. I'm all set here!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Looks like you've got the whole route mapped out now. Enjoy your trip!"
+    ],
+    [
+      "Follower",
+      "Thanks, I will! Bye now."
+    ],
+    [
+      "Giver",
+      "You too!"
+    ]
+  ],
+  "n_turns": 37,
+  "ended_by": "closing"
+}

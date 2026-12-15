@@ -1,0 +1,175 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3439,
+  "topic": "Credit Card Use",
+  "sb_prompt": "PLEASE DISCUSS CREDIT CARDS.  FIND OUT HOW THE OTHER CALLER MAKES USE OF CREDIT CARDS.  HOW DO THEY COMPARE TO YOUR OWN?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "some college",
+    "occupation": "an insurance adjuster",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 1,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so I've got two cards, actually. One's a Visa and the other a Discover, mostly for gas and groceries. I try to pay them off every month so I don't owe anything, but sometimes I slip up and end up with a little balance. What about you? Do you use cards much?"
+    ],
+    [
+      "ParticipantB",
+      "I do, yeah. I've got a couple of them too. I'm usually pretty strict about paying the full balance\u2014like, I hate the idea of owing interest\u2014but I definitely get where you're coming from. It happens. Do you use them for everything or just the basics?"
+    ],
+    [
+      "ParticipantA",
+      "Just the basics mostly, honestly. I don't trust myself with big ticket stuff. My wife pays the cable and phone bills, and I just make sure the gas tank is full. If I try to buy a TV on a card, I'm usually gonna overspend before the bill even comes due. What about you? Do you ever feel like that temptation to buy more than you can pay?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, for sure. I mean, it's so easy to just... swipe and forget, you know? I try to be careful, but sometimes I'll see something I really want and tell myself I'll just pay it off next month. But then next month comes and... yeah. I actually have a cousin who got really deep into credit card debt a few years back, and seeing how stressed they got over it kind of scared me. It made me way more cautious."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the scary part. You think you'll pay it off, but suddenly it's a thousand dollars you can't find. I remember one time I bought a new drill on impulse, thinking I'd pay it back in thirty days, and ended up paying it off a year later. Just felt pretty stupid after that. You said you got scared seeing your cousin?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah. I mean, it wasn't just like a few missed payments. It got to the point where they were just paying the minimums, and the interest was just... eating them alive. They were actually panicking about it. It's weird because on one hand, I love the convenience of having a card for emergencies, but then seeing that happen makes me feel like the whole system is kind of designed to trip you up."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the thing\u2014feels like the system wants you to stay on the hook. I get that. Sometimes I just feel like I don't have a choice but to keep paying the minimum. But you're right, it's a bad deal. I mostly just stick to cash or debit for the big stuff now. Just don't feel like the temptation is worth the risk anymore."
+    ],
+    [
+      "ParticipantB",
+      "That makes total sense. I'm kind of the same way now. I'll use the card for the points or the rewards on small things, but if it's something expensive, I just... I don't know, I feel better seeing the money actually leave my bank account right then. It feels more real, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. It feels real, I guess. Like, the money's gone, so I can't spend it again. With a card, it's just a number on a screen, and sometimes I forget I'm spending my future self's money. But yeah, sticking to debit definitely helps keep me honest. You got a debit card set up for everything else, or do you still use cash for anything?"
+    ],
+    [
+      "ParticipantB",
+      "Mostly debit, yeah. But I still keep some cash on me for, like, farmers markets or if I'm grabbing something from a small shop that doesn't like cards. I don't know... I just like having a backup. Do you still carry much cash these days?"
+    ],
+    [
+      "ParticipantA",
+      "Not really, honestly. I try to leave it in the house these days, just for emergencies. Honestly, with digital stuff everywhere, I feel pretty safe not keeping a wad of bills in my pocket. But yeah, good backup plan if you do. I'm glad we're both pretty careful about it."
+    ],
+    [
+      "ParticipantB",
+      "Same. It's kind of a relief to know I'm not the only one who overthinks this stuff. It can be a bit of a minefield, honestly."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, totally. It feels like walking on eggshells sometimes. You just have to be careful not to let the convenience get you into trouble. Anyway, I'm gonna let you get back to what you were doing; take care."
+    ],
+    [
+      "ParticipantB",
+      "Sounds good. It was nice chatting with you! Take care."
+    ]
+  ],
+  "n_turns": 16,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3939650314,
+  "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+  "run": {
+    "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:35:01.325496+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

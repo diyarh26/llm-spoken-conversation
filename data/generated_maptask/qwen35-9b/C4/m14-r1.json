@@ -1,0 +1,167 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m14",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3906078670,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0,
+    "dup_resamples": 1
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm starting at the cross on the west side, pretty high up near the top edge. Just move a little down and left from there, then turn right and head down. Keep going down until you hit the diamond mine on the left, then swing right past it and keep heading down. We'll pass some carved stones on the right side, then the graveyard on the left. Keep going down past the gallows on the left until you reach the big great rock in the middle. Turn right and go down toward the indian country, then curve left and down past the gold mine. Keep going down to the trout farm, then swing right past it. We'll pass the cavalry on the right, then head down and left to the cattle stockade on the right. Finally, head left and down to the bandit territory, then keep going down to the finish at the bottom left corner. Let me know when you get to the start."
+    ],
+    [
+      "Follower",
+      "Got it. I'm at the start."
+    ],
+    [
+      "Giver",
+      "Okay, from the start, just go left a little bit, then down. Keep going down until you see a diamond shape on the left side\u2014that's the diamond mine. Once you pass it, turn right and head down toward the top edge, then curve left down again. Keep going until you hit the carved stones on the right. Then go left down to the graveyard. After that, head down past the gallows on the left, then straight down to the big great rock in the middle. Turn right and go down toward the indian country, then curve left and down past the gold mine. Keep going down to the trout farm, then swing right past it. Now head down and right past the cavalry on the right. Then go down and left to the cattle stockade on the right. Finally, head left and down to the bandit territory, then keep going down to the finish at the bottom left. Let me know once you're at the start."
+    ],
+    [
+      "Follower",
+      "Wait, I already told you I'm at the start! I'm ready to go."
+    ],
+    [
+      "Giver",
+      "Got it, okay. From the very top left corner where the cross is: go left a tiny bit, then drop down. Keep going down until you see a diamond on the left side of the path\u2014mark that. Then turn right and head up toward the top edge, loop back down, and mark the next spot on the left. Keep going down to the next left spot, then turn right and go down past some rocks on your right. Mark that. Then go left down to the graveyard on the left, then go up a bit. Mark the next left spot, then go right down to the big great rock in the middle. Mark that. Then go right down past the indian country on your right. Mark that. Then go left down to the gold mine on the left. Mark that. Then go right down to the trout farm on the left. Mark that. Then go right down past the cavalry on the right. Mark that. Then go down left to the cattle stockade on the right. Mark that. Then go left down to the bandit territory on the right. Mark that. Then go down left straight to the finish cross. Done?"
+    ],
+    [
+      "Follower",
+      "Hold on, this is getting confusing. I don't have a graveyard or a cavalry on my map. Let's slow down. You said start at the cross, go left and down to the diamond mine... okay, I've got that. Then you said turn right and head up? That seems weird. Where are we going after the diamond mine?"
+    ],
+    [
+      "Giver",
+      "Ah, my bad, I confused myself there. Let's try again, step by step.\n\nOkay, you're at the diamond mine on the left. From there, don't turn right. Just keep going straight down... actually, wait, no. You need to turn right, go up a tiny bit to the top edge, and then come back down. Keep going down that way until you hit the carved stones on the right side. Mark that spot.\n\nThen, from the carved stones, go left and down to the graveyard. Mark that. Then go straight down to the gallows on the left. Mark that. Then go straight down to the big great rock in the middle. Mark that. Then turn right and go down to the indian country. Mark that. Then turn left and go down to the gold mine. Mark that. Then turn right and go down to the trout farm. Mark that.\n\nThen turn right again and go down to the cavalry. Mark that. Then turn left and go down to the cattle stockade. Mark that. Then turn right and go down to the bandit territory. Mark that. Finally, go left and down to the finish. Are you ready for the first step again?"
+    ],
+    [
+      "Follower",
+      "I'm still confused about the graveyard and the cavalry. I really don't have those. But let's try the first part again. You said from the diamond mine, I go right and up toward the top edge, then back down to the carved stones? Is that right?"
+    ],
+    [
+      "Giver",
+      "Yeah, that's right for me. From the diamond mine, I go right a bit, then up to the top border, then back down to the carved stones on the right.\n\nBut... since I don't know where your stuff is, let's just do the small steps. Forget the big landmarks for a second.\n\nFrom the diamond mine, go down just a little bit, then turn right and go up to the very top edge. Go up to the top, then come back down to where I marked the second dot. Okay? Just draw a line from the diamond, up to the top, down to the next spot. Do that?"
+    ],
+    [
+      "Follower",
+      "Okay, I've got the line from the diamond mine, up to the top edge, and then back down to the next spot. I'm following you. What's next?"
+    ],
+    [
+      "Giver",
+      "Good. Now from that spot you just drew, go straight left and down until you hit the next little mark I made near the left edge. That's where the graveyard is on my map, even if you don't see it. Keep going down past that, then turn right and go straight down to the big rock in the middle. Mark that. Then turn right and go down past the indian country on the right. Mark that. Then turn left and go down to the gold mine. Mark that. Then turn right and go down to the trout farm. Mark that. Then turn right again and go down past the cavalry on the right. Mark that. Then go down left to the cattle stockade on the right. Mark that. Then turn right and go down to the bandit territory. Mark that. Finally, go left and down to the finish cross. Done?"
+    ],
+    [
+      "Follower",
+      "Whoa, slow down! You're just listing everything again. I can't just \"mark the next spot\" if I don't know where it is. Let's go one by one. From the spot I just drew, you said go left and down to a mark near the left edge? Is that the gallows?"
+    ],
+    [
+      "Giver",
+      "Yeah, that's the gallows. It's way down on the left side. Just draw a line straight down from your last dot until you hit that mark. Do that part first, and then we'll figure out the rest."
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing a line down from that spot to the gallows. Got it. What's after that?"
+    ],
+    [
+      "Giver",
+      "Okay, once you hit the gallows, just keep going straight down from there until you reach the big round rock right in the middle of the map. That's the great rock. Mark that spot. Do you see it?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see the great rock. Got it, I've marked that. What's next?"
+    ],
+    [
+      "Giver",
+      "From that great rock, turn right and go down toward the indian country on your right side. Draw a line there. Once you hit it, then turn left and go down past the gold mine on the left. Then turn right and go down to the trout farm on the left. Then turn right again and go down past the cavalry on the right. Finally, go down left to the cattle stockade, then left again to the bandit territory, and straight down to the finish cross. Are you ready to draw the line from the rock?"
+    ],
+    [
+      "Follower",
+      "Wait, wait! You're doing it again. Just give me one step. I'm at the great rock. Where do I go from there? To the indian country?"
+    ],
+    [
+      "Giver",
+      "Yeah, from the great rock, turn right and head down until you hit the indian country on your right. Just draw that line. Okay?"
+    ],
+    [
+      "Follower",
+      "Got it. Line drawn to the indian country. What's after that?"
+    ],
+    [
+      "Giver",
+      "Okay, once you hit that indian country, turn left and go straight down past the gold mine on the left side. Just draw a line there. Do that part first, and then we'll move to the next one."
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing a line from the indian country, heading down past the gold mine. Done. What's next?"
+    ],
+    [
+      "Giver",
+      "Good. Now from where you just are (past the gold mine), turn right and head down until you hit the trout farm on the left side. Draw that line. Let me know when you're there."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Line drawn down to the trout farm. What's after that?"
+    ],
+    [
+      "Giver",
+      "From the trout farm, turn right and go down past the cavalry on your right side. Just draw that line. Okay?"
+    ],
+    [
+      "Follower",
+      "I still don't have a cavalry, but I'll just draw a line heading down and to the right from the trout farm. Done. Now what?"
+    ],
+    [
+      "Giver",
+      "Okay, from that spot you just drew, turn left and go down until you hit the cattle stockade on the right side. Draw that line. Let me know when you reach it."
+    ],
+    [
+      "Follower",
+      "Alright, drawing that line down and left to the cattle stockade. Got it. What's the last part?"
+    ],
+    [
+      "Giver",
+      "From the cattle stockade, turn right and draw a line down to the bandit territory on the right. Once you hit that, just go left and down straight to the finish cross at the bottom. You're done!"
+    ],
+    [
+      "Follower",
+      "Wait, the bandit territory is on the left for me, not the right. So from the stockade, I'll head left and down to the bandit territory, and then just keep going down to the finish. Okay, I think I've got it all. Done!"
+    ],
+    [
+      "Giver",
+      "Perfect! You made it to the finish cross at the bottom left. We're done!"
+    ],
+    [
+      "Follower",
+      "Awesome. Thanks for the help! Bye."
+    ],
+    [
+      "Giver",
+      "You're welcome! Have a great day."
+    ]
+  ],
+  "n_turns": 33,
+  "ended_by": "mutual_closing"
+}

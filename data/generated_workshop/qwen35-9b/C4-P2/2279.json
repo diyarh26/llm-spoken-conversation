@@ -1,0 +1,183 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2279,
+  "topic": "Family Life",
+  "sb_prompt": "IF YOU HAVE CHILDRENY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 37,
+    "education": "a high-school education",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, how's family life going for you?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, uh... it's alright, I guess. Pretty quiet. I don't have any kids of my own, so it's mostly just me and my parents. How about you?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, wow, no kids? That's kinda surprising for your age. I have three, so it's a total zoo. Like, absolutely chaotic."
+    ],
+    [
+      "ParticipantB",
+      "Three? Man, I can't even imagine. I mean, I drive a bus full of kids every day for work, so I get a glimpse of the chaos, but... having three at home? That sounds like a lot. How do you even manage it?"
+    ],
+    [
+      "ParticipantA",
+      "It's a nightmare sometimes, honestly. I work as an electrician, so I'm gone a lot. When I'm home, I just try to keep them busy. Sometimes it's just us fighting over the TV or who gets to use the bathroom. But yeah, it's definitely the best chaos."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. The \"best chaos,\" right? I don't know. I've seen the other side of it, too. Like, my older sister had a kid pretty young and it just... it kind of took over her whole life. Not in a good way, necessarily. It seemed like she just stopped being herself, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. Sometimes you just lose yourself. But hey, at least you get to see the kids every day on that bus. That's gotta be better than me, where they're mostly just gone."
+    ],
+    [
+      "ParticipantB",
+      "I mean, yeah, I see them, but it's... it's a different kind of thing. It's a lot of noise and, uh, some of them are definitely testing my patience. I don't know if I'd call it \"better,\" exactly. Just different. Do you feel like you miss out on a lot since you're gone for work?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, absolutely. I miss 'em to death. Like, yesterday I came home and they were all asleep, which was nice, but the next morning I missed breakfast with them and they were all freaking out because I was late. It's just hard, you know?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I can see that. It sounds like a constant cycle of feeling guilty or feeling overwhelmed. I guess that's why I'm... I don't know, I'm just not in a rush to do it. I feel like I've got enough on my plate just figuring out my own life right now."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, fair enough. Maybe it's just not the right time for some people. Though, uh, I did decide to do it when I was your age, honestly. Just figured I'd never make up my mind if I waited. Kinda just... happened."
+    ],
+    [
+      "ParticipantB",
+      "Right. I guess some people just dive in. I'm more of a... I don't know, a \"think it through\" kind of guy. Plus, seeing how it went for my sister, it just made me wonder if it's actually worth the trade-off, you know? Like, the loss of freedom."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. I think once you have 'em, you lose the freedom, but you gain something else that's worth it. Like, yesterday my little one dropped his ice cream cone on the floor, and I freaked out for a second, then I just picked it up and ate half of it with him. We laughed about it. You can't buy that. It's just... real stuff. Do you ever think about having one, or just never?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know. I mean, maybe one day? But honestly, right now... I'm not so sure. I think about the \"real stuff\" you're talking about, but then I think about the sleepless nights and the constant stress and... I just don't know if I'm wired for it. I'm just not sure it's for everyone, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I hear you. Some folks just aren't cut out for it. I mean, honestly, I made my decision way back when I was your age, just... didn't really know why, kind of just felt like it was the only way. But I'm glad it worked out for me. Anyway, I'm gonna head out to work, gotta check a breaker box or two. Talk soon!"
+    ],
+    [
+      "ParticipantB",
+      "Oh, alright. No worries. Good luck with the breakers. Take care!"
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3627411424,
+  "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+  "run": {
+    "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T15:14:30.429534+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

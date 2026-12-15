@@ -1,0 +1,195 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2405,
+  "topic": "Computers",
+  "sb_prompt": "FIND OUT THE OTHER CALLERS' PREFERENCE AND LEVEL OF INTEREST IN PERSONAL COMPUTERS.  HOW DOES IT COMPARE TO YOUR INTEREST AND PREFERENCE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 28,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, what's it like for you with computers? Do you really get into them, or are they just something you need for work?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, it's a little bit of both, but mostly just work. I mean, I love food, and I get to be around it all day, but my computer... well, it's pretty much just for scheduling tables and taking orders. I don't really know how to do anything fancy with it, like maybe edit a photo or something. My college classes were kind of focused on my major, so I didn't spend a ton of time getting into tech stuff. But hey, there are times when I just wish I knew more, like when I'm trying to figure out how to use that weird new app on my phone that everyone's talking about."
+    ],
+    [
+      "ParticipantA",
+      "Totally get that. My job is basically the same; I just hit buttons and watch my computer screen all day. It's actually kind of boring, honestly. I actually know someone who works in tech who had to teach me how to reset a password once, and it was a total nightmare because I was so stuck up. But yeah, I think computers are just tools, even if sometimes I wish I knew more about them."
+    ],
+    [
+      "ParticipantB",
+      "Oh man, that sounds way too familiar! I had a customer last week who kept asking me why the register was acting up, and I had no clue what he was talking about. I just kept hitting buttons like a robot while he tried to explain it, and it was so awkward! It's funny how they always assume you know stuff you don't. So, does your friend ever help you out with anything else, or do you just stick to the basics?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, mostly just the basics. He's got a whole bunch of other friends who know more than him, so he usually just does the technical support for us. But honestly, it's kind of nice to have someone to ask when you're stuck, even if it is a little awkward."
+    ],
+    [
+      "ParticipantB",
+      "That is actually really helpful, honestly. I just wish I had someone like that; usually, I just Google something and hope for the best, but sometimes that doesn't work. Do you ever find yourself learning new stuff just because you're curious, or do you stick strictly to what you need to get done?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I stick pretty strictly to what I need to get done. I mean, sometimes I'll watch a couple of videos just because it's fun to see how things work, but I never really dive deep into it like you might. I'm just content with my little corner of the internet, you know?"
+    ],
+    [
+      "ParticipantB",
+      "That sounds pretty chill, honestly. I'm in the same boat; I just try not to let the tech stuff stress me out. But hey, if you ever get stuck on something, you know who to call, right?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, you're welcome! Honestly, if I ever need a hand, I'd probably just text you or something, since we're talking now. So, what kind of apps do you actually use on your phone? Any you really like?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, definitely! I'm actually really into that new food delivery app\u2014like, I could spend hours just looking at all the pictures of spicy tacos. Do you have any cool ones, or do you stick to just checking your email?"
+    ],
+    [
+      "ParticipantA",
+      "Oh wow, spicy tacos? I have no idea what those are, to be honest. I mostly just use it to order pizza when I'm too tired to cook. Sometimes I feel like I'm missing out on life just because I don't know how to use those fancy apps!"
+    ],
+    [
+      "ParticipantB",
+      "Haha, I feel that! It's like a whole other world. But honestly, once you try them, you might come back for more\u2014trust me, my friends have convinced me to give them a shot!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, maybe I should give it a try sometime. I just feel like I'm always one step behind the curve on these things!"
+    ],
+    [
+      "ParticipantB",
+      "Totally, you should! Once you get past the first few times, it's actually kind of fun. Plus, you get some great free samples too, which is a win-win."
+    ],
+    [
+      "ParticipantA",
+      "Really? Free samples? Okay, that definitely sounds worth a try. I'll have to look it up next time I'm in the break room."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, totally! Just search for \"food delivery apps\" on your computer, and you'll see what I mean. I'll let you know if I hear about any new ones too, since we're both stuck in this weird \"tech newbie\" spot."
+    ],
+    [
+      "ParticipantA",
+      "Sounds like a plan! I'll definitely keep an eye out. Thanks for the tip, and yeah, it's pretty cool having someone to swap notes with on this stuff."
+    ],
+    [
+      "ParticipantB",
+      "You're welcome! Hey, if you ever want to try a virtual pizza tasting, you know where to find me. Anyway, gotta run, I've got a table to check on. Talk later!"
+    ],
+    [
+      "ParticipantA",
+      "Sounds good, have fun with the table! Talk soon."
+    ]
+  ],
+  "n_turns": 21,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3134024955,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

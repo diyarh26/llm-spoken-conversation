@@ -1,0 +1,175 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4603,
+  "topic": "Universal Pblic Serv",
+  "sb_prompt": "SEE HOW THE OTHER CALLER FEELS ABOUT THE PROPOSAL THAT ALL YOUNG AMERICANS SHOULD SPEND A YEAR OR TWO DOING SOME KIND OF PUBLIC SERVICE",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. You're the one from the list? I'm Dave, just picked up a random number. How you doing?"
+    ],
+    [
+      "ParticipantB",
+      "I'm doing alright. I'm Marcus. Nice to meet you, Dave."
+    ],
+    [
+      "ParticipantA",
+      "Nice to meet you too, Marcus. So, about this whole service thing... looks pretty neat on paper, huh? I just can't really wrap my head around it, to be honest. I've thought about it for years, but I never really knew why I was so skeptical."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. I'm kind of in the same boat. Like, I see how it could work, but something about it just feels... off. I don't know. Just doesn't sit right with me. You think it's just a logistical thing, or something more?"
+    ],
+    [
+      "ParticipantA",
+      "Maybe a mix? I work in groceries, and honestly, it just seems like a hassle for the families too. Seems like they'd be stuck with kids who can't help out with chores or whatever. Plus, who's gonna pick up the slack at home?"
+    ],
+    [
+      "ParticipantB",
+      "Right. Exactly. Like, you're just pulling a bunch of kids out of their own lives and shoving them into some program. I drive a school bus, so I see these kids every day, and honestly... half of them can barely get to the bus stop on time. I can't imagine some government agency organizing a whole year of their lives without it being a total mess."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sounds like a nightmare. I mean, if they're struggling to get to school now, how are you supposed to make them show up for this? Seems like you'd just be swapping one set of problems for another."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. It's like... why force it? If a kid actually wants to help out, they'll do it. But forcing everyone? I feel like you'd just end up with a bunch of resentful twenty-year-olds who don't want to be there. You ever do any of that kind of stuff yourself? Like, back in the day?"
+    ],
+    [
+      "ParticipantA",
+      "Not really, not like that. My dad was a firefighter, so I grew up around it, but I never actually went. I just did my own thing."
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. I mean, I did a little bit of some college stuff, but nothing official like a program. I just went straight into working. I feel like some people think it'll \"build character\" or whatever, but I don't know... seems like a stretch."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, \"builds character\"? Sounds like a lot of fluff to me. Honestly, I think most people just want to get on with their lives, not get stuck in some government project for two years. It feels like someone trying to force a solution that doesn't fit. Anyway, gotta run, busy day at the store."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I hear that. Totally get it. Well, it was good talking to you, Dave. Take it easy."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, you too, Marcus. Talk later."
+    ],
+    [
+      "ParticipantB",
+      "Bye."
+    ]
+  ],
+  "n_turns": 16,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1146817187,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

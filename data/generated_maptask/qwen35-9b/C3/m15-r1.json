@@ -1,0 +1,146 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m15",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1246085004,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hi, let's get started. I'm at the start, near the sandy shore on the left. Can you see the start marker?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see the cross here. Where are you on your map? Can you spot the sandy shore on the left side?"
+    ],
+    [
+      "Giver",
+      "Yeah, I'm right here next to it. Okay, from here, just head straight down a bit, then curve slightly left and down again. Keep going past the sandy shore, and you'll pass the well on your left. Head towards the local residents on your right, then turn left again towards the crane bay. Once you pass the crane bay on your left, turn right and follow the path towards the forked stream on your right. Keep going until you hit the farmed land on your right, then turn left and pass the dead tree on your right. Continue until you reach the lagoon on your right. Now, turn left and head towards the rockfall on your left. Keep going until you reach the pirate ship on your left. Finally, head left and then down to the finish at the bottom. Does that make sense?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on... I don't see a well on the left of the sandy shore, and I'm pretty sure there's no \"forked stream\" or \"rockfall\" on my map either. I see the Iron Bridge and the Woodland nearby, but none of those specific landmarks. And \"crane bay\"? I see Crane Bay way up near the top, not where you're talking about. Are we looking at different maps? Because your description takes me off my map completely. Can you maybe describe the route using landmarks I actually have? Like the Iron Bridge or the Woods?"
+    ],
+    [
+      "Giver",
+      "Oh, wow, okay, my bad. I guess I'm looking at a different version of the map than you are. That explains it. Let's try again using what *you* actually see.\n\nStart here at the cross, right? Okay, look straight down from the start. You'll hit the Iron Bridge pretty quickly. Go past that. Keep going down until you reach the Woodland area on your map\u2014go just past the center of that wood.\n\nOnce you've passed the wood, turn left and head towards the top-left corner of your map. Keep going until you see the Green Bay on the left side of your path. Turn right there, follow that path down the coast until you see the Pirate Ship sitting on the water on your left. Go past the ship.\n\nFinally, turn right and head straight down to the bottom edge of your map until you hit the Finish cross. Does that match the path on your end?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on. If I go straight down from the start, I hit the Iron Bridge, but that's way up north near the top. If I keep going past it, I'm in the Woodland, but to get to the Green Bay and Pirate Ship, I'd have to go all the way down past the hills and dead tree, right?\n\nActually, looking at my map, I don't see a Green Bay on the left at all. My Green Bay is way down at the bottom left, near the computer controlled sub. And the Pirate Ship is just above it.\n\nAlso, you said to turn right at the wood towards the Green Bay, but the wood is in the middle. If I turn left from the wood, I head into the hills. If I turn right, I head towards the lagoon which is down south.\n\nLet me try this instead: From the start, head down past the Iron Bridge until you're right next to the Woodland. Then, head straight down through the Woodland towards the Gurgling Brook. Keep going down past the Dead Tree. Then turn right and head down towards the Lagoon. From there, keep going straight down to the bottom left corner where the Pirate Ship is, and finally to the Finish. Does that sound like a path you can see on your map?"
+    ],
+    [
+      "Giver",
+      "That sounds way too long and winding! You're going way past the finish line if you keep going to the bottom corner.\n\nWait, you said the Pirate Ship is *above* the Green Bay on your map, right? That's different from mine. Let me try again with your layout.\n\nOkay, look at the **Iron Bridge** near the start. Go past it. Then look for the **Woodland** nearby. If you turn left from the Woodland, you'll hit the **Hills**. Okay, head into those Hills.\n\nOnce you're in the hills, look for a **Forked Stream** (or maybe a Gurgling Brook?). Follow that stream to the right until you hit the **Farmed Land**. From the farmed land, keep going right and down towards the **Lagoon**.\n\nWait, do you have a **Dead Tree** near that lagoon? If you go past the lagoon, look for the dead tree on your right. Keep going past the dead tree until you reach the **Pirate Ship**.\n\nFrom the Pirate Ship, turn left and head straight down to the bottom edge. You should see the **Finish** cross right there. Does that path go through the Iron Bridge, Woodland, Hills, Stream, Farmed Land, Lagoon, Dead Tree, and then to the Finish?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on. I think I might have confused the sides a bit. You're saying to turn left from the Woodland to get to the Hills? On my map, the Hills are right next to the Woodland, but they're more to the *left* and *south* of it, not really a \"turn left\" away from the start path.\n\nAlso, you mentioned a \"Forked Stream\" and \"Dead Tree\" near the Lagoon. On my map, I have the \"Gurgling Brook\" way up north near the Woodland, and the \"Dead Tree\" is way further south, near the middle of the map at (40, 39), not right next to the Lagoon at (23, 57). And I don't have a \"Farmed Land\" right next to the Lagoon; that's way down at the bottom (33, 85).\n\nLet me try to trace this again based on what I actually see.\nStart at the cross. Head straight down past the Iron Bridge. Instead of going into the Woodland, can we head left towards the Crane Bay? No, that's up.\nOkay, let's try: From the start, head down and slightly left until you hit the **Iron Bridge**. Then, head straight down. You'll pass the **Woodland** on your right. Keep going down past the **Hills** which are just below the Woodland.\nThen, head straight down past the **Gurgling Brook** (which is below the Hills). Continue down past the **Dead Tree**.\nNow, keep going down. Do you have the **Lagoon** to your right down there? And further down, do you have the **Pirate Ship** on the left side of the map?\nAnd finally, head down to the bottom left corner for the **Finish**?\nDoes that sound like what you see? Or is the Pirate Ship somewhere else on your map?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on! I don't think we're on the same map at all. You're talking about landmarks I don't have\u2014like a \"computer controlled sub\" or a \"Gurgling Brook\"\u2014and your layout is totally different from mine.\n\nLet me check my map again... On mine, the **Wood** is way up near the top middle (around the hills), not down south. And my **Lagoon** is right next to the **Wood**, not way down at the bottom. My **Dead Tree** is right next to the lagoon, not way below the hills. And my **Farmed Land** is way out to the right, not down at the bottom.\n\nI think there's a big mix-up here. Let's start fresh. Can you tell me exactly what you see near the **Start** on your map? Like, is there an Iron Bridge there? And where is your **Wood** and **Lagoon** relative to each other? I need to know what's actually on your end before I can guide you."
+    ],
+    [
+      "Follower",
+      "Yeah, I see the Iron Bridge right here near the start, and the Wood is just a bit further down from there. But I don't see a Lagoon anywhere near the Wood on my map\u2014that's way down at the bottom. And my Dead Tree is separate from that. It sounds like you have a totally different version of this map. Can you just describe the path step-by-step using the landmarks *I* can actually see, like the Iron Bridge, the Wood, the Hills, and the Pirate Ship?"
+    ],
+    [
+      "Giver",
+      "Okay, let's try again, step-by-step, using what you've got.\n\nStart here at the cross. First, walk straight down past the Iron Bridge.\n\nOnce you pass the bridge, keep going down until you see the **Woodland** on your right side.\n\nFrom the Woodland, turn left and head straight down. You'll pass the **Hills** on your left.\n\nKeep going down past the Hills until you hit the **Gurgling Brook**. Follow that brook down.\n\nNow, turn right and head down towards the **Lagoon** that sits way down at the bottom of the map.\n\nFrom the Lagoon, keep going straight down to the very bottom edge of the map.\n\nLook for the **Pirate Ship** sitting on the water just above the bottom-left corner.\n\nFinally, walk past the Pirate Ship and turn left to reach the **Finish** cross at the very bottom.\n\nDoes that match the path you see on your map?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on. You said to turn right from the Woodland and head down to the Lagoon? But on my map, the Lagoon is way down at the bottom, and the Woodland is way up near the top. If I just go straight down past the Iron Bridge and Woodland, I hit the Hills, then the Dead Tree, then way down... but I don't see a Lagoon right next to the Dead Tree on my side. My Lagoon is further south, past the Dead Tree.\n\nAlso, you said to follow the Gurgling Brook? That's right next to the Dead Tree on my map. If I follow that brook down, do you have a Lagoon there too? Because on my map, the Pirate Ship is way down at the bottom left, near the Green Bay and the computer sub.\n\nLet me try tracing it again: Start at the cross. Head down past the Iron Bridge. Keep going down until you pass the Woodland on your right. Then, keep going straight down. You'll hit the Hills, then the Dead Tree. Follow the Gurgling Brook down from the Dead Tree. Do you have a Lagoon down there too? If so, turn left at the Lagoon and go straight down to the bottom left corner where the Pirate Ship is, then to the Finish. Does that work for you?"
+    ],
+    [
+      "Giver",
+      "Okay, let's slow down and just stick to the specific spots I know are on *your* map.\n\nStart here. From the cross, go straight down past the Iron Bridge. You'll see the Woodland on your right. Don't turn into it, just pass it.\n\nKeep going straight down. You'll hit the Hills, then the Dead Tree. That's the first big landmark.\n\nNow, look right next to the Dead Tree. Do you see a stream flowing there? On my map there's a \"Forked Stream,\" but I think you have a \"Gurgling Brook\" in that same spot. Follow that stream down.\n\nAt the bottom of that stream, is there a Lagoon to your right? If you turn right there, you should see the Lagoon.\n\nOnce you pass the Lagoon, keep going straight down. You'll hit the Pirate Ship on your left, sitting in the water.\n\nGo past the ship, then turn left and head straight down to the very bottom edge. There's the Finish.\n\nDoes that path\u2014Bridge, Wood, Hills, Dead Tree, Stream/Brook, Lagoon, Ship, Finish\u2014match what you see on your map?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on. You're saying to follow the stream down from the Dead Tree? On my map, the Gurgling Brook is right there next to the Dead Tree, yeah. But if I follow it down... I hit the Lagoon on my right side, okay. That matches.\n\nBut then you say \"Once you pass the Lagoon, keep going straight down... You'll hit the Pirate Ship on your left.\" Whoa, that's wrong! On my map, the Pirate Ship is way down at the bottom left, near the Green Bay and the computer sub. It's not right next to the Lagoon. The Lagoon is up near the middle-bottom, and the Pirate Ship is way further down.\n\nIf I keep going straight down from the Lagoon on my map, I hit the Farmed Land on the right, then way down past the Pine Grove... and *then* I hit the Pirate Ship on the left. I don't see the ship right next to the lagoon.\n\nSo let's try this: Start at the cross. Down past the Iron Bridge. Right by the Woodland? No, straight down past the Woodland and the Hills. Hit the Dead Tree. Follow the Gurgling Brook down. Pass the Lagoon on your right. Keep going straight down past the Farmed Land on the right. Then turn left... and there's the Pirate Ship on the water. Go past it and down to the Finish. Does that work?"
+    ],
+    [
+      "Giver",
+      "Got it. Okay, start here at the cross. Head straight down past the Iron Bridge. Keep going until you see the Woodland on your right, but don't go in it\u2014just pass it and keep straight.\n\nNext, you'll hit the Hills, then the Dead Tree. Follow that stream (the Gurgling Brook) down from there. You'll pass the Lagoon on your right.\n\nFrom the lagoon, keep going straight down. You'll hit the Farmed Land on your right. Keep going past that.\n\nThen turn left\u2014you should see the Pine Grove, and just past that on the water to your left is the Pirate Ship. Go past the ship and head straight down to the bottom edge where the Finish is. Does that path look right to you now?"
+    ],
+    [
+      "Follower",
+      "Yeah, that sounds about right. Okay, let me trace it on my side.\n\nStart at the cross, head down past the Iron Bridge. Keep going straight until I pass the Woodland on the right. Then I hit the Hills, then the Dead Tree.\n\nFrom the Dead Tree, I'll follow the Gurgling Brook down. I see the Lagoon on my right there. Okay, I'm going past the Lagoon now.\n\nI see the Farmed Land on my right. Good, I'll keep going past that. Then I turn left... okay, I see the Pine Grove on the left. Just past that on the water is the Pirate Ship.\n\nI'm going to head towards the ship now. Once I pass it, I'll head straight down to the bottom edge to find the Finish. Let me know when I hit it!"
+    ],
+    [
+      "Giver",
+      "Sounds good! Just keep an eye out\u2014you might not see the exact same spots on your map, but follow the general direction. If you get stuck or something looks totally different, just let me know what you *do* see there and we'll adjust. Go ahead and keep walking toward that ship!"
+    ],
+    [
+      "Follower",
+      "Heading toward the ship now... wait, I don't see the Pine Grove on the left where you said. I'm passing the Lagoon and going down, but on my map, way down there near the bottom left, I see the **computer controlled sub** and the **Green Bay**. Is the pirate ship hiding over there near the sub? Because I can't find the ship itself, but I'm heading straight for that bottom-left corner area."
+    ],
+    [
+      "Giver",
+      "Oh, uh, right. Yeah, the ship is right there next to the Green Bay and the sub. I totally forgot about the Green Bay on my end too. Just keep walking straight down past that farmed land on the right, and you'll hit the sub and the ship on your left. Walk right up to the Finish cross there!"
+    ],
+    [
+      "Follower",
+      "Okay, heading down past the farmed land... whoa, I see the computer controlled sub on my left now! And right next to it is the pirate ship. I'm walking right up to the finish cross. Got it!"
+    ],
+    [
+      "Giver",
+      "Perfect! That's the finish cross! You made it!"
+    ],
+    [
+      "Follower",
+      "Phew! Okay, done! I found the cross, so we're good. Thanks for helping me navigate that weird map of yours. I'm all caught up now."
+    ],
+    [
+      "Giver",
+      "Great! You made it to the finish line. We figured out the path despite the map differences. Thanks for hanging in there!"
+    ],
+    [
+      "Follower",
+      "You're welcome! Glad we could figure it out. Good luck with your map task!"
+    ],
+    [
+      "Giver",
+      "You too!"
+    ],
+    [
+      "Follower",
+      "You bet! See ya!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ],
+    [
+      "Follower",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 28,
+  "ended_by": "mutual_closing"
+}

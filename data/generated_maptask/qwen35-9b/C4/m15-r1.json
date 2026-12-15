@@ -1,0 +1,158 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m15",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1532678913,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, I'm on. I'm starting near the top left corner, marked with a cross. Just below that, there's a sandy shore. I need you to draw a line starting from that cross, going down just a bit and to the right, then curving down towards a well on the left side. From there, head up and right towards some local residents, then cut back left and down towards a crane bay on the left. Keep going down and right until you hit a forked stream on your right."
+    ],
+    [
+      "Follower",
+      "Wait, a well? I don't have a well on my map. And I've got a crane bay, but it's actually up and to the right of where I'm starting, not below the residents. Are you sure we're looking at the same thing?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on. If there's no well, maybe it's hidden or just not on your map at all? You said you have a crane bay, though\u2014where exactly is it? Is it up near the top right? I thought it was further down the coast, kind of below where the locals are hanging out. Maybe you can point out that bay first so we know we're on the same page?"
+    ],
+    [
+      "Follower",
+      "Yeah, my crane bay is way up top, just to the right of the sandy shore. The local residents are actually further down and to the right of that. So, like, the bay is above the residents on my map. Does that match yours?"
+    ],
+    [
+      "Giver",
+      "Okay, wait. So your crane bay is up top next to the shore, and the locals are below that? On my map, the crane bay is actually way down near the middle, and the locals are even further down and to the right of it. That's the opposite of what you just said. Is it possible your \"crane bay\" is actually the lagoon on my map? Or maybe the green bay way down at the bottom? I'm getting confused because the landmarks don't line up at all. Can you tell me what's near the sandy shore on your map?"
+    ],
+    [
+      "Follower",
+      "Near the sandy shore, I've just got the start cross to the left and the crane bay to the right. It's all right there at the top. I don't have anything else up in that corner. What's near your sandy shore?"
+    ],
+    [
+      "Giver",
+      "On my map, the sandy shore is right at the top left, but there's nothing immediately next to it except the Start cross. The crane bay is way down further south, near the middle of the map. Also, I've got a well right below the Start cross on the left side. Do you see a well anywhere? And where is that lagoon? It's down near the bottom on my map, kind of to the right of the center."
+    ],
+    [
+      "Follower",
+      "No, still no well here. My lagoon is kind of in the lower-middle area, and then there's a treasure spot just a bit above and to the right of it. Wait, maybe we should just try to follow the route again? Where does it go after the sandy shore on your end?"
+    ],
+    [
+      "Giver",
+      "Okay, scratch the well idea since you don't have one. After the sandy shore, I need you to draw a line that curves down and to the left, heading towards the bottom left corner. Just past that, go right a bit towards the local residents (who are down low on your map too, right?), then turn down and left again. Keep going until you hit a dead tree on the right side, then curve down towards the farmed land on the right. After that, head left past a lagoon on the right side, then go way down to the bottom left to a rockfall, and finally to the pirate ship near the finish line. Does that sound right?"
+    ],
+    [
+      "Follower",
+      "Hold on, this is getting really confusing. My local residents are still way up near the top, not down low. And the dead tree is kind of in the middle, while the farmed land is way at the bottom. Also, I don't see a rockfall anywhere. Are we sure we have the same map? This is sounding like we're talking about two different places."
+    ],
+    [
+      "Giver",
+      "Whoa, calm down. I'm getting lost too if we keep swapping locations like that. Let's try a simple step: from the Start, just go straight down a little bit, then curve right. Keep going right until you hit that sandy shore on the left side. Then, turn sharply down and right again. On my map, that's where the locals are. Can you find the locals on your map? Once you do, tell me where they are, and I'll tell you exactly where to draw next from there."
+    ],
+    [
+      "Follower",
+      "Okay, I've got the residents. On my map, they're a bit below and to the right of the crane bay. So, if I'm starting at the cross, going to the shore, and then heading toward the residents... I've got that line drawn. What's next?"
+    ],
+    [
+      "Giver",
+      "Great! So you've drawn from the Start, down to the shore, and then across to the residents. Now, from the residents, just keep going up and to the right for a bit, then curve down and left a little. Wait, actually, let's look at the stream. From the residents, head down and right until you see a forked stream on your right side. Draw a line past it, then turn left and head towards a big patch of wood on the right. Keep going right along that wood edge until you reach the farmed land. Once you hit the farmed land, turn left and go up a bit towards a dead tree on the right side. Then, curve down and left towards a lagoon on your right. Got it?"
+    ],
+    [
+      "Follower",
+      "Wait, slow down. I don't have a forked stream, but I do have a gurgling brook and some woodland. If I go down and right from the residents, I'll hit the brook, then the woodland is further up and right from there. And the farmed land is way at the bottom, so that's a big jump. Let me try to draw that... okay, I think I've got the general path to the farmed land, and then back up to the dead tree and over to the lagoon. Is that right?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold your horses. Your \"brook\" sounds like my \"forked stream,\" but wait\u2014you said the farmed land is at the bottom? On my map, that same farmed land is actually right in the middle, near the dead tree. That doesn't match. Also, I thought we were going *down* to the lagoon, but you're heading to the dead tree first? Let me try again. From the residents, just go straight down and to the right, past nothing, until you hit that big patch of wood. Then go further right to the farmed land. Okay, from there, head left a bit, then down, then right again... wait, is there a dead tree on your map at all? Because I have one right next to the farmed land. Where is it for you?"
+    ],
+    [
+      "Follower",
+      "Yeah, I have a dead tree. It's kind of in the middle of the map, actually a bit above the lagoon and to the left of the mountain stream. But on my map, the farmed land is way, way down at the bottom, like near the edge. So the dead tree and the farmed land aren't anywhere near each other for me. This is wild. Where is your dead tree exactly?"
+    ],
+    [
+      "Giver",
+      "Okay, let's pin this down. On *my* map, the dead tree is just a bit up and to the right of the farmed land. They're pretty close together, actually. But you said your dead tree is way up near the middle and your farmed land is at the bottom? That's a huge difference.\n\nLet's try a tiny step first so we don't get lost. From where you just drew the line ending at the residents, just draw a short line going straight up and slightly right. Don't go too far. Just a little bit until you hit the edge of the wood. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, I'm doing that now. From the residents, going up and slightly right... alright, I've hit the woodland. I'm there. What's the next move?"
+    ],
+    [
+      "Giver",
+      "Great! Okay, now from that spot in the woodland, just keep going right a bit. You should see the edge of the wood end, and right there is a little stream coming in from the right side. Draw a line past that stream, but stay on the left side of it. Keep going right until you hit the farmed land. Once you're there, turn sharply left and head up towards the dead tree. Got it?"
+    ],
+    [
+      "Follower",
+      "Wait, if I go right from the woodland, I'm heading toward the edge of the map. I don't have a stream right there, but I do have the mountain stream further down. And like I said, the farmed land is way at the bottom for me, so I'd have to go almost all the way down the map to hit it. Are you sure the farmed land isn't something else on my map? Maybe the pine grove?"
+    ],
+    [
+      "Giver",
+      "Wait, hold on. If your farmed land is at the bottom, maybe *that* is actually my farmed land, but you're calling it something else? On my map, the farmed land is right next to the dead tree, and we just hit the wood. If you go all the way to the bottom of your map, you're gonna miss the lagoon, which is supposed to be on the right side before we go down to the pirate ship.\n\nLet's stop and check the lagoon. From the wood edge, go down and right. Is there a lagoon there on your map? If you see water there, mark it and draw a line past it to the right. If not, tell me what's there instead. We can't go to the bottom until we find the lagoon first!"
+    ],
+    [
+      "Follower",
+      "Okay, going down and right from the wood... yeah, I see the lagoon. It's kind of in the lower-middle part of the map. I've drawn the line past it to the right. Now what?"
+    ],
+    [
+      "Giver",
+      "Perfect! Okay, now from that lagoon you just marked, keep going down and slightly left. You should run into a rockfall on the left side of your map. Draw a line just to the left of it, hugging the edge. Once you pass the rockfall, turn right a bit and head towards the pirate ship, which should be right near the bottom left corner. Keep going until you hit the pirate ship, then just draw a tiny line to the very bottom left edge where the Finish cross is. Are you there at the pirate ship yet?"
+    ],
+    [
+      "Follower",
+      "Hold on, I'm looking for a rockfall, but I don't have one on my map. I've got the pirate ship, though\u2014it's way down in the bottom left, near the green bay. So from the lagoon, I'm just heading down and left, passing where you said the rockfall was, and I've hit the pirate ship. I'm at the ship now! Do I just go straight to the edge for the finish?"
+    ],
+    [
+      "Giver",
+      "Okay, wait. Since you don't see the rockfall, just keep going left from that pirate ship until you hit the very bottom left corner of the map\u2014that's the Finish cross. Draw a tiny line there to mark it done. Are you at the corner now?"
+    ],
+    [
+      "Follower",
+      "Yep, got it. I'm at the bottom left corner. I've marked the finish. We're all done!"
+    ],
+    [
+      "Giver",
+      "Sweet, that's a wrap! We totally got it despite the map mix-ups. Thanks for hanging out!"
+    ],
+    [
+      "Follower",
+      "No problem! That was a bit of a ride, but we made it. Take it easy!"
+    ],
+    [
+      "Giver",
+      "Great! I'm glad we figured it out. Safe travels!"
+    ],
+    [
+      "Follower",
+      "Bye! Talk to you later!"
+    ],
+    [
+      "Giver",
+      "You too!"
+    ]
+  ],
+  "n_turns": 31,
+  "ended_by": "closing"
+}

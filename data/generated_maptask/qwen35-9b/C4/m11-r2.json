@@ -1,0 +1,126 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m11",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3046398235,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, I'm starting at the cross. Just move up and right a bit, then curve left towards the haystack. Pass it on the left side."
+    ],
+    [
+      "Follower",
+      "Got it. So, from the cross, I'm heading northeast, curving left past the haystack. I'm there."
+    ],
+    [
+      "Giver",
+      "Good, keep going down and slightly right, passing the carpenter on your right. Then turn left towards the seven beeches."
+    ],
+    [
+      "Follower",
+      "Okay, heading south, passing the carpenter on my right... then turning left toward the seven beeches. Got it."
+    ],
+    [
+      "Giver",
+      "Keep going straight until you see the seven beeches on your left, then turn right towards the chapel. Pass it on your right side."
+    ],
+    [
+      "Follower",
+      "Wait, a chapel? I don't have a chapel on my map. Let me look... nope, nothing. Where is it?"
+    ],
+    [
+      "Giver",
+      "Oh, it's not right there then. Just keep going straight past the seven beeches, then veer sharply right and go down about three squares until you hit that open area. That's where the chapel is."
+    ],
+    [
+      "Follower",
+      "Okay, I see. So past the beeches, sharp right, down a bit... okay, I've marked the chapel in that open area. What's next?"
+    ],
+    [
+      "Giver",
+      "Great, now just keep going straight down past that open area, then turn right onto the path. We need to head towards the reclaimed fields on your right."
+    ],
+    [
+      "Follower",
+      "Okay, heading straight down from the chapel, then turning right. I see the reclaimed fields on my right. I'm on it."
+    ],
+    [
+      "Giver",
+      "Perfect, now follow that line down through the fields. Just keep going until you reach the bottom edge of the map, then turn left towards the moored boats."
+    ],
+    [
+      "Follower",
+      "Okay, going down through the fields... all the way to the bottom edge... and now turning left toward the moored boats. Got it."
+    ],
+    [
+      "Giver",
+      "Hold on, don't go to the bottom edge yet! Turn left way back up towards the crane bay on your left. Pass it, then head straight down past it until you hit the vast meadow on your right. Keep going down that line."
+    ],
+    [
+      "Follower",
+      "Wait, that's a huge jump back. Okay, okay... turning left from the fields, heading back up toward crane bay... passing it... then straight down... wait, the vast meadow is way up north, not down from crane bay. Are you sure?"
+    ],
+    [
+      "Giver",
+      "Yeah, I know, it looks weird because the meadow is actually *above* the crane bay on my map, not below. So after passing the crane bay on your left, keep going *up* until you hit the edge of that big open space (the vast meadow) on your right, then turn right onto it. Okay?"
+    ],
+    [
+      "Follower",
+      "Oh, I see. Our maps are totally different then. Okay, going back up past crane bay... okay, I've hit the edge of the vast meadow and I'm turning right onto it. Now what?"
+    ],
+    [
+      "Giver",
+      "Perfect, now just keep walking straight down the middle of that meadow. You're heading towards the cliffs on your left, but don't turn yet. Keep going until you reach the bottom edge of the meadow, then make a sharp left turn towards the chestnut tree on your right."
+    ],
+    [
+      "Follower",
+      "Okay, walking straight down the meadow... passing the cliffs on my left... okay, reached the bottom of the meadow. Sharp left, heading toward the chestnut tree on my right. Got it."
+    ],
+    [
+      "Giver",
+      "Perfect, follow that line down to the chestnut tree on your right, then continue straight down to the FINISH cross at the bottom. You're done!"
+    ],
+    [
+      "Follower",
+      "Okay, following the line down to the chestnut tree... and then straight down to the finish cross. Done!"
+    ],
+    [
+      "Giver",
+      "Great! That's the whole route drawn. Thanks for your help, and you can hang up now."
+    ],
+    [
+      "Follower",
+      "No problem, thanks for walking me through it. Bye!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Bye!"
+    ]
+  ],
+  "n_turns": 23,
+  "ended_by": "mutual_closing"
+}

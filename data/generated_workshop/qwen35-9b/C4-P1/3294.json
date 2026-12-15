@@ -1,0 +1,139 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3294,
+  "topic": "Right To Privacy",
+  "sb_prompt": "FIND OUT WHAT EVERYDAY OCCURRENCES THE OTHER CALLER CONSIDERS TO BE AN INTRUSION OF PRIVACY.  WHAT CAN BE DONE TO PREVENT THEM?  DO YOU AGREE OR DISAGREE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 48,
+    "education": "a college degree",
+    "occupation": "a nurse",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi there. It's a bit weird talking to a stranger, but okay. So, the thing about privacy... my cousin had a stroke a couple of years back, and that really messed with how I see stuff. I used to think locking doors meant total privacy, but when she was sick, the hospital records and even her family knowing every tiny detail of her vitals felt like an invasion, even if it was good care. It made me question what actually counts as private. What about you? What's something that bugs you or feels like an intrusion?"
+    ],
+    [
+      "ParticipantB",
+      "Wow, I'm sorry to hear about your cousin. That's... actually a really heavy way to start, but I get it. Like, the line between \"helping\" and \"invading\" gets really blurry. \n\nFor me, it's the smaller, annoying stuff. I work as a librarian, so I see it a lot\u2014people just peering over your shoulder at a computer screen or your phone while you're in line at a store. It's like this weird modern habit where people think they have a right to see what you're looking at. It drives me crazy. Does that feel too petty compared to the hospital stuff?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, it's not petty at all. Honestly, that shoulder-peeping is way more common for me than hospital records. You know how it is? You're trying to pay your bill on your phone in the line, and someone right behind you leans in to see what you're typing. It makes your skin crawl. I tell them, \"Mind your own business,\" but they keep staring. How do you handle that at the library? Do you just walk away, or do you say something?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, I usually just give them a really pointed look. You know, that \"I see you seeing me\" look? I'm not usually the type to start a confrontation, but sometimes I'll just physically shift my body to block the screen. It's just... I don't know, I'm kind of skeptical that we can even \"prevent\" it these days. Everyone's just so nosy. Do you think actually saying something to them works, or does it just make it more awkward?"
+    ],
+    [
+      "ParticipantA",
+      "It definitely works, and honestly, it's better than just glaring because it actually breaks their little bubble. You know, when my cousin was sick, her roommate started asking me about her meds, and I just told her, \"That's private,\" and she stopped asking. It felt weird at first, like I was being rude, but she actually respected the boundary and stopped asking. So yeah, speaking up seems to work better than just silently suffering. What about you? Have you ever told someone to back off at the library, or do you stick to the silent treatment?"
+    ]
+  ],
+  "n_turns": 7,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 4171868199,
+  "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+  "run": {
+    "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:35:01.325496+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

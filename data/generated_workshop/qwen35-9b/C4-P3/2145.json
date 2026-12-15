@@ -1,0 +1,179 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2145,
+  "topic": "Women's Roles",
+  "sb_prompt": "DISCUSS THE CHANGES IN THE ROLES OF WOMEN IN AMERICAN SOCIETY OVER THE PAST GENERATION OR TWO.  WHICH CHANGES HAVE BEEN THE MOST SIGNIFICANT? DO YOU HAVE AN OPINION ON WHAT FURTHER CHANGES WILL TAKE PLACE OVER THE NEXT GENERATION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 45,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Nice to meet you, I'm just a bank teller with some college. My sister went through that whole career shift thing, so I've got a few thoughts on it. Did you see any big changes in your family?"
+    ],
+    [
+      "ParticipantB",
+      "Nice to meet you. Me? Not really. I mean, my mom worked a bit, but she mostly kept the house running, you know? My sisters... they're doing the career thing now, but I don't know. Seems like a lot of noise. What about your sister? What'd she switch to?"
+    ],
+    [
+      "ParticipantA",
+      "Oh yeah, my sister. She actually hated working at the bank. She switched to being a graphic designer like five years ago. It was huge for us. Before, everyone just expected the woman to cook and clean and keep everyone happy. But she's totally happy now, designing these cool ads. It changes everything when she comes home with her own money. What about your sisters? Did they end up doing what your mom wanted them to do?"
+    ],
+    [
+      "ParticipantB",
+      "Hmm. I guess. I mean, they're working, sure. One's in nursing, the other's doing some office job. They're happy enough, I suppose. But my mom... she didn't exactly \"want\" them to be corporate climbers, she just wanted the home to be a home. I don't know, it just feels like things got flipped upside down pretty fast. You think it's actually better this way?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly? Yeah, mostly. It feels like we finally got to choose who we are, instead of just being told. Does that sound too extreme to you?"
+    ],
+    [
+      "ParticipantB",
+      "Not \"extreme,\" maybe. Just... I don't know. I feel like something got lost in the shuffle. Like, everything's a competition now. I see it at the shop\u2014even the way people talk is different. I'm not saying they shouldn't work, but I just don't know if \"choosing\" is always as simple as it sounds. Does it feel that way to you? Like it's just a different kind of pressure?"
+    ],
+    [
+      "ParticipantA",
+      "That's a fair point, I guess. It can be stressful. My sister used to worry she'd be \"too much\" at the bank, then she got into design and now she worries about being \"not enough\" of a mom because she's working so much. It's a double-edged sword, right? Do your sisters seem worried about that stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, exactly. That's what I mean. My nurse sister... she's always stressed, always complaining about the schedule and not being around enough. It's like they're trying to do two full-time jobs at once. I don't know, I just think things worked better when there was a clear divide. Now it's just... chaos. You think that'll ever settle down, or is it just gonna get more intense for the next generation?"
+    ],
+    [
+      "ParticipantA",
+      "I hope it settles down a bit, though I can't promise it. My mom's generation had the house to themselves, but now my sister has to pick up the slack or feel guilty. I honestly think the next generation will just figure out better ways to share the load, maybe less pressure to do it all alone. What about your grandkids? Do you think they'll be different?"
+    ],
+    [
+      "ParticipantB",
+      "Grandkids? I ain't got any grandkids yet, I'm only 45. But I got nieces. And honestly... I don't know. I think they're just gonna keep pushing further and further away from how things used to be. I'm not sure \"sharing the load\" is how it works. It feels more like everyone's just running in different directions. You really think people will just... figure it out?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, maybe. Or maybe we just get better at not apologizing for wanting a life of our own. You know what? I'm glad we talked about this. It's nice to just breathe a little."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, me too. It's been... interesting. Good talking to you."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same. Thanks for chatting."
+    ],
+    [
+      "ParticipantB",
+      "Take care. Bye."
+    ],
+    [
+      "ParticipantA",
+      "You too, bye."
+    ]
+  ],
+  "n_turns": 17,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 625947118,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

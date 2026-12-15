@@ -1,0 +1,214 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m7",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2299499855,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Right, okay. I'm at the cross marked START up in the northwest corner. Head down and slightly right towards the top-left edge, then turn left and go up a bit to get past the burnt forest on your left."
+    ],
+    [
+      "Follower",
+      "Got it. So I'm heading past the burnt forest. Where to now?"
+    ],
+    [
+      "Giver",
+      "Keep going a little further left, then swing sharply right to head towards the ravine\u2014that's on your right now."
+    ],
+    [
+      "Follower",
+      "Okay, heading towards the ravine. I see it on my right. What's next?"
+    ],
+    [
+      "Giver",
+      "Good. Once you're near the ravine, turn left and head straight up towards the remote village on the left."
+    ],
+    [
+      "Follower",
+      "Wait, remote village? I don't see a village on my map. Is it near the carpenter's cottage?"
+    ],
+    [
+      "Giver",
+      "Yeah, it's up there near the carpenter's cottage\u2014just to the left of where you are now. Keep heading that way."
+    ],
+    [
+      "Follower",
+      "Okay, I'm heading up towards the cottage. And then?"
+    ],
+    [
+      "Giver",
+      "Keep going up past the cottage, then turn right a bit to head towards the pine grove\u2014that's the cluster of trees on the left side."
+    ],
+    [
+      "Follower",
+      "Wait, the pine grove is way over on the right side of my map. Are you sure?"
+    ],
+    [
+      "Giver",
+      "Yeah, I'm sure, it's definitely on the left. Maybe you turned too far right earlier? Just keep going straight up a bit and it'll be there on your left."
+    ],
+    [
+      "Follower",
+      "I'm still not seeing it on the left. I've got the cottage here and the pine grove is way across the map to the east. Are we looking at the same thing?"
+    ],
+    [
+      "Giver",
+      "Hold on, look at the map and find the ravine again on the right side. From there, don't head straight up to the village yet; instead, turn left and head diagonally up and left towards the top edge of the map, about halfway across, before heading back down towards the ravine area. That's where the pine grove is for me."
+    ],
+    [
+      "Follower",
+      "Uh, that's really confusing. I'm looking at the ravine and the pine grove is way over to the right, not anywhere near the top edge. Let's just try to get back on track\u2014where are we supposed to be going after the cottage?"
+    ],
+    [
+      "Giver",
+      "Okay, forget the pine grove for a second. Just keep going up past the cottage until you hit a little dip in the path, then turn right sharply to head back towards the ravine you saw earlier. You need to pass right next to it on the way down."
+    ],
+    [
+      "Follower",
+      "Okay, I'm heading back down and passing right by the ravine. Now what?"
+    ],
+    [
+      "Giver",
+      "Good, keep going straight down a bit, then curve left to head towards the boat house\u2014that's on the right side for me now."
+    ],
+    [
+      "Follower",
+      "The boat house is way down on the right, but I've got some other stuff in the way. Do I go past the tilled land or the avalanche to get there?"
+    ],
+    [
+      "Giver",
+      "Yeah, ignore the avalanche for now. Keep going straight down past the tilled land you mentioned earlier, and then turn sharply right to head straight for the boat house on the right."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Going down past the tilled land and then cutting right to the boat house. I'm there. What's the next move?"
+    ],
+    [
+      "Giver",
+      "Perfect, now head down and slightly right, keeping the boat house just out of sight on your right, until you reach the hidden spot behind the rocks\u2014that's the concealed hideout. Go there."
+    ],
+    [
+      "Follower",
+      "Wait, the hideout is actually above the boat house on my map, not below it. Are you sure it's further down?"
+    ],
+    [
+      "Giver",
+      "Nope, definitely below. For me, the boat house is way up at the top and the hideout is down below it. Keep going down past the boat house until you hit that spot behind the rocks on the right side. That's where we need to be."
+    ],
+    [
+      "Follower",
+      "Okay, this is weird, but I'll just follow your lead. I'm heading down past the boat house to the concealed hideout. Done. Now where?"
+    ],
+    [
+      "Giver",
+      "Great, now turn left and head towards the coconut palm\u2014that's the tall tree I told you about earlier. It should be on your right side now."
+    ],
+    [
+      "Follower",
+      "Coconut palm? You didn't mention a palm tree before. I don't have anything like that on my map. What's near it?"
+    ],
+    [
+      "Giver",
+      "Right, ignore the tree itself since it's not on your map. Just keep heading left from the hideout towards the pebbled shore at the bottom left edge\u2014that's where the palm would be for me. Aim straight for that shoreline."
+    ],
+    [
+      "Follower",
+      "Okay, heading left from the hideout toward the pebbled shore. I'm on my way. What's next?"
+    ],
+    [
+      "Giver",
+      "Okay, keep going left along that shoreline until you reach the curve where the water gets deep\u2014that's the crane bay. Head straight into it."
+    ],
+    [
+      "Follower",
+      "Wait, the crane bay is actually to the right of the pebbled shore for me. Do I go past the shore and then turn back right?"
+    ],
+    [
+      "Giver",
+      "Yeah, exactly\u2014go all the way left to the tip of the pebbled shore first, then make a sharp turn right to head back into the water. That's where the crane bay is for me. Keep going there."
+    ],
+    [
+      "Follower",
+      "Alright, I've gone to the edge of the shore and I'm turning right back into crane bay. I'm there now. Where to?"
+    ],
+    [
+      "Giver",
+      "Perfect, now head down and slightly left from the crane bay. Ignore the stuff on your left; just keep going straight down the coast until you hit the pebbled shore again, but this time aim for the spot just below the crane bay on my side. That's where the coconut palm is for me. Keep going down to it."
+    ],
+    [
+      "Follower",
+      "Wait, I'm already at the bay and the shore is behind me to the left. If I go down and left, I'm just heading towards the bottom corner. Is that where we're going?"
+    ],
+    [
+      "Giver",
+      "Yeah, basically. Ignore the coconut palm on your map since it's not there. Just keep heading down-left from the bay towards the very bottom corner of your map. That's where the route needs to go next, even if it looks like just empty coast to you. Keep going that way."
+    ],
+    [
+      "Follower",
+      "Okay, heading down-left from the bay towards the bottom corner. I'm moving that way now. What's next?"
+    ],
+    [
+      "Giver",
+      "Keep going down and left until you hit the very bottom edge of your map, right near the bottom-left corner. That's where we need to be before we start winding our way back up to the finish."
+    ],
+    [
+      "Follower",
+      "Got it, I'm at the bottom-left edge now. Ready for the wind-back. Where to?"
+    ],
+    [
+      "Giver",
+      "Perfect, now you need to head up and slightly right, moving diagonally across the bottom section. Just keep going in that direction until you hit the little island in the lower-left area\u2014that's the flag ship. Once you pass it, you'll be right on the finish line. Go for it!"
+    ],
+    [
+      "Follower",
+      "Okay, heading up and right... I see the flag ship. Passing it now. Is that it? Am I at the finish?"
+    ],
+    [
+      "Giver",
+      "Yes! You made it! That spot right past the flag ship is the finish line\u2014marked with a cross. You're done!"
+    ],
+    [
+      "Follower",
+      "Awesome, I've got it. I'm at the finish! Thanks for sticking with me on this."
+    ],
+    [
+      "Giver",
+      "You got it! Thanks for hanging in there, we're all done."
+    ],
+    [
+      "Follower",
+      "No problem! Bye now."
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 45,
+  "ended_by": "mutual_closing"
+}

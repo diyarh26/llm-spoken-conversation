@@ -1,0 +1,139 @@
+{
+  "condition": "C3-P2",
+  "architecture": "C3",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 4868,
+  "topic": "Family Finance",
+  "sb_prompt": "DOES YOUR FAMILY KEEP A MONTHLY BUDGETCAN YOU GIVE A GENERAL DESCRIPTION OF YOUR PROCEDURES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 55,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 56,
+    "education": "some college",
+    "occupation": "a farmer",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi there. How's it going? I was just trying to figure out if we should start talking about family finances. I mean, does your family keep a monthly budget? I don't know, I've kind of stopped doing that myself. Just go with what you can afford. It feels like people these days just spend as they go."
+    ],
+    [
+      "ParticipantB",
+      "Well, I guess we kind of do that too, honestly. My husband and I don't really sit down with a pencil and paper every month like folks used to. It's more like... we just make sure we don't run out of money before the harvest. But, uh, it's not exactly easy. My sister went through that same thing, you know? With her debts, and how she just kept spending because she felt like she couldn't stop. It got really bad for her, and now she's trying to pay it all off. It's tough to see, and it makes me think twice about just \"going with what I can afford\" every time I buy something."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's scary stuff. I mean, I used to budget, years ago. Maybe I shouldn't have stopped. But honestly, I'm a dental hygienist, so I get paid okay, but things change so fast. Like, last year I was saving for a new drill, now I'm wondering if I even need it. It's kind of just... whatever comes up."
+    ],
+    [
+      "ParticipantB",
+      "Oh, a dental hygienist? That sounds like steady work. Yeah, I see what you mean about it changing fast. My brother-in-law, he's the one with the trouble, and he's in sales, so his money jumps around too. But the difference is, we've got this land to take care of, so there's stuff we just have to pay for, like seed and fertilizer, come planting time. If you don't have that, you don't eat. So we usually set aside a bit for that first, before we even think about buying new clothes or gadgets. Does that make sense? Or do you just feel like whatever comes up is too much to worry about?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that makes sense. I mean, I guess I just never really felt that pressure. I don't have crops or anything. So, uh, I just thought, if I get paid, I spend. It feels loose, but I don't know how else to do it. You know, I'm a dental hygienist, so I think people assume I have a budget or something, but I just... don't. I kind of just pay the bills as they come, and hope for the best. It's just a lot easier than watching the numbers, I guess. Does that make sense?"
+    ]
+  ],
+  "n_turns": 7,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 4132425346,
+  "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+  "run": {
+    "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+    "identity": {
+      "condition": "C3-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:03:42.194622+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

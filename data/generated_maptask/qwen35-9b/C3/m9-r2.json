@@ -1,0 +1,138 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m9",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2476997732,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm starting at the START mark near the bottom. Just go up a little bit, then turn left. Keep heading west past the stony desert on your left side. We're heading towards the white mountain, but stay to the right of it."
+    ],
+    [
+      "Follower",
+      "Okay, I'm at the cross near the bottom. Heading up a bit, then left... yeah, that takes me west past the stony desert on my left. And I'll keep to the right of the white mountain as I go. Sounds good."
+    ],
+    [
+      "Giver",
+      "Good, keep going west. You're heading for the site of the plane crash, but don't turn into it yet\u2014just pass it on your right side. Once you've gone past that, turn left again. We're going to come back up towards the lake now, but make sure you stay on the left side of the lake as you go."
+    ],
+    [
+      "Follower",
+      "Got it, I'm heading west past the plane crash on my right, then turning left to head up. I'm going to keep to the left side of the lake as I go. How far up should I head before I start coming back down towards the lake?"
+    ],
+    [
+      "Giver",
+      "Just go up until you're just below the hot wells, then make sure you're to the right of them, not left. Once you pass the hot wells on your left, turn right and head straight for the collapsed shelter. Keep going past that shelter until you see the savannah on your right, then follow that edge."
+    ],
+    [
+      "Follower",
+      "Wait, the hot springs? Those aren't wells. Anyway, I'm just below them on my map. I'll turn right and head for the collapsed shelter. Oh, and the savannah isn't on my map at all, but I'll follow whatever edge you're talking about. Where exactly is the shelter relative to the lake on your map? I can't see it on mine."
+    ],
+    [
+      "Giver",
+      "Yeah, they're hot wells, springs or whatever, just below the top of the map area. And the collapsed shelter is pretty much directly south of the savannah you're heading towards. Since I can't see the shelter on your map, just keep going until you hit that area of the savannah and look for a spot that looks like it's right next to it, then we'll turn left to head back towards the slate mountain."
+    ],
+    [
+      "Follower",
+      "Okay, I'm heading up past the hot springs. I'm going to keep going until I find that open area you're talking about, assuming it's where the savannah is. Once I hit that, I'll turn left to head back towards the white mountain. Are we aiming for the top of the white mountain now?"
+    ],
+    [
+      "Giver",
+      "No, not the top. Turn left towards the slate mountain on your left, go up to it, then drop down a bit towards the antelope. You need to get close to the antelope but stay just to its left, then head east towards the white mountain again. Once you're past the antelope, you'll see the lake on your right\u2014that's your next landmark. Go all the way up to the lake, then turn left and head straight for the roman baths on your left."
+    ],
+    [
+      "Follower",
+      "Wait, slate mountain? That's not on my map either. I only see the white mountain. And there are no roman baths, just a waterhole near the lake. I'm heading up to the white mountain, then dropping down left towards the antelope. I'm keeping to its left as I said. Now I'm heading east back towards the lake... oh, there it is on my right! I'm going up to the lake now. Turn left at the top and head for that waterhole."
+    ],
+    [
+      "Giver",
+      "Okay, good, keep going up to that lake on your right. Now turn left sharply to head towards the waterhole you see. That's where the roman baths are for me. Once you're at the waterhole, turn left again and head west towards the antelope. You need to go past it, keeping it on your left side, then turn east to head back up towards the white mountain."
+    ],
+    [
+      "Follower",
+      "Heading west past the antelope, keeping it on my left... okay, now turning east back up towards the white mountain. I see it coming up. Once I hit the base of the mountain, I'll just head straight up to the top and stop there. That should be the finish line, right?"
+    ],
+    [
+      "Giver",
+      "Not quite the finish yet. Keep going up the white mountain, but don't stop at the top. Instead, turn left near the top and head back down towards the lake, staying on the left side of it. Once you're down near the water, turn right and head east, staying just south of the lake until you reach the site of the plane crash on your right. Then turn left and head straight back to the START. Wait, no\u2014once you pass the crash site, turn right and head south towards the stony desert, then keep going down to the very bottom of the map where the START is. Oh wait, you already passed START. Let me rephrase.\n\nFrom the lake, head left until you hit the white mountain, then go down its left side to the antelope. From the antelope, head east towards the lake, pass it on the right, then head north past the plane crash. Once you're past the crash, turn right and head south towards the stony desert, then keep going down to the START mark. That's the route."
+    ],
+    [
+      "Follower",
+      "Okay, so from the lake I head left to the white mountain, down past the antelope, back east to the lake... wait, I'm already at the lake. Okay, I'll head north past the plane crash, turn right towards the stony desert, and head straight down to the START. Done."
+    ],
+    [
+      "Giver",
+      "Great, you're there! Just make sure you end up right on the cross at the START."
+    ],
+    [
+      "Follower",
+      "Okay, I'm right there at the bottom near the cross. I'll just trace a final mark to seal it in. Route complete!"
+    ],
+    [
+      "Giver",
+      "Perfect! You made it."
+    ],
+    [
+      "Follower",
+      "Alright, I've got it down."
+    ],
+    [
+      "Giver",
+      "Awesome, you're done!"
+    ],
+    [
+      "Follower",
+      "Yeah, I think I got the whole route mapped out from your instructions. Thanks for walking me through it!"
+    ],
+    [
+      "Giver",
+      "No problem! You got it."
+    ],
+    [
+      "Follower",
+      "Great, call's over!"
+    ],
+    [
+      "Giver",
+      "You're all set!"
+    ],
+    [
+      "Follower",
+      "You too!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ],
+    [
+      "Follower",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 26,
+  "ended_by": "mutual_closing"
+}

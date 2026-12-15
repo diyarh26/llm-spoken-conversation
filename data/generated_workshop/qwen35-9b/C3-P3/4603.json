@@ -1,0 +1,175 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 4603,
+  "topic": "Universal Pblic Serv",
+  "sb_prompt": "SEE HOW THE OTHER CALLER FEELS ABOUT THE PROPOSAL THAT ALL YOUNG AMERICANS SHOULD SPEND A YEAR OR TWO DOING SOME KIND OF PUBLIC SERVICE",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, I'm calling about this idea where young folks should spend a year or two doing public service, right? I know everyone's got a different take on it."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, right. Honestly, I'm a little skeptical about it myself. I drove a school bus for about three years in the late 90s, kind of a side gig while I was finishing up my degrees. It was... it was okay, I guess? But I never really thought it was the solution for everyone. How are you feeling about the whole thing?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. I actually made up my mind about it years ago, though I'd struggle to say exactly why. I've been a manager at a grocery store for about five years, and seeing the turnover of young people... it feels like we might be forcing them into a mold that doesn't fit. But hey, we're just talking, right? What's your main take on it?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that actually makes sense. If you're already working, I can see how forcing a year off feels like it might just set you back. My main take is probably just that... maybe we should let people figure out their own path first? Seems like a heavy thing to mandate for everyone."
+    ],
+    [
+      "ParticipantA",
+      "Exactly, that's the thing. I mean, some young folks need that structure, but then you've got guys like me who just want to get out there and make their own way. It feels like a one-size-fits-all mandate, and honestly, that just doesn't sit right with me."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, exactly. It feels like we're trying to fix a problem we don't really understand. You know, driving the bus... I saw a lot of kids. Some of them really needed the structure, but others just wanted to be left alone to find themselves. Mandating it just seems like it might crush the ones who actually need to figure it out on their own."
+    ],
+    [
+      "ParticipantA",
+      "Right? That's the thing I always wondered\u2014what happens to the ones who just want to get out there and figure it out on their own? Seems like we might be messing with people who don't actually need the help."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's the scary part. If you're not going to volunteer it, is it even worth it?"
+    ],
+    [
+      "ParticipantA",
+      "That's a fair point. I guess if it's just a job, does it lose the point? Though I'd argue the point isn't the service itself, but the choice to do it."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, but if the government just yells at you until you do it, does it still feel like a choice? Seems kind of forced then, doesn't it?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. If they're just forcing it, does it still count as service? Seems kind of hollow, doesn't it? I mean, my shift starts at 6, so I'm gonna have to go now. Good talking to you, though."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, totally fair point. And yeah, gotta run, my shift starts soon too. Thanks for talking, man."
+    ],
+    [
+      "ParticipantA",
+      "Yep, no problem. Take care."
+    ],
+    [
+      "ParticipantB",
+      "You too."
+    ]
+  ],
+  "n_turns": 16,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 724115354,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

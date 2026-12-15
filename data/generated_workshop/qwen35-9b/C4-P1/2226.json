@@ -1,0 +1,183 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2226,
+  "topic": "Books And Literature",
+  "sb_prompt": "FIND OUT WHAT BOOKS THE OTHER CALLER READS FOR ENJOYMENT OR SELF-IMPROVEMENT.         DO YOU HAVE SIMILAR OR DIFFERENT INTERESTS IN BOOKS?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 27,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hi, I'm just calling to chat about books. Do you read for fun, or mostly for self-improvement? I've been trying to balance both lately."
+    ],
+    [
+      "ParticipantB",
+      "Honestly? Not really. I mean, I read the manuals for work, obviously, but for fun... not so much. I guess I just never got into it. What about you? What are you into?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, that's totally fair. The manuals make sense! I'm actually really into fiction right now. I just finished a book called *The Midnight Library*, and I loved it. It's about this woman who dies and gets to visit all the lives she could have lived instead of the one she actually had. It made me think a lot about my own choices, honestly. I'm an accountant, so you can imagine how much I worry about making the \"right\" decision every day. Have you ever read anything like that, or do you stick to non-fiction mostly?"
+    ],
+    [
+      "ParticipantB",
+      "Nah, nothing like that. I've tried a few novels here and there, but... I don't know. It always felt like a lot of fuss over things that aren't even real. I just can't really get behind the whole \"life lessons\" thing from a story. Does that sound weird?"
+    ],
+    [
+      "ParticipantA",
+      "Not weird at all. Honestly, I get that. It's kind of like watching someone else's life through a window\u2014you know it's not real, so why pretend it is? But for me, it's about feeling something I don't feel in my daily grind. As an accountant, my days are mostly spreadsheets and tax codes. Reading *The Midnight Library* let me step out of those numbers for a little bit. It's like a mental vacation, even if the lesson isn't strictly practical. Does your work with manuals ever feel like that\u2014just necessary but kinda dry?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, for sure. I mean, look, I like what I do\u2014I like seeing things actually work when I'm done\u2014but reading a technical guide for a new circuit breaker is about as dry as it gets. It's just... facts. Step A, step B. I guess that's why I don't really get the appeal of the other stuff. If I'm spending my free time reading, I'd rather it be something that actually tells me how to do something, you know?"
+    ],
+    [
+      "ParticipantA",
+      "That makes total sense. Honestly, I respect that. Maybe I'm just the opposite\u2014I read stuff *because* it's not real. If I'm learning something practical, I usually just pick up a manual or a quick guide instead of sitting down with a novel. It's like... the story is safer for me. If I read about someone else's life, I can't accidentally mess up my taxes or ruin a real-life project. Plus, there's something nice about getting lost in a world where the rules aren't so rigid. So yeah, I guess I'd rather read about a fake life than learn how to fix a breaker. What kind of practical books or manuals do you usually dive into when you want to learn something new?"
+    ],
+    [
+      "ParticipantB",
+      "Mostly just trade stuff. Like, if there's a new code update or a specific brand of industrial wiring I haven't dealt with much, I'll hunt down the documentation for it. I guess I just like knowing how things actually tick, you know? Like, the physical way things are put together. I don't really have the patience for... I don't know, \"imagining\" a world. I'd rather just figure out how this one works."
+    ],
+    [
+      "ParticipantA",
+      "That actually sounds pretty cool, though! I mean, imagining a whole new world takes a lot of mental energy, too. Maybe if you read a memoir by someone who's actually in your line of work, that'd be a nice middle ground? Like, seeing how someone else figured out the tricky parts without just reading a manual. Have you ever picked up a book written by someone who does the same job as you?"
+    ],
+    [
+      "ParticipantB",
+      "Hmm. No, not really. I guess I just... I don't know, I've never thought about it. I feel like if I wanted to know how another electrician did it, I'd just ask them over a beer or something. Why read a whole book about it?"
+    ],
+    [
+      "ParticipantA",
+      "That's a fair point\u2014there's something about the human element you can't really get from a book. But hey, if you ever need someone to chat with about wiring specifics, I can probably throw out some ideas. Just don't expect me to install anything, though! I'm pretty bad at things that aren't on paper. Anyway, do you have any specific trade books you'd recommend if I ever wanted to learn more about the \"real\" stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Haha, I don't think I'd recommend any. I mean, unless you're actually looking to get into the trade, those books are just... boring. They're not \"reads,\" they're tools. You wouldn't read a dictionary for fun, right?"
+    ],
+    [
+      "ParticipantA",
+      "Exactly! A dictionary's just a tool, sure, but a novel feels like a different kind of tool\u2014like a pair of reading glasses for your soul. So yeah, I'll stick to my fiction. Maybe next time I'll try to get over my fear of manuals, but for now, I'm good on the fake lives. Thanks for chatting, by the way!"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, no problem! It was good talking to you. Good luck with the reading!"
+    ],
+    [
+      "ParticipantA",
+      "Thanks! You too\u2014maybe next time you'll catch the appeal of a fake life. Bye!"
+    ],
+    [
+      "ParticipantB",
+      "Haha, we'll see. Bye!"
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 4137771760,
+  "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+  "run": {
+    "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:35:01.325496+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

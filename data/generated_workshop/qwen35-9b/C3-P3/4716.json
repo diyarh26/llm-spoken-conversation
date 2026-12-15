@@ -1,0 +1,171 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 4716,
+  "topic": "Gun Control",
+  "sb_prompt": "DISCUSS GUN CONTROL.  WHERE DO YOU AND THE OTHER CALLER STAND ON A SCALE FROM 1 TO 10",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. So, I was just thinking about that gun control thing... honestly, I'm pretty solidly on the \"let people have their guns\" side. Like, maybe an eight or nine out of ten if you're measuring from strict to loose. I've actually had a few close calls where having that safety in my belt was the only thing that kept me from getting hurt. It just feels like common sense to me. What about you? Where do you land?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I hear you, and honestly? It kind of clicks with me. I actually sat with my older cousin in a crisis a couple years back\u2014maybe after a bad argument, I don't want to get into the details, but he ended up hurting himself because he had that access. It's real, and it hits hard when you know someone close.\n\nSo yeah, I'm probably in the low eight, maybe a seven? Not strict, but I'm definitely on the side of \"if you can get it, keep it locked and maybe not at the counter.\" What's your take on the locking part though? Does that feel like enough for you?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, the locking part... that actually trips me up a bit too. Like, if I'm working in a house and there's a kid there, I always put the gun in a safe, but when I'm home alone? I just leave it in the drawer. You know, just a simple lockbox thing, no fancy biometrics or nothing. Just something so simple you can't forget it. But honestly, it feels like that's the only safety net we really got. What about your cousin's situation? Did he actually have access to the safe, or was it just loose in the room?"
+    ],
+    [
+      "ParticipantB",
+      "It was just loose in the room. Like, right next to the bed. No safe, nothing. He had been stressed out for months, and the access was the only thing that let him turn it on that day. It broke my heart, you know? Not a gun fight, just... a quiet thing that happened too fast."
+    ],
+    [
+      "ParticipantA",
+      "Oh man, that... that just makes it so much harder. I've seen that happen a few times on the job too, just different people. It's like, the gun doesn't even know what it's doing, it just sits there waiting for the bad day to hit. So yeah, maybe I need to bump you up a notch then. If you're locking it up, maybe you're closer to a six or seven for me? Because having that barrier... it feels like the only thing standing between someone and a lifetime of regret."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's the scary part. If you were just locked in a room with one of those friends of yours, or even a kid... it feels like the barrier really does matter. I'm glad I have to ask my boss about buying a good lockbox. That would probably move me up to a six or seven too."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that makes sense. I mean, I don't know much about buying them myself, but a good lockbox is better than a drawer, right? Just one less thing that could go wrong. So yeah, if you're moving up to a six or seven... I guess I'm probably right there with you then. Maybe an eight? Does that feel fair?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, six or seven feels pretty fair to me now. I guess if you're an eight, we're basically on the same page about locking it up. What do you think? Does a simple lockbox feel like enough to you, or do you worry about someone just getting around it?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly? A lockbox feels pretty solid if it's a real heavy-duty one. But sometimes I do wonder if people just find a way to pick them or get around it, like they did with your cousin. It feels like the best we got without banning guns entirely, but it's not perfect. Does that worry you too?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, absolutely. That's the scary part\u2014thinking you're safe because it's in a box, but then someone just figures it out. It feels like we're always one step behind the bad guys, trying to patch things up instead of fixing the root. But honestly, banning it all feels like throwing the baby out with the bathwater too, doesn't it?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. Like, banning it all feels like we'd just get new ways for people to get them, maybe even worse ones. And then you're back to square one. It's just... annoying to fix. Anyway, gotta run, I've got a job call coming up. Thanks for talking, man."
+    ],
+    [
+      "ParticipantB",
+      "No worries, talk later."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, take care."
+    ]
+  ],
+  "n_turns": 15,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2697807686,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

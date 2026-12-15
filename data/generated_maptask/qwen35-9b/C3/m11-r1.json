@@ -1,0 +1,198 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m11",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3393132106,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Right, I'm starting near the top left corner. Look, there's a little green bay just below the start point. Can you see it? Okay, draw a line down from the start towards that green bay, but don't go all the way to it yet. Stop just a bit above the green bay."
+    ],
+    [
+      "Follower",
+      "Okay, I've drawn a line from the start point down towards that green bay, but I stopped just a bit above it as you said."
+    ],
+    [
+      "Giver",
+      "Good. Now from that spot, draw a line slightly left and down towards the haystack. It's a little bump on the left side of the map. Stop right next to it, don't go past it."
+    ],
+    [
+      "Follower",
+      "Got it, I've drawn a line slightly left and down towards the haystack, stopping right next to it."
+    ],
+    [
+      "Giver",
+      "Okay, now from there, draw a line moving down and slightly right, heading towards the carpenter. He's a bit further down on the right side. Stop right next to him, don't go past."
+    ],
+    [
+      "Follower",
+      "Okay, I've drawn the line down and slightly right towards the carpenter and stopped right next to him."
+    ],
+    [
+      "Giver",
+      "Good. Now head back left and up a little, aiming for the seven beeches. They're a group of trees on the left side, higher up than the carpenter. Stop right beside them."
+    ],
+    [
+      "Follower",
+      "Okay, I'm moving left and up towards the seven beeches, which are those trees higher up on the left, and I'll stop right beside them."
+    ],
+    [
+      "Giver",
+      "Perfect. Now from the trees, draw a line going right and down, aiming for the chapel. It's a small building further down on the right. Stop right next to it."
+    ],
+    [
+      "Follower",
+      "Wait, I don't see a chapel on my map? Can you describe it more? Like, is it near the white-washed cottage or the reclaimed fields?"
+    ],
+    [
+      "Giver",
+      "Ah, okay, my mistake for not clarifying. Let's go back a step to be sure. From where you stopped near the seven beeches, draw a line right and down towards the chapel. It's a small white building, and if you look carefully to the left of it, you'll see the reclaimed fields there. Stop right next to the chapel, don't go past it."
+    ],
+    [
+      "Follower",
+      "Wait, I'm looking at the area to the right of the seven beeches and I see the reclaimed fields, but I don't see a small white building right there or anywhere nearby. Is the chapel maybe near the white-washed cottage? That's the only white building I see on my map. Can you tell me where the chapel is relative to something else I have?"
+    ],
+    [
+      "Giver",
+      "Oh, okay, I see what's confusing. The \"white-washed cottage\" I mentioned isn't a landmark you have. The chapel is actually way up near the reclaimed fields, but not next to them. Let's try a different way. From where you stopped by the seven beeches, draw a line straight right until you hit the reclaimed fields. Once you are at the fields, draw a line slightly up and left towards the chestnut tree area... wait, no, that's wrong.\n\nLet me restart that section. From the seven beeches, go right and slightly down until you reach the reclaimed fields. From the fields, go straight down. Stop when you are just above the vast meadow that's lower down (the one near the chestnut tree). Okay, does that make sense? Draw that down."
+    ],
+    [
+      "Follower",
+      "Okay, from the seven beeches I'll go right to the reclaimed fields, then straight down towards that vast meadow near the chestnut tree, stopping just above it."
+    ],
+    [
+      "Giver",
+      "Actually, wait. That's a bit off. You didn't pass the chapel yet. Let's try again carefully.\n\nFrom the seven beeches, go right and slightly down until you pass the carpenter on your right side. Keep going right until you reach the reclaimed fields on the right. Once you are at the fields, turn left and go up a little bit to find the chapel. Stop right next to the chapel. Then, from the chapel, go straight down. Stop when you are just above the vast meadow that's lower down. Okay, draw that down now."
+    ],
+    [
+      "Follower",
+      "Okay, I'm going right from the seven beeches past the carpenter to the reclaimed fields, then turning left up a bit to find that chapel you're talking about, and then straight down to stop just above the meadow."
+    ],
+    [
+      "Giver",
+      "Okay, wait. I think we went past the chapel and are already way down near the bottom. Let me reorient us.\n\nForget the chapel for a second. From the seven beeches, go right until you see a big open space that looks like a huge grassy field (the Vast Meadow) on your left. Wait, no, that's not right either.\n\nLet's try this: From the seven beeches, go right and down until you hit the Reclaimed Fields on your right. Once you are at the fields, keep going down and left until you find another large open space below it (the other Vast Meadow). Stop right in the middle of that big empty space. Did you get there?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on. I'm looking at the area to the right of the seven beeches and I only see the Reclaimed Fields there. I don't see another big open space below it, or a second meadow. I only have one vast meadow further down the map, near the bottom, next to the chestnut tree. Did you mean for me to go all the way down to that one, or is there something else I'm missing on your map that I don't have?"
+    ],
+    [
+      "Giver",
+      "Oh, right, my bad. You don't have a second meadow in the middle. Let's skip that part.\n\nOkay, listen: From the seven beeches, go right and slightly down until you pass the carpenter on your right. Keep going right until you hit the Reclaimed Fields. From there, just go straight down. Stop when you are right next to that one big Vast Meadow near the bottom (the one near the chestnut tree). Did you get to that big empty space?"
+    ],
+    [
+      "Follower",
+      "Okay, I went right past the carpenter to the reclaimed fields and came straight down to stop right next to that big vast meadow near the chestnut tree."
+    ],
+    [
+      "Giver",
+      "Great, that's the big open space right? Okay, from that spot in the meadow, draw a line up and slightly left towards the attractive cliffs. They look like steep rocky slopes on the left edge. Stop right next to them, don't go past."
+    ],
+    [
+      "Follower",
+      "Okay, from the meadow I'll head up and slightly left towards those steep rocky cliffs on the left edge and stop right next to them."
+    ],
+    [
+      "Giver",
+      "Perfect. Now from those cliffs, draw a line down and to the right, aiming for the crane bay. It's a little curved inlet on the left side, just below the cliffs. Stop right next to the boats there."
+    ],
+    [
+      "Follower",
+      "Wait, looking at the map... the crane bay is actually way down on the bottom left, near the crashed spaceship. It's not just below the cliffs on the left edge like I thought. It's more like... way down there? Hold on, are you sure it's not near the moored boats? Those are near the top left of the water area. I'm looking at the bottom left corner now and I see a little curved inlet there. Is that the crane bay?"
+    ],
+    [
+      "Giver",
+      "Yeah, sorry, I got mixed up on which water feature was which. You don't have the moored boats yet, so ignore that for now.\n\nFrom those cliffs on the left, just go straight down a bit. You'll see a little curved inlet there (not near the bottom edge, just below the cliffs). That's the crane bay. Stop right next to that little curve. Don't worry about the boats or the spaceship yet; we'll get to them later. Okay, draw that down to the inlet."
+    ],
+    [
+      "Follower",
+      "Okay, got it. From the cliffs, I'm going straight down just a little bit to that little curved inlet just below them and stopping right there."
+    ],
+    [
+      "Giver",
+      "Good. Now from that little curve, just keep going down slightly to the right until you hit the water area where the moored boats are. Stop right next to the boats. Okay, draw that bit."
+    ],
+    [
+      "Follower",
+      "Okay, drawing from that little curve down and right a bit to where the moored boats are, stopping right next to them."
+    ],
+    [
+      "Giver",
+      "Perfect. Now just keep going straight down from the boats, hugging the left side of the water a bit, until you hit the bottom edge of the map. From there, go left just a tiny bit to the chestnut tree on the bottom left corner. Stop right next to it. Then finally, draw a line straight up to the finish point at the very bottom left. Did you make it to the finish?"
+    ],
+    [
+      "Follower",
+      "Wait, I'm looking at the map... I can't see a finish point anywhere near the bottom left corner or anywhere on my map at all. I only see the start point at the top left. Did you mean for me to go to the crashed spaceship or the chestnut tree? Also, if I go to the bottom left edge, that's just empty space on my map. Where exactly should the line end?"
+    ],
+    [
+      "Giver",
+      "Oh wow, you don't have the Finish marked either? That's weird. Okay, look right next to that chestnut tree at the bottom left. Is there a little cross drawn there, or maybe just the word \"Finish\"? Or maybe it's marked with an 'X'?\n\nIf you see that spot with the tree, just draw a tiny line up from it about 20 units (if you imagine the map is a grid) to the very bottom left corner, but stop right when you hit the bottom edge. That's where the Finish is on my map. Can you find that spot and draw that short line to the bottom edge?"
+    ],
+    [
+      "Follower",
+      "Wait, I see the chestnut tree at the bottom left, but there's nothing next to it\u2014no cross, no \"Finish,\" nothing. And if I draw a line up from it 20 units, I'd hit the start point at the top left, not the bottom edge. That doesn't make sense. Did you mean to say the finish is right next to the chestnut tree itself, or is there another spot I'm missing on your map that I don't have?"
+    ],
+    [
+      "Giver",
+      "Okay, don't draw that line up yet. I think I need to describe the Finish more clearly. It's not just near the tree; it's actually *on* the bottom edge, but to the right of the tree.\n\nLook at the bottom left corner where the chestnut tree is. Just to the right of the tree, imagine a line running along the very bottom edge of the paper. The Finish is right on that bottom edge, about halfway between the tree and the left edge, but definitely to the right of the tree. Can you see a spot on the bottom edge, just to the right of the tree? If you see it, put your cross there. If you don't see any mark on the bottom edge near the tree, tell me and I'll try to describe the spot itself better."
+    ],
+    [
+      "Follower",
+      "Okay, looking at the bottom edge... I see the chestnut tree sticking down there. Just to the right of it, along that bottom border, is there a little mark or a cross on your map? I don't see anything written on my map at all. Can you tell me what it looks like or what's near it? Is it next to the crashed spaceship?"
+    ],
+    [
+      "Giver",
+      "Oh, that's the problem! You don't have the Finish mark at all. Okay, let's do this step-by-step so you don't get lost.\n\nFrom where you are right now next to the chestnut tree, just draw a tiny little line going straight down to the very bottom edge of the paper. Don't worry about finding a cross yet. Just mark that spot on the bottom edge right next to the tree. That's where the Finish is on my map. Once you've marked that spot, you'll know we're done. Just put a little cross there. Okay?"
+    ],
+    [
+      "Follower",
+      "Got it, I'll draw a tiny line down from the chestnut tree to the bottom edge and put a cross there to mark the finish."
+    ],
+    [
+      "Giver",
+      "Perfect, that's it! You've made it from the Start all the way to the Finish. Thanks for helping me with the map!"
+    ],
+    [
+      "Follower",
+      "You're welcome! Glad we got it sorted."
+    ],
+    [
+      "Giver",
+      "Yeah, that was a bit tricky since my map had some spots you didn't have, but we got there! Thanks for hanging in there."
+    ],
+    [
+      "Follower",
+      "No worries! Sounds like a fun puzzle. Thanks for your patience and explaining things so clearly even when we were a bit lost. Have a great day!"
+    ],
+    [
+      "Giver",
+      "You too! Cheers."
+    ]
+  ],
+  "n_turns": 41,
+  "ended_by": "closing"
+}

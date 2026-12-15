@@ -1,0 +1,202 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m2",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2587698089,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm looking at my map and you're looking at yours. Can you find the START? It's that cross right near the top left corner. Once you see it, just draw a little line coming out of it towards the middle of the page, kind of going down and slightly right. Let me know when you've got that first bit down."
+    ],
+    [
+      "Follower",
+      "Got it, I'm marking the cross near the top left and drawing a short line down and slightly right from it."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now keep going down a bit, but curve slightly left. We need to pass right next to a diamond shape on the left side of your path. Just aim for that, draw a line past it, and let me know when you're close."
+    ],
+    [
+      "Follower",
+      "Wait, the diamond isn't on my map... I don't see any diamond shapes at all. But I'm drawing a line down from the start, curving left past where that diamond mine would be on your map. I'm just guessing it's near the bottom left now."
+    ],
+    [
+      "Giver",
+      "Ah, okay, fair enough. It's just in the middle-left area, a bit lower than the start. Go down a bit more, then curve left again. Keep going until you hit a little wagon wheel symbol on your map. Oh wait, is that even on your map? Just keep curving left until you feel like you've gone past that area, then aim straight down towards a spot that's roughly halfway down the page. Let me know when you get there."
+    ],
+    [
+      "Follower",
+      "Yeah, I'm just drawing it down past the cactus spot and curving left around there, then aiming straight down to about the middle of the page... hold on, I'm not sure exactly where to stop yet."
+    ],
+    [
+      "Giver",
+      "Alright, ignore the cactus spot for now. Just keep the line going straight down. Once you get to the middle of the page, look for a spot roughly in the center. That's where you need to turn left, curving towards the left side of the map. Make sure you don't go all the way to the very left edge yet, just stay a bit inwards. Draw that curve and let me know when you reach the middle-left area."
+    ],
+    [
+      "Follower",
+      "Okay, I'm at the middle now. I'm drawing a straight line down, then curving left so it's heading towards the left side but not all the way to the edge yet. Let me know if that's right."
+    ],
+    [
+      "Giver",
+      "Perfect, that's the right direction. Now just keep going straight down from there until you hit the bottom third of the map. Once you're down there, make a sharp turn to the right, heading towards the bottom right corner but not all the way to the edge. Just draw a line going diagonally down-right from your current spot. Let me know when you've got that bit."
+    ],
+    [
+      "Follower",
+      "Alright, I'm heading straight down to the bottom third, then making a sharp turn to the right and drawing a diagonal line down towards the bottom right corner. Okay, that's done."
+    ],
+    [
+      "Giver",
+      "Great, now look for a spot on your map that's roughly in the middle-right area. Draw a line going up from where you are, then curve left again towards a spot that's slightly above the middle. Make sure you don't go too far left\u2014just enough to aim towards the left-center of the map. Let me know once you've reached that spot."
+    ],
+    [
+      "Follower",
+      "Okay, I'm aiming up from that diagonal line to the middle-right area, then curving left a bit towards the left-center spot. Wait, hold on... I don't see any landmarks around there on my map. I'm just drawing a blank line towards that general area and letting you know I've reached it."
+    ],
+    [
+      "Giver",
+      "Okay, no problem. Just keep that line going straight up a bit more, then make a gentle curve to the left. Aim for a spot that's about halfway down the map, maybe a little bit left of center. Once you hit that, let me know so I can tell you where to turn next."
+    ],
+    [
+      "Follower",
+      "Got it, I've drawn the line up a bit more and curved left to hit that halfway spot."
+    ],
+    [
+      "Giver",
+      "Alright, from that spot, just draw a line going up and slightly right. Keep going until you hit the very top of your map, near the right edge. Then, draw a line going straight down the right side of the map, all the way to the bottom right corner. Let me know when you get there."
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing the line up and right towards the top edge near the right corner, then going straight down the right side all the way to the bottom right. Wait, that sounds like I'm ending at the outlaws hideout or maybe the gold mine area... actually, looking at my map, if I go straight down the right side, I don't hit anything until near the bottom. Is that where we're supposed to finish?"
+    ],
+    [
+      "Giver",
+      "No, stop! Don't go all the way down the right edge. From that spot you're at, turn left and draw a line going down and slightly right, aiming for a little rock symbol on your map. Once you pass the rocks, keep going down past a white water spot on your left, then keep curving left until you reach the outlaws hideout. That's the next stop. Let me know when you've drawn the line to the hideout."
+    ],
+    [
+      "Follower",
+      "Wait, there are no rocks or white water spots on my map, and I don't see a spot to the right of where I am... but I'm going to try. I'll draw a line down and slightly right from that spot, then curve left again. Okay, I'm aiming for the outlaws hideout over here on the right side of the map. I'm drawing it now."
+    ],
+    [
+      "Giver",
+      "Okay, hold on a sec, don't draw the whole way to the hideout yet. Just draw a short segment from where you are curving left, and stop when you're roughly halfway down that section. Then call me back so I can guide you to the actual outlaws hideout spot, which is a bit further up than where you thought it was."
+    ],
+    [
+      "Follower",
+      "Got it, I'm drawing that short segment curving left and stopping halfway down, not all the way to the hideout yet."
+    ],
+    [
+      "Giver",
+      "Alright, from there, just draw a straight line up towards the top right corner of the map. Keep going until you hit a little 'X' mark that looks like an old-fashioned noose hanging down. That's the next spot. Once you find it, let me know."
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing a line up from where I stopped... wait, looking at my map, I don't see any 'X' marks or nooses at all. There's nothing there. I just drew a blank line up towards the top right area though, so I'm guessing that's where you mean? Let me know if I'm in the right spot!"
+    ],
+    [
+      "Giver",
+      "Yeah, just keep drawing that line up a bit more. Don't worry about the noose for now, just keep going straight until you hit the very top right corner of your map. Once you get there, turn sharply left and draw a line down towards the middle-right area again. Let me know when you reach that part."
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing up to the top right corner now, then turning sharply left and heading down towards the middle-right area."
+    ],
+    [
+      "Giver",
+      "Good, keep going down that line. Now, look for a spot on the left side of your map that's a bit lower than where you started. Draw a curve towards it, but don't go all the way there yet\u2014just stop when you're roughly in the middle of that curve. Let me know when you've done that."
+    ],
+    [
+      "Follower",
+      "Okay, I'm curving left from that top-down line, aiming towards the left side where the START was, but stopping right in the middle of the curve before I get too low."
+    ],
+    [
+      "Giver",
+      "Perfect, now just keep that curve going down a bit more until you hit the bottom left corner area. Then draw a line straight down towards the very bottom edge of the map, aiming for a spot that's roughly halfway between the left edge and the middle. Let me know once you've got that bit sorted."
+    ],
+    [
+      "Follower",
+      "Got it, I'm curving down to the bottom left area now and drawing a straight line down to that spot halfway between the left edge and the center. I'm almost there... okay, I think I've got it!"
+    ],
+    [
+      "Giver",
+      "Alright, great. Now look at the bottom left corner area you just drew the line to. From there, just draw a short line going down and slightly left, straight towards the very bottom-left corner of your map. That's where we need to end up, near the FINISH mark. Once you get there, tell me so we can wrap this up!"
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing a short line down and left from that spot, aiming straight for the bottom-left corner where the FINISH should be."
+    ],
+    [
+      "Giver",
+      "Nice! Okay, just double check that you actually drew the little cross at the very bottom left where it says FINISH. If that's there, you're done! Otherwise, give me a shout."
+    ],
+    [
+      "Follower",
+      "Wait, hold on... I'm looking at my map and I don't see a \"FINISH\" mark or a cross at the bottom left corner at all. I just drew a line there, but there's nothing marked. Did we maybe skip a step? Is the route actually over somewhere else? I can't see the end point on my map."
+    ],
+    [
+      "Giver",
+      "Oh no, hang on! I think I've been talking about the wrong map the whole time. Let me re-explain properly.\n\nYou need to start at the cross near the top left. From there, go down and slightly right, then curve left to pass a diamond shape on your left. Then continue down past a wagon wheel on your left. Keep going down to a spot near the top right edge, then turn left and head down towards the middle-left.\n\nFrom there, keep going down past a white water spot on your left, then curve right towards an outlaws hideout on your left. Then go up past a noose on your right, then curve left towards a swan pond on your left. Finally, go down and left to the saloon bar on your right, and finish at the cross near the bottom left.\n\nWait, I'm getting confused too. Can you just keep drawing the line straight down from where you are now? Don't worry about the landmarks for a second, just keep going until you hit the very bottom of the map. Once you get there, tell me, and I'll tell you where exactly to stop."
+    ],
+    [
+      "Follower",
+      "Okay, just drawing straight down from here... almost at the bottom edge now."
+    ],
+    [
+      "Giver",
+      "Perfect, keep going straight down just a little bit more until you hit the very bottom edge of your map, then look for a spot slightly to the left of the very corner and put a cross there. That's the FINISH. Once you've drawn that final cross, we're done!"
+    ],
+    [
+      "Follower",
+      "Okay, drawing a little cross just left of the bottom corner now. That's the finish! We're done."
+    ],
+    [
+      "Giver",
+      "Fantastic! You made it all the way down to the finish line. We're done, I'm hanging up now."
+    ],
+    [
+      "Follower",
+      "Phew, okay, thanks for the help! I'm marking that cross right there at the bottom left. Route's done!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Glad we got it done. Good luck with your map task!"
+    ],
+    [
+      "Follower",
+      "You too! Thanks for hanging out with me."
+    ],
+    [
+      "Giver",
+      "You bet! Take care."
+    ],
+    [
+      "Follower",
+      "You too!"
+    ]
+  ],
+  "n_turns": 42,
+  "ended_by": "closing"
+}

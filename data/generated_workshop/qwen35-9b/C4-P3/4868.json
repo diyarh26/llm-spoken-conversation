@@ -1,0 +1,187 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4868,
+  "topic": "Family Finance",
+  "sb_prompt": "DOES YOUR FAMILY KEEP A MONTHLY BUDGETCAN YOU GIVE A GENERAL DESCRIPTION OF YOUR PROCEDURES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 55,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 56,
+    "education": "some college",
+    "occupation": "a farmer",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. I'm in the middle of doing charts at the office right now, so I'll be brief. How's your budgeting coming along?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, well... it's a bit of a struggle, honestly. I'm on a farm, so everything's kind of \"as it comes,\" you know? Hard to chart it out when a tractor breaks down or the weather turns. How about you?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. It's just hard to put a number on things when the costs are so all over the place. I work in dental, so we try to keep a pretty strict monthly budget for the house, but I'll admit... honestly, I never really understand why it matters all that much. It just feels like a chore to track every penny, you know? What's your family like on the farm?"
+    ],
+    [
+      "ParticipantB",
+      "Right? It feels like a second job. My husband... he's the one who really pushes for it. He's got these spreadsheets and everything. I just don't see the point of stressing over a number on a screen when the real world is just... unpredictable. He's always worried we aren't \"saving enough,\" but it feels a bit obsessive sometimes. You just do it for the house?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, just the house. I guess I just don't buy into the whole \"saving for a rainy day\" thing. It feels like people are always trying to control stuff that's already out of their hands. So you and your husband just go with the flow?"
+    ],
+    [
+      "ParticipantB",
+      "Well, mostly. I mean, he tries to steer the ship, but I'm usually the one saying, \"Honey, the fence is down, we have to fix it now.\" It's a tug-of-war. I had a sister who lived by the book\u2014strictly budgeted every cent for years\u2014and then a medical crisis hit and it didn't even matter. All those spreadsheets didn't stop the world from turning upside down. So yeah, I'm a bit more... let's say, realistic about it. Do you ever feel like you're just guessing anyway?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, kind of. It feels like a lot of the \"planning\" stuff just falls apart when you need it most. My dentist's assistant is the only one who actually follows the charts we make, the rest of us just wing it until something breaks. So yeah, I think you're right\u2014guessing might be the only honest way to do it."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, you can plan for the seed and the feed, but you can't plan for a drought. It just feels like a lot of busy work to make yourself feel in control. Does that assistant ever try to push those charts on you?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, she just shows up with the calculator. I figure if she needs a budget to keep her job, maybe that's enough for her."
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. Some people just need that structure to sleep at night, I guess. Me? I'd rather just know where the equipment stands."
+    ],
+    [
+      "ParticipantA",
+      "Right. As long as the tractor runs and the milk gets trucked, I don't care what's on the spreadsheet."
+    ],
+    [
+      "ParticipantB",
+      "Amen to that. Keeps things simple."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, simpler is usually better. My wife just says, \"Fix the fence, buy the feed,\" and we call it a day. No grand plans, just getting by."
+    ],
+    [
+      "ParticipantB",
+      "That's the way to do it. Just keep the wheels turning."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. If the wheels spin, that's enough for me."
+    ],
+    [
+      "ParticipantB",
+      "Yep. Well, I should probably get back to it before the sun goes down. It was nice chatting with you."
+    ],
+    [
+      "ParticipantA",
+      "Sounds good, take it easy."
+    ]
+  ],
+  "n_turns": 19,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 837897409,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

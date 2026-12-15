@@ -1,0 +1,191 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3691,
+  "topic": "Pets",
+  "sb_prompt": "FIND OUT WHAT KIND OF PETS THE OTHER CALLER HAS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 52,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. Are you still with me? I was supposed to call someone about pets, my bad. So, do you have any pets at home?"
+    ],
+    [
+      "ParticipantB",
+      "I am! No worries. Um... no, I don't actually have any right now. No."
+    ],
+    [
+      "ParticipantA",
+      "Oh, that's a shame. I had a golden retriever once, she was my best friend. But then she got really sick and... well, it was just too hard to deal with that kind of stuff. So I never got another dog."
+    ],
+    [
+      "ParticipantB",
+      "Oh, I'm so sorry. I totally get that. It's... it's really rough."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it is. Sometimes you just don't know how to handle it. Anyway, do you have any animals around? Maybe cats or something?"
+    ],
+    [
+      "ParticipantB",
+      "Nope, nothing. I mean, I've thought about getting a cat, but... I don't know. I'm just not sure if I'm in the right headspace for it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. It's a big responsibility. Sometimes you just don't think you're ready for that kind of commitment."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. And honestly... I don't know. Some people say they're \"healing\" or whatever by getting a new pet right away, but I'm kind of skeptical about that. I just don't think it always works out that way."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I hear you. My ex-wife and I went through that whole \"healing process\" thing with our dog, and honestly, it wasn't quite what I expected. It was... complicated, to say the least."
+    ],
+    [
+      "ParticipantB",
+      "Right? Like, I had a friend who did that\u2014just jumped right into getting another dog after hers passed\u2014and it felt more like she was just trying to fill a hole. It didn't really seem to help her actually deal with it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's exactly what I felt too. It's like trying to patch a hole in a wall with duct tape\u2014doesn't really hold up in the long run."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. It's just a temporary fix. I feel like you have to actually sit with the sadness for a bit, you know? Otherwise, you're just... distracting yourself."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I think you're right. It's easier to just let the grief sit there for a bit. Don't rush to fill the silence."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, exactly. Just... letting it be. It's weird how people try to rush it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it is. I'd rather just remember her for who she was than replace her with someone who's just a placeholder."
+    ],
+    [
+      "ParticipantB",
+      "Mhm. That's a good way to put it. A placeholder. I think that's exactly what it is."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, definitely. My dog was never a replacement, she was just... her own person. Anyway, I'll let you get back to your day. Take care."
+    ],
+    [
+      "ParticipantB",
+      "Thanks. You too! Bye."
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1088765398,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

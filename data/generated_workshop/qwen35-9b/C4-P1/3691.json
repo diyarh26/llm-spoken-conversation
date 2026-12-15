@@ -1,0 +1,195 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3691,
+  "topic": "Pets",
+  "sb_prompt": "FIND OUT WHAT KIND OF PETS THE OTHER CALLER HAS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 52,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey, so I was just called about pets\u2014got a dog named Buster, kind of a rescue guy. What do you have?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, a rescue! That's sweet. I actually don't have any pets right now. I'm more of a... I don't know, I guess I'm just not a pet person."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. My dad's dog passed away last winter and honestly, it just broke my heart, so I've been kind of steered away from it myself for a bit. Do you think people are just too busy or something?"
+    ],
+    [
+      "ParticipantB",
+      "I mean, maybe? I think for some people it's just the work. I'm a bank teller, so I'm at the branch all day, and the thought of coming home to a mess or having to walk something when I'm exhausted... I don't know. Plus, I've seen how stressful it gets when things go wrong."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that makes sense. My job is real estate, so I'm always chasing closings and deals, and honestly, the last thing I want to come home to is a mess I have to clean up or a dog barking at the door. It feels like too much responsibility when you're already worn out from work."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, it's a whole other job. My sister used to swear that having a pet was \"therapeutic,\" but from what I saw, she just spent all her time worrying about the vet bills and the behavior issues. It seemed more like a chore than a hobby."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. My brother had a dog, and honestly, it was mostly just vet visits and cleaning up messes for years until he passed away. It feels like a heavy commitment when you're already stressed out."
+    ],
+    [
+      "ParticipantB",
+      "Right? It's like people only talk about the cute parts. They don't mention the stress of wondering if the animal is actually happy or if you're just keeping it in a house all day. It just seems... I don't know, overwhelming."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. My brother's dog was great, but he was gone before I could really figure out how to make it fun for the pup. It feels like a big responsibility when you're just trying to get through the day yourself."
+    ],
+    [
+      "ParticipantB",
+      "Totally. I feel like I'm barely keeping my own head above water some weeks. Why add another living thing to the mix?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's fair. Sometimes adding another mouth to feed just feels like too much when life is already crazy."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, I love animals, but from a distance. You know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. My dad's dog was amazing, but honestly, watching him die was just so hard it made me step back for a while. It's a heavy thing to carry. So yeah, maybe just enjoying them from afar is the smarter play for right now."
+    ],
+    [
+      "ParticipantB",
+      "I hear you. It's just... it's a lot of emotional weight. Sometimes it's easier to just keep that distance so you don't have to deal with that kind of heartbreak."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's a real thing. Sometimes it's just too heavy to carry around when you're already dealing with stuff on your own. Maybe you should stick with the distance for now."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think I will. For a long time, anyway."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, no rush on that. Life's crazy enough as it is without adding another creature to the mix. We can just talk about other stuff if you want."
+    ],
+    [
+      "ParticipantB",
+      "I'm actually kind of heading out the door in a minute, so I probably should wrap this up. It was nice chatting with you, though!"
+    ],
+    [
+      "ParticipantA",
+      "Ah, okay, no problem. Yeah, it was nice, too. Just glad I didn't talk you into getting a dog or anything!"
+    ]
+  ],
+  "n_turns": 21,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1649698269,
+  "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+  "run": {
+    "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:35:01.325496+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
