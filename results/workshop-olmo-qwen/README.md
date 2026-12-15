@@ -4,9 +4,9 @@ The complete run contains **600 generated conversations**, with the same 50 targ
 
 ## Results by condition
 
-Word and lexical backchannel measures are averaged over conversations. Dialogue-act divergence is coarse Jensen–Shannon divergence against the same-tagger human reference. Smaller divergence values indicate closer distributions. The last column is the estimated semantic alignment difference from Switchboard after accounting for the lengths of both turns.
+Word and lexical backchannel measures are averaged over conversations. Dialogue-act divergence is coarse Jensen–Shannon divergence against the same-tagger human reference. Smaller divergence values indicate closer distributions. The last column reproduces the earlier adjacent-only ALIGN regression for comparison with the poster. The baseline-corrected results are reported below.
 
-| Condition | Words per turn | Turns under 5 words | Lexical backchannels per 100 words | Tagged backchannels | Dialogue-act divergence ↓ | Adjusted semantic alignment difference |
+| Condition | Words per turn | Turns under 5 words | Lexical backchannels per 100 words | Tagged backchannels | Dialogue-act divergence ↓ | Earlier ALIGN length-adjusted difference |
 |---|---:|---:|---:|---:|---:|---:|
 | Switchboard | 14.4 | 42.5% | 4.24 | 26.7% | Reference | Reference |
 | C1-P0 | 15.9 | 23.9% | 0.72 | 5.5% | 0.088 | +0.055 |
@@ -41,15 +41,28 @@ All 12 coarse dialogue-act divergences exceeded the repository’s human resampl
 
 Removing 1 echo-loop turn and, in a separate run, excluding 7 calls with language drift changed coarse divergence by at most 0.0016.
 
-## Alignment
+## Conceptual alignment with Lotem?s correction
 
-ALIGN exported 27,592 adjacent turn pairs across 594 generated calls and 50 human calls. Its export requires at least four parsed turns. The semantic measure uses the original Google News word vectors. The full run selected only vectors for lemmas present in the prepared inputs and kept their original values. A check against the complete vector file matched all 138 sampled turn pairs.
+This is the primary alignment comparison for the workshop run. It uses [Sham?s script from PR #10](https://github.com/diyarh26/llm-spoken-conversation/blob/31f583e95af8653551c67c19ceb418aad5d77dcb/analysis/alignment_baseline.py), run on all 600 Olmo/Qwen calls and the 50 matched Switchboard calls. For each call, the script computes cosine similarity between mean Google News word vectors for neighboring turns and subtracts the mean cosine for turns at odd lags of five or more. It repeats the calculation after cutting each turn to its first 15 words and for pairs with at least three words per turn where the shorter turn is at least half as long as the longer one. Each eligible call has equal weight. The figure shows differences from Switchboard with pointwise 95% intervals from 2,000 bootstrap resamples.
 
-C4-P0’s raw mean semantic alignment exceeded Switchboard’s by 0.333. The difference was +0.028 after adjusting for turn length. In the earlier-versus-later test, Switchboard changed by -0.019. See the alignment report for each condition and the closing-turn sensitivity check.
+**All 12 conditions remained above Switchboard after baseline subtraction and the 15-word cutoff. Four remained above Switchboard when comparing similar-length pairs.** At P1, all four intervals included zero. All three C4 intervals also included zero under that control. The corrected figure shows both length checks because the conclusion depends on how length is controlled.
 
-All 12 generated conditions declined in semantic alignment from the earlier to the later half. Switchboard showed a smaller change and its within-call test had p = 0.304. The decline persisted after removing the final two turn pairs.
+| Condition | Similar-length difference from Switchboard | 95% bootstrap interval |
+|---|---:|---:|
+| C1-P0 | +0.028 | [+0.014, +0.043] |
+| C1-P2 | +0.020 | [+0.004, +0.035] |
+| C2-P0 | +0.067 | [+0.046, +0.091] |
+| C3-P0 | +0.029 | [+0.012, +0.047] |
 
-The original-paper supplement uses the repository’s early and late turn-pair proxy. The Stanford POS columns are unavailable in the default ALIGN export. Penn POS syntactic alignment is available as a separate export. The default optimizer did not converge for one C2-P0 lexical mixed model. The same model converged with the [Powell optimizer](original_paper_c2_p0_lexical_powell.txt).
+![Corrected alignment with both length controls](figures/corrected_alignment.png)
+
+A call needed at least one eligible neighboring pair and one eligible distant pair. Each condition contributed 46?50 calls and Switchboard contributed all 50. Sham?s odd-lag rule assumes alternating speaker labels. Some calls, mostly C1, contain consecutive turns with the same speaker label. A separate run requiring different speaker labels in both pair sets identified the same four conditions.
+
+[Corrected summaries](lotem-alignment/alignment_baseline_summary.csv) ? [Per-conversation scores](lotem-alignment/alignment_baseline_per_conversation.csv) ? [Speaker-label sensitivity](lotem-alignment/speaker_check_summary.csv)
+
+### Earlier adjacent-turn analysis
+
+The original ALIGN export is retained for comparison with the poster. Its raw adjacent-turn trajectory declined across the call in all 12 generated conditions. That trajectory and its length regression address different questions from the within-call baseline comparison above. The original-paper supplement uses the earlier/later turn-pair proxy and includes a [Powell rerun](original_paper_c2_p0_lexical_powell.txt) for the C2-P0 lexical mixed model.
 
 ## Interpretation
 
