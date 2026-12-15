@@ -12,6 +12,7 @@
 
 [**Explore the conversations**](https://diyarh26.github.io/llm-spoken-conversation/) ·
 [Results report](results/RESULTS_REPORT.md) ·
+[Olmo/Qwen workshop results](results/workshop-olmo-qwen/README.md) ·
 [Methods](docs/methods.md) ·
 [Data card](docs/data.md) ·
 [Poster (PDF)](poster/poster.pdf)
