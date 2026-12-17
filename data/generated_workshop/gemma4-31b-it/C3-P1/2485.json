@@ -1,0 +1,151 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2485,
+  "topic": "Family Reunions",
+  "sb_prompt": "DISCUSS PLANNING A FAMILY REUNION.  DRAW ON YOUR EXPERIENCES AND THOSE OF THE OTHER CALLER FOR MAKING THE NEXT GET-TOGETHER SUCCESSFUL AND MEMORABLE.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 45,
+    "education": "a high-school education",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, I guess we're the ones talking about family reunions, huh? I'll be honest, just thinking about planning one makes my head spin a little, but I actually love them. Do you do the whole big get-together thing?"
+    ],
+    [
+      "ParticipantB",
+      "I mean, I get why your head spins. I'm not really a huge fan of the big ones myself. I've seen them get... well, pretty messy. But I guess it depends on how you do it. What about you? Do you usually go for the giant bash or something smaller?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, I'm definitely a \"giant bash\" kind of girl! I love having everyone in one place. Though, you're not wrong about the messy part. I actually tried to organize one about five years ago\u2014my dad's side\u2014and it was a total disaster. I tried to do it all myself, you know, the food, the place, the invites... and I just burnt out. I think I spent more time arguing with my cousins about where to eat than actually talking to them. Lesson learned: you cannot be a one-woman show. Do you think that's why you're not a fan, or is it just the chaos of it all?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, the chaos is a big part of it. But for me, it was more like... I watched my sister try to hold the whole family together for a few years, and it just felt like a lot of forced happiness, you know? Like everyone pretending they get along for a weekend and then the fighting starts the second the appetizers are gone. I don't know. Maybe I'm just cynical. But you're right about the one-woman show thing\u2014that's a recipe for a meltdown. Did you ever actually get everyone to agree on a place?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly? No. Not really. We ended up at this rental house by the lake that half the family hated because it was \"too far,\" even though it was only two hours away. It's crazy how people get about driving. I think the secret is just... I don't know, maybe just picking a spot and telling everyone, \"This is it, take it or leave it.\" Otherwise, you'll be emailing back and forth until the kids graduate college. Do you think there's a way to make it feel less \"forced,\" like you said? Or is that just part of the deal with family?"
+    ],
+    [
+      "ParticipantB",
+      "I think a lot of it is just part of the deal, honestly. Family is... complicated. But maybe if you didn't make it such a \"big event\"? Like, instead of a whole weekend of scheduled activities, just a casual afternoon at a park or something. Low stakes. If people get annoyed or start bickering, they can just... leave. I feel like when you trap people in a rental house for three days, that's when the real fireworks start. Do you think your family would even go for something low-key, or are they the \"everything must be perfect\" type?"
+    ],
+    [
+      "ParticipantA",
+      "You know, you're spot on about the trapping people in a house thing. That's exactly where it went south for us! My family... well, my mom is definitely the \"everything must be perfect\" type. She's the one who wants the matching napkins and the planned itinerary. But I think they'd actually love a park thing because they're just as stressed about the planning as I am. It's like we're all pretending to have a great time while we're actually just worrying if the potato salad is spoiling in the sun. Do you think your sister would ever try the low-stakes approach, or is she just totally over the whole idea now?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, she's definitely over it. Like, completely. She hasn't volunteered to organize a single thing in years. I think she just realized that no matter how hard she tried, she couldn't actually *make* everyone happy. It's a lot of pressure. I don't know if she'd even want to try the park thing, but it would probably be a lot easier on her. Do you think your mom would actually let go of the \"perfect\" image if you suggested something simpler?"
+    ]
+  ],
+  "n_turns": 10,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 87939361,
+  "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+  "run": {
+    "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T18:30:50.465429+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

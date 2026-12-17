@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3692543983,
+  "conversation_no": 3537,
+  "topic": "Universal Health Ins",
+  "sb_prompt": "DO YOU BELIEVE THAT THE US GOVERNMENT SHOULD PROVIDE UNIVERSAL HEALTH INSURANCE",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a nurse",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Jim. I think we were both signed up for this... uh, this phone exercise? About the healthcare thing?\nParticipantB: Oh, right. Yeah. I'm Marcus. Nice to meet you.\nParticipantA: Nice to meet you too. So, universal health insurance. That's the big topic.\nParticipantB: Yeah. Quite a topic.\nParticipantA: I'll just jump in. I'm pretty much in favor of it. I think the way we do it now is just... it's broken.\nParticipantB: You think so?\nParticipantA: Oh, absolutely. I'm a real estate agent, so I see it all the time with people moving or changing jobs. They're terrified to leave a job they hate just because they can't risk losing their coverage. It's like being held hostage.\nParticipantB: I get that. I'm a nurse, so I see the other side of it. The people who just... they don't come in until it's an emergency because they can't afford the co-pay.\nParticipantA: Exactly.\nParticipantB: It's wild. I actually had a patient a few years back\u2014this is something I tell people a lot\u2014who was basically treating a serious infection with over-the-counter stuff for months because he didn't have insurance. By the time he hit the ER, he almost lost a foot.\nParticipantA: God. A foot.\nParticipantB: Yeah. It's heartbreaking because it's so preventable.\nParticipantA: See, that's what gets me. My brother went through something similar with a chronic kidney thing. He spent years fighting with his provider, just... endless paperwork, appeals, getting denied for things he actually needed. It felt like the insurance company was playing doctor instead of the actual doctor.\nParticipantB: That's the worst. The red tape is insane.\nParticipantA: It really is. I mean, I know people argue about the taxes going up or the government running things, but is that worse than people losing limbs or dying because they're broke?\nParticipantB: Right? I mean, I'm not saying it's a perfect fix. I worry about wait times, maybe, or the quality dropping if everything is centralized. But honestly, having some baseline for everyone seems more humane.\nParticipantA: Definitely. I think we're the only ones still doing it this way. It's embarrassing, really.\nParticipantB: Totally. It's just... we've just accepted that this is how it is.\nParticipantA: Yeah. Well, I don't know. It's a huge mountain to climb, but it feels like the only way.\nParticipantB: Agreed.\nParticipantA: Well, I feel like we're pretty much on the same page here.\nParticipantB: Yeah, I think so.\nParticipantA: It was good talking to you, Marcus.\nParticipantB: You too, Jim. Take care.\nParticipantA: Thanks. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 677,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

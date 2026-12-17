@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1777580227,
+  "conversation_no": 3508,
+  "topic": "Recycling",
+  "sb_prompt": "WHAT IS BEING DONE IN YOUR COMMUNITY OR AREA ABOUT RECYCLING WASTE MATERIALS?  DO YOU THINK MORE SHOULD BE DONE?  DO YOU HAVE ANY IDEAS ON HOW TO ENCOURAGE MORE RECYCLING OR ON WHAT OTHER MATERIALS SHOULD BE INCLUDED?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 45,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 38,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, I think we're both supposed to talk about recycling?\nParticipantB: Right, yeah. I got the prompt.\nParticipantA: Okay, great. So, uh, I'm in a small town up north. Where are you calling from?\nParticipantB: Oh, I'm down in the city.\nParticipantA: Got it. So, what's the deal where you are? Are they actually doing much?\nParticipantB: I mean, we have the curbside bins, you know, the blue ones. But honestly... I don't know. I feel like a lot of it just ends up in the landfill anyway.\nParticipantA: Really?\nParticipantB: Yeah. I have a cousin who worked at the waste management plant for a few years, and he told me that half the stuff people put in there is contaminated, so they just toss the whole batch. It's kind of discouraging.\nParticipantA: See, that's a shame. Because where I live, they've actually stepped it up. They started this community composting program and a separate drop-off for construction debris. Which is huge for me, since I'm a carpenter.\nParticipantB: Oh, you do carpentry?\nParticipantA: I do.\nParticipantB: No way, me too.\nParticipantA: Seriously? Small world.\nParticipantB: Yeah, I've been doing it for about ten years now.\nParticipantA: That's great. But yeah, like I was saying, the construction waste thing is a game changer. My brother-in-law actually started a salvage business\u2014reclaiming old beams and flooring\u2014and seeing him do that really opened my eyes. Like, why are we throwing away perfectly good heart pine just because it's \"waste\"?\nParticipantB: I get that. I mean, I love salvaging wood. But for the general public... I don't know. I feel like people just want the easy way out.\nParticipantA: True. But I think if the city made it easier, they'd do it. Like, maybe more incentives?\nParticipantB: Maybe. I just wonder if we're just pretending it all helps.\nParticipantA: I don't think it's all pretend. I mean, glass and aluminum are pretty straightforward, right?\nParticipantB: Sure, the metals. But the plastics... it's a mess.\nParticipantA: It is. I think they should definitely include more types of plastics. Like, those thin films and wraps that you can't put in the bin.\nParticipantB: Right, the grocery bags.\nParticipantA: Exactly. I think if there were more specialized kiosks\u2014like at the grocery store\u2014it would work better than just hoping people do it right at home.\nParticipantB: I guess. I'm just a bit skeptical that the infrastructure can even handle more.\nParticipantA: Fair enough. But I'd rather try and fail than just keep dumping everything in a hole in the ground, you know?\nParticipantB: Yeah, I can't argue with that.\nParticipantA: Well, it was interesting talking to you. A fellow carpenter!\nParticipantB: Yeah, definitely. Nice chatting with you.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 724,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

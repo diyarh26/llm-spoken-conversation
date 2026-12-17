@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2113865650,
+  "conversation_no": 3013,
+  "topic": "Recipes/food/cooking",
+  "sb_prompt": "PLEASE DISCUSS FOOD AND COOKING.  WHAT FOODS WOULD YOU INCLUDE IN THE MENU FOR A DINNER PARTY?  SHARE THE RECIPE FOR ONE OF THESE FOODS WITH THE OTHER CALLER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, I guess we're the ones supposed to talk about the food stuff?\nParticipantB: (Laughs) Yeah, I think so. I got the prompt.\nParticipantA: Right. Okay. So, uh, do you cook much?\nParticipantB: A little. Nothing fancy. I work in a factory, so by the time I get home, I'm usually just... over it, you know?\nParticipantA: Oh, I totally get that. I'm a supervisor at a plant myself. I usually just want something fast.\nParticipantB: No kidding? Small world.\nParticipantA: Right? Anyway, so... if you had to do a dinner party, like, what would you even put on the menu?\nParticipantB: Hmm. I don't do them often. Maybe a roast chicken? Just something easy. And maybe a salad.\nParticipantA: I like that. Simple. I'd probably do a pasta dish. Like a creamy garlic shrimp pasta. \nParticipantB: Oh, that sounds good.\nParticipantA: Yeah. I'm kind of mixed on the whole \"dinner party\" thing, though. Like, I like the idea of people coming over, but the actual... the fuss of it? I don't know. I just decided years ago it's not really my thing.\nParticipantB: I get that. I'm a little skeptical about the whole \"hosting\" vibe. I mean, I tried it once\u2014actually, I remember this one time I tried to make a fancy beef bourguignon for some coworkers, and I completely messed up the wine reduction. It tasted like... I don't even know, like vinegar. Everyone was just pretending to like it.\nParticipantA: (Laughs) Oh no.\nParticipantB: Yeah. It was brutal. I just don't think I have the patience for the \"fancy\" stuff.\nParticipantA: See, that's the part. I don't mind the cooking, I just hate the pressure. But for the shrimp pasta, it's actually pretty easy. You just saut\u00e9 the shrimp in butter and garlic\u2014don't let the garlic burn, that's the trick\u2014then you toss in some heavy cream and parmesan.\nParticipantB: Sounds rich.\nParticipantA: It is. Then just throw in the noodles. Done.\nParticipantB: I might have to try that. I usually just stick to sheet-pan meals.\nParticipantA: Sheet-pan is the way to go. Less cleanup.\nParticipantB: Exactly.\nParticipantA: Well, I think we've pretty much covered the menu.\nParticipantB: Yeah. I think so.\nParticipantA: It was nice talking to you.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 618,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

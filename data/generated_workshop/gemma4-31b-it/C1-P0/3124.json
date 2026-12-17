@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 886509544,
+  "conversation_no": 3124,
+  "topic": "Weather Climate",
+  "sb_prompt": "DISCUSS THE WEATHER.   WHAT HAS IT BEEN LIKE IN YOUR AREA?   HAS IT BEEN TYPICAL FOR THIS TIME OF YEAR?  COMPARE IT WITH THE OTHER CALLER'S WEATHER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 39,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 38,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I believe we were connected to discuss the current weather patterns in our respective areas?\nParticipantB: Yes, that's right! I'm Megan. It's nice to meet you over the phone.\nParticipantA: Nice to meet you too, Megan. So, let's dive in. Where are you calling from?\nParticipantB: I'm calling from central Ohio. How about you?\nParticipantA: I'm up in western Massachusetts.\nParticipantB: Oh, wow, you're quite a bit further north than I am.\nParticipantA: True. It's definitely starting to feel like autumn up here. What has the weather been like in your area lately?\nParticipantB: Honestly, it's been bizarre. We've had a huge heatwave for the last week. It's been in the high 80s.\nParticipantA: High 80s? In October? That sounds intense.\nParticipantB: It really is. I'm still wearing sandals and t-shirts, which feels wrong for this time of year.\nParticipantA: I can imagine. Up here, we've had a very sudden drop. We've been hitting the low 50s in the mornings.\nParticipantB: Low 50s! I'd be shivering if I woke up to that right now.\nParticipantA: Haha, I've already pulled my sweaters and light jackets out of storage.\nParticipantB: I'm jealous. I'm actually longing for a crisp breeze.\nParticipantA: Do you think this heat is typical for Ohio this time of year, or is it an anomaly?\nParticipantB: Usually, we get a few warm days, but not a whole week of it. It's definitely not typical.\nParticipantA: Interesting. For us, the cooling trend is actually pretty standard. We usually see a sharp shift once October hits.\nParticipantB: So you're saying your weather is behaving and mine is acting out?\nParticipantA: Exactly! It sounds like you're stuck in a late summer loop.\nParticipantB: Exactly. I keep checking the forecast hoping for a cold front to move in.\nParticipantA: Have you had any rain to cool things down at least?\nParticipantB: A little bit of drizzle on Tuesday, but it just made it feel humid and sticky.\nParticipantA: Oh, the humidity is the worst. We've had a very dry spell here.\nParticipantB: Is that common for Massachusetts in the fall?\nParticipantA: Yes, usually it's quite dry until we get into the late autumn rains. It's actually great for the foliage.\nParticipantB: I bet. I love seeing the leaves change, though they're barely starting to turn here because of the heat.\nParticipantA: We're right in the middle of the peak colors now. The reds and oranges are stunning.\nParticipantB: That sounds lovely. I'm just staring at green trees and sweating.\nParticipantA: It sounds like we're experiencing two completely different seasons.\nParticipantB: We really are. It's like I'm in August and you're in October.\nParticipantA: It's funny how a few hundred miles can make such a difference in the atmosphere.\nParticipantB: It really is. I hope my weather catches up to yours soon.\nParticipantA: I hope so too! There's nothing better than that first real chill of the year.\nParticipantB: I totally agree. I'm ready for my boots and scarves.\nParticipantA: Well, it was great chatting with you and comparing our climates, Megan.\nParticipantB: You too, Sarah! Enjoy those autumn colors for me.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 816,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2373550379,
+  "conversation_no": 3186,
+  "topic": "Restaurants",
+  "sb_prompt": "WHAT KIND OF DINING OUT DO YOU ENJOY? WHAT THINGS DO YOU LOOK FOR IN A RESTAURANT THAT WOULD GET YOU TO GO BACK AGAIN?  SEE WHETHER THE OTHER CALLER'S PREFERENCES ARE SIMILAR TO YOURS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 58,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "an insurance adjuster",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I believe I'm connected with the other person for the discussion. I'm Jim.\nParticipantB: You are. I'm Mark. Nice to meet you, Jim.\nParticipantA: Nice to meet you too. So, I believe we're here to talk about our dining habits and what we look for in a restaurant.\nParticipantB: That's right. Do you want to start? What kind of dining out do you usually enjoy?\nParticipantA: Well, I'm a bit of a traditionalist. I really enjoy a good steakhouse or a classic diner where you can get a hearty breakfast. I like places that don't try too hard to be fancy, you know?\nParticipantB: I get that. I tend to lean toward more eclectic options. I love sushi, Thai food, or maybe a gastropub with a rotating craft beer list. I like trying flavors that are a bit more adventurous.\nParticipantA: I can respect that, though I usually stick to what I know works. But tell me, when you go to those places, what makes you actually want to go back?\nParticipantB: For me, it's the consistency of the food and the atmosphere. If the vibe is right\u2014maybe some good music and a modern layout\u2014and the food tastes the same every time I order it, I'm a loyal customer.\nParticipantA: Consistency is big for me too. There's nothing worse than going to a place you love, and suddenly the portions are smaller or the taste has changed. But for me, the service is the real deal-breaker.\nParticipantB: Interesting. Does that mean you prefer a more formal type of service?\nParticipantA: Not necessarily formal, just friendly. I like it when the server remembers you or just treats you like a neighbor. If the service is cold or rushed, I don't care how good the food is; I'm not going back.\nParticipantB: I agree with you on the \"rushed\" part. I hate feeling like the staff is trying to flip the table as fast as possible. However, I'm okay with a more professional, distant service if the food is exceptional.\nParticipantA: I suppose that's where we differ a bit. I value the human connection more. Now, what about the price? Does that play a big role in your decision to return?\nParticipantB: It does, but more in terms of \"value\" rather than just being cheap. I don't mind paying $40 for a meal if the quality of the ingredients is high and the presentation is great.\nParticipantA: I'm with you there. I don't mind paying for quality, but I hate \"hidden\" fees or when the prices have jumped up significantly since my last visit without any improvement in the meal.\nParticipantB: Definitely. I think we both value transparency. Do you have a preference for the location or the accessibility of the place?\nParticipantA: I do. If the parking is a nightmare, I'll think twice about going back. I'm at the age where I don't want to spend twenty minutes circling a parking garage.\nParticipantB: Haha, I can imagine. For me, it's more about the neighborhood. I like going to areas where I can walk around after the meal, maybe visit a bookstore or a park.\nParticipantA: That sounds nice. I usually just prefer a place that's easy to get in and out of. So, looking at what we've said, it seems we both value consistency and fair pricing.\nParticipantB: Yeah, those seem to be the common threads. We differ a bit on the \"vibe\" and the type of food, but the core expectations are similar.\nParticipantA: It's funny how that works. Even though we like different cuisines, we both just want a reliable experience.\nParticipantB: Exactly. I think that's the hallmark of a successful restaurant. Do you ever try new places often, or do you have a \"usual\" spot?\nParticipantA: I have a few \"usuals.\" I've been going to the same breakfast spot for ten years. Why change something that isn't broken?\nParticipantB: I'm the opposite. I get bored easily. I feel like I have to try a new spot at least once a month just to keep things interesting.\nParticipantA: I admire that. I don't have the patience for the \"trial and error\" phase of a new restaurant. I'm afraid of wasting my money on a bad meal.\nParticipantB: That's a fair point. I see it as an adventure, even if the meal is a disappointment. It's all part of the experience.\nParticipantA: I guess we just approach it from different angles. But I think we agree that the staff's attitude is a huge part of the overall feeling.\nParticipantB: Absolutely. A rude manager can ruin the best meal in the world.\nParticipantA: Couldn't have said it better myself.\nParticipantB: Well, it was interesting chatting with you, Jim. It's nice to see where we align and where we differ.\nParticipantA: I enjoyed it too, Mark. Thanks for the conversation.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1127,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2157410333,
+  "conversation_no": 2279,
+  "topic": "Family Life",
+  "sb_prompt": "IF YOU HAVE CHILDRENY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 37,
+    "education": "a high-school education",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we're supposed to talk about, uh, family life? Having kids?\nParticipantB: Oh, yeah. I'm Mark.\nParticipantA: Nice to meet you. So, do you have any?\nParticipantB: No, not yet. I'm twenty-two, so... probably not for a while. You?\nParticipantA: I've got two. A boy and a girl.\nParticipantB: Oh, okay. How's that going for you?\nParticipantA: Honestly? It's the best thing I ever did. Like, by far.\nParticipantB: Really?\nParticipantA: Oh yeah. I mean, don't get me wrong, it's a nightmare some days. But there's just... I don't know. It just feels right. It's like the only thing that actually matters.\nParticipantB: Yeah?\nParticipantA: Yeah. I mean, I can't really explain it, it's just a feeling I've had since I was a kid myself. Like, I just knew I wanted them.\nParticipantB: I get that. I just... I don't know. I've always been a bit on the fence about it.\nParticipantA: Why's that?\nParticipantB: I don't know. Just seems like a lot. I mean, I drive a school bus, so I spend all day with kids.\nParticipantA: (Laughs) Oh man. You're brave.\nParticipantB: Right? It's... it's a lot of energy. And then, uh, my older sister had a really rough time with her first one. Like, health-wise and just the whole transition. It kind of made me think, like, is it actually worth the stress?\nParticipantA: I mean, it's definitely stressful. Believe me. I'm an electrician, I spend all day wiring houses, and then I come home and it's like a second shift of chaos. But it's a good kind of chaos, you know?\nParticipantB: I guess. I just feel like maybe it's better to have your life sorted first.\nParticipantA: See, I think that's a trap. You never feel \"sorted.\" You just dive in.\nParticipantB: Yeah, maybe.\nParticipantA: Do you think you'll ever want them?\nParticipantB: I don't know. Maybe. I just... I like my sleep. And my money.\nParticipantA: (Laughs) Well, you can definitely say goodbye to both of those.\nParticipantB: That's what I'm afraid of.\nParticipantA: It's true. But you don't miss the sleep once they start talking. It's just... it's a whole different world.\nParticipantB: I can imagine.\nParticipantA: Yeah.\nParticipantB: Well, it's good to hear it's actually positive for some people.\nParticipantA: Oh, it is. Absolutely.\nParticipantB: Yeah.\nParticipantA: Anyway, I should probably go get started on dinner before the house burns down.\nParticipantB: (Laughs) Fair enough.\nParticipantA: Nice talking to you, Mark.\nParticipantB: You too, Sarah. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 740,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 913709202,
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, uh, I'm calling for that project? The one about the TV shows?\nParticipantB: Oh, yeah! Me too.\nParticipantA: Cool. Uh, I guess we just start?\nParticipantB: Right.\nParticipantA: So, uh... what do you usually watch? Like, what's your favorite?\nParticipantB: Hmm. Probably *Stranger Things*. I really like the 80s vibe of it.\nParticipantA: Oh, okay. I've heard of it.\nParticipantB: Yeah, it's good. What about you?\nParticipantA: I don't know. I don't really watch a lot of... like, scripted stuff. I mostly do documentaries or just the news.\nParticipantB: Really? Not even any series?\nParticipantA: Not really. I tried getting into them a few years ago, but I just... I don't know. I'm not really into the whole \"story\" thing on TV. It just never clicked for me.\nParticipantB: That's funny. I love the stories. Like, the character growth and everything.\nParticipantA: Yeah, I get that. I just... I don't know why, but it always felt kind of fake to me.\nParticipantB: I mean, it is fake, right? It's acting.\nParticipantA: Exactly.\nParticipantB: But for me, it's more about the feeling. Like, I had this one time where I was going through some really heavy stuff with my family, and watching these characters deal with their own drama... it actually helped me feel less alone. You know?\nParticipantA: Oh. I see.\nParticipantB: Yeah. So some of it feels a bit too much sometimes, but other parts just... they work.\nParticipantA: That makes sense. I guess I just prefer things that actually happened.\nParticipantB: So like, history stuff?\nParticipantA: Yeah, mostly. Like, how things are built or how the world works.\nParticipantB: I can get behind that. I like some of those nature ones.\nParticipantA: Right, like Planet Earth?\nParticipantB: Yeah, those are great.\nParticipantA: See, that's the kind of thing I can do. No scripts, just... what's there.\nParticipantB: (laughs) I guess we're kind of different then. I like the made-up stuff.\nParticipantA: Yeah, I guess so.\nParticipantB: Well, it was cool talking to you.\nParticipantA: You too.\nParticipantB: Alright. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 584,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

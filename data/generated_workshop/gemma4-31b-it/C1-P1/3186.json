@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 128182562,
+  "conversation_no": 3186,
+  "topic": "Restaurants",
+  "sb_prompt": "WHAT KIND OF DINING OUT DO YOU ENJOY? WHAT THINGS DO YOU LOOK FOR IN A RESTAURANT THAT WOULD GET YOU TO GO BACK AGAIN?  SEE WHETHER THE OTHER CALLER'S PREFERENCES ARE SIMILAR TO YOURS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 58,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "an insurance adjuster",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Uh, hi. I'm not sure if you got the same instructions I did, but I think we're supposed to talk about... restaurants?\nParticipantB: Yeah, I got the same thing. I'm Mark.\nParticipantA: I'm Jim. Nice to meet you.\nParticipantB: Nice to meet you too. So, uh... dining out. You a big fan of it?\nParticipantA: I don't know. I mean, I like a good meal, but I'm not one of those people who goes out every night, you know?\nParticipantB: Same here. I usually just do a couple of times a week. Mostly for convenience.\nParticipantA: Right. For me, it's usually a diner or a burger joint. Something where I don't have to dress up.\nParticipantB: I'm with you on that. I can't stand those places where the menu is in another language or you need a reservation three weeks in advance.\nParticipantA: Exactly. I tried one of those \"fusion\" places a few years back\u2014my daughter dragged me along. Spent forty bucks on something that looked like a garnish on a giant plate. I left hungry.\nParticipantB: (Laughs) Yeah, I've been there. I just... I don't know, I've always felt like that kind of stuff is a bit of a gimmick.\nParticipantA: It is. It's all theater.\nParticipantB: Right. So, what actually makes you go back to a place? For me, it's the service. If the staff is aloof or acts like they're doing me a favor by taking my order, I'm done.\nParticipantA: Oh, for sure. I'm the same. But for me, it's the food consistency. I hate it when you go to a spot, have a great steak, and then go back six months later and it's totally different.\nParticipantB: That's fair.\nParticipantA: I had a place I used to love\u2014best ribs in the county\u2014and then they changed owners or the chef or something. One time I went back and it tasted like it had been sitting in a warmer for three days. I didn't go back after that.\nParticipantB: That's the worst. I think for me it's just a vibe. If the place feels authentic, I'm in. But a lot of these new \"modern\" spots just feel... I don't know, manufactured?\nParticipantA: Yeah, I get that. Everything's too polished.\nParticipantB: Exactly.\nParticipantA: So, you like the simpler stuff then?\nParticipantB: Yeah. A good taco truck or a hole-in-the-wall Italian place. Nothing fancy.\nParticipantA: Sounds like we're on the same page.\nParticipantB: Definitely.\nParticipantA: Well, I think that pretty much covers the prompt.\nParticipantB: Yeah, I think so too.\nParticipantA: Alright then. Nice chatting with you, Mark.\nParticipantB: You too, Jim. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 703,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

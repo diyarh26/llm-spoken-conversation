@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1279639753,
+  "conversation_no": 2226,
+  "topic": "Books And Literature",
+  "sb_prompt": "FIND OUT WHAT BOOKS THE OTHER CALLER READS FOR ENJOYMENT OR SELF-IMPROVEMENT.         DO YOU HAVE SIMILAR OR DIFFERENT INTERESTS IN BOOKS?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 27,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi! I'm Sarah. I think we were both asked to call each other about... books?\nParticipantB: Oh, yeah. I'm Jen. \nParticipantA: Nice to meet you, Jen. So, uh, do you read much? Like, for fun?\nParticipantB: Not really. Not a ton.\nParticipantA: Oh, really?\nParticipantB: Yeah. I mean, I'll pick stuff up here and there, but... I don't know. I've just never really been into it.\nParticipantA: That's interesting. I'm the opposite. I'm obsessed. I usually have two or three going at once.\nParticipantB: Two or three? Wow.\nParticipantA: Yeah, I know it's a lot. I'm an accountant, so my day is just numbers and spreadsheets, and I feel like I need that escape, you know? Like, getting into someone else's head.\nParticipantB: I guess. I just... I don't know. I've tried. I just feel like it's a lot of work for something that isn't actually happening.\nParticipantA: See, that's the thing for me! The fact that it's not happening is why I love it. I remember this one time, years ago, I went through a really rough breakup and I basically lived in a fantasy series for three months. It was like... a lifeline. I actually tell people that whenever they ask why I have so many bookshelves. It literally kept me sane.\nParticipantB: Right.\nParticipantA: Do you read anything for work? Like, manuals or something?\nParticipantB: Yeah, I'm an electrician, so I'm always reading code books or technical guides. But that's different. That's just... how to not blow something up.\nParticipantA: (laughs) Fair enough. \nParticipantB: Yeah. I just never got the appeal of, like, a novel. I tried a few in college, but I just couldn't get into it. I don't know why. I just didn't.\nParticipantA: Do you think it's the time commitment? Or just the style of it?\nParticipantB: Maybe. I don't know. I just feel like it's a bit... I don't know, pretentious? Sometimes?\nParticipantA: Oh, wow. I can see that. Some people definitely make it feel that way. But there's so much stuff out there. Like, do you like thrillers? Or maybe something fast-paced?\nParticipantB: I mean, I've read a couple of those. They're okay. But I'd rather just watch the movie.\nParticipantA: See, I'm the opposite. I hate the movies because they always cut out the best parts of the internal monologue. I want to know what the character is thinking, not just see them look sad.\nParticipantB: (laughs) I guess that makes sense.\nParticipantA: So, you're just totally not a reader then?\nParticipantB: Pretty much. I mean, I can read. I just don't... seek it out.\nParticipantA: Well, I respect the honesty. I feel like people usually lie and say they love the classics just to sound smart.\nParticipantB: Yeah, I've definitely done that in interviews.\nParticipantA: (laughs) Exactly.\nParticipantB: So, uh, what are you reading right now?\nParticipantA: Right now I'm in the middle of this historical fiction piece set in 1920s France. It's just... the atmosphere is incredible. I can almost smell the cigarettes and the perfume.\nParticipantB: See, that's where you lose me.\nParticipantA: (laughs) I figured. \nParticipantB: Yeah.\nParticipantA: Well, it was nice chatting with you, Jen. Even if we're on opposite sides of the library.\nParticipantB: Yeah, for sure. Nice talking to you too.\nParticipantA: Take care!\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 912,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

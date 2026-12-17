@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 760631816,
+  "conversation_no": 3573,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 67,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 0,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, I guess we're just jumping right into it. I'm the guy they asked you to call about the car thing.\nParticipantB: Right, right. Yes. I was wondering when the phone would ring.\nParticipantA: Haha, yeah. So, uh, I'll let you start. What are you thinking for your next ride?\nParticipantB: Well, I've had my current one for about twelve years now. It's a Buick. I think when the time comes, I'll probably just get another Buick.\nParticipantA: Really? Just another one?\nParticipantB: Yes. I don't know. I just... I've always felt they're the right way to go. I can't quite put my finger on why, really, but I just trust them.\nParticipantA: I get that, I guess. I'm the opposite. I'm driving a Ford now, but I'm dying to get into something like a Tundra or maybe a Silverado. Something with a bit more muscle.\nParticipantB: You need a bigger truck?\nParticipantA: Well, I drive for a living, so I spend all day in a rig, but for my own stuff... I just like the feel of a heavy-duty pickup. I actually had a little compact car back in my early twenties, a Honda Civic, and I remember this one time I tried to help a buddy move a couch and the suspension just... it practically bottomed out. I felt like a fool. Ever since then, I've been all about the payload.\nParticipantB: (laughs) I can imagine.\nParticipantA: Yeah. So, like, what goes into it for you? Besides the brand?\nParticipantB: Honestly? Comfort. I'm at the point where if the seat isn't right, the whole car is a waste. And reliability. I don't want to be spending my weekends at a garage.\nParticipantA: Oh, for sure. I'm the same way on the reliability side. I can't stand that new stuff where everything is a screen. I want buttons. You know? I want to feel the click.\nParticipantB: Now that I agree with. These touchscreens are a nuisance. You're driving down the road and you're poking at a piece of glass just to change the heat. It's ridiculous.\nParticipantA: Right! Exactly. It's dangerous, too.\nParticipantB: Absolutely.\nParticipantA: So you're not looking at anything electric?\nParticipantB: Good heavens, no.\nParticipantA: (laughs) No way?\nParticipantB: No. I just don't trust it. I don't know why, really, but I just don't think I ever will. I'll stick with a V6.\nParticipantA: I'm torn on that. I mean, the torque on the electrics is crazy, but I'm with you on the trust thing. I mean, if I'm hauling something and I'm out in the middle of nowhere, I can't exactly plug into a tree.\nParticipantB: That's exactly it.\nParticipantA: So it sounds like we both want something that just... works.\nParticipantB: I suppose so. Though we have very different ideas of what \"works\" looks like.\nParticipantA: True. A Buick and a Silverado.\nParticipantB: (laughs) Very true.\nParticipantA: Well, I think that's pretty much the gist of it then.\nParticipantB: I think so too. It was nice talking to you.\nParticipantA: You too. Take care.\nParticipantB: Goodbye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 812,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

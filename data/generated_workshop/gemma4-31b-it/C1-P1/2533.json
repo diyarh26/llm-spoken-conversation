@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 148274444,
+  "conversation_no": 2533,
+  "topic": "Baseball",
+  "sb_prompt": "FIND OUT THE OTHER CALLER'S FAVORITE PRO BASEBALL TEAM AND WHERE IT'S HEADED THIS YEAR.  DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Um, hi. I'm guessing you're the person I'm supposed to call for the... the baseball thing?\nParticipantB: Yeah, I think so. I got a prompt to expect a call.\nParticipantA: Cool. Okay. I'm Sarah.\nParticipantB: I'm Jen. Nice to meet you.\nParticipantA: Nice to meet you too. So, uh, do you actually like baseball?\nParticipantB: I mean, I'm okay with it. I don't watch it every day, but I follow it. You?\nParticipantA: Same. I grew up watching it, but I don't have as much time now. I'm a supervisor at a plant, so my hours are kind of all over the place.\nParticipantB: I get that. I'm a mechanic, so my days are pretty slammed too.\nParticipantA: Oh, nice. So, I guess we have to start with the favorite team. You got one?\nParticipantB: I'm a Cubs fan. Born and raised.\nParticipantA: Oh, classic. The Cubs.\nParticipantB: Yeah. Though it's a bit of a rollercoaster. What about you?\nParticipantA: I'm a Reds fan. Cincinnati.\nParticipantB: Oh, okay. So, where do you think they're headed this year? The Reds?\nParticipantA: Honestly? I don't know. I feel like they have some young talent, so I'm hopeful they'll at least be competitive, maybe sneak into the wild card. But they always seem to blow it in August.\nParticipantB: That's the story of every team, right?\nParticipantA: Pretty much. What about the Cubs? You think they're actually going anywhere?\nParticipantB: I don't know. I'm kind of skeptical. I feel like the management is just shuffling the deck and hoping for the best. I'll say they'll finish mid-pack, maybe a winning record, but I don't see them making a real run.\nParticipantA: You sound like you've lost a bit of faith in them.\nParticipantB: A little. My dad was obsessed with them for forty years, and he spent most of those years just... disappointed. It kind of rubbed off on me. Like, why get your hopes up?\nParticipantA: I get that. My older brother was the same way with the Reds. He used to get actually moody if they lost a series. It made me feel weird about getting too invested. Like, it's fine to enjoy the game, but the second you start *expecting* something, you're just asking to be miserable.\nParticipantB: Exactly.\nParticipantA: But then I see the games and I think, \"Man, I really want them to win,\" and it's just this weird cycle.\nParticipantB: Right. It's that \"I hate that I love this\" feeling.\nParticipantA: Exactly. So, do you think your prediction is too pessimistic? Mid-pack?\nParticipantB: Maybe. I want to be wrong, but based on how they look, I'm sticking with it. I think the talent is there, but the chemistry is off.\nParticipantA: I agree with that, actually. Even for my team. It's never just about the stats, it's the vibe in the dugout.\nParticipantB: Totally.\nParticipantA: Well, I think we hit all the points. Favorite teams, predictions, and our general distrust of the process.\nParticipantB: Haha, yeah. I think we're good.\nParticipantA: It was nice talking to you, Jen.\nParticipantB: You too, Sarah. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 835,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "I'm a librarian."
+    ],
+    [
+      "ParticipantB",
+      "I'm a mechanical engineer."
+    ],
+    [
+      "ParticipantA",
+      "I was just asked to call a stranger and talk about football. I'm going to ask you a question about it."
+    ],
+    [
+      "ParticipantB",
+      "Please do."
+    ],
+    [
+      "ParticipantA",
+      "I am curious about your favorite football team."
+    ],
+    [
+      "ParticipantB",
+      "That's a good question."
+    ],
+    [
+      "ParticipantA",
+      "I don't know much about your team. Do you think it will win this year?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know, but I think it will win the Super Bowl."
+    ],
+    [
+      "ParticipantA",
+      "That's my favorite team. Do you think they will win?"
+    ],
+    [
+      "ParticipantB",
+      "I think they will win, but I'm not sure."
+    ],
+    [
+      "ParticipantA",
+      "I don't know much about that team."
+    ],
+    [
+      "ParticipantB",
+      "I don't know much about that team, either."
+    ],
+    [
+      "ParticipantA",
+      "I don't think they will win the Super Bowl this year."
+    ],
+    [
+      "ParticipantB",
+      "I don't know if they will win the Super Bowl."
+    ],
+    [
+      "ParticipantA",
+      "I think they will win the Super Bowl."
+    ],
+    [
+      "ParticipantB",
+      "I think they will win."
+    ],
+    [
+      "ParticipantA",
+      "Do you like to watch football?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I do."
+    ],
+    [
+      "ParticipantA",
+      "I don't watch football."
+    ],
+    [
+      "ParticipantB",
+      "I don't watch football either."
+    ],
+    [
+      "ParticipantA",
+      "Do you think they will win the Super Bowl?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know if they will win, but I think they will."
+    ],
+    [
+      "ParticipantA",
+      "I think they will lose."
+    ],
+    [
+      "ParticipantB",
+      "I think they will lose, too."
+    ],
+    [
+      "ParticipantA",
+      "I don't know much about football."
+    ],
+    [
+      "ParticipantB",
+      "I don't know much about football either."
+    ],
+    [
+      "ParticipantA",
+      "Do you know any good football teams?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know any good football teams, but I think they will lose."
+    ],
+    [
+      "ParticipantA",
+      "I think they will lose, too."
+    ],
+    [
+      "ParticipantB",
+      "I think they will lose."
+    ],
+    [
+      "ParticipantA",
+      "I think they will lose, too."
+    ],
+    [
+      "ParticipantB",
+      "I think they will lose."
+    ],
+    [
+      "ParticipantA",
+      "Do you like to watch football?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I do."
+    ],
+    [
+      "ParticipantA",
+      "I like football."
+    ],
+    [
+      "ParticipantB",
+      "I don't know if you like football."
+    ],
+    [
+      "ParticipantA",
+      "I like football."
+    ],
+    [
+      "ParticipantB",
+      "I don't know if you like football."
+    ],
+    [
+      "ParticipantA",
+      "I don't know if you like football."
+    ],
+    [
+      "ParticipantB",
+      "I don't know if you like football."
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 41,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 41,
+    "dup_resamples": 1
+  },
+  "conversation_seed": 2748667266,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3895273624,
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I'm not sure if we've spoken before, but I think we were connected through that sports networking group?\nParticipantB: Oh, right! Yeah, I saw the notification. I'm just getting settled into my day.\nParticipantA: Same here. I saw you were interested in pro football, so I figured I'd give you a call to chat about the upcoming season.\nParticipantB: Definitely. I've been following the off-season moves pretty closely. It's been a wild few months of trades.\nParticipantA: It really has. It feels like the league is changing so fast with the new coaching hires and the draft.\nParticipantB: For sure. I feel like every year the parity is getting better, though. Anyone can actually win now.\nParticipantA: I agree. It makes the regular season way more interesting when you can't just predict the top four seeds by August.\nParticipantB: Exactly. So, before we dive into the deep end, who do you actually root for?\nParticipantA: I'm a die-hard Green Bay Packers fan. I grew up with it, so it's kind of in my blood.\nParticipantB: Nice. The Packers always have a solid foundation. How do you feel about where they're headed this year?\nParticipantA: I'm cautiously optimistic. I think the young talent is stepping up, but I'm worried about the defensive consistency. I think they'll make the playoffs, but maybe not a deep run.\nParticipantB: That's fair. It's a tough division to navigate.\nParticipantA: It really is. What about you? Who is your team?\nParticipantB: I'm a huge Kansas City Chiefs fan.\nParticipantA: The gold standard right now! Hard not to be happy when your team is basically a dynasty.\nParticipantB: Haha, yeah, it's been a great ride. I actually think they're headed for another Super Bowl appearance this year.\nParticipantA: You think they can actually pull off a three-peat?\nParticipantB: I do. I think the chemistry between Mahomes and his receivers is just on another level, and their defense has tightened up.\nParticipantA: I don't know if I agree with you on that one. I think the rest of the league has had enough time to study their tape.\nParticipantB: You think they've been figured out?\nParticipantA: Maybe not \"figured out,\" but I think the fatigue of being at the top for so long catches up to a team eventually. I think they might drop a few games in the mid-season.\nParticipantB: I can see that. But Mahomes is a magician; he usually finds a way to win even when the team is struggling.\nParticipantA: That's a valid point. He's definitely the X-factor. Do you think their offensive line can hold up this year?\nParticipantB: I think they'll be okay, but they definitely need to avoid injuries to the tackle position.\nParticipantA: Definitely. One injury to a key lineman can ruin a whole season.\nParticipantB: Totally. So, if you don't think the Chiefs are the favorites, who do you think is the biggest threat?\nParticipantA: I've actually been liking the look of the Ravens. Their physicality is just overwhelming.\nParticipantB: They are scary, for sure. But I still think KC has the edge in the playoffs.\nParticipantA: We'll see. I'm looking forward to the first few weeks of the season just to see if my gut feeling is right.\nParticipantB: Same. It's the best time of the year when everything is still possible.\nParticipantA: Absolutely. Well, it was great chatting football with you.\nParticipantB: Yeah, it was cool meeting you. Talk soon!\nParticipantA: Take care!\nParticipantB: Bye!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 849,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

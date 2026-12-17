@@ -1,0 +1,192 @@
+{
+  "condition": "C2-P2",
+  "architecture": "C2",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_no": 4048,
+  "topic": "Drug Testing",
+  "sb_prompt": "HOW DO YOU FEEL ABOUT THE PRACTICE OF SOME COMPANIES OR GOVERNMENT AGENCIES TESTING EMPLOYEES OR PROSPECTIVE EMPLOYEES FOR DRUGS?  IS RANDOM SPOT TESTING JUSTIFIED?  WHAT LIMITS SHOULD THERE BE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 28,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 40,
+    "education": "a college degree",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hi, I'm... uh... the prompt said we're supposed to talk about drug testing in the workplace. I'm not really sure how to start, but, uh, do you want to go first?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, sure, yeah. I can start. Uh... I don't know, I guess I'm generally okay with it, but it depends on the job, right? Like, if you're a surgeon or driving a bus, it makes total sense. But for other things, I'm not so sure. What about you? What's your take?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I mean... I get the safety part. But honestly, I've always just felt kind of weird about it. Like, as a general practice? I don't know, it just feels like a bit much. I've always been against it, really."
+    ],
+    [
+      "ParticipantB",
+      "Really? Interesting. Like, why does it feel like a bit much to you? Is it more of a privacy thing, or just the idea of it?"
+    ],
+    [
+      "ParticipantA",
+      "I guess a bit of both? I don't know, it's hard to put a finger on. I just... I've always felt like if you're doing your job and you're doing it well, it shouldn't really matter. It just feels like an overreach, you know?"
+    ],
+    [
+      "ParticipantB",
+      "I see where you're coming from. I mean, in a perfect world, yeah, if the work is getting done, who cares, right? But I actually had a close friend\u2014a former colleague\u2014who was really struggling with some stuff, and it got to the point where it was affecting everything. It was a mess. So I guess I've seen the side of it where the company is actually trying to step in before something goes totally sideways. Do you think there's any middle ground, or do you just think it's a no-go across the board?"
+    ],
+    [
+      "ParticipantA",
+      "I mean, I get that. It's tough when someone is actually struggling. But I don't know... I just don't think a drug test is the way to find that. Like, if someone is doing their job, I just can't get behind the idea of the company poking around in their private life. Especially the random stuff. That part always felt... I don't know, intrusive."
+    ],
+    [
+      "ParticipantB",
+      "Right, the random stuff is definitely the most controversial part. I get that. It feels a bit like they don't trust you from the jump. But I wonder... if there weren't random tests, would people who are actually impaired just get away with it until something bad happens? Or do you think there's a better way to handle it?"
+    ],
+    [
+      "ParticipantA",
+      "I don't know. I guess... I just feel like if someone is impaired, it'll show in their work? Like, their boss will notice they're not performing. I don't know, I just can't really see the one-to-one link between a random test and actually making the place safer. It just feels like a formality that doesn't really do much."
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. I mean, you're probably right for a lot of jobs. But for me, it's just that with my friend, it was one of those things where he was high-functioning for a while, and the boss didn't notice anything until it was basically a crisis. So I wonder if there's a gap there. Do you think there should be any limits, though? Like, maybe only for certain roles, or just for new hires and not the random stuff?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I mean, I think the new hire thing is... I don't know, it's still a bit much, but it's more understandable than the random stuff. Like, just leave people alone once they're actually in the door. If you're doing the work and you're not causing problems, why bother?"
+    ],
+    [
+      "ParticipantB",
+      "Right. I mean, I get that. It's like once you've proven yourself, the trust should be there. I guess I just wonder if companies are actually capable of that, or if they just use the tests as a shortcut because it's easier than actually managing people."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. I think that's it. It's just easier to have a policy on a piece of paper than to actually, you know, know your employees."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's a really good point. It's definitely a lazy way to manage. I guess we're basically agreeing that the \"random\" part is the real problem here, then?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I'd say so. Like, the logic just doesn't quite hold up for me. It feels more about control than actual safety."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I can see that. I think that's probably the reality for a lot of places. It's a way to check a box for insurance or something. Anyway, I feel like we've kind of circled around to the same spot. It's a tricky balance, for sure."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. Definitely. Well, uh, I think that's about as far as I can get on it. It was good talking to you, though."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, you too. Take care."
+    ],
+    [
+      "ParticipantA",
+      "Thanks. You too. Bye."
+    ]
+  ],
+  "n_turns": 21,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3076168420,
+  "run_id": "c3bfb631c310b027f636c4802455edbfba38a36b5e93984d8bb0f94ea2f4a123",
+  "run": {
+    "run_id": "c3bfb631c310b027f636c4802455edbfba38a36b5e93984d8bb0f94ea2f4a123",
+    "identity": {
+      "condition": "C2-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T12:00:09.737658+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2353106209,
+  "conversation_no": 3237,
+  "topic": "Houses",
+  "sb_prompt": "FIND OUT ABOUT THE OTHER CALLER'S HOME.  IS IT A TYPICAL HOME FOR THE AREA?  HOW DOES IT COMPARE TO YOUR HOME?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 1,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi. Um, I think we're supposed to talk about our houses?\nParticipantB: Oh, right. Yeah. I got the same prompt.\nParticipantA: Cool. I'm Sarah.\nParticipantB: I'm Jen. Nice to meet you.\nParticipantA: You too. So, uh, where are you located?\nParticipantB: I'm over in the suburbs of Columbus. Just a small rental, actually. A duplex. You?\nParticipantA: I'm out near Scranton. I've got a little ranch\u2014my own place, finally.\nParticipantB: Oh, nice. Owning is the dream, right?\nParticipantA: (Laughs) I don't know. It's a lot of work. It's a pretty typical house for around here, though. Grey siding, small yard, the whole thing.\nParticipantB: See, my place is kind of weird. The previous owner did some... \"creative\" renovations. Like, there's a built-in bookshelf in the kitchen for some reason.\nParticipantA: That sounds kind of cute.\nParticipantB: It's a nightmare to dust.\nParticipantA: Fair enough.\nParticipantB: What about yours? Is it like a traditional layout?\nParticipantA: Yeah, pretty standard. Living room, kitchen, two bedrooms. I mostly use one as a bedroom and the other as a spot to just... crash when I'm back from a long haul. I drive trucks, so I'm gone a lot.\nParticipantB: Oh wow. That must be exhausting.\nParticipantA: It has its moments.\nParticipantB: I bet. I'm a server, so my hours are all over the place too. I feel like I only see the inside of my house when I'm sleeping.\nParticipantA: I get that. It's weird when the house starts feeling more like a hotel than a home, you know?\nParticipantB: Totally. Actually, that's kind of why I have mixed feelings about the whole \"home ownership\" thing. Like, I want the stability, but I hate the idea of being tied down to one spot for thirty years.\nParticipantA: I hear you. I'm actually a bit skeptical about the whole \"American Dream\" version of it.\nParticipantB: Really?\nParticipantA: Yeah. I mean, I love my place, but I remember when my parents lost their house in a foreclosure back in '08. I saw how fast the \"security\" of a home can just... vanish. It kind of made me wary of the whole system.\nParticipantB: Oh man. I'm sorry. I totally get that. I had a similar thing with my aunt. She bought a place that looked great on paper, but the foundation was basically sand. She spent five years fighting the insurance company and the builder. It just made me feel like the whole industry is a bit of a scam sometimes.\nParticipantA: Exactly. It's like you're gambling on the bones of the place.\nParticipantB: Right? Like, you hope the walls aren't hiding something terrible.\nParticipantA: (Laughs) My water heater leaked for three months before I even noticed it.\nParticipantB: See! That's what I mean.\nParticipantA: Yeah. Anyway, it's a roof over my head.\nParticipantB: True. That's the main thing.\nParticipantA: Definitely.\nParticipantB: Well, this was actually kind of nice.\nParticipantA: Yeah, me too.\nParticipantB: I should probably get going, I've got a shift starting soon.\nParticipantA: No worries. Take care, Jen.\nParticipantB: You too, Sarah. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 824,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

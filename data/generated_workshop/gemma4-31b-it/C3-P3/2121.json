@@ -1,0 +1,191 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2121,
+  "topic": "Air Pollution",
+  "sb_prompt": "PLEASE DISCUSS AIR POLLUTION.  FIND OUT WHAT SUBSTANCES THE OTHER CALLER THINKS CONTRIBUTE THE MOST TO AIR POLLUTION TODAY.  WHAT CAN INDIVIDUALS OR SOCIETY DO TO IMPROVE AIR QUALITY?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 54,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 33,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 1,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about air pollution? Kind of a weird way to start a conversation with a stranger, but here we are."
+    ],
+    [
+      "ParticipantB",
+      "Right? Totally random. I mean, I'm game, but yeah... a bit weird."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. So, uh... I don't know. I mean, when you think about it, what comes to mind for you? Like, what do you think is the biggest culprit these days?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know, probably cars? I mean, I work as a mechanic, so I see it every day. All the exhaust, old engines that aren't running right... it adds up. But then again, you've got the big factories and all that stuff too. What about you?"
+    ],
+    [
+      "ParticipantA",
+      "Hmm. Yeah, cars definitely play a part. I'm an accountant, so I spend most of my day in a cubicle, but I've always felt like it's the big industrial stuff\u2014you know, the power plants and the factories\u2014that really does the heavy lifting on the damage. Like, the scale of it is just different. Though, I'll admit, I've got mixed feelings about some of the solutions people push. I mean, I'm all for cleaner air, but some of the regulations... I don't know, it feels like they sometimes hit the little guy harder than the big corporations."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. I've felt the same way for a while now. Like, some of the new emissions stuff... it's great that the air is cleaner, but it makes it way harder and more expensive for the average person to just keep their car on the road. It's a tough spot to be in."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. It's that trade-off, right? I actually had a bit of a run-in with this years ago. I used to have this old truck\u2014loved the thing\u2014but the state put in these new emissions laws and suddenly it didn't pass inspection. I couldn't afford the repairs they wanted, and I just... I ended up having to sell it for way less than it was worth. It felt unfair, you know? Like, I'm just one guy with an old truck, but the big plants are still pumping stuff out."
+    ],
+    [
+      "ParticipantB",
+      "Man, I've seen that happen so many times in the shop. It's a gut punch. You love the vehicle, it runs fine for you, but suddenly some piece of paper says it's \"illegal\" because of a sensor or something. It just feels off. Like, why is the burden on the guy just trying to get to work?"
+    ],
+    [
+      "ParticipantA",
+      "Right? That's exactly it. It just feels... backwards. But then, I don't know, I also remember how the air used to feel in some of the cities I visited back in the day. It was like you could actually taste the smog. So I get why they do it, but the way they go about it... just feels wrong. Do you think there's actually a way to fix it without just squeezing the average person?"
+    ],
+    [
+      "ParticipantB",
+      "That's the million-dollar question, right? I mean, maybe if they actually held the big companies' feet to the fire instead of just making it harder for us to pass an inspection. But I don't know... it always feels like the people making the rules aren't the ones who have to actually pay for them. You think there's a better way?"
+    ],
+    [
+      "ParticipantA",
+      "I guess... maybe more incentives? Like, instead of just fining people or failing them, maybe the government actually helped pay for the upgrades. But who knows. That's just more tax money, and I've seen enough balance sheets to know that money doesn't just appear out of nowhere. It always comes from somewhere."
+    ],
+    [
+      "ParticipantB",
+      "True. That's the catch. Everything's got a price tag. I guess it's just... I don't know, it's a mess. You want the air to be clean, obviously, but you don't want to be broke just to get there."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. It's like you're stuck between a rock and a hard place. Anyway, I don't want to sound like I'm just complaining. It's just one of those things that sticks with me."
+    ],
+    [
+      "ParticipantB",
+      "Nah, you're good. It's not complaining when it's actually happening to people. I hear it every day. It's just... how it is, I guess."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. Well, I guess that's about as much as we can solve over the phone with a stranger, huh?"
+    ],
+    [
+      "ParticipantB",
+      "Haha, yeah. Probably about as far as we get."
+    ],
+    [
+      "ParticipantA",
+      "True. Well, it was nice talking to you. Hope you have a good one."
+    ],
+    [
+      "ParticipantB",
+      "You too. Take it easy."
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 479666461,
+  "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+  "run": {
+    "run_id": "5d8b67fc8d9997a83995d7cf5749353fa22fb8eb0cb4169e4acb7358fdc71bf8",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-14T00:41:10.756699+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

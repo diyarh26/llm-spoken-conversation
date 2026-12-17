@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3844743368,
+  "conversation_no": 3013,
+  "topic": "Recipes/food/cooking",
+  "sb_prompt": "PLEASE DISCUSS FOOD AND COOKING.  WHAT FOODS WOULD YOU INCLUDE IN THE MENU FOR A DINNER PARTY?  SHARE THE RECIPE FOR ONE OF THESE FOODS WITH THE OTHER CALLER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there, I'm Sarah. I believe we were connected to talk about food and dinner party ideas?\nParticipantB: Yes, that's right! I'm Maya. I'm actually really looking forward to this because I love cooking, but I always struggle with planning a full menu.\nParticipantA: I'm the same way. I love the actual cooking part, but deciding what goes together is the hardest part for me.\nParticipantB: Exactly. If you were hosting a dinner party tonight, what kind of vibe would you go for? Something fancy or more casual?\nParticipantA: I think I'd go for \"elevated comfort food.\" Something that feels special but where guests can still relax. Maybe a Mediterranean theme?\nParticipantB: Oh, I love that. Mediterranean is great because there are so many fresh colors. What would you start with?\nParticipantA: I'd probably do a big mezze platter. You know, hummus, tzatziki, olives, and warm pita bread. It's a great way for people to graze while they chat.\nParticipantB: That's perfect. It takes the pressure off the main course timing. For the main, would you do a protein like roasted lamb or maybe a seafood dish?\nParticipantA: I think a lemon-garlic roasted chicken would be a crowd-pleaser. It smells amazing while it's in the oven. What do you think?\nParticipantB: That sounds delicious. To balance the chicken, I'd suggest a roasted vegetable medley\u2014maybe carrots, zucchini, and red onion with some balsamic glaze.\nParticipantA: That fits perfectly. Now, we need a starch. Maybe a wild rice pilaf or a creamy polenta?\nParticipantB: I vote for the rice pilaf with some toasted almonds on top for a bit of crunch.\nParticipantA: I love that addition. Okay, so we have the mezze, the chicken, the vegetables, and the rice. What about dessert?\nParticipantB: Since the meal is quite savory and hearty, I'd want something light. Maybe a lemon posset or a fresh berry tart?\nParticipantA: A berry tart sounds lovely. I love the contrast of the buttery crust and the tart fruit.\nParticipantB: Me too. You know, I actually have a really great recipe for a lemon-garlic chicken that's very similar to what you described. Would you like it?\nParticipantA: I would love that! I've tried a few, but some are too salty and some aren't flavorful enough.\nParticipantB: This one is a winner. Okay, grab a pen if you can. You'll need a whole chicken, about half a cup of melted butter, four cloves of minced garlic, and two tablespoons of fresh lemon juice.\nParticipantA: Okay, got it. Butter, garlic, lemon juice. What's next?\nParticipantB: Mix the butter, garlic, and lemon juice together with some salt and cracked black pepper. Then, you actually rub that mixture under the skin of the chicken breasts and all over the outside.\nParticipantA: Oh, rubbing it under the skin is a great tip. That's where the flavor really gets in.\nParticipantB: Exactly! Then you just roast it at 400 degrees Fahrenheit for about an hour and fifteen minutes, or until the internal temperature hits 165.\nParticipantA: That sounds so simple but effective. Do you add any herbs to it?\nParticipantB: I usually tuck a few sprigs of fresh rosemary and thyme under the chicken in the roasting pan. It perfumes the whole house.\nParticipantA: I can almost smell it now. I'm definitely adding that to my notes.\nParticipantB: I'm glad! Do you have a go-to recipe for any of the other items we mentioned? Like the mezze platter?\nParticipantA: I actually make a quick homemade hummus by adding a pinch of smoked paprika and a drizzle of honey to the blend. It gives it a really unique depth.\nParticipantB: Honey in hummus? I've never tried that, but it sounds like it would balance the tahini perfectly.\nParticipantA: It really does. It's a bit of a game-changer.\nParticipantB: I'm definitely trying that next time I'm at the store. This was a great brainstorming session.\nParticipantA: I agree! I feel much more inspired to actually host something now.\nParticipantB: Same here. It was lovely chatting with you, Sarah.\nParticipantA: You too, Maya! Have a great day.\nParticipantB: You too, bye!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 997,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "condition": "C2-P2",
+  "architecture": "C2",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_no": 2711,
+  "topic": "Vacation Spots",
+  "sb_prompt": "PLEASE DISCUSS TYPES OF VACATIONS AND TRIPS YOU ENJOY.  FIND OUT WHETHER THE OTHER CALLER CAN INTEREST YOU IN A VACATION SPOT YOU HAVEN'T VISITED.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 37,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 25,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 0,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, I guess we're the ones who were supposed to talk about vacation spots?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's the one. I think so, anyway."
+    ],
+    [
+      "ParticipantA",
+      "Right. Cool. So, uh, I don't know if you have a preference, but do you usually like the kind of trips where you're, like, staying in one place, or more of a moving around kind of thing?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, definitely moving around. I can't really do the whole \"sitting on a beach for a week\" thing. I get restless, you know? I like to see as much as possible while I'm actually off the clock."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I'm with you on that. I mean, I like the water, but just... sitting there? I don't know. I feel like I'm wasting the trip. I'm more of a \"hit three different cities in five days\" kind of person."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, I feel like I need to be doing something. I actually drive for a living, so I spend a lot of time on the road, but for some reason, when it's my own time, I just want to keep pushing forward to a new spot. Do you usually do the city stuff or more like... nature and hiking?"
+    ],
+    [
+      "ParticipantA",
+      "Uh, a bit of both, honestly. I love a good city trip, but I'm really into the national parks. I actually went to Zion a few years back\u2014just me and a buddy\u2014and we tried to do this hike that was way over our heads. I ended up twisting my ankle pretty bad, but man, the views were just... I don't know, it's one of those things where you're miserable in the moment but you'll remember it forever. So yeah, I'm definitely a nature guy if there's something to actually do. How about you? You prefer the outdoors or the city lights?"
+    ],
+    [
+      "ParticipantB",
+      "Oh man, Zion is gorgeous. I've actually never been, but I've heard the hiking there is insane. I'm definitely more of a nature person too. My sister actually spent a few months backpacking through South America a while back, and she just wouldn't stop talking about the Andes. Seeing her photos and hearing about how she just lived out of a bag... it kind of changed how I look at travel. Like, you don't need a fancy hotel to have a good time, you know? Just getting away from everything."
+    ],
+    [
+      "ParticipantA",
+      "Oh, totally. I'm the same way. I mean, I've stayed in the fancy places, but it almost feels like you're disconnected from the actual place you're visiting, if that makes sense? Like you're just in a generic room that could be anywhere. I'd way rather be in a dive motel or camping if it means I'm closer to the stuff I actually want to see. Have you ever done any of that backpacking stuff yourself, or do you prefer having a vehicle?"
+    ]
+  ],
+  "n_turns": 11,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 781193802,
+  "run_id": "c3bfb631c310b027f636c4802455edbfba38a36b5e93984d8bb0f94ea2f4a123",
+  "run": {
+    "run_id": "c3bfb631c310b027f636c4802455edbfba38a36b5e93984d8bb0f94ea2f4a123",
+    "identity": {
+      "condition": "C2-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T12:00:09.737658+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 873061058,
+  "conversation_no": 3676,
+  "topic": "Movies",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER THOUGHT ABOUT THE LAST FEW MOVIES THEY SAW. WHAT MOVIES HAVE YOU SEEN LATELY?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 51,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I think I was connected to you through that movie discussion group app? I'm Mark.\nParticipantB: Oh, yes! I'm Sarah. It's nice to meet you, Mark.\nParticipantA: Nice to meet you too. So, the prompt says we should catch up on what we've watched lately. Have you seen anything good recently?\nParticipantB: I actually just saw \"Oppenheimer\" a couple of weeks ago. I'm a bit behind on the theater releases.\nParticipantA: Oh, I saw that one! What did you think of it?\nParticipantB: I thought it was visually stunning, though I found the pacing a bit frantic in the first hour. I really appreciated the acting, though.\nParticipantA: I agree. Cillian Murphy was incredible. I liked how it jumped around in time, but I can see how that would feel frantic.\nParticipantB: Exactly. I prefer a more linear story usually. How about you? What's the last thing you watched?\nParticipantA: I actually just watched \"Poor Things\" on streaming last night.\nParticipantB: Oh, I've heard mixed things about that one. Did you enjoy it?\nParticipantA: I loved it. It was so weird and surreal, but the production design was amazing. It felt like a dream.\nParticipantB: I'm not usually into the surreal stuff, but you've piqued my interest. Was the plot easy to follow?\nParticipantA: Mostly, yeah. It's basically a coming-of-age story, just... in a very strange world.\nParticipantB: I might have to add that to my list. I've been watching a lot of older classics lately, actually.\nParticipantA: Nothing wrong with that! Which ones?\nParticipantB: I just revisited \"Casablanca.\" I watch it every few years. It never gets old.\nParticipantA: I've actually never seen \"Casablanca\" in its entirety. I know the famous lines, but I've never sat through it.\nParticipantB: Really? You're missing out! The chemistry between the leads is timeless.\nParticipantA: I'll have to fix that. Aside from the classics, have you seen any of the newer horror movies?\nParticipantB: Goodness, no. I can't stand horror. I'm too jumpy for my own good.\nParticipantA: That's fair. I just saw \"Smile 2\" and it was pretty intense. I love the adrenaline rush.\nParticipantB: I don't know how you do it. I prefer a good romantic comedy or a drama.\nParticipantA: I can do those too. I saw \"Anyone But You\" a while back. It was a bit clich\u00e9, but it was a fun watch.\nParticipantB: I've seen that one! I thought it was charming, even if the plot was predictable. Sometimes predictable is comforting.\nParticipantA: That's a great point. Sometimes you just want to turn your brain off after a long day.\nParticipantB: Precisely. So, out of everything you've seen in the last month, which one would you say is your absolute favorite?\nParticipantA: Probably \"Poor Things.\" It just felt original, you know? Like something I hadn't seen before.\nParticipantB: I can respect that. For me, it's still \"Oppenheimer.\" Even with the pacing, it felt important.\nParticipantA: It definitely felt like a \"big\" movie. Do you usually go to the cinema or prefer watching at home?\nParticipantB: I prefer the cinema for the sound and the screen, but I love the comfort of my own couch.\nParticipantA: Same here. Though the ticket prices these days are getting a bit ridiculous.\nParticipantB: They really are. I think I'll stick to my streaming services for a while.\nParticipantA: I think we've both got some recommendations to try now.\nParticipantB: We certainly do. It was lovely chatting with you, Mark.\nParticipantA: You too, Sarah. Enjoy your movies!\nParticipantB: Thank you, you too. Goodbye!\nParticipantA: Bye!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 911,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3621667290,
+  "conversation_no": 3554,
+  "topic": "Exercise And Fitness",
+  "sb_prompt": "DO YOU DO ANY EXERCISE REGULARLY TO MAINTAIN YOUR HEALTH OR FITNESS LEVEL?  IF SOOR DO IT AS A TASK?  COMPARE YOUR HABITS AND YOUR MOTIVES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a nurse",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm calling to start our scheduled discussion about health and fitness habits. I'm Participant A.\nParticipantB: Great, I'm Participant B. Nice to meet you over the phone.\nParticipantA: Nice to meet you too. So, to dive right in, do you do any exercise regularly to maintain your health or fitness level?\nParticipantB: Yeah, I do. I hit the gym about four or five times a week, mostly focusing on weightlifting and some light cardio. How about you?\nParticipantA: I do stay active, but it's different. I go for a brisk walk or a jog every morning for about forty minutes, and I do yoga on the weekends.\nParticipantB: That sounds consistent. Do you feel like you do that because you enjoy it, or is it more of a task you have to check off your list?\nParticipantA: Honestly, it\u2019s a bit of both. In the mornings, it feels like a task because I have to force myself out of bed, but once I'm moving, I love the feeling. What about your gym routine?\nParticipantB: For me, it's definitely more of a hobby. I actually look forward to the challenge of lifting heavier weights. It doesn't feel like a chore.\nParticipantA: That's interesting. I think because I'm 31 now, my motive has shifted more toward \"maintenance\" and mental health rather than the \"challenge\" aspect.\nParticipantB: I can see that. I'm 22, so I guess I'm still in that phase where I want to see how much I can improve my physique.\nParticipantA: Exactly. When I was in my early twenties, I used to push myself way harder, but now I prioritize how I feel and avoiding injury.\nParticipantB: Do you think your education or your work environment influenced how you view exercise?\nParticipantA: Probably. Since I only finished some college and went straight into a busy work environment, I had to find a routine that fits into a tight schedule. Walking is easy to manage.\nParticipantB: I'm in a similar spot with some college, but since I have a bit more flexibility right now, I can dedicate two hours to the gym.\nParticipantA: I envy that! I feel like my motive is mostly to keep my blood pressure down and clear my head before the workday starts.\nParticipantB: See, my motive is mostly aesthetics and energy. I like the rush of adrenaline.\nParticipantA: Do you ever find that your gym routine becomes a burden? Like, are there days you just hate the idea of going?\nParticipantB: Definitely. Some days it feels like a total task, especially if I didn't sleep well. Then it's a mental battle to get there.\nParticipantA: That's exactly how my morning walks feel some days. It's that internal struggle between the \"task\" mindset and the \"health\" mindset.\nParticipantB: Do you think you'd ever try weightlifting again, or is yoga and walking enough for you?\nParticipantA: I think I'd try it, but I'm afraid I'd treat it like a chore. I prefer the flow of yoga; it feels less like \"work.\"\nParticipantB: I get that. I actually find the repetition of the gym relaxing, almost like a meditation, though some people find it boring.\nParticipantA: It sounds like we both use exercise for mental clarity, even if the methods are opposite.\nParticipantB: That's a good point. Whether it's lifting a barbell or doing a downward dog, it's about getting away from the screen.\nParticipantA: Totally. I think the biggest difference is that you're driven by growth and I'm driven by balance.\nParticipantB: That makes sense given where we are in our lives. I'm still trying to build the foundation.\nParticipantA: And I'm just trying to make sure the foundation doesn't crumble!\nParticipantB: Haha, fair enough. Do you think you'll change your routine in the next year?\nParticipantA: I might add some swimming. I want something that feels less like a \"task\" and more like play.\nParticipantB: I'm thinking about adding more flexibility work, actually. I've noticed I'm getting stiff from just doing weights.\nParticipantA: See? You might end up doing the yoga I do.\nParticipantB: It's possible! It seems like we both value our health, but our approach is just tailored to our current age and goals.\nParticipantA: I agree. It was really interesting comparing these habits with you.\nParticipantB: I agree as well. It was a great conversation.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1024,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

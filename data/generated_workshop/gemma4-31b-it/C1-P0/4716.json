@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1917833910,
+  "conversation_no": 4716,
+  "topic": "Gun Control",
+  "sb_prompt": "DISCUSS GUN CONTROL.  WHERE DO YOU AND THE OTHER CALLER STAND ON A SCALE FROM 1 TO 10",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I think we were connected to discuss gun control today. I'm ready when you are.\nParticipantB: Same here. Since we don't know each other, maybe we should start by just stating where we stand on a scale of 1 to 10? One being total deregulation and ten being a complete ban.\nParticipantA: That sounds fair. I\u2019d say I\u2019m at a 7. I believe we need much stricter laws than we have now. How about you?\nParticipantB: I\u2019m probably around a 3. I believe the right to bear arms is pretty fundamental, though I'm not against all regulations.\nParticipantA: A 3 is quite a leap from a 7. What makes you feel that the right is so fundamental that it outweighs the safety concerns we see in the news?\nParticipantB: For me, it's about self-reliance and the theoretical check on government power. If the law-abiding citizens are disarmed, the balance of power shifts too far.\nParticipantA: I understand the theory, but in practice, we see so many mass shootings and accidents. Do you think the \"balance of power\" is worth the cost of those lives?\nParticipantB: It's a tragic trade-off, but I think the solution is addressing mental health and security at the sites of attacks rather than taking guns away from people who aren't committing crimes.\nParticipantA: I agree mental health is a factor, but guns make the mental health crisis lethal. If it were harder to get a high-capacity weapon, those tragedies would be smaller.\nParticipantB: But that's where we differ. I think \"high-capacity\" is a vague term often used to ban things that are perfectly legal for sporting or home defense.\nParticipantA: I don't think a civilian needs a magazine that holds 30 rounds to defend their home. That feels more like military equipment than a tool for safety.\nParticipantB: I see your point, but who defines what is \"necessary\"? The government's definition of necessity often changes based on who is in power.\nParticipantA: True, but we have regulations on other dangerous things. We have building codes, drug laws, and vehicle safety standards. Why is this the one area where we can't agree on a standard?\nParticipantB: Because this is a constitutional right in the US. It's different from a building code; it's a protected liberty.\nParticipantA: I believe the Constitution can be interpreted to allow for \"reasonable\" restrictions. Does a \"right\" mean you can buy any weapon you want without a rigorous background check?\nParticipantB: I actually agree with you on background checks. I think universal background checks are a reasonable middle ground.\nParticipantA: Oh, so you're not a 3? That sounds like something a 5 or 6 would say.\nParticipantB: I'm still a 3 because I oppose \"red flag\" laws and bans on specific types of firearms. I think due process is more important than a preemptive ban.\nParticipantA: But \"red flag\" laws are designed to prevent a tragedy before it happens. If someone is threatening a school, why wait for them to actually commit the crime?\nParticipantB: Because if the government can take your property based on a report from someone who might just dislike you, without a trial, that's a dangerous precedent.\nParticipantA: I think the risk of a wrongful seizure is lower than the risk of another mass shooting. I'm willing to take that gamble for the sake of children's lives.\nParticipantB: That's a heavy gamble. I think we should focus more on hardening schools\u2014better locks, more security\u2014than on restricting the tools.\nParticipantA: We can do both, can't we? Why is it an either-or situation?\nParticipantB: It's not, but usually, the political push is only for the restriction part, and the security part gets ignored.\nParticipantA: I think that's because it's easier to pass a law than to fund security for every single building in the country.\nParticipantB: That's a fair point. But if we move toward your 7, where do you stop? Is it a total ban on handguns, or just the \"scary\" ones?\nParticipantA: I think we should have a licensing process similar to getting a driver's license. Training, a test, a fee, and a demonstrated need.\nParticipantB: Now that is interesting. I could get behind a training requirement. It ensures the owner actually knows how to handle the weapon safely.\nParticipantA: Exactly! So we've found some common ground. You're okay with background checks and training. That moves you closer to my side.\nParticipantB: Maybe I've moved to a 4. But I still can't get behind banning specific models of guns.\nParticipantA: I'm still at a 7, but I'm glad we can agree that the current \"wild west\" approach isn't working.\nParticipantB: I agree it's not perfect, but I think the solution is more about the person than the piece of metal.\nParticipantA: I think the metal is what makes the person's bad day permanent. But I appreciate the civil conversation.\nParticipantB: Me too. It's nice to actually talk through the logic rather than just arguing.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1168,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

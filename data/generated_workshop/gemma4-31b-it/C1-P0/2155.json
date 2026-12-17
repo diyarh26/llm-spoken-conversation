@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1655259545,
+  "conversation_no": 2155,
+  "topic": "Care Of The Elderly",
+  "sb_prompt": "PLEASE DISCUSS CARE OF THE ELDERLY.  FIND OUT HOW THE OTHER CALLER FEELS ABOUT SENDING AN ELDERLY FAMILY MEMBER TO A NURSING HOME.  WHAT SHOULD ONE KNOW ABOUT THE NURSING HOME ENVIRONMENT WHEN MAKING THIS DECISION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 30,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm calling to connect with someone to chat about elderly care. Is this a good time?\nParticipantB: Yes, it is. I was actually looking forward to this discussion. I'm dealing with some of these questions in my own family right now.\nParticipantA: Me too. It's such a heavy topic, isn't it? I feel like there's so much pressure to make the \"right\" choice.\nParticipantB: Absolutely. It feels like you're balancing the health of the person with their happiness and dignity.\nParticipantA: Exactly. I wanted to ask your opinion on something. How do you feel about the idea of sending an elderly family member to a nursing home?\nParticipantB: Honestly, I have mixed feelings. On one hand, I hate the idea of them leaving their own home, but on the other, I worry about their safety if they stay.\nParticipantA: I totally get that. I struggle with a lot of guilt just thinking about it. It feels almost like you're giving up on them, even if it's for their own good.\nParticipantB: I think that guilt is common. But is it really giving up if they need professional medical care that we just can't provide at home?\nParticipantA: That's a fair point. I guess it depends on the level of care. If it's just companionship, home is best. But if it's dementia or mobility issues, it's different.\nParticipantB: Right. Do you think there's a specific \"tipping point\" where a nursing home becomes the only viable option?\nParticipantA: I think it's when the caregiver becomes burnt out or the patient starts getting hurt, like frequent falls.\nParticipantB: I agree. If the person at home is exhausted, the quality of care drops anyway.\nParticipantA: So, if you were actually looking for a place, what do you think someone should know about the nursing home environment before deciding?\nParticipantB: That's the tricky part. I think you have to look past the lobby. The lobbies are always pretty, but you need to see the actual rooms.\nParticipantA: That's a good tip. I've heard that the smell is a big indicator. Like, if it smells too much like bleach or, conversely, doesn't smell clean.\nParticipantB: Definitely. I also think it's important to observe how the staff interacts with the residents. Are they rushing them, or are they actually listening?\nParticipantA: I hadn't thought about that. I guess the \"vibe\" of the staff says a lot about the culture of the facility.\nParticipantB: Exactly. Also, I think people should ask about the staff-to-patient ratio. If one nurse is handling twenty people, no one is getting quality attention.\nParticipantA: That sounds stressful. I wonder if the social environment is just as important as the medical one.\nParticipantB: Oh, for sure. Isolation is a huge problem for the elderly. You have to know if the home actually organizes activities or if people just sit in their rooms all day.\nParticipantA: I imagine it would be depressing to just stare at a wall. Do you think the cost affects the quality that much?\nParticipantB: I think it does to an extent, but I've heard horror stories about expensive places too. It's more about the management than the budget.\nParticipantA: It's scary how much trust you have to put into strangers to take care of someone you love.\nParticipantB: It really is. I think that's why visiting frequently is the only way to ensure they're being treated well.\nParticipantA: Do you think it's better to move them in gradually, or just make the transition all at once?\nParticipantB: That's a tough one. Some say a slow transition is better, but others say it just prolongs the anxiety.\nParticipantA: I feel like the \"all at once\" approach might be kinder, even if it's a shock, so they can start settling in.\nParticipantB: I can see that. It's all about the individual's personality, I suppose.\nParticipantA: I guess the main thing is making sure the person feels like they still have some autonomy.\nParticipantB: Exactly. Even in a facility, they should have a say in their daily routine or how their room is decorated.\nParticipantA: This has actually made me feel a bit better about the process. It's not just about \"sending them away,\" but finding a safe environment.\nParticipantB: I feel the same. It's a shift in perspective from loss to support.\nParticipantA: I appreciate you talking this through with me. It's nice to know I'm not the only one feeling this way.\nParticipantB: I feel the same way. It was a really helpful conversation.\nParticipantA: Well, I should probably get going. Thank you again!\nParticipantB: You're welcome! Take care.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1086,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

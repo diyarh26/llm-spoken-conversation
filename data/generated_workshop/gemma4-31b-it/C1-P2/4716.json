@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2909117765,
+  "conversation_no": 4716,
+  "topic": "Gun Control",
+  "sb_prompt": "DISCUSS GUN CONTROL.  WHERE DO YOU AND THE OTHER CALLER STAND ON A SCALE FROM 1 TO 10",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we're supposed to talk about gun control?\nParticipantB: Oh, right. Yeah. I'm Mark.\nParticipantA: Nice to meet you, Mark. So, uh... do you want to start? Like, where do you land on this?\nParticipantB: Sure. I don't know. I guess I'm probably around a 7 or 8. Like, I think we need a lot more restrictions.\nParticipantA: Oh, wow. Okay.\nParticipantB: You sound surprised.\nParticipantA: I guess. I'm more like a 2. Maybe a 3.\nParticipantB: Oh. Really?\nParticipantA: Yeah. I mean, I just... I've always felt that way. I don't even know if I can explain it perfectly, but I just feel like people should be able to have them.\nParticipantB: Do you mean for like, hunting? Or just general?\nParticipantA: Both. Just in general. I mean, I'm an electrician, I'm out in the field all the time, and I just feel better knowing that the right to have one is there. It's just a thing, you know?\nParticipantB: I get that. I do. But I just... I don't know.\nParticipantA: What do you mean?\nParticipantB: Well, I have a cousin. And he... he struggled with some mental health stuff a few years back. And he had a gun. It almost ended very badly.\nParticipantA: Oh. I'm sorry to hear that.\nParticipantB: Yeah. It was a mess. So for me, it's less about the \"right\" and more about, like, is it actually safe to have that many weapons just floating around?\nParticipantA: I get that, I really do. But I feel like the people who are responsible are the ones who get screwed over when you make the laws too tight.\nParticipantB: Right, but is the trade-off worth it?\nParticipantA: I think so. I just... I don't know. It's just a gut feeling I've had for years. I just don't trust the government to be the only ones with the power, if that makes sense.\nParticipantB: It makes sense. I just think the reality on the ground is a bit different. Like, working at a bank, I see people all the time who are just... volatile. And the idea that they could just go buy something is scary.\nParticipantA: I mean, sure, some people are crazy. But you can't just take away everything because of the few.\nParticipantB: True. I guess.\nParticipantA: Yeah.\nParticipantB: I mean, we're probably never gonna agree on the number.\nParticipantA: Probably not.\nParticipantB: Haha, yeah.\nParticipantA: It's interesting though. I don't usually talk to people who feel the opposite way.\nParticipantB: Same here. Usually just my friends.\nParticipantA: Well.\nParticipantB: Yeah.\nParticipantA: I think that's probably it then?\nParticipantB: Yeah, I think so.\nParticipantA: Nice talking to you, Mark.\nParticipantB: You too, Sarah. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 738,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

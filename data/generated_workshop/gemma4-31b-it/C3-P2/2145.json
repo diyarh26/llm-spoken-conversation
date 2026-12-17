@@ -1,0 +1,167 @@
+{
+  "condition": "C3-P2",
+  "architecture": "C3",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2145,
+  "topic": "Women's Roles",
+  "sb_prompt": "DISCUSS THE CHANGES IN THE ROLES OF WOMEN IN AMERICAN SOCIETY OVER THE PAST GENERATION OR TWO.  WHICH CHANGES HAVE BEEN THE MOST SIGNIFICANT? DO YOU HAVE AN OPINION ON WHAT FURTHER CHANGES WILL TAKE PLACE OVER THE NEXT GENERATION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 45,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to dive into this whole thing about women's roles, right? Like, how things have changed?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, right. That's what they told me. Uh... it's a big topic, I guess. You want to start?"
+    ],
+    [
+      "ParticipantA",
+      "Sure, I can. I don't know... I think for me, the biggest thing is just the expectation of working. Like, my mom's generation, she definitely worked, but it was always sort of... \"secondary,\" you know? Like she was helping out with the bills, but she was still the one who had to have dinner on the table at 5:00 sharp. I feel like now it's more of a given that we have our own careers. I mean, I've been at the bank for years now, and it just feels normal to be the breadwinner or at least equal in it. Do you feel that way? Or do you think it's still kind of tilted?"
+    ],
+    [
+      "ParticipantB",
+      "Hmm. I don't know. I mean, I see it, sure. My own mom... she stayed home. That was just how it was. And now, yeah, you see it everywhere, women in the workforce. But I don't know if I'd call it \"normal\" in the same way. It just feels... different. I guess I'm not sure if it's always worked out perfectly, you know? But uh, yeah, I mean, I'm sure it's different for people in banks than it is in a shop like mine."
+    ],
+    [
+      "ParticipantA",
+      "Oh, you have your own shop? That's cool. And yeah, I totally get what you mean. It hasn't exactly been a smooth ride. I mean, my older sister... she really struggled with it. She tried to do the whole \"have it all\" thing\u2014the high-pressure job and the kids\u2014and she just burnt out completely. It's like, we have the *right* to work now, but the support for the home stuff? That hasn't really caught up. It still feels like the \"default\" person for the laundry and the appointments is the woman, even if she's working forty hours a week. Do you see that in your life, or maybe with the women you work with?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I mean... I guess so. I don't really work with any women in the shop, it's mostly just guys. But uh, looking at my own life, or my friends... I don't know. It just seems like things were simpler when there was a clearer set of rules for who did what. Now it's like everyone's just stressed out trying to balance it all. I'm not saying it was perfect back then, but... I don't know. It just feels like we traded one thing for another. Do you think it'll ever actually get \"balanced,\" or is that just a pipe dream?"
+    ],
+    [
+      "ParticipantA",
+      "Hmm. That's a tough one. Honestly? I think it might be a pipe dream if we're waiting for it to just... happen on its own. Like, I look at my nieces and the younger girls starting out now, and they're even more stressed than my sister was. It's like the expectations just keep growing. I do hope that in the next generation, maybe guys will actually step up more at home without being asked, you know? Like it's just their job too. But I don't know... some things are just hard-wired, I guess. Do you think things will actually change for the better, or do you think we're just heading toward more stress?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know. I'm kinda skeptical about that. I mean, you said \"hard-wired,\" and... yeah, I think that's part of it. I'm not sure you can just change how things work by wishing for it. I think we're just heading toward more stress, honestly. People want everything, and you can't have everything without something giving. I don't see it getting simpler. What about you? You think it'll actually get better?"
+    ],
+    [
+      "ParticipantA",
+      "I mean... I want to believe it will. I really do. But you're probably right about the stress part. It's like, we've opened all these doors, which is great, but now we're just expected to walk through all of them at once. I guess I just hope that maybe the next generation will be okay with *not* having everything? Like, maybe it'll be okay for a woman to say, \"I'm not doing the career thing,\" or for a man to say, \"I'm staying home with the kids,\" and it won't be a big deal. But... yeah. I don't know if we're there yet."
+    ],
+    [
+      "ParticipantB",
+      "Right. I think that's the thing. It's like we've just swapped one kind of pressure for another. Now you're pressured to do both, or you're judged if you don't. I just don't think people really change that much. We've been talking about this for a while now, but... I don't know. I guess we'll see."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. I guess that's all we can do. Just wait and see. It's kind of a heavy thing to think about on a random phone call, huh? But it was actually really nice talking to you about it."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it was... uh... it was good. Nice talking to you too. Take care."
+    ]
+  ],
+  "n_turns": 14,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1190565023,
+  "run_id": "3e672bd51ea7c7954033da84e246d8310798f562b491f4ce360d5fec666453e5",
+  "run": {
+    "run_id": "3e672bd51ea7c7954033da84e246d8310798f562b491f4ce360d5fec666453e5",
+    "identity": {
+      "condition": "C3-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T21:45:21.469804+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

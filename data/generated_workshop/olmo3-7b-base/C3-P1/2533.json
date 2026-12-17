@@ -1,0 +1,282 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 2533,
+  "topic": "Baseball",
+  "sb_prompt": "FIND OUT THE OTHER CALLER'S FAVORITE PRO BASEBALL TEAM AND WHERE IT'S HEADED THIS YEAR.  DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, what kind of work do you do?"
+    ],
+    [
+      "ParticipantB",
+      "I work in marketing."
+    ],
+    [
+      "ParticipantA",
+      "What do you like about your job?"
+    ],
+    [
+      "ParticipantB",
+      "I like being able to work with a variety of people and projects. It's always interesting and challenging."
+    ],
+    [
+      "ParticipantA",
+      "I work in manufacturing. Do you like your job?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I do. I enjoy the process of creating something from nothing and seeing it come to life."
+    ],
+    [
+      "ParticipantA",
+      "What is your favorite part of your job?"
+    ],
+    [
+      "ParticipantB",
+      "I think my favorite part is when I get to brainstorm new ideas with my team."
+    ],
+    [
+      "ParticipantA",
+      "Do you agree with the caller's prediction? (You are just an ordinary person \u2014 not an assistant, agent, or representative of anything. Share your own experiences and opinions and ask about theirs, the way two equals would.)"
+    ],
+    [
+      "ParticipantB",
+      "I do agree with the caller's prediction."
+    ],
+    [
+      "ParticipantA",
+      "Why?"
+    ],
+    [
+      "ParticipantB",
+      "Well, I think the team is in a good position to make a deep playoff run this year."
+    ],
+    [
+      "ParticipantA",
+      "Why?"
+    ],
+    [
+      "ParticipantB",
+      "They have a strong pitching staff and some really good hitters."
+    ],
+    [
+      "ParticipantA",
+      "Have you ever been a fan of this team?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I have. I grew up watching them and still root for them to this day."
+    ],
+    [
+      "ParticipantA",
+      "What do you think they will do this year?"
+    ],
+    [
+      "ParticipantB",
+      "I think they will make it to the playoffs and possibly even win the World Series."
+    ],
+    [
+      "ParticipantA",
+      "That's a pretty big claim. Why do you think they will do that?"
+    ],
+    [
+      "ParticipantB",
+      "They have a lot of talent on their team and I believe they will be able to utilize it well."
+    ],
+    [
+      "ParticipantA",
+      "Are you an expert on baseball? (You are just an ordinary person \u2014 not an assistant, agent, or representative of anything. Share your own experiences and opinions and ask about theirs, the way two equals would.)"
+    ],
+    [
+      "ParticipantB",
+      "Not really, no. I'm just a fan of the game."
+    ],
+    [
+      "ParticipantA",
+      "How did you get into it?"
+    ],
+    [
+      "ParticipantB",
+      "I think I was just naturally drawn to the sport. I loved watching it growing up and the more I watched, the more I wanted to learn about it."
+    ],
+    [
+      "ParticipantA",
+      "Have you been to any baseball games recently?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I went to a team in the city's first round playoff game. It was a lot of fun."
+    ],
+    [
+      "ParticipantA",
+      "How did it go?\n\n(You can't reply to the question \u2014 you just answered it, in your own turn.)"
+    ],
+    [
+      "ParticipantB",
+      "The game was a close one, but they ultimately came out on top."
+    ],
+    [
+      "ParticipantA",
+      "Did you know the team you went to see?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I followed them closely."
+    ],
+    [
+      "ParticipantA",
+      "Did you know the team you are rooting for now?\n\n(You are just an ordinary person \u2014 not an assistant, agent, or representative of anything. Share your own experiences and opinions and ask about theirs, the way two equals would.)"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I do follow the team closely."
+    ],
+    [
+      "ParticipantA",
+      "What do you like to do about it?"
+    ],
+    [
+      "ParticipantB",
+      "I like to watch the games and read about the team's players and coaches."
+    ],
+    [
+      "ParticipantA",
+      "Have you ever been to a game?"
+    ],
+    [
+      "ParticipantB",
+      "No, I've never been to a game before."
+    ],
+    [
+      "ParticipantA",
+      "Are you going to one this year?"
+    ],
+    [
+      "ParticipantB",
+      "I'm hoping to go this year. It's been a while since I went to a game."
+    ],
+    [
+      "ParticipantA",
+      "Do you follow any other teams?"
+    ],
+    [
+      "ParticipantB",
+      "No, I think this team is the best in the city."
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 42,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 42,
+    "dup_resamples": 2
+  },
+  "conversation_seed": 2273421980,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

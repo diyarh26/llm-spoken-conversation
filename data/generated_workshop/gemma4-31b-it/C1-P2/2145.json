@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1892488814,
+  "conversation_no": 2145,
+  "topic": "Women's Roles",
+  "sb_prompt": "DISCUSS THE CHANGES IN THE ROLES OF WOMEN IN AMERICAN SOCIETY OVER THE PAST GENERATION OR TWO.  WHICH CHANGES HAVE BEEN THE MOST SIGNIFICANT? DO YOU HAVE AN OPINION ON WHAT FURTHER CHANGES WILL TAKE PLACE OVER THE NEXT GENERATION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 45,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we're supposed to talk about, uh, women's roles?\nParticipantB: Right. Yeah. I'm Mike.\nParticipantA: Nice to meet you, Mike. So, uh... it's a big topic, isn't it?\nParticipantB: It is.\nParticipantA: Yeah. I mean, I was thinking about it before you called, and I just feel like the biggest thing is just... the freedom to actually have a career, you know? Not just a \"job\" until you get married, but a real career.\nParticipantB: Uh-huh.\nParticipantA: I have a cousin\u2014she's older than me\u2014and she actually went to med school back when it was still really hard for women to get into the programs. She told me she had to deal with professors who basically ignored her in class. Can you imagine?\nParticipantB: I guess.\nParticipantA: It's just wild to me. I work at a bank, and my manager is a woman, and it's just... normal. It doesn't feel like a \"statement.\" Do you feel like you've seen that change much in your own life?\nParticipantB: I don't know. I mean, I see it. But I'm not sure if it's as... I don't know, \"significant\" as people say.\nParticipantA: What do you mean?\nParticipantB: Just... I don't know. Things change. But I feel like there's always been a certain way things work, you know? Just naturally.\nParticipantA: Naturally?\nParticipantB: Yeah. I just... I don't know. I've always felt like some things just fit better a certain way.\nParticipantA: See, I disagree with that. I think those \"natural\" things were just how people were raised. Like, my mom stayed home, but she was miserable. She had all this energy and nowhere to put it. When my cousin started practicing medicine, it was like a light went on for the rest of us. Like, \"Oh, we can actually do this.\"\nParticipantB: Right.\nParticipantA: Do you think it'll keep going? Like, in the next twenty years?\nParticipantB: I think it'll just level off.\nParticipantA: Level off?\nParticipantB: Yeah. I mean, you can't just keep changing everything forever, right? At some point, it just is what it is.\nParticipantA: I don't know, I think we're still just scratching the surface. I think we'll see way more women in the high-level stuff\u2014like CEOs or politics\u2014and then maybe the roles at home will actually flip more. Like, more dads staying home.\nParticipantB: Now that... that seems a bit unlikely.\nParticipantA: Why?\nParticipantB: I don't know. Just feels off, I guess.\nParticipantA: (laughs) You're a tough one to convince, Mike!\nParticipantB: (laughs) Maybe. I just... I've always felt that way. I can't really explain it.\nParticipantA: Well, that's fair. I guess we just see it differently.\nParticipantB: Yeah.\nParticipantA: I think I'm getting a call coming in on my other line... I should probably go.\nParticipantB: All right.\nParticipantA: It was nice talking to you anyway.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 782,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

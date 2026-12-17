@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1569633343,
+  "conversation_no": 4048,
+  "topic": "Drug Testing",
+  "sb_prompt": "HOW DO YOU FEEL ABOUT THE PRACTICE OF SOME COMPANIES OR GOVERNMENT AGENCIES TESTING EMPLOYEES OR PROSPECTIVE EMPLOYEES FOR DRUGS?  IS RANDOM SPOT TESTING JUSTIFIED?  WHAT LIMITS SHOULD THERE BE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 28,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 40,
+    "education": "a college degree",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I believe we were connected to discuss the topic of workplace drug testing. Do you want to start, or should I?\nParticipantB: I'm happy to jump in. I'll start by saying that, generally, I think drug testing is a necessary tool for maintaining safety and productivity in a professional environment.\nParticipantA: Interesting. I tend to be a bit more skeptical. I feel like it can be an invasion of privacy, especially if it's for a job that isn't safety-sensitive.\nParticipantB: I understand that concern, but from a management perspective, a company has a right to know if the people they are paying are performing at their full capacity.\nParticipantA: Sure, but does a drug test actually prove someone is impaired at work? I mean, some things stay in your system for weeks after you've used them.\nParticipantB: That is a fair point regarding the timing of the test, but it still indicates a pattern of behavior that might be incompatible with the company's culture or safety standards.\nParticipantA: That's where I disagree. If I'm doing my job well and meeting my quotas, why does it matter what I do on my own time?\nParticipantB: Well, let's look at the \"random spot testing\" aspect. Do you think that's justified in any scenario?\nParticipantA: I don't think so. Random testing feels like a lack of trust. It's like saying, \"We assume you're lying unless we catch you.\"\nParticipantB: I see it differently. Random testing acts as a deterrent. If employees know they could be tested at any moment, they are less likely to use substances that could impair their judgment.\nParticipantA: But does that actually work? Or does it just make people resentful and stressed out while they're trying to work?\nParticipantB: Some might feel that way, but in high-stakes industries\u2014like aviation or medicine\u2014the cost of a mistake is too high to rely on trust alone.\nParticipantA: I agree with you on pilots and surgeons. In those cases, it makes sense. But what about an office job? An accountant or a graphic designer?\nParticipantB: Even in an office, there's a liability issue. If an employee is under the influence and makes a massive financial error, the company is the one that suffers.\nParticipantA: I still feel like that's a reach. If the accountant is making mistakes, you fire them for the mistakes, not for a positive test on something they did on a Saturday.\nParticipantB: True, but the test provides the \"why.\" It helps the company understand if there's a substance abuse problem that needs intervention rather than just a lack of skill.\nParticipantA: If the company wants to help with substance abuse, they should offer resources and support, not use a drug test as a \"gotcha\" to fire people.\nParticipantB: I agree that support should be available. However, the company needs a baseline of sobriety to ensure a stable work environment.\nParticipantA: So, if you're for testing, where do you draw the line? What limits should there be?\nParticipantB: I think the limit should be based on the role. Safety-sensitive roles should have stricter, more frequent testing. Administrative roles should perhaps only be tested upon hire or if there's reasonable suspicion.\nParticipantA: \"Reasonable suspicion\" sounds more fair to me. If someone shows up slurring their speech or acting erratic, then test them.\nParticipantB: That makes sense. But again, the \"random\" element is what keeps the \"reasonable suspicion\" from being the only line of defense.\nParticipantA: I just worry about the legality of it. What happens when someone tests positive for something legal in their state, like marijuana, but the company is based in a state where it's illegal?\nParticipantB: That is definitely a gray area right now. The laws are struggling to keep up with the changing social views on cannabis.\nParticipantA: Exactly. It feels like companies are using outdated rules to control people's private lives.\nParticipantB: I agree that the laws need updating. Perhaps the tests should only look for active impairment\u2014like a breathalyzer for alcohol\u2014rather than long-term metabolites.\nParticipantA: Now that is a limit I could get behind. Testing for \"right now\" rather than \"two weeks ago\" is much more ethical.\nParticipantB: It would certainly be more accurate for determining if someone is fit for duty at that specific moment.\nParticipantA: Do you think government agencies should have more power to test than private companies, or less?\nParticipantB: I think government agencies, especially law enforcement, should be held to an even higher standard. They carry weapons and have immense power over citizens.\nParticipantA: I can't argue with that. If you're a cop, you probably should be drug-free on the clock.\nParticipantB: It seems we agree on the extremes\u2014high-risk jobs\u2014but differ on the \"average\" employee.\nParticipantA: Yeah, I think it comes down to whether you value \"corporate control\" or \"individual privacy\" more.\nParticipantB: That's a fair summary of our positions. It's a tough balance to strike.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1134,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

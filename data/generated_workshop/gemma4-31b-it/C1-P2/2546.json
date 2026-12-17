@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2433158098,
+  "conversation_no": 2546,
+  "topic": "Capital Punishment",
+  "sb_prompt": "COMPARE YOUR OPINIONS AND THOSE OF THE OTHER CALLER ON CAPITAL PUNISHMENT.  DO EITHER OF YOU THINK IT SHOULD BE RESTRICTED TO CERTAIN CRIMES OR CIRCUMSTANCES?  HOW DO THE POLICIES AND PRACTICES OF YOUR STATE FIT WITH YOUR OPINIONS?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 41,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 38,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 1,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hey, so, uh, I think we're supposed to talk about... you know, the death penalty?\nParticipantB: Right. Yeah. I got the prompt.\nParticipantA: Cool. So, uh... I don't know. I guess I'll start?\nParticipantB: Go for it.\nParticipantA: I mean, I'm kind of torn on it. Like, if someone does something truly... I don't know, monstrous... it feels like it makes sense. But then you think about the system and if they get it wrong... that part just doesn't sit right with me.\nParticipantB: Yeah. I get that.\nParticipantA: You feel the same?\nParticipantB: Sort of. I mean, I've kind of felt the same way for years now. I can't really point to one specific thing, but I just... I'm not fully on board with it. But then there's certain cases where I think, yeah, maybe that's the only way.\nParticipantA: Right. Like, is there a specific crime where you'd say, okay, this one definitely warrants it?\nParticipantB: I don't know. Maybe something like mass shootings? Things that are just... totally senseless. I don't know why, I just feel like that's where the line is. What about you?\nParticipantA: See, for me it's a bit more personal. I had a cousin... he got caught up in some legal mess years ago. Not a death penalty case, but he was dealing with a really bad lawyer and the system just... it chewed him up. Seeing how easy it is for the process to just be wrong... it makes me nervous about the state having that kind of power.\nParticipantB: That makes sense.\nParticipantA: Yeah. But then I think about the victims.\nParticipantB: Exactly.\nParticipantA: So, uh, where are you located? I'm in a state where they still do it, but it's like... barely ever happens now.\nParticipantB: I'm in the same boat. We have it on the books, but it's basically dormant. I actually think that fits my view okay. Like, keep it as an option for the absolute worst of the worst, but don't actually use it unless it's a slam dunk.\nParticipantA: Yeah. A \"slam dunk\" is the hard part, though.\nParticipantB: True.\nParticipantA: I guess we're kind of in the same place then. Just... not entirely sure how to feel about it.\nParticipantB: Yeah. It's a lot to wrap your head around.\nParticipantA: For sure.\nParticipantB: Well. I think that's pretty much the gist of it.\nParticipantA: Yeah. I think so too.\nParticipantB: Alright then. Nice talking to you.\nParticipantA: You too. Take care.\nParticipantB: Thanks. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 662,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

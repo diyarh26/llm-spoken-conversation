@@ -1,0 +1,139 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2897,
+  "topic": "Job Benefits",
+  "sb_prompt": "WHAT DO YOU CONSIDER THE MOST IMPORTANT BENEFITS BESIDES SALARY IN A JOB WITH A LARGE ORGANIZATION?  HOW SATISFIED ARE YOU WITH THE CURRENT BENEFITS OF YOUR JOB?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 50,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, I guess we're supposed to talk about job benefits? I'm Mark, by the way."
+    ],
+    [
+      "ParticipantB",
+      "Nice to meet you, Mark. I'm Diane. Yeah, that's the deal. A bit strange, right? Calling a stranger to talk shop."
+    ],
+    [
+      "ParticipantA",
+      "Haha, yeah. Definitely weird. I mean, I'm an accountant, so I'm used to spreadsheets and numbers, but this is a bit... out there. Anyway, uh, for me, I'd say the biggest thing is definitely the flexibility. Like, working from home or just having a schedule that doesn't kill you. What about you? What's the big one for you?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, flexibility is great, but for me? It's the health insurance. Hands down. I mean, at my age, you just can't mess around with that. If the plan is bad, it doesn't matter how much they pay you, you know? I've always felt that if a company doesn't take care of your health, they don't really value you."
+    ],
+    [
+      "ParticipantA",
+      "I totally get that. I mean, I agree, it's basic stuff, right? You need to know you're covered. But... I don't know, I've had some weird experiences with it. A few years back, I had a situation where I really needed a specific treatment and it turned out my \"great\" company plan had all these loopholes and exclusions I didn't know about. It was a nightmare. So now I'm kind of... conflicted. Like, I want the benefit, but I don't always trust the fine print. Do you feel like your current plan actually covers what you need?"
+    ]
+  ],
+  "n_turns": 7,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3526088063,
+  "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+  "run": {
+    "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T18:30:50.465429+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

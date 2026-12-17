@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 4168480543,
+  "conversation_no": 3676,
+  "topic": "Movies",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER THOUGHT ABOUT THE LAST FEW MOVIES THEY SAW. WHAT MOVIES HAVE YOU SEEN LATELY?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 51,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Mark. I think we're doing that social experiment thing? Talking about movies?\nParticipantB: Right, yeah. I'm Sarah. \nParticipantA: Nice to meet you, Sarah. So, uh, did you see anything recently?\nParticipantB: I did, actually. I caught *Everything Everywhere All at Once* a few weeks back. On a rental.\nParticipantA: Oh, I love that one.\nParticipantB: Really? I thought it was a bit chaotic. Like, I get the concept, but it felt like it was trying to do too much at once, you know?\nParticipantA: I totally get that. But for me, the chaos was the point. I teach high school, and honestly, that's kind of what my brain feels like by 3:00 PM on a Tuesday.\nParticipantB: (Laughs) I can imagine. I'm a mechanic, so my days are more about grease and noise, but I get the mental clutter.\nParticipantA: Exactly. I actually have this thing I tell people\u2014I used to be a total perfectionist, like, obsessing over every detail of my lesson plans, and seeing that movie actually helped me realize it's okay if things are a bit messy. It felt like a permission slip to just... let go.\nParticipantB: That's a fair way to look at it. I guess I just prefer things a bit more grounded. My sister went through a really rough divorce a couple of years ago, and she got into this phase where she only watched these hyper-realistic, gritty dramas. It kind of rubbed off on me. I started feeling like if a movie isn't \"real,\" it's just wasting my time.\nParticipantA: That makes sense. The \"truth\" in the story.\nParticipantB: Yeah. Exactly.\nParticipantA: What else have you seen?\nParticipantB: I saw *The Menu* recently.\nParticipantA: Oh, man. Now that's a movie.\nParticipantB: Right? I loved the tension. I think it's a great critique of how people treat service workers.\nParticipantA: Totally. The pretentiousness of it all. It's like when people come into parent-teacher conferences and try to tell me how to do my job while using words they clearly looked up in a dictionary five minutes before.\nParticipantB: (Laughs) Oh, I've been there with customers. \"It's making a clicking sound, but it's a *sophisticated* clicking sound.\"\nParticipantA: (Laughs) Exactly! \nParticipantB: What about you? Seen anything lately?\nParticipantA: I actually just saw *Top Gun: Maverick*.\nParticipantB: Oh, a blockbuster.\nParticipantA: Yeah. Look, I know it's a bit \"popcorn,\" but the cinematography was incredible. I'm a sucker for anything that actually uses real sets and practical effects instead of just green screens.\nParticipantB: I'm with you there. I hate when the CGI looks like a video game. It takes me out of it.\nParticipantA: Right? It feels cheap.\nParticipantB: Yeah. Well, I should probably get going, I've got a car on the lift that needs my attention.\nParticipantA: No worries. It was actually really nice chatting with you, Sarah.\nParticipantB: You too, Mark. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 766,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

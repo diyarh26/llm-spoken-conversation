@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1371231903,
+  "conversation_no": 2711,
+  "topic": "Vacation Spots",
+  "sb_prompt": "PLEASE DISCUSS TYPES OF VACATIONS AND TRIPS YOU ENJOY.  FIND OUT WHETHER THE OTHER CALLER CAN INTEREST YOU IN A VACATION SPOT YOU HAVEN'T VISITED.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 37,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 25,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I'm not sure if we've been introduced formally through the app, but I'm looking forward to chatting about travel with you.\nParticipantB: Me too! I love talking about trips. To get us started, what kind of vacations do you usually go for?\nParticipantA: I've always been a big fan of road trips. There's something about just packing a car and heading west that I love. I like the flexibility of it.\nParticipantB: I can see that. I'm a bit different; I usually prefer \"city breaks.\" I love flying into a major hub like Tokyo or London and just exploring the urban chaos for a week.\nParticipantA: That sounds exhausting to me, honestly! I prefer the quiet. Do you ever do any nature-focused trips, or is it strictly cities?\nParticipantB: I do like the coast. I'm a huge fan of beach resorts where I don't have to do anything but read a book and swim. What about you? Do you do any beach trips?\nParticipantA: Occasionally, but I'm more of a mountain person. I love hiking in the Rockies or visiting national parks. I enjoy the feeling of being completely disconnected from the grid.\nParticipantB: See, that's where we differ. I need a high-speed internet connection and a good cafe nearby to feel like I'm actually on vacation.\nParticipantA: That's funny. I spend my whole work week staring at a screen, so the last thing I want to see on a trip is a router.\nParticipantB: Fair point! So, if you love the mountains and road trips, where is the coolest place you've actually been to?\nParticipantA: Probably Glacier National Park in Montana. The scenery is unreal. It makes you feel tiny in a good way.\nParticipantB: I've actually never been to Montana. Is it all just forests, or is there more to it?\nParticipantA: There are these incredible glacial lakes that are a bright turquoise color. It doesn't even look real.\nParticipantB: That actually sounds pretty amazing. I've mostly stuck to the East Coast or overseas.\nParticipantA: Where is the most interesting place you've traveled to overseas?\nParticipantB: I spent two weeks in Iceland a couple of years ago. It was the perfect mix of my love for cities and your love for nature.\nParticipantA: Iceland? Now that's interesting. I've heard it's expensive, but the landscapes are supposed to be otherworldly.\nParticipantB: It is pricey, but it's worth it. You can see volcanoes, black sand beaches, and if you go in the winter, the Northern Lights.\nParticipantA: I've always wanted to see the Aurora Borealis, but I figured I'd have to go to Alaska for that.\nParticipantB: You can, but Iceland is a bit more accessible if you don't mind a flight. Plus, you can soak in the Blue Lagoon, which is like a giant natural heated spa.\nParticipantA: Now you're speaking my language. I love a good soak after a long day of walking.\nParticipantB: See! I knew I could tempt you. Do you think you'd actually consider a trip there?\nParticipantA: I think I would. I usually avoid flights because I love my car, but for Iceland, I think I'd make an exception.\nParticipantB: You should totally rent a car once you land there anyway. They have a \"Ring Road\" that goes around the entire island.\nParticipantA: A road trip around an island with volcanoes? Okay, you've officially sold me on Iceland.\nParticipantB: Success! I feel like I've converted a city-skeptic into an Iceland fan.\nParticipantA: To be fair, you just described everything I like\u2014nature, driving, and relaxation\u2014just in a different setting.\nParticipantB: I guess we have more in common than I thought. Maybe we both just like \"escaping,\" just in different ways.\nParticipantA: Exactly. I escape to the silence, and you escape to the excitement.\nParticipantB: Well, I'm glad we could trade some recommendations. I might have to look into those Montana parks now.\nParticipantA: You definitely should. Just make sure you bring a good pair of boots!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 940,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

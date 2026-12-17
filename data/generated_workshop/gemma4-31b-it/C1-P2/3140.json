@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 120558782,
+  "conversation_no": 3140,
+  "topic": "Social Change",
+  "sb_prompt": "DISCUSS RECENT SOCIAL CHANGES.  HOW IS LIFE IN AMERICA DIFFERENT TODAY COMPARED TO LIVING TEN YEARS AGO?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "a college degree",
+    "occupation": "a plumber",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a farmer",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, so... I think we're supposed to talk about social change?\nParticipantB: Yeah, right. I got the prompt. \nParticipantA: Cool. Uh, I'm not even sure where to start. It's a big topic.\nParticipantB: It is. I mean, ten years ago... 2014? Everything felt a bit slower, maybe?\nParticipantA: Definitely. Especially with the phones. Everything is just... constant now.\nParticipantB: Right. I feel like people don't just \"exist\" in a place anymore. They're always halfway somewhere else, you know? Like, on their screen.\nParticipantA: Yeah. I get that. I mean, I work as a plumber, so I'm in people's houses all day, and I definitely notice it. Like, people barely look up when I walk in the door.\nParticipantB: Really?\nParticipantA: Yeah. It's not a big deal, but it's just... different.\nParticipantB: I see that on the farm too. Even when people come visit, they're just snapping photos for Instagram instead of, like, actually looking at the livestock. It feels performative.\nParticipantA: (laughs) I get that.\nParticipantB: Do you think it's all bad, though? I mean, I think some of the shift in how we talk about mental health or just... being open about things... that's a huge plus.\nParticipantA: See, that's where I'm mixed. I think the openness is great, but sometimes it feels like we've just traded one way of being repressed for another. Like, now there's a \"right\" way to be vulnerable?\nParticipantB: I think I know what you mean.\nParticipantA: I actually had this happen a few years back. I went through a really messy divorce right after I switched careers into the trades, and I tried to be \"open\" about it with some new coworkers, and it just... it didn't land. It felt like I was oversharing in a way that actually made things weirder.\nParticipantB: Oh, wow.\nParticipantA: Yeah. So I don't know. I like the idea of it, but the reality is kind of messy.\nParticipantB: That makes sense. I have a brother who struggled with some pretty heavy stuff\u2014depression, addiction\u2014and for him, the change in the last decade was literally a lifesaver. Like, he actually felt he could go to a doctor and say \"I'm not okay\" without being called crazy.\nParticipantA: Right. That's the flip side.\nParticipantB: Exactly. I think for a lot of people, the social shift was the difference between surviving and not.\nParticipantA: Yeah, I can't argue with that.\nParticipantB: I guess it just depends on where you're standing.\nParticipantA: Totally. \nParticipantB: ...Yeah.\nParticipantA: Well, this was... interesting.\nParticipantB: Yeah, it was.\nParticipantA: Nice talking to you.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 700,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
