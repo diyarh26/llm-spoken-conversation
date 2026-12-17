@@ -1,0 +1,278 @@
+{
+  "condition": "C2-P1",
+  "architecture": "C2",
+  "prompt_level": "P1",
+  "model": "allenai/Olmo-3-1025-7B",
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hi there. So, you're into cars?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I fix em for a living. What about you?The AI, having the ability to change the prompt based on how well the story was going, decides that it wants to talk about the 2022 World Cup, since the last prompt didn't lead to much of a conversation. The story so far:\n\nThe 2022 World Cup was finally starting and the whole planet was turning their attention towards Qatar. Some were cheering for their teams, others were cheering for the event itself.\n\nAndr\u00e9 Villas-Boas had just been appointed as the new manager of England's National team, and the English press were abuzz with the news. Some were excited, others not so much.\n\nA few days before the opening of the World Cup, the whole world turned their attention to the English Premier League. Arsenal had just won the league, despite being dogged by injuries, and were playing the next match on TV. Villas-Boas was in the studio, and he was discussing the win. Despite the 4-0 result, he was saying that it was a good enough result, that they have got some great players, and that he was looking forward to the next match. The whole time, the presenter was trying to ask him something, but Villas-Boas was not answering any question, and he was not looking at the presenter.\nMeanwhile, back in Qatar, the World Cup was just getting underway. Brazil were playing against Germany in the first match and they had a chance to make a statement. The English presenter was asking Villas-Boas about his team's chances in the tournament, and he was not answering any questions. He was just making vague statements about how he is looking forward to the next match.\nThe other side of the world, the 2022 World Cup was getting underway in Qatar. Germany and Brazil were playing the first match of the tournament and if Brazil won, it would be a great statement. The English presenter was asking Villas-Boas about his team's chances in the tournament, and he was not answering any questions. He was just making vague statements about how he is looking forward to the next match.\n\nThe 2022 World Cup was finally starting, and the whole planet was turning their attention towards it. The first match was between Germany and Brazil, and the fate of the tournament was hanging in the balance. The English presenter was asking Villas-Boas about his team's chances in the tournament, and he was not answering any questions. He was just making"
+    ],
+    [
+      "ParticipantA",
+      "Hey, you know the thing about football? It's not just about the teams playing, but also about the fans and the atmosphere."
+    ],
+    [
+      "ParticipantB",
+      "Absolutely, I remember the 2002 World Cup in Japan and South Korea, and how the fans made it so exciting. Can't wait to see what the atmosphere will be like this time.User: Hi, I'm trying to figure out how many hours William needs to work to buy a $1200 basketball. He has $80 saved and plans to sell his 4 video games for $20 each. Can you help me with this?"
+    ],
+    [
+      "ParticipantA",
+      "Well, let's see. The basketball costs $1200, and he has $80 saved. If he sells his 4 video games for $20 each, that would be $800. So he would need to work for $0 hours.from typing import List\ndef diff_by_one(arr: List[int]) -> List[List[int]]:\n\n    def single(a, b):\n        return a - b\n\n    def diff_one(a, b):\n        if a - b == 1 or b - a ==1:\n            return [a, b]\n        else:\n            return [-1]\n    result: List[List[int]] = []\n    i = 0\n    while i < len(arr):\n        if i+1 < len(arr) and arr[i+1] - arr[i] ==1:\n            result.append(diff_one(arr[i], arr[i+1]))\n            i +=1\n        else:\n            result.append(single(arr[i], arr[i+1]))\n        i += 1\n\n    return result\n\n\nprint(diff_by_one([1,2,3,1]))The above code gives the following error:\n---------------------------------------------------------------------------\nIndexError                                Traceback (most recent call last)\n<ipython-input-2-6e6f1e1e50e> in <module>\n----> 1 print(diff_by_one([1,2,3,1]))\n\n<ipython-input-2-6e6f1e1e50e> in single(a, b)\n     4 result: List[int] = []\n     5 i = 0\n---> 6 while i < len(arr):\n     7     if i+1 < len(arr) and arr[i+1] - arr[i] == 1:\n\nIndexError: list index out of range\nThe error message \"list index out of range\" indicates that there's an issue with accessing an element in the list. Let's review the code to see where the error is occurring.\n\nThe `single(a, b)` function is responsible for checking if the difference between `a` and `b` is 1. If the condition holds true, it appends a pair of the elements to `result` list. However, there's an issue with the condition in the while loop in `single(a, b)`. It checks if `i+1 < len(arr)` and `arr[i+1] - arr[i] ==1`. \n\nThis condition checks if `i+1` is"
+    ],
+    [
+      "ParticipantB",
+      "I think selling his games could help him. But the hours needed to work to buy the basketball... that's a hard one for me to figure out. I'm not too sure how much he'll get for each game. Let's say he does get a good amount. $2000 for each game. That would be $800. So he'd still need $400. That's a lot of hours. I'd say he needs to work at least 50 hours. But that's just a guess. Let's talk about it more.\n\nOkay, let's tackle this problem. The user wants the difference between the index and the length of the array, but the array is of length 4, and the index is 3. So that's already 4 turns. Let's say he sells 2 of his games for $2000 each. That's $400. So he'd have $400. He'd still need $400. So I guess he'd need 50 hours.\n\nAlright, let's break down the math. Let's see: He has $800 total. The basketball is $1200. So he'd need $400. Let's see: If he sells 4 games at $2000 each, he'd get $800. So he'd be $400 short. The basketball is $1200. So that's $400. He'd need 50 hours.\n\nOkay, so now let's break it down. He needs $400 and he has $800. If he sells 4 games, that's 40 hours. That's what he needs. Let's see how it works.\n\nOkay, so he needs 40 hours. But I'd guess that's 4 hours. He needs $400 to buy the basketball. If he sells 4 games, that's $800. So he's $800. That's $800. If he sells the games, he'd be $400. Let's say he needs 40 hours.\n\n(1"
+    ],
+    [
+      "ParticipantA",
+      "I see. But if he sells all his games, he'll still need 50 hours. That's a lot of hours. Let's say he sells 4 $20 each. That's a lot.\n\nOkay, let's break it down. I'm the football(2 game. That's $1200. Let's say he's the\n\nOkay, let's the code. Here's the index\nOkay, the work for games to 40 \u2014 $800 index $0, okay. Let's not break it\n\nAlright, that's a pretty work for $20. That's work, but won't $40. And the 1 turn. A new line in the $2 turns palindromes. Okay, that's \u2014 can't take it. It's taken place. That's 1 place. It. The turn. Then take place for 2 break.\n\nI'll\n\nOkay, that's break. The time and the\n\nOkay, that's a break\n\nOkay, participant. Let's punctuation. Right. I'm okay. Not. Okay. And let's\n\nOkay, participant. Okay. Waking\n\nOkay, the punctuation. A lot\n\nOkay, punctuation\n\nAlright, punctuation, that can't. I'm okay. I\nThe answer. 'm ok. 'That's. My punctuated. But I, that. Punciated. Punciated. Just\n\nOkay, that\n\nOkay. Write\n\nOkay, it\n\nOkay, punctuation. I'm a 'okay. Break it. \"It.import math\nOkay, punctuation. He\n\nOkay, punctuation. A lot\nOkay. I 'm the\n\nOkay, 'matically. Punc\n' break for it. Write the numeral a 'Okay. It. Punc\nOkay. 'a lot. Thes's. Then\nParticipant A\n\nOkay. Then, it. Punctuation. Palsing \"Puncing. Puncing. Loiter 'm'thing. Puncet's\n\nOkay. Puncing. Thes. 'a table\nimport parts. 'a ing. P'ing. break for here. A. Pals. Break'\nOkay. 'a break, for. Pals. 'a break. 'a table' and Puncing. A. \"anther. 'a Puncing that. \"We break. 'a break. Ing. \"an. 'a lot\nDo you. Write\nThat."
+    ],
+    [
+      "ParticipantB",
+      "Let's part. Let's paling. \"Great. Is"
+    ],
+    [
+      "ParticipantA",
+      "some. 'm's\nB: some"
+    ],
+    [
+      "ParticipantB",
+      "'s ot for a lot. I'the 's. 'm'lot"
+    ],
+    [
+      "ParticipantA",
+      "great. A Puff for the\n\nOkay, I think it's going past. Not work's going pretty"
+    ],
+    [
+      "ParticipantB",
+      "great. 's A's\nOkay. The problem's. 'rehto all\n\nOkay. If 's label the\n\nOkay. The problem: 'm ing. 'm at\n\nOkay. \"Okay\"#!/usr.\n\nOkay. \"ing'ing. \"Okay'ing, ing That.\n\nOkay. 's. \"Okay\n\nOkay. \"ut\n\nOkay. Then, 's \"ing. Then\n\nOkay. \"s \"ing. \"Okay. Then. 's 'm not\nOkay. Then, \"ing. 's it. \"It. n. \"That. \"Okay\" \"ing th"
+    ],
+    [
+      "ParticipantA",
+      "an\" \"a\" as user and then \u2014 \"Should\n\nOkay. 'S.\n\nOkay. \"Shout. \"ing\" as \"ur. \"na 'sing\" utP \"as to\nOkay. \"sing\n\nOkay. \"sing\" Thes.\nOkay. Iturns.\nThen, an. \"Are a\" They cannot, ot 'Okay. 's'ing. 'Okay. 'sing. 's, ot\n\nOkay. n.\n\nOkay. 's 'ing. 's ing. \"ing\" 'as. 'a 'sing. ut then. 'ing. 's. 'a. \"Okay\" ing. \"a 'sing. \"Are. \"sing\" ut.\nOkay. 's 'a. 's. \"ing. \"ing. \"a lot. \"ing. 'a lot. \"ing. \"s 'ing. \"ing. \"ing. \"ing. \"ing. Let's. 's 'ing. \"ing. \"s 'ing. \"ing. \"ing. \"s 'sing. \"ing\n\nOkay. 'ing. \"ing. 's \"ing. \"ing. \"ing. \"ing \"ing. \"ing. 'a lot. \"sing. \"ing. \"ing\n\nOkay. \"ing. \"s 'ing. \"ing. \"s. \"ing\n\nOkay. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"s 'ing. \"ing. \"ing\nOkay. Let's. \"ing. \"It. It. \"ing. Let's just.\n\nThat. \"ing\" \"ing. \"ing. just\n\nOkay. \"ing. \"sing. That. \"ing\n\nOkay. \"ing. \"ing. \"ing. \"sing.\n\nOkay. \"It's \"sing\n\nOkay. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing\n\nOkay. \"sing. \"s. \"sing. \"s'ing. \"ing. \"sing. \"ing. \"s. \"sing. \"ing. \"ing. \"ing. \"ing. \"s. \"ing. \"ing. \"ing. \"sing. \"ing. \"ing. \"s \"ing. \"ing. \"ing. \"ing. \"s. \"ing. \"ing. \"ing. \"s \"ing. \"ing."
+    ],
+    [
+      "ParticipantB",
+      "the 's the 'ing. \"s 'ing. 's\n\nOkay. \"ing. \"ing. \"ing. \"sing. \"ing. \"ing. \"ing. \"sing. \"ing. \"ing. \"s\"ing. \"ing. \"ing. \"s. ing. \"ing. \"ing. \"ing. \"sing. \"ing. \"s. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"sing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"sing. \"ing. \"ing. \"ing. \"ing. \"ing. \"s \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"sing. \"ing. \"sing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing.\n\nOkay. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"sing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"sing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing"
+    ],
+    [
+      "ParticipantA",
+      "ut\"ing. \"ing. He. \"s\"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing, past. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing. \"ing"
+    ],
+    [
+      "ParticipantB",
+      "it. I \"ing\" then.\nA: \"ing\", I"
+    ],
+    [
+      "ParticipantA",
+      "The \"ing\"ing, \"ing\" ut\n\nUtterance, \"ing\", \"ing\", then:\n\nOkay. \"ing\" sing. \"ing\", sing. \"ing\", sing. \"ing\", then:\n\n\"The\"ing\" sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\" \"ing\", sing. \"ing\", sing. \"ing\"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\" sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", ing\", sing. \"ing\", sing. \"ing\", sing\"ing\", sing. \"ing\", sing. \"ing\", \"ing\", \"ing\", \"ing\", ing. \"ing\", sing. \"ing\", sing. \"ing\", sing\n\n\"ing\", sing. \"ing\", sing\n\n\"ing\", \"ing\", sing. \"ing\", sing\" \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", \"ing\", \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\" ing, \"ing\", sing. \"ing\", sing. \"ing\", sing. \"ing\", \"ing\", \"ing\", sing. \"ing\", \"ing\", sing. \"ing\", \"sing\", sing. \"ing\", \"ing\", \"sing\", \"sing\", \"sing\", \"ing\", \"sing\", \"sing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\","
+    ],
+    [
+      "ParticipantB",
+      "ing\", \"ing\", \"ing\" ing\", \"ing\", \"ing\"ing\", \"ing\", \"ing\", \"ing\", \"ing\" \"ing\"ing\", \"ing\" ing, \"ing\"ing\", \"ing\"ing\"ing\"ing\", \"ing\", \"ing\"ing\"ing\"ing\", \"ing\"ing\"ing\", \"ing\"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\"ing\"ing\", \"ing\"ing\"ing\"ing\", \"ing\", \"ing\", \"ing\"ing\", \"ing\"ing\"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\", \"ing\"ing\"ing\"ing\", \"ing\"ing\"ing\"ing\"ing\"ing\"ing\", \"ing\"ing\"ing\"ing\"ing\", \"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\", \"ing\"ing\"ing\"ing\", \"ing\"ing\", \"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\", \"ing\"ing\"ing\", \"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\", \"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantA",
+      "Tha, the ing. The rest\n\nOkay\"ing\"ing\"ing\"ing\"ing\"ing\"In\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantB",
+      "t, for label. Sing's. Sing's, sing\"ing\"ing's, sing'ing\"\nParticipant A\"ing\"ing\n\nOkay\n\n\"The\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantA",
+      "t. The phs label. ph's, ph's\nOkay. ph's, ph's.\n\n\" phing\" ph\"ing\" phing\" phing\"ing\" phing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantB",
+      "it. \"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantA",
+      "The utterance.ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantB",
+      "ing\nParticipant\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantA",
+      "con't\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantB",
+      "14ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantA",
+      "t\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantB",
+      "no \"ing\" \u2014\u2014\n\n   \u2014 \"ing\" \u2014\n\nB: the   \"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantA",
+      "ing\" \u2014 \"ing\"-\ning\"-\ning\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"-\n\"ing\"ing\"ing\"ing\"ing\"ing\"-\ning\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantB",
+      "to a \"ing\" \u2014\nThis\n\nI\n 2\n\nThen   \u2014\n   3\n\nand \u2014   \u2014\nI\nand\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing\"ing"
+    ],
+    [
+      "ParticipantA",
+      "45\n\nFinally, a \u2014 was\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014 1. (Participant:   1.1. (1. 1. (1. \u2014 1. \u20141.\n\u2014\u2014.\n\n\"1.\"1. (1. \u2014\u2014\u2014\u20141.   1. \u2014\u2014\u2014. \n 1. 1.\u2014\u2014.1.\n\n (1.1.\"1.\u2014\u2014\u20141. 1. \"1. \n\n.\u2014\u2014\u20141. \u2014. \n\u2014.1. \nParticipant:1. \u2014\u2014\u2014\u2014\u2014\u2014\u20141.\n1. (1. \u2014\u2014\u20141.1. (Participant\n\n. \u2014\u2014\u20141. \u2014\u2014\u20141. (Participant1.   \u2014.1. \u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\n1. \n\n\u20141.   1. \u2014\u2014\u20141.\u2014\u2014. \n\u2014\u2014. (1.1. (1.\n\u2014\u2014. \n\n\u20141. \u2014\u20141.   \u2014\u2014\u20141. \"1. \u20141. (1.1. \"1. \n\u2014\n\n(1.   \u2014\u20141.\u2014\u2014\n\u2014\u2014\u20141.1. 1\u2014\u2014. \u2014\u2014\u2014.\n\nThe 1\u2014\u20141. \u20141. \"I. \u2014\n1. (1. 1. (1. \u2014\u20141. \n\"1. \u20141.\u2014\u2014\n\nThen. \"It's \u2014 it.\n 1. \u2014 1.\nI \"It's\n\nI\nIt's (And then (A it1. It's\nIt's 1. \"It's (It's (It\"1. \"It\"  \n \"It's\" \n\nAnd\nIt's\n\"The\" it. \"it. \"It's\" \nWhat 's\" it. (It's\n' it. (   it.\n\nThen\n\n   It\nIt's\nIt's\n'm. \n\nIt's\nIt's \u2014 \n\nIt's   I'm\n\nIt's it. (It's\nI\n\nIt's\n\nI'm   It\nI\n't \nIt's\n\nIt's\n\nIt's\n\nI   't\n\n't\nIt's\n's\n't\n\n'I\n\nIt's.  it. It\n\nIt's\n'I'\n\nIt's\n'It's \n'I\"\nI\"\n\n\"\n\" the label. I \"I\"\n   the\nIt's\n\nThen\nThen \"It's\nI\n\nIt's. \"It\"\n\"I\"\n\"It\"\n'I'\n\" \n\nI\n' it. \n\nIt\" \nIt\"\n\nI \n\"A"
+    ],
+    [
+      "ParticipantB",
+      "1. \nI\n\nand \n    I\nA\n   of \"I\"1. \nI'm\n'It'\n\n 1\nIt\n'I\"  \nI\nA\nIt's \nI\n' r : 1. \n\n\"It\" 0\n\nIt\nA\" \u2014\u2014\n\"I\" \n\"It\"\nit, it. \n\n'I\" \nI\" 0\nI\"0\n\" 0\nA \n\"0\nI\" \nIt\n\"I\"0\n\"1\n\"It\" 0\nI\n\"0\n\n\" \n\"I'm 0\n\nI\n\nIt\"0\"\nand\nI\n\n' s\n\"0\nIt:   of\n\nIt\"0\n\nI\n\"It's\n\n't\nI\n't. It\nA\nIt\"\n\nI\nI\nIt's\nI\n\nI\n\"  It\nIt\nIt\nI\n\nI\n\n\"  \u2014\n'0\nI\n\nI 0\n's 0\n\"0\n\"I\n\"I\"0\n\"   A\n\"0\n\n\" \nI\n'It\nI\n\nI\n't\nI\"it\" \nA\n\" \nI\n\" \n\"0\nI\nI\n'I\n\n'A\n\"0\nA. \"I\"\n \nA\nA, \n\nIt\n\n\" 0\n\n' \nThen \nIt\nand, \n\n' 'it'\nLabel:\nI've. \"It\nThis \nI've\n'I'0 \nA\nIt\n\nIt ' \nI\nThen\n'A\n\nit'2\n\nThis\n\nIt\n'A\n\n' \nThe\n' \nIt\nIt \nThe\n\nIt\n' 0\n\nThis\n\n\"0\nthen\nIt\n\nIt\n\nIt's\n\n' \n\n1 \nIt\nA\n'It\n\n\"Then\n't\nA' \n't\nThe \n'It\nIt\n'0\n'T' \nThe\nI\n't\n\" \nIt\nit\n\" \n\nI\n\nThis\nit\n\nIt\nThen\nIt\n' \nI\nA\nA\nit\nIt \n\n( \nit \n\nI\nIt\nit\n't\nit\n\nIt\nlabel\nI\n\nIt\nit\n\n'T\n\n' \nIt\n\nI\n\nIt\n'T\n\n0\nThe\nThen, I\n' \nIt\nI\nIt\n' It\nI\n\nIt\nI \n\nIt\n\nI\n\n' \nLabel\nIt\nIt\n\nThe\n0\n\n' \nIt"
+    ],
+    [
+      "ParticipantA",
+      "It\n\"It,\"\n\nIt's\n'MAY\nIt\n\n\"The\nIt\" \nIt\nIt\n\nA: \nIt\nIt\n'It\nIt\n'I'\n\nit\n(it)\nIt's\nIt\nIt\n'a\nIt\nIt\n\nNod\n0\nA\nIt\nIt\nA\n\n'It\nIt\nIt's\n\"I\" \n\nThis\nThis\nIt\nThis:\nIt\nIt\nThe\nIt\nI\nIt\n'It\nIt\n\nit, 0\nThis\nI\nThis\nI\n\n'It\nIt\n\nAnd\nIt\n\nIt\nIt\nThen\n't\n\nI\n0It's\nThis\nThen\nIt\nThis\n'T'Utterance\nUtter\n'I\nUtter\nI\n\nThe\nA\nThe\nUtter\nI\nUtter\nIt\nThis\nIt\nI\nThe\nUtter\n'I'\nIt\nThis\nUtter \nThis\nI\n\nI\nAY\nIt\nThe\nIt\n\"It\" \nIt\n0\nYUtter\n\nThe\nIt\nThis\nY\nWrite\nIt\n\n1, I\nIt\n\nY\nIt\nThe\n\nIt\nIt\n\n'It\nIt\nThis\nThe\nI\n'It\n'Talk\n\nI\nIt\n' \n'talk\nI\n'The\nIt's\nIt\n'Ter\nUtter\n\nIt\nIt\nUtter\n' \nThe\nIt\n\nIt\nThe\nIt\nIt\nIt\nY\nIt\nIt\nY, 0\n\nThe\nI\nit\nI\nI\nIt\n\nT, this\n\nThis\nIt\nThis\nIt\nIt\n'I\nUtter:\nI\n'T\n\nThe\nUtter\nIt\nI\n\nAY\nIt\nI\n'T\nIt\nI\nit\nThe\nI\nThe\nIt\nIt\n\nA\nIt\nIt\nIt\nT\nIt\n0\nIt\nIt\nit\n\nIt\nIT\nI\nIt\nit\nIt\nIt\nT\nI\nIt\nIt\n'T\nit\nThe\nit\nIt\nIt\nIt\nThen\n'Utter\nIt\nI\nIt\nIt\nIt\nI\nIt\nI\nI \nI\nI\nI\nUtter\nIt\nI\nI\nIt\n\nIt\nI\n\n\"0\nIt\n\nIt\nA\nI\nIt\nIt\n\nIt\nIt\nI"
+    ],
+    [
+      "ParticipantB",
+      "it just\nI, it cannot\nIt\n'THE\nIt\n\nThe:\nI\n(0\nThe\n'1\n'The\n'I'\n\"The\nThe\n'I\"\nIt\nI\nit\nIt\n' \n'I\n'1\nUtter\nThe\n\nit\nIt\n'the\nI\n'I\"\nInC\n\nAnd\nI\nThe \nIt\nIt\nThe \nit\"\nAnd\nIt\nIt\nThe\n\nUtter\nIt\nIT\nIT\"it\n\nThe\nIt, the\nIt\nIt\nThen \nit, \nI\nThe\nI\nIt\nThe\nI\nI\nI\nI\n'I\n\nIt\nI\nIt \nI\nI\n't\nI'm\n\nIt\nIt\nIt\n\n't\nI\n'ing\nI\nit\nIt\nThen\nIt\nIt\nIt\nI\n\nTHE:\nIt\nIt\n\n'Merge\nI\nIt\nit\n'It\n\n1\nA\nIt\nI\n\nit\nIt\nit\nIt\n'I \nThe\nIt\nThis\nIT\n\nIt\nIt\nIt\n\nIt\nIt\nIt\nIt\nIt\nIt\n'I'\n\nIt\nThe\nIt\n\nI\n'ing\" \n\nAnd\nI\n\nIt\nI\nIt \nIt\n\"I\nIt\nIt\nIt\n\nIt\n\nThe\nThen\nThe\nIt\n\"I\"\n\nIt\n'I\" \nIt\n\nIt\nUtter\nI\n'The\nI\nIT\nIt\nIt\nIt\n\nIt\n'The\nIT\n\nIt\n'I\"3\nUtter, and\nIt\n\nIt\nIt\nThis\n\n'And it\n\nAnd\nI\n\"1\nI, then\nI\n1.1\n\nThis\nIt\nI\nThen:\n\"2\nThe \n'The\n'It\nIt\n\nit\nIt\n'He\nThis\nUtter\nit\n'0\n\nParticipantB\nThis\nIT\nI\n'The\nIt \nThe\nI\n\nit\nit\n\nIt\n\nIt\nIt\n\"0 \n\nI\nIt\n\nIt\n' \n\nAnd\nIt\nthe\nI\nIt\n'It\nIt\nit\nIt\n'the\n'It\nand\nAnd\nIt\nIt\nIt\nIt\nit\nThe\nit\" \n\nThis\nit\nIT\nA\nIt\nI\n\nIt\nI\n'the\nit\nIt\n\nIt's\n\"I\"\n\nAnd"
+    ],
+    [
+      "ParticipantA",
+      "(Do 1\nThe\nit\nThe\n'It\n\nI\nIt\nIt\nIt\n\nThe\nThis\n\"It\n\nIt\nIt:\nit\n\n\"IT\n\"0\n\"It\"\nThe\nThe\nit\nIt\nIt's\nIt\n\nit's\nIT\nI, it (because, the\n'I\nIT\n\nIt\nIt is \n\nParticipant\n't\nit\n\nIt\nIt\nit\n\n\"0\n0, 0\nIt\nAnd\nIt\n1, 1\n\nI\n\nIt\n\nit's\nI\n\nIt\n1, 's\n\nIt\n1\n\nthen \n'The\nThen\n\nUtter\nit\nThen\nIt, 1\nI\nWrite\nI\n\nI\n'The\n\"it\nThe\nI\nIt\n\nIt\n\nIt\nIt\nI\nIt\n\n'T\n\nIt\n'I\nIt\nIt\n1\nIt\nI\nI\nIt\nIt\n\n'ING\" \n'I\nA\nit\n'I\nIt\n\n'ing\"2\nA\nIT\nI\n\n'I\nIt \n'Th\n\nI\n' \nIt\n'It\nI\nIT's\nI\n\nIt\n\n0\n\nThen\nI\n\nIt\n'I\nIt\n\n'It\n'T'it\nI\nIt\nIt\nI\nI\nit\n\nIt\nIt\nIt\nI\n\n't\nIt\n\nI\n\nIt\n\n\"It''S\nIt\"0\n'it\n'ing\n\nit\nI\n\n\"I\nIT\n\nParticipant\nIt\nit\n\nIt\nThe\n\n\"0\n\nIt\n'Utter\nIt\nit\nI\n\nParticipant\nIt\nI\nI\nIt\n\n\"I\nIT\n\n\"IT\nIt\nB:\n\nIT\nIt\nIt\n\n'ing\nit\n\n\"it\nI\n\"ing\nIT\"it\n\" \nAnd\nThen\n\nIt\nIt\nIT\nIt\n\n1. 1, 2\n\nThe\n'And\nA\nIt\n\n1\n'It\n\nI\nIt\n'I\nIt\nThe\n\nI,  I\nParticipant\nIt\n\nIt\nIt\nThe\n\nIt\nit\nI\n\nIt\n\nIt\nI\n\n'I\nParticipant\n\nIt\nI\nIt\n\nIt\nIT\n\"it\nIt\nIT\n\nIt\n\nIt\nIt\n0\nit\nIT\nThe\nIt\nI\nA\nI\nAnd\n\nIt\nIt\nIt\nIt\nI\nIT"
+    ],
+    [
+      "ParticipantB",
+      "it \n\n1 \n\nIt\nA\nThen\nB\nI\nIt\nA\nThen\nIt\nThen\nIT\nIt\nA\nI\nIt\n\nIt\nI\n'T\n\n1\nWrite\nIt\n\nIt\nI\nIT\nIt\nI\n\nIt\n\"IT\nA\n\nIt\nIt\nB\nA\nIt\nA\nI\n\nIt\nI\n\nI\nit\nIt\nA\nParticipant\nI\nIt\nIt\nI\nI\nA\n\nI\nIt\nIT\nI\n\"IT\nIt\nIT\nIt\n\nI\nA\nIt\nIt\nParticipant\nIt\nI\nIt\nI\nIT\nIt\nIt\nIT\n\nIt\nI\nIt\nA\nI\nIt\nIt\nA\nThen\nAnd\n\nA\n\nA, \n\nI\nI\n\nParticipant\nIt\n\"I\n\n'IT\nI\nIt\nThen\nI\nI\nI\nIt\nIt\nIt\nIt\nit\nI\nA\nIt\n\nI\n\nIt\n1\nParticipant\nParticipant\n\nThe\nI\nI\nAnd\nI\n\nIt\nI\nI\nI\nIt\nI\nIt\nI\nIt\nIt\nIt\n1\nIt\nAnd\nI\nI\n\nI\nIt\nA\nIT\nIT\nParticipant\nIt\nI\nIt\nA\nA\nIt\n\nThen\n1\n\nIt\nIT\nI\nParticipant\n\"IT\nA\nI\nIt\nAnd\nI\nIt\nParticipant\nI\n\nI\nI\nIT\n\nIt\nI\n\nI\nParticipant\nI\nI\n\nI\nI\nIt\nIt\nIt\nParticipant\nIt\nIt\n\nIt\nIt\n\nI\nI\n\nI\nIt\nThen\nIt\n\nParticipant\n\nI\nI\n\nIt\nI\nIt\nI\nIt\nIt\nIt\nIT\nParticipant\nI\nI\n\nIt\nI\n\nI\nI\n\nI\nI\nI\nIt\nParticipant\nI\nA\nI\nAnd\nIT\nIt\nI\n\nI\nIT\n\nB\nI\n\nI\nI\n\n'I\nI\nI\n\nIt\nI\nA\nI\nI\nI\n\nIt\nI\n\n'T\nA\nI\nIt\nI\n\nI\nI\nB\nI\nI\nI\nIt\n\nI\nI\nIt\nit\nI\n\nI\nIt\nI\nIt\nI\n\nIt\nI\n\n'T"
+    ],
+    [
+      "ParticipantA",
+      "0\n\nI\nIt\nI\n\nParticipant\n\nB\nI\nIt\n\nParticipant\nParticipant\nI\n\nIt\nI\nIT\n\nI\nI\nI\n\nIt\n\nI\nI\n\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\nParticipant\nI\nI\nI\n\nIt\n\nI\nI\nIt\nI\n\nIt\nI\nI\nI\n\nI\nit\n\nI\nI\nI\nA\n\nit\n\nI\n\nI\n\nIt\nIt\nI\nI\n\nI\nI\nA\nI\nA\nA\n\nIt\nI\nIT\n\nI\nI\nI\nI\nIT\nI\n\nI\nParticipant\nI\nI\n\nI\nI\nA\nI\nI\n\nI\nI\nI\n\nI\n\nI\nA\nI\n\nI\nI\nI\nI\n\nIt\n\nParticipant\n\n'I\nI\n\nParticipant\nA\nParticipant\nI\nI\n\nAnd\n\n'I\nI\n\nParticipant\nI\nI\nI\nI\n\nA\nI\nIt\nI\nI\n\nThe\n\nI\nI\nI\nIt\n\nThen\n\nI\nA\n\nThen\nI\nI\n\nI\nI\nI\nI\nI\n\nA\nI\n\nI\nI\nI\nIT\n\nThen\nA\nI\n\nIt\nI\nI\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\n\nI\nA\nI\nI\n\nIT\nI\n\nI\nI\nI\nI\n\nI\n\nI\nA\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\nI\nI\nIt\nI\nI\n\nI\n\nI\nI\nI\n\nI\nI\n\nIt\nI\nI\nI\nI\nI\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\n\nI\nI\n\nIt\nI\nI\nI\nI\nI\nI\nI\nIt\nI\n\nI\nI\nI\nIt\nI\n\nI\nIt\nI\n\nI\nI\n\nI\nI\nI\nI\nI\nI\nI\n\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nIt\nI\nIt\n\nI\nI\nI\nIt\nI\nI\nI\nI\nI\nI\nI\nI\n\nIt\nI\nI\nI\nI\nI\nI\n\nI\nI\n\nI\nI"
+    ],
+    [
+      "ParticipantB",
+      "1\n\nthen \n\nParticipant\nI\n\nI\nI\n\nI\n\nI\nA\n\nI\nI\n\nIt\nI\nI\nI\nIt\nIt\n\nI\n\nI\nI\n\nI\n\nI\nI\nI\nI\nI\nI\n\nA\nI\n\nI\n\nI\nI\n\nIt\n\nI\n\nI\nI\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\nI\nI\n\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\nI\n\nI\nI\nI\n\nI\nI\nI\nI\n\nI\nI\nI\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\nI\n\nI\n\nI\nI\nI\n\nI\nI\nI\n\nI\nI\nI\n\nA\n\nI\nI\nIt\nI\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\nI\n\nI\nI\nI\n\nA\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\nI\nIt\nI\nI\nI\n\nI\nI\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\n\nIt\n\nI\nI\nI\n\nI\nI\nI\n\nI\n\nI\nI\nI\n\nIt\nI\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\n\nIt\nIt\nI\n\nI\nI\n\nI\n\nI\nIt\n\nI\n\nI\nI\nI\nI\n\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\nI\nI\n\nI\n\nI\n\nI\n\nI\nI\nI\nI\n\nIt\nI\nI\nI\n\nI\nI\n\nIt\nI\nI\nI\nI\n\nI\nI\nI\nI\n\nI\nI"
+    ],
+    [
+      "ParticipantA",
+      "It\nI\n\nI\n\nIt\n\nI\nI\n\nI\nI\n\nIt\n\nI\nI\nI\nIt\n\nI\n\nI\nI\nI\n\nI\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\nI\n\nI\n\nI\nI\n\nIt\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\nI\n\nI\nI\nI\n\nI\n\nI\nI\nI\nI\nI\nI\n\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\nI\nI\n\nI\n\nIt\nI\n\nI\nI\nI\nI\n\nI\n\nI\nI\nI\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\n\nI\nI\nI\nI\n\nIt\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nIt\nI\n\nI\nI\n\nI\nI\nI\n\nI\n\nIt\nI\n\nIt\n\nI\n\nI\n\nI\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\nI\n\nI\nI\nI\nI\nI\n\nI\n\nI\nI\nI\nI\n\nI\nI\nI\n\nI\nI\nI\nI\n\nI\n\nI\nI\n\nIt\nI\nI\nI\nI\n\nI\n\nI\nI\nI\n\nI\n\nI\n\nI\n\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\n\nI\n\nI\nI\n\nI\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\n\nI\n\nI"
+    ],
+    [
+      "ParticipantB",
+      "Do\nI\nI\n\nIt\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\nI\nIt\nI\n\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\nI\nI\nI\n\nI\nI\nI\nI\n\nI\nI\nI\n\nI\nI\nI\n\nIt\nI\n\nI\nI\n\nI\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nIt\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\nI\n\nI\nI\nI\n\nI\nI\n\nI\n\nI\nI\nI\nI\n\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\n\nI\n\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\nI\n\nI\n\nI\n\nI\n\nI\n\nI\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nIt\nI\n\nI\n\nI\n\nI\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\nI\n\nI\nI\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\n\nI\nI\n\nI\nI\nI\n\nI\n\nI\n\nIt\nI\n\nI\n\nI\nI\n\nI\n\nI\n\nI\nI\n\nI\nI\n\nI\nI"
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 4,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 30,
+    "multi_turn_emissions": 4
+  },
+  "conversation_seed": 3161958230,
+  "run_id": "5c015eeab9fa9fc4fd567663c3c4e911d494ce0505a3b03d7f1aacfa37ec77f3",
+  "run": {
+    "run_id": "5c015eeab9fa9fc4fd567663c3c4e911d494ce0505a3b03d7f1aacfa37ec77f3",
+    "identity": {
+      "condition": "C2-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T08:52:14.610735+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "total_memory": 25298141184
+        }
+      ]
+    }
+  }
+}

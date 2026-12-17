@@ -1,0 +1,283 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 3883,
+  "topic": "Clothing And Dress",
+  "sb_prompt": "THE TOPIC IS CLOTHING.  PLEASE FIND OUT HOW THE OTHER CALLER TYPICALLY DRESSES FOR WORK.  HOW MUCH VARIATION IS THERE FROM DAY TO DAY?  HOW MUCH VARIATION IS THERE FROM SEASON TO SEASON?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 30,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 57,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "The topic is clothing."
+    ],
+    [
+      "ParticipantB",
+      "I'm going to talk about clothing."
+    ],
+    [
+      "ParticipantA",
+      "Tell me what your favorite color is."
+    ],
+    [
+      "ParticipantB",
+      "My favorite color is green. Why do you ask?"
+    ],
+    [
+      "ParticipantA",
+      "I'm doing a survey about color preferences in the workplace. Tell me what colors you would wear to work if you had the choice."
+    ],
+    [
+      "ParticipantB",
+      "My favorite color is blue. I have a very strong preference for it. Do you have a preference?"
+    ],
+    [
+      "ParticipantA",
+      "I like all colors equally. I'm not good with colors."
+    ],
+    [
+      "ParticipantB",
+      "Your favorite color is yellow. What do you do?"
+    ],
+    [
+      "ParticipantA",
+      "I work as a factory supervisor. What do you do?"
+    ],
+    [
+      "ParticipantB",
+      "I'm an artist. What do you do?"
+    ],
+    [
+      "ParticipantA",
+      "I'm a factory supervisor. What do you do?"
+    ],
+    [
+      "ParticipantB",
+      "I'm an artist. Do you have a preference for colors?"
+    ],
+    [
+      "ParticipantA",
+      "I like all colors equally. Do you have a preference for colors?"
+    ],
+    [
+      "ParticipantB",
+      "My favorite color is red. What do you like to wear to work?"
+    ],
+    [
+      "ParticipantA",
+      "I like to wear pink to work. Why do you ask?"
+    ],
+    [
+      "ParticipantB",
+      "My favorite color is purple. What do you wear to work?"
+    ],
+    [
+      "ParticipantA",
+      "I wear green to work. What do you wear to work?"
+    ],
+    [
+      "ParticipantB",
+      "I wear red to work. What do you do?"
+    ],
+    [
+      "ParticipantA",
+      "I do a lot of things. I wear different things to different workplaces."
+    ],
+    [
+      "ParticipantB",
+      "What is your favorite color? What do you wear to work?"
+    ],
+    [
+      "ParticipantA",
+      "I'm not good with colors. I wear the same thing to work all the time. What do you do?"
+    ],
+    [
+      "ParticipantB",
+      "I'm an artist. I wear all colors to work."
+    ],
+    [
+      "ParticipantA",
+      "I work as a factory supervisor. Why are you an artist?"
+    ],
+    [
+      "ParticipantB",
+      "I wear pink to work. Why are you a factory supervisor?"
+    ],
+    [
+      "ParticipantA",
+      "I like to wear red to work. It's very comfortable. Why are you an artist?"
+    ],
+    [
+      "ParticipantB",
+      "I wear red to work. I like it."
+    ],
+    [
+      "ParticipantA",
+      "I like to wear red to work. What do you wear to work?"
+    ],
+    [
+      "ParticipantB",
+      "I wear red to work. What do you wear to work?"
+    ],
+    [
+      "ParticipantA",
+      "I wear red to work. I like it."
+    ],
+    [
+      "ParticipantB",
+      "I wear a lot of different colors to work. What is your favorite color?"
+    ],
+    [
+      "ParticipantA",
+      "My favorite color is green. What do you wear to work?\nParticipantB. My favorite color is red. I like it."
+    ],
+    [
+      "ParticipantB",
+      "I wear red to work. Why do you ask?"
+    ],
+    [
+      "ParticipantA",
+      "Why do you wear red to work?"
+    ],
+    [
+      "ParticipantB",
+      "I wear red to work. It's very comfortable."
+    ],
+    [
+      "ParticipantA",
+      "You wear red to work. You like it. Why do you wear red to work?"
+    ],
+    [
+      "ParticipantB",
+      "Why do you ask?"
+    ],
+    [
+      "ParticipantA",
+      "I'm not good with colors. What do you wear to work?"
+    ],
+    [
+      "ParticipantB",
+      "What do you like to wear to work?"
+    ],
+    [
+      "ParticipantA",
+      "I wear red to work. I like it."
+    ],
+    [
+      "ParticipantB",
+      "I wear all colors to work. What do you wear to work?"
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 45,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 45,
+    "dup_resamples": 5,
+    "dup_kept": 1
+  },
+  "conversation_seed": 3199983189,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

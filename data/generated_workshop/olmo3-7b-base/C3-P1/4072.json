@@ -1,0 +1,281 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 4072,
+  "topic": "News Media",
+  "sb_prompt": "DISCUSS HOW YOU AND THE OTHER CALLER KEEP UP ON CURRENT EVENTS.      DO YOU GET MOST OF YOUR NEWS FROM TVOR PEOPLE YOU KNOW?  ARE YOU SATISFIED WITH THE QUALITY OF COVERAGE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 24,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 25,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "It's nice to meet you."
+    ],
+    [
+      "ParticipantB",
+      "Nice to meet you."
+    ],
+    [
+      "ParticipantA",
+      "You are a 55-year-old man."
+    ],
+    [
+      "ParticipantB",
+      "I am a 55-year-old man."
+    ],
+    [
+      "ParticipantA",
+      "You work in the entertainment industry."
+    ],
+    [
+      "ParticipantB",
+      "That's right."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional athlete."
+    ],
+    [
+      "ParticipantB",
+      "I am, yes."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional wrestler."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional boxer."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional singer."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional dancer."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional actress."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional comedian."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional sports reporter."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional news anchor."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional journalist."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional writer."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional director."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional musician."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional comedian."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional dancer."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional singer."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantA",
+      "You are a professional actress."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am."
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 40,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 40
+  },
+  "conversation_seed": 447685534,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
