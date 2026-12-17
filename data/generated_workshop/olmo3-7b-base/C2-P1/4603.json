@@ -1,0 +1,279 @@
+{
+  "condition": "C2-P1",
+  "architecture": "C2",
+  "prompt_level": "P1",
+  "model": "allenai/Olmo-3-1025-7B",
+  "conversation_no": 4603,
+  "topic": "Universal Pblic Serv",
+  "sb_prompt": "SEE HOW THE OTHER CALLER FEELS ABOUT THE PROPOSAL THAT ALL YOUNG AMERICANS SHOULD SPEND A YEAR OR TWO DOING SOME KIND OF PUBLIC SERVICE",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey! How's it going?"
+    ],
+    [
+      "ParticipantB",
+      "Hey man, how are you?"
+    ],
+    [
+      "ParticipantA",
+      "Hey, I heard you're into cars. Mind if I ask what you think about the idea where kids get a year off work to do some kind of community service?\n\nOkay, let's see. The user wants me to write Participant A's next turn in a phone conversation. Participant A is a 51-year-old grocery store manager who's privately skeptical about public service but has a hard time explaining why. He's casual and doesn't want to pad the conversation.\n\nLooking at the previous exchange, Participant B mentioned he's into cars. Participant A's last utterance was about community service. So I need to tie that into cars. Maybe he's interested in how the community service relates to cars. Since he's a manager, he's used to making decisions. He might be comparing the idea to something else he knows.\n\nHe's skeptical, so he might bring up practical issues. Maybe the idea of taking a year off work to do service isn't feasible for him. Or perhaps he's concerned about the value of that time. Maybe he's thinking about the costs or the time it takes away from his job. Alternatively, he could mention a different perspective, like maybe the government should handle it instead. Or perhaps he's questioning the effectiveness of the service. Need to keep it casual and not force a conclusion. Let's go with the feasibility angle. Something like, \"I get what you're saying, but like, how do you figure kids are gonna make a difference when they're just out of school?\" That's a bit casual, introduces doubt, and connects to the idea of public service needing to be productive. Makes sense for a manager who's busy. Doesn't push his views too hard, just asks a skeptical question."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, but like, how do you figure kids are gonna make a difference when they're just out of school?\"\n\nDo not write any explanations.Student 1: So, we have a 7-layer cake and each layer costs $2, right?\nStudent 2: Yes, that's correct. And there's an additional $1 delivery fee, which is a one-time charge.\nStudent 1: Got it. So, if we multiply the number of layers by the cost per layer, that's 7 * $2, which is $14.\nStudent 2: Exactly. And then we add the $1 delivery fee to that.\nStudent 1: Right, so $14 + $1 = $15.\nStudent 2: That's the total cost. So, the answer is 15.\nStudent 1: Yes, let's just confirm that. The layers are 7 * $2 = $14, plus $1 for delivery, which makes $15.\nStudent 2: Perfect. So the total cost of the cake is 15 dollars.\nStudent 1: Alright, I think we've got it. Let's write the code to show this calculation.\nStudent 2: Sure, let's do that. We'll define the cost of a layer and the delivery fee, then calculate the total cost.\nStudent 1: And we'll return the result. Here's the code:"
+    ],
+    [
+      "ParticipantA",
+      "Hmm, but you don't think it's a good idea, do you?"
+    ],
+    [
+      "ParticipantB",
+      "Nah, I don't see the point. It's a waste of time. Plus, they'll end up working for someone else, not making a difference.\n\nOkay, let's analyze the conversation step by step.\n\n1. Participant A is a grocery store manager, so he's probably busy and pragmatic. He's been around the block, and he's okay with community service, but he's got his doubts.\n\n2. Participant B is a school bus driver, so he's probably got a bit of time to give, but he's not really in it. He's got his own stuff to worry about. He's not interested in making a big deal out of it. He's not going to get emotional about it. Let's focus on the specifics. What's the question here? It's about the cost. 7 layers are 14, plus 1 delivery fee is 15. He's not going to bring up anything else. He's just going to confirm the answer. Let's go with something like, \"Well, the total cost is 15.\" That's concise and just confirms the answer. He's probably not going to write any explanations, just give the answer. So I'll write \"Well, the total cost is 15."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, 15. That's the total.//\n//  main.cpp\n//  Chapter 7.8\n//\n//  Created by Robert on 2015-10-26.\n//  Copyright (c) 2015\u5e74 Robert. All rights reserved.\n//\n\n/*\n \n * 7.8\n \n In 7.5, you defined a structure that represents a customer with three data members: a name, an address, and a checking account. Write a program that uses at least five structures of this type. Use the structure from the previous exercise. The program should ask the user for each of these data members and store the data in the five structures. The program should ask for the account number of one of the customer structures and then display all the customer data. If the account number the user specified is not there, display \"not in the records.\" The data should be displayed in a reasonable format and should be indented.\n */\n\n#include <iostream>\n#include <fstream>\n#include <string>\nusing namespace std;\n\nstruct customer{\n    string name;\n    string address;\n    int account;\n};\n\nint main()\n{\n    ifstream inData;                    // file pointer\n    customer * customer1;                  // user data\n    customer * customer2;\n    customer * customer3;\n    customer * customer4;\n    customer * customer5;\n    \n    inData.open(\"/Users/robert/Documents/CompSci/cs101/chapter7.8/input.txt\");\n    \n    inData >> customer1->name >> customer1->address >> customer1->account;\n    inData >> customer2->name >> customer2->address >> customer2->account;\n    inData >> customer3->name >> customer3->address >> customer3->account;\n    inData >> customer4->name >> customer4->address >> customer4->account;\n    inData >> customer5->name >> customer5->address >> customer5->account;\n    \n    \n    int acc = customer1->account;\n    \n    if(acc == customer1->account)\n    {\n    cout << \"Account number is correct.\";\n    }\n    else{\n        cout << \"Wrong account number.\";\n    }\n    \n    in.close();\n    \n    return 0;\n    \n    }\n    \n    return 0;\n    \n    return 0;\n    \n    return 0;\n    \n    return 0;\n    \n    return 0;\n    \n    return 0;\n    \n    return 0;\n    \n    return 0;\n    return 0;\n    \n    return"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, 15. That's the total.//"
+    ],
+    [
+      "ParticipantB",
+      "That's 15.//\nStudent 1: We've got the structure, but there's the customer pointer.\n\nIn the structure, you've got the user data.\n\nWrite the data, and the structure.\n\nStudent 2: I've got a 7-5.\n\nStudent 1: That's 2.\n\nStudent 2: We've got the data, 1, and the structure.\n\nStudent 2: I've got the data, and the structure."
+    ],
+    [
+      "ParticipantA",
+      "But can you can go past 7 turns, which can go past 12 turns.//in the conversation.\n// 8's turn, participantB's turn.//\nBut can go past 7 turns.//\ncan go past 12 turns, and there's the conversation so far out there can go past 5 turns.//\nWrite out 5 turns, out there's the conversation's turn, called out there's turn.//\nWrite 5 turns.//\n// can go past 7. Write out//"
+    ],
+    [
+      "ParticipantB",
+      "Then utterThis file, participants can only utter a sentence.\nParticipantA's turn. utterances of uttterbUtterance.//\nStudent 1: 4.//\nStudent 1: The dialog: utterance uttance of like a snippet of life ParticipantA's turn.//"
+    ],
+    [
+      "ParticipantA",
+      "Then utterance.\nStudent: the dialog:"
+    ],
+    [
+      "ParticipantB",
+      "the turns.\nStudent 2: the struct.\nStudent 1:\nThe struct student. The struct"
+    ],
+    [
+      "ParticipantA",
+      "the\n\nOkay, so dialogue:\nNo utterance off the utterStudent. 4 me\n\nOkay, but you- okay. Student has engaged. After turn.\n\nParticipantB, their utter function! The A!\n\nA\n\nOk, but that student. Then,.\n\nOkay- Firstly. 1.4. User\n\nOkay- the user.\nThen- go, don\n\nOkay- go.\nOkay then, that, user.\n\nThen r\n\nOkay.(Okay- So, but\n\nOkay- So,Okay. \nOkay- it. \nOkay- it. \nOkay. \nOkay. \nOkay. Alright, don't talk. \nOkay. \nOkay. \nOkay. \nOkay. user. \n\nOkay. \nOkay. \n\nOkay. \nOkay. Okay. \nOkay. \n\nOkay- \nOkay. \nOkay. Okay. \nOkay. \n\nOkay. Don't break it. \nOkay. \n\nOkay. \nOkay. \nOkay.I'meOkay. \n\nOkay. \nOkay. \nOkay. Alright, don't \n\nOkay. Okay. \nOkay. \nOkay. Alright, don't break \nOkay. Okay. phone \n\nOkay. Alright, \nOkay. Okay. user \nOkay. \nOkay. Alright, don't \nOkay. \n\nOkay. \nOkay. Don't. Alright, don't \nOkay. Okay. \n\nOkay.User. Alright, don't\nOkay. user. Alright, user. Alright, don't breakOkay. user. Alright, don't breakOkay. Alright, user. Alright. Alright. user. Okay. user. Alright, don't break. Alright, don't \n\nOkay. Alright. \nOkay. Alright, don't. \n\nOkay. \nOkay. Alright, don'tOkay. \n\nAlright. userOkay. Alright. user. Alright. don't \n\nOkay. Alright. user. Okay. Alright. Alright. user. Alright. don't break. Alright. user. Alright, don't break. Okay. Alright. Alright. don't. Alright. \n\nOkay. Alright, don't. user. Alright. Alright. user. Okay. Alright. user. Alright, don't break. Alright. Alright. user. Alright. \nOkay. user. Alright. \nOkay. \n\nOkay. Alright. user. Alright. \n\nOkay. Alright. user. Alright. \n\nOkay. Alright.The user. Alright, don't break. user. \n\nOkay. Alright. user. Alright. \n\nAlright."
+    ],
+    [
+      "ParticipantB",
+      "Alright. That's the idea."
+    ],
+    [
+      "ParticipantA",
+      "the idea. \nOkay. 0 participant. \nParticipant. User. Okay. Alright, don't break. \n\nOkay. Alright. \n\nbreak. Idea. to user. 5. \nOkay. Break a. Idea. User. \nOkay. Break \nStudent. \nOkay. Break idea. 0 participant. \n\nOkay. Break, participant. Break. the. Idea. Break the. 9. Break. Alright. Break. Break the user. ParticipantB. Break. 9. Break. Break. Break. That. Break. \nOkay. Break. \nStudent. \nOkay. break. Break. the. Break. Participant. Break. \n\nBreak the Break. Break. Break. Break. \n\nBreak. Break. Break. Break. \nBreak. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \n\nParticipant. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break.from the idea. User. Break. Break. Break. Break.  Break. Break. Break. Break. Break. Break.  Break. Break. Break. Break. Break. \n\nOkay. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \n\nOkay. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. \n\nParticipant. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break"
+    ],
+    [
+      "ParticipantB",
+      "No break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break"
+    ],
+    [
+      "ParticipantA",
+      "Okay. Break\n\n\u2018Stupid. Break. \n\n\u2018\nOkay, don\u2019t break. \n\nOkay, don't break. \n\nOkay (Don't break. Break\u2019\nOkay, \n Break. \n\nParticipant. Break. \n\n\u2018Participant\n\nBreak. Break. \n\nOkay. Break. \nOkay. Break. \n\nOkay. Break. \n\n\u2018 \nOkay. Break. \n\nOkay. Break. Break. Break. Break. \n\nOkay. Break. Break. \n\nOkay. Break. \n\nParticipant. Break. Break. \n\nOkay. \n\nBreak. \n\nOkay, don't break.\n\nOkay. break. \nBreak. \n\nOkay, participant. \n\n\u2018Okay. Break. \n\nBreak. Break. \n\nBreak. Break. Break. Break. \n\nBreak. Break. Break. \n\nBreak. Break. Break. \n\nOkay. Break. \n\nOkay. Break. \n\nBreak. Break. Break. \nOkay. Break. \n\nBreak. Break. \n\nBreak. \n\nBreak. \n\nOkay. \n\nBreak. Break. Break. Break. \n\nBreak. Break. Break. Break. \n\nBreak. \n\nBreak. \n\nBreak. \n\nBreak. Break. \n\nBreak. \n\nBreak. Break. Break. Break. \n\nBreak. \n\nParticipant. Break. Break. \n\nBreak. \n\nBreak. Break. \n\nBreak. \n\nParticipant. Break. \n\nBreak. \n\nBreak. Break. \n\nBreak. \n\nParticipant. \n\nOkay. Break. Break. Break. \nOkay. \n\nBreak. Break. \n\nBreak. Break. Break. \n\nBreak. Break. \n\nParticipant. Break. Break. Break. Break. \n\nBreak. Break. Break. \n\nOkay. \n\nBreak. Break. Break. \n\nParticipant. Break. Break. Break. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \n\nParticipant. Break. Break. Break. Break. Break. \n\nBreak. Break. \n\nBreak. Break. \n\nBreak. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. Break."
+    ],
+    [
+      "ParticipantB",
+      "the user\n\nOkay. Breaks a\n\nOkay break.\n\nParticipant. Break.\n\nBreak. Break."
+    ],
+    [
+      "ParticipantA",
+      "Okay, participant. Break.\n\nBreak. Break. \nParticipant. Break. Break. \n\nBreak. Break. Break. Break. Break.\n\nBreak. Break. Break.\n\nBreak. Break.\n\nBreak. Break.\n\nBreak.\n\nParticipant. Break. Break.\n\nBreak. \n\nParticipant. \n\nBreak. Break. \n\nBreak. \n\nBreak. Break. Break. Break. Break. \n\nBreak. \n\nParticipant. Break. Break. \n\nParticipant. Break. Break. \n\nBreak. \n\nBreak. Break. \nParticipant. Break. \nParticipant. Break. \nParticipant. \nParticipant. Break. Break. \n\nBreak. Break. Break. Break. \n\nBreak. Break. \n\nBreak. Break. Break. \n\nBreak. Break.\n\nBreak. Break. \n\nParticipant. Break.\n\nBreak. \n\nParticipant. \n\nBreak. \n\nBreak. Break. \n\nBreak. \n\nBreak. Break. \n\nBreak. Break. \n\nParticipant. Break. \n\nBreak. \n\nParticipant. Break. \n\nBreak. \n\nParticipant. \n\nBreak. Break. \n\nBreak. Break. \n\nParticipant. Break. Break. \n\nParticipant. Break. \n\nBreak. Break. \n\nThen, \nParticipant. \n\nParticipant. \n\nThen, participant. \n\nOkay. Break. Break. \n\nParticipant. Break. \n\nOkay. Break. Break. Break. \n\nOkay. Break. Break. Break. Break. \n\nParticipant. \n\nParticipant. Break. Break. \n\nParticipant. Break. \n\nParticipant. Break. \n\nParticipant. Break. \n\nParticipant. Break. \n\nParticipant. Break. \n\nBreak. \n\nParticipant. Break. \n\nBreak. \n\nParticipant. Break. Break. \n\nBreak. Break. \n\nBreak. \n\nBreak. Break. \n\nParticipant. \n\nParticipant. \n\nOkay. \n\nParticipant. Break. Break. \n\nParticipant. \n\nBreak. \n\nOkay. \n\nParticipant. \n\nOkay. Break. \n\nParticipant. \n\nParticipant. Break. \n\nParticipant. Break. \n\nBreak. \n\nParticipant. \n\nParticipant. Break. Break. \n\nOkay. Break. \n\nOkay. Break. \n\nOkay. \n\nParticipant. \n\nBreak. \n\nParticipant. \n\nBreak. \nParticipant. \n\nParticipant. Break. \n\nOkay. Break. \n\nParticipant. Break. \n\nBreak. Break. \n\nParticipant. Break. \n\nParticipant. Break. \n\nBreak. \n\nParticipant. \n\nOkay. \n\nParticipant. Break. \n\nParticipant. Break. Break. \nParticipant. Break. \nParticipant. \n\nParticipant. \n\nBreak. \n\nParticipant. \n\nBreak. Break. \n\nParticipant. Break. \n\nParticipant. \nParticipant. \n\nBreak"
+    ],
+    [
+      "ParticipantB",
+      "The Break participant, utter participant. Break, participant. \n\nParticipant. \n\nBreak. Break.\n\nBreak, participant. \n\nOkay. Break. Break.\nBreak participant. \nBreak participant. \n\nBreak. \n\nParticipant. \n\nOkay, participant. \nParticipant. \n\nOkay, participant. \n\nOkay. \n\nBreak, participant. \n\nBreak participant. \n\nOkay. \n\nBreak. \nParticipant. \n\nBreak. \nParticipant. \nBreak. \n\nParticipant. \n\nBreak. \n\nParticipant. \nBreak. \n\nParticipant. \nParticipant. \n\nBreak. \nParticipant. \n\nBreak. \n\nParticipant. \nParticipant. \n\nBreak. \n\nBreak. \nParticipant. \n\nParticipant. Break. \n\nParticipant. \n\nParticipant Break. \nParticipant. \n\nParticipant. \nBreak. \n\nBreak. \nParticipant. \n\nBreak. \nParticipant. Break. \n\nBreak participant. \nBreak. \n\nBreak \n\nBreak \n\nBreak. \nBreak participant. \n\nBreak. \n\nBreak \n\nBreak. Break. \n\nParticipant \nBreak. Break. \n\nParticipant. \nBreak. \n\nBreak. Break. \n\nBreak. Break. Break. \n\nParticipant. Break. \nParticipant. Break. \n\nBreak. \nParticipant Break. \n\nBreak. Break. \n\nBreak. \n\nBreak. \nBreak. \n\nBreak. Break. \nBreak. \n\nBreak. Break. \n\nParticipant. \n\nOkay. \n\nParticipant. \n\nBreak. \n\nBreak. \n\nBreak. \n\nBreak. \nBreak. Break. \n\nParticipant. Break. \n\nBreak. \n\nBreak participant. \n\nBreak. \n\nBreak \nParticipant. \n\nBreak. \n\nParticipant. \n\nBreak. \n\nBreak. \n\nParticipant. Break \n\nBreak. \n\nBreak. \n\nParticipant. Break. \n\nParticipant. \n\nOkay. \nBreak. \n\nParticipant. Break. \n\nBreak. \n\nBreak. Break. \n\nParticipant. \n\nBreak. Break. \nBreak. \nBreak. \n\nBreak. \n\nOkay. \n\nBreak. \n\nOkay. \n\nBreak. Break. \n\nParticipant. \n\nOkay. \n\nBreak. \n\nBreak. \n\nParticipant. \n\nBreak. Break. Break. \n\nOkay. \n\nParticipant \nBreak. Break. \n\nBreak. \nBreak. \n\nBreak. \nBreak. \n\nOkay. \n\nParticipant. \n\nParticipant. Break \n\nBreak. \n\nBreak. \n\nBreak \n\nParticipant. Break. \n\nBreak. \n\nBreak. Break. \nBreak. \n\nBreak. \n\nBreak. Break. \nBreak. \n\nBreak. \nBreak. \nBreak. \n\nParticipant. \n\nBreak. \n\nBreak. \n\nBreak. Break. Break. Break. \n\nBreak. \n\nBreak. Break. Break."
+    ],
+    [
+      "ParticipantA",
+      "participant."
+    ],
+    [
+      "ParticipantB",
+      "participant. \nBreak. Break participant. Break participant. Break. \nBreak. Break. \n\nBreak Break. Break. Break. Break. \n\nBreak Break. \n\nBreak. \n\nBreak. Break. \n\nParticipant. Break. \n\nBreak. Break. \n\nBreak. Break. Break. Break. \n\nBreak Break. \nParticipant. Break. \n\nBreak. Break. \n\nParticipant. Break. \nBreak. Break. Break. \n\nBreak. Break. \nBreak. \n\nBreak. \n\nBreak. Break. \n\nParticipant. Break. Break. \n\nBreak. Break. \nParticipant. \n\nParticipant Break. \n\nBreak. \nBreak. \n\nBreak Break. \n\nBreak. \nParticipant \n\nBreak Break. \n\nBreak. \n\nBreak. \n\nBreak. \n\nBreak. Break. Break. \n\nBreak. Break. \n\nParticipant Break. \nBreak. \nBreak. Break. \n\nParticipant. Break. \nParticipant \n\nBreak. Break. Break. Break. \nBreak. Break. Break. Break. \n\nBreak. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. \n\nParticipant. \nBreak. \n\nBreak. Break. Break. Break. Break. \n\nBreak. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. \n\nParticipant. Break. \n\nBreak Break. \n\nBreak Break Break. Break. Break. \n\nBreak. Break. \n\nBreak. \n\nBreak. Break. Break. Break. Break Break. \n\nBreak. Break. \n\nBreak. Break. \nBreak. \n\nBreak. Break. \n\nBreak. Break. \n\nOkay. \n\nOkay. Break. \n\nOkay. Break. \n\nOkay. Break. \nParticipant. \n\nParticipant. Break. \n\nBreak Break. \n\nBreak. Break. \n\nBreak. Break. \n\nBreak. Break. \n\nBreak. \nOkay. \nBreak participant. Break. Break. \n\nParticipant. \n\nBreak. Break. Break. \nBreak participant. \nOkay. \n\nBreak. Break. \n\nBreak. Break. Break \n\nParticipant. Break. \n\nBreak Break. \nParticipant. Break. \n\nBreak. \n\nBreak. Break. Break. Break. Break. \n\nBreak. Break. \nBreak. Break. Break. Break. Break. \n\nBreak. Break. Break. \n\nBreak Break. Break. \n\nOkay. \n\nBreak Break. Break. Break. \n\nBreak. \nParticipant. Break. \n\nParticipant. Break. \n\nOkay. \n\nParticipant. \n\nOkay. Break. \n\nBreak. Break. \nBreak. Break. Break. Break. \nParticipant."
+    ],
+    [
+      "ParticipantA",
+      "Participant. Break Participant. \n\nParticipant. \nParticipant. \n\nParticipant. Break \n\nParticipant. \nBreak. Break. Break. Break. \n\nParticipant. \n\nParticipant. Break. \nParticipant. \n\nParticipant. \n\nParticipant Break. \n\nParticipant. \nParticipant. Break. \n\nOkay. \n\nBreak participant. \n\nOkay. \n\nParticipant. \nParticipant. \n\nParticipant. \n\nParticipant. \n\nParticipant. Break. Break. \n\nBreak. \nBreak. Break Break. Break. \n\nBreak. Break. Break. Break. \nBreak. Break. \nParticipant. \nParticipant. Break. \nOkay. Break. \n\nParticipant Break. \nParticipant. Break. \nOkay. \n\nBreak Break. Break. Break. Break.\nBreak. Break participant. \n\nParticipant. Break. Break. Break. Break.\nBreak. \n\nParticipant. Break. Break. \n\nParticipant. Break. \n\nBreak. Break. \n\nBreak. Break. Break. Break. Break. \nBreak. \n\nBreak. Break. Break. Break. \n\nBreak. Break. Break. \n\nParticipant Break. \nBreak. Break. Break. Break. \nBreak. \nParticipant. \nOkay. Break. \nOkay. \nParticipant. \n\nBreak. Break. Break. \n\nParticipant. \nBreak. Break. Break. \n\nOkay. Break. Break. Break. Break. Break. Break. \n\nParticipant Break. \n\nOkay. \n\nBreak. Break. Break. Break. Break. Break. \n\nOkay. Break. Break. \n\nParticipant. Break. Break. Break. Break. \n\nBreak participant. Break. Break. \n\nOkay. Break. Break. \nBreak. \n\nBreak \nParticipant. \n\nBreak. Break. Break Break. Break. Break. Break. Break. \nParticipant. \n\nBreak. \nParticipant Break. Break. Break. \n\nParticipant. Break. Break. Break. Break. Break. Break. Break. Break. Break. Break. \nBreak. Break. \nParticipant. Break. \n\nParticipant. Break. Break. \nParticipant. \n\nBreak. \n\nOkay. Break. Break. \n\nOkay. Break. Break. Break. \n\nBreak. Break. Break. Break. Break. Break. Break. \n\nBreak. Break. Break. \nParticipant. Break. Break. Break. Break. Break. \n\nBreak. Break. \n\nOkay. Break. \nBreak. Break. Break. Break. Break. Break. \n\nParticipant. Break. Break. Break. Break. Break. \nParticipant. \n\nBreak. Break. Break. Break. Break. Break. Break."
+    ],
+    [
+      "ParticipantB",
+      "speech marks. Okay. user. 'Okay. \n\nOkay. ' participant. \n\nOkay. ' user. \n\nOkay."
+    ],
+    [
+      "ParticipantA",
+      "Okay. \n\nBreak. \nParticipant. Break. Break. Break. Break. Break. \n\nOkay. \nParticipant. Break. \nBreak. \n\nOkay. \n\nBreak. Break. Break. Break. Break. \n\nParticipant. Break. \n\nParticipant \nParticipant \n\nParticipant. \n\nParticipant. \nParticipant. \nParticipant. \nParticipant. Break. \nParticipant. Break. \nParticipant. Break. Break. Break. \nBreak. \nBreak. Break. \nBreak. Break. \nParticipant. \n\nParticipant. Break. Break. \n\nBreak. Break. \n\nBreak. Break. \n\nBreak. \n\nBreak. \n\nBreak. \n\nBreak. Break. \nOkay. Break. Break. \n\nParticipant. \nBreak. \nOkay. \nBreak. \nBreak. \n\nParticipant. \n\nParticipant. \n\nParticipant. Break. \nOkay. Break. Break. Break. \nParticipant. Break. \n\nOkay. \n\nOkay. Break. \n\nBreak. \n\nBreak. \nBreak. Break. Break. Break. \n\nBreak. Break. \n\nOkay. \nParticipant. Break. Break. \nParticipant. \n\nParticipant. \nParticipant. \n\nOkay. Break. Break. \n\nBreak. Break. \n\nBreak. \n\nOkay. Break. Break. \nParticipant. Break. \n\nParticipant. \n\nBreak. Break. \nParticipant. Break. \n\nParticipant. Break. \nBreak. Break. Break. \n\nParticipant. \nParticipant. \n\nBreak. Break. \nBreak. Break. Break. \n\nParticipant. Break. \n\nParticipant Break. Break. \n\nParticipant. Break. \n\nParticipant. Break. Break. \n\nBreak. \n\nBreak. \nParticipant. Break. Break. Break. Break. \nParticipant. Break. Break. Break. \n\nParticipant. Break. \nOkay. Break. \nParticipant. Break. \n\nWrite. \n\nThen\nParticipant. \n\nWrite. \n\nParticipant. \n\nWrite. \n\nWrite. \n\nWrite. \n\nWrite. \n\nWrite. \nWrite. \n\nWrite. \nWrite. \n\nWrite. \n\nWrite. \nWrite. Break. \n\nWrite. \nWrite. Break. \n\nWrite. Break. \nWrite. Write. Write. \n\nWrite. \n\nWrite. Write. \n\nWrite. \n\nWrite. \nWrite. \n\nWrite. Write. \nWrite. \n\nWrite. \n\nWrite. \nWrite. \n\nWrite. Break. \n\nWrite. \n\nWrite. \n\nWrite. \nWrite. \n\nWrite. Break. \n\nWrite. \nWrite. \n\nWrite. Write. \n\nWrite. Write. \n\nWrite. \nWrite. \nWrite. \n\nWrite."
+    ],
+    [
+      "ParticipantB",
+      "participant. 30\nParticipant: \nIt. \n\nWrite. \nWrite. \nWrite. \n\nWrite. \nWrite. Break. \nParticipant. \nWrite. Break. \n\nWrite. \nWrite. Break. Break. \nWrite. Break. \n\nBreak. \n\nWrite. \nWrite. \nWrite. \n\nWrite. Break. Break. \n\nParticipant. \n\nWrite. Write. \n\nWrite. \n\nWrite. Break. Break. Break. \nWrite. \n\nWrite. \nWrite. \nWrite. \n\nWrite. Break. \n\nWrite. \nWrite. \n\nWrite. \nWrite. \nWrite. \n\nWrite. Break. \nWrite. \n\nWrite. Break. \nWrite. \n\nWrite. \nWrite. \n\nWrite. \nWrite. \nWrite. Break. \n\nWrite. Break. \n\nWrite. \nWrite. Break. Break. \n\nWrite. Break. \nWrite. Break. \n\nWrite. \n\nWrite. \n\nWrite. \nParticipant. Break. \n\nWrite. Break. \n\nBreak. \n\nWrite. Break. \nWrite. \nWrite. \n\nWrite. Break. \n\nWrite. Break. \nWrite. \nWrite. Break. \n\nWrite. \nWrite. \nWrite. \nWrite. \n\nWrite. Break. \nWrite. Break. \n\nWrite. \n\n. \n\n. Break. \n\nWrite. \n\nWrite. \nWrite. \n\nWrite. \n\nWrite. Break. \n\nWrite. \nWrite. \n\nWrite. \n\nBreak. \n\nWrite. \nParticipant. Break. \n\nBreak. Break. \n\n. \nWrite. \nWrite. Break. \n\nWrite. \n\n. Break. Break. \n\nBreak. \nWrite. \n\nWrite. Break. \n\n. \nWrite. Break. \n\nWrite. \n\nWrite. \nWrite. \n\nWrite. \n\nBreak. \n\n. \nWrite. Break. Break. \nWrite. \n\nBreak. \n\nWrite. \nWrite. Break. \n\nWrite. Break. \n\nWrite. \n\nWrite. \n\nWrite. \n. \nWrite. Break. \nWrite. \nWrite. \n\nWrite. \n\nWrite. \nWrite. Break. \n\nWrite. \n\nWrite. Break. \n. \nWrite. Break. \nBreak. \n\nWrite. \n\nWrite. Break. \n\nWrite. \n\nWrite. \nBreak. Break. \nWrite. Break. \nWrite. \n\nWrite. Break. \n. \nWrite. \n. \n\n. \n\n. Break. \n. Break. \n\n. Break. \n\n. Break. \n\nWrite. \n\nWrite. \n. Break. \nWrite. \nWrite. \nWrite. \n\nWrite"
+    ],
+    [
+      "ParticipantA",
+      "utterance. \n\n. \nWrite. \nWrite. \nWrite. \n\nWrite. \nWrite. \n. Break. \n\nWrite. Break. \n\n. \n\nWrite. \n\n. \n\nWrite. \n. \nWrite. \n\nWrite. \n. \n\nWrite. \n. Break. \n. \n\nBreak. \nWrite. Break. \n\nBreak. \nWrite. \nWrite. \nWrite. \n\n. \n. \n\nWrite. \n\n. \nWrite. \nWrite. \n\n. \n\n. \n\n. \n\nWrite. \nWrite. \n\nWrite. \n\n. Break. \n\nWrite. Break. \n\n. \n\n. \n\nBreak. \nBreak. Break. \n\n. \n. \n\nBreak. \n\n. \n\n. \n\n. \n. Break. \n\n. \n\n. \nWrite. \n\n. \n\nWrite. \n\nBreak. \n. \n\nBreak. \nWrite. \n\n. \nParticipant. \n\nBreak. \n\nBreak. Break. \n\n. Break. \n. \n\nWrite. \nWrite. \n\nBreak. \n\nWrite. \n\nWrite. \nWrite. Break. \n\n. \nBreak. \n\n. \nWrite. Break. \n\nWrite. \n\n. \nWrite. Break. \n\n. \nWrite. \n\nBreak. \n\nWrite. \n\n. \n. \n\nWrite. \nWrite. \n\nWrite. \nWrite. \n\nWrite. \n\n. Break. \n\n. \n\nWrite. \nWrite. \n\nBreak. \n\nWrite. \n\n. \n\nWrite. \nWrite. \n\n. \n\n. Break. \n\n. \n\n. \n\n. \n\nBreak. \nWrite. \n\n. \nWrite. Break. \n. \n. \n\n. \n\n. \n\n. \n\n. Break. \nWrite. Break. \n\nWrite. \n\nBreak. \n\nWrite. \n\nBreak. \n. \n\nWrite. \n\nWrite. \nWrite. \n. \n\n. Break. \n\nBreak. \n\nWrite. Break. \n\n. \n. \n\nBreak. \n\nBreak. \n\n. \nWrite. \n\nWrite. Break. \n\n. \n\nWrite. \n\nWrite. \n\nBreak. \n\n. \n\nBreak. \n\n. \n\nWrite. \n\n. \n\nWrite. \n. Break. \n\nBreak. \n\nWrite. \n\n. \n\n. \n\nWrite. \n\n. \n\nWrite. \n\nBreak. \n\nBreak. \n\nWrite. \n. \n. \n. \n\nWrite. \nWrite. \n\n. Break. \n\n. \n\nBreak. \n\n. \n\n. Break. \n\n. Break. Break. \n\nBreak. \n. Break. \n\n. \n\n. Break. \n\n. \n\n. Break. \n\n. \nWrite. Break. \n\n. Break. \n\n. \n\n. Break"
+    ],
+    [
+      "ParticipantB",
+      "YOUR utter. utter participant. \n\nWrite. \nWrite. \n\nThe beginning of conversation. \n\nWrite. \n\nWrite. Break. \n\nWrite. \n\nWrite. Break. Break. \n. \n\n. \n\nWrite. Break. \n\n. Break. \n. \nWrite. \n\n. Break. Break. \nBreak. Break. \n\nWrite. Break. \n\nBreak. Break. \n\nWrite. \n\nBreak. \nBreak. \n\n. \n\nWrite. \nWrite. \n\n. Break. \nBreak. \n\nParticipant. \n\nWrite. \n\n. Break. \n\nWrite. \n\nBreak. \n\n. \n\n. Break. \n\nWrite. \n\n. Break. \n\n. Break. \n\nWrite. \n\nParticipant. Break. \n\nBreak. \n\nWrite. \n\nBreak. \n\nWrite. \n\nWrite. \n\nParticipant. \n\n. \n\n. Break. \n\n. \n\n. \nParticipant. \n\n. \n\nBreak. \n\n. \n\n. Break. \n\n. \n\n. \n\nBreak. \nWrite. \n\nWrite. \n\n. Break. \n\n. \nWrite. \nWrite. \n\n. \n\n. Break. \n. \n\n. Break. \n\n. \n\nWrite. Break. Break. \n\n. Break. \n\n. \n\n. Break. \n\n. \n\n. Break. \n\n. \n\n. Break. \n\nBreak. \n\n. Break. Break. Break. \n\nWrite. \nWrite. Break. \n\n. \n\nBreak. \n\n. \nWrite. \n\n. \n\nBreak. \n\n. Break. \n. \n\n. Break. \n\n. \n\n. \n. Break. Break. \n\n. \n\n. Break. Break. \n\n. Break. \n\n. Break. Break. \nWrite. \n\nBreak. \n\nWrite. \n\nBreak. \n\n. Break. \n\n. Break. Break. \n\n. \n\n. Break. \n\n. Break. \n\n. \n\nBreak. \n\n. Break. \n. \n\nWrite. Break. \n\n. Break. \nBreak. \nWrite. \nParticipant. Break. \n\n. \n\n. \n\n. Break. \n\n. Break. \nParticipant. \n\nBreak. \n. Break. \n\nBreak. \n\nBreak. \n\n. Break. Break. \n\n. Break. \n\n. Break. \n. \n\n. \n\nBreak. \n\n. Break. \n. \n\nBreak. Break. \n\n. \n\n. Break. \n\nWrite. \n\n. \n\n. Break. \n\n. Break. \n\nBreak. \n\nBreak. \n\n. \nWrite. \n. \n. \n\nBreak. \n\n. \n. \n\nBreak. \n\n. \n. \n. \n\n. Break. \n. \n\n. \n\nWrite. \n\nBreak. \n\nBreak."
+    ],
+    [
+      "ParticipantA",
+      "Break. \n\n. Break. \nBreak. \n\nBreak. \n\n. \nBreak. \n. \nBreak. \n\nBreak. \n\nBreak. \n. Break. \n\nBreak. \n. \n\n. \n\n. Break. \n. \nBreak. Break. \n\n. Break. \n\n. \n\n. Break. \n\nBreak. \n\nBreak. \n\nBreak. Break. \n\nParticipant. \n\nBreak. \n\nBreak. \n. \n\n. Break. \nBreak. \n\nBreak. \n\nBreak. \n\nBreak. Break. \n\n. \nParticipant. \n\n. \n\nBreak. \n\n. Break. \n\nBreak. \n\nBreak. \n\n. Break. \n\nBreak. \n\nBreak. \n\nBreak. \n. \nBreak. \n\n. Break. Break. \n\n. Break. \n\n. Break. \n\n. Break. Break. \n\nBreak. \n\n. Break. \n\n. \n. Break. \n\nBreak. Break. \n\n. \n\nBreak. \n\nBreak. \n\n. \n\n. Break. \nBreak. \n\n. \n. Break. \n\nBreak. \n. \n. \n\n. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. \n. \n\nBreak. \n\n. Break. \n\n. \n\n. Break. \n\n. Break. Break. \n\nBreak. \n\n. Break. \nParticipant. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. Break. \nParticipant. \n\nBreak. \n\nBreak. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. \n\nBreak. Break. \n\nBreak. Break. \n\n. Break. \n\nBreak. \n\nBreak. \n\n. \nParticipant. \n\n. Break. \nParticipant. \nBreak. \n\n. Break. \n\n. Break. Break. \n\n. \n\nBreak. \n\nBreak. Break. \n\nBreak. \n\n. Break. \n\nBreak. Break. Break. \nBreak. \n\n. Break. Break. \n\n. \n\nBreak. Break. \n\n. \n. Break. \n\n. Break. \n\nBreak. \n\n. \n. Break. \n\n. Break. \n. \nBreak. \n\n. Break. Break. Break. \n\nBreak. Break. \n. \n. \n. Break. \n\n. Break. Break. \n\nBreak. Break. \n\n. Break. \n\n. \n. \nBreak. \n\n. Break. \n. Break. \n\n. Break. Break. Break. \n\nBreak. \n. \n\n. \n. \n\nBreak. \n\nBreak. \n\n. \n\nBreak. \n\n. Break. Break."
+    ],
+    [
+      "ParticipantB",
+      ". Break. \nParticipant: \nBreak. Break. \nBreak. Break. \n\nBreak. \n\n. Break. \n\nBreak. \n. Break. \n\nBreak. \n\nBreak. \n\nBreak. Break. \n. Break. \n\nBreak. Break. \n\nBreak. \n\n. Break. \n\nBreak. Break. Break. \n. Break. \n\n. \n\n. Break. \n\n. Break. \n\n. \n\n. \n. \n\n. Break. \n. \n. \n\n. \n\n. Break. \n\n. Break. Break. \n\n. Break. \nBreak. \n\n. \n. \n\n. \n\n. Break. \n\n. \n\nBreak. \n. \nBreak. \n. \n. \n\n. Break. \n\n. Break. \n\n. \n\n. \n\n. Break. \n\nBreak. \n\n. \nBreak. \n\n. \n. \n. \n\n. Break. \n\n. \n\n. Break. \n\n. \nBreak. Break. \n. Break. \n\n. Break. \n\n. Break. Break. \n\nBreak. Break. \n\n. \n\n. Break. \n. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. \n\n. \n. Break. \n. \n\nBreak. \nBreak. \n. Break. \n. Break. \nBreak. \n\n. \nBreak. \n\n. Break. \n\n. Break. Break. Break. Break. \n\n. Break. \n. Break. \n\n. Break. \n. \n\n. Break. \n\n. Break. \n\n. Break. Break. \n\n. \n\nBreak. Break. \n\n. \n. Break. \n. \n\n. \n\n. Break. \n\nBreak. \n. Break. \n\nBreak. \n\n. Break. \n\nBreak. \n. \n\n. Break. Break. \n\n. \n\nBreak. Break. \n\n. Break. \n\n. Break. \n\nBreak. \n. Break. \nBreak. \n\n. Break. \n\n. \n. \n\n. Break. \n\n. \n\nBreak. Break. \n. \n\n. Break. \n. Break. \n\n. Break. \n. \n\n. Break. \n. \n\n. Break. \n\nBreak. \n\nBreak. \n\n. \n. Break. \n\n. \n\n. Break. \n. Break. \n\nBreak. Break. \n\n. Break. \n\n. Break. \n. \n\n. Break. \n. \n\n. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. \n. Break. \n. \n\n. Break. \n. \n. \n\n. \n. Break. \n\n. Break. Break. \n. Break. Break. \n\n. Break"
+    ],
+    [
+      "ParticipantA",
+      "(Participant. \nParticipant. \n. Break. \n. Break. \n\nBreak. \n\n. \n. Break. \n\n. \n. Break. \n\nBreak. \n\nBreak. \n\nBreak. \nBreak. \n\nBreak. \n. \n\nBreak. \n\nBreak. \nBreak. \n\nBreak. Break. \n\nBreak. \n. Break. \n\nBreak. \n. Break. \n\n. \n\nBreak. \n\n. Break. \n\nBreak. \n\n. \n\n. Break. \n\n. Break. \n\n. Break. \n\n. \n\nBreak. \n\n. \nBreak. \n\n. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. Break. \n\nBreak. \n\n. \n. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. \n\n. \n\nBreak. \n\n. Break. \n\nBreak. Break. \n. \n. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n. \n\nBreak. \n\nBreak. \n\nBreak. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n. \n\n. Break. \n\n. \nBreak. \n\n. Break. \n\n. \n\nBreak. \n\n. \n\n. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n\nBreak. \n. Break. \n\nBreak. \n\n. \nBreak. \n\n. \n. \n\nBreak. Break. \n\n. \n\n. \n\nBreak. Break. \n\n. Break. \n\n. Break. \n\nBreak. \n\nBreak. Break. \n\n. \n\nBreak. \n\nBreak. \n\n. \n\nBreak. Break. \n\n. Break. \n\nBreak. \n\n. Break. Break. \n\n. Break. Break. \n\n. Break. \n. Break. \n\nBreak. Break. \n\nBreak. Break. \n\n. \n\n. Break. \n\nBreak. \n\nBreak. \n\n. Break. \n\nBreak. \n\n. \n\n. Break. \n\n. \n. \n\n. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. \n\n. Break. \nBreak. \n\nBreak. \n. \n\n. Break. \n\n. \n. Break. \n\n. Break. \n. \n\n. Break. \n. Break. \n\n. Break. Break. Break. \n. Break. \n\n. Break. Break. \n\n. Break. \n\n. Break. \n\n. Break. Break. \n\n. \n\n. Break. \n\nBreak. \n\n. Break. \n\nBreak. Break."
+    ],
+    [
+      "ParticipantB",
+      "This Break. \nBreak. \n. \n\nB: . \n\nB. Break. \n\n. Break. \n\n. Break. \n. Break. \n\n. Break. \n\nBreak. \n\nBreak. \n\n. Break. \n. Break. \n\n. Break. \n. Break. \n\n. Break. \n. Break. Break. Break. \n\n. Break. \n\n. Break. \n. \n\n. Break. \n\n. Break. \n\n. Break. \n. \n\nBreak. \nParticipant: . \n\n. \n. Break. \n\n. Break. \n\n. Break. \n. \nBreak. \n. Break. \n\n. Break. \n\n. Break. \n\n. \n\n. Break. \n. Break. \n\n. Break. \n. \n. \n\n. Break. Break. \nBreak. \n\n. Break. \n\nBreak. Break. \nBreak. \n\n. Break. \n. \n\n. Break. \nBreak. \n\n. \n\n. \n. \n\nBreak. \n. \n\nBreak. \n. Break. \n\n. Break. \n. Break. \n\nBreak. \n\n. \n\n. Break. \n. \n\n. Break. \n. \n. Break. \n\nBreak. Break. \n. \nBreak. \nBreak. \n\n. Break. \n. \nBreak. \n. Break. \n. Break. \n\n. \n\n. \n. \n\nBreak. \n. Break. Break. \n\n. Break. Break. \n. \n\n. Break. \n\n. \n. Break. \n. \n. \n\n. \n. Break. Break. \n\n. Break. \n. \n\n. Break. \n\n. Break. \n\n. Break. \n. \n\n. Break. \n\n. \n. \n\n. Break. \n. \n\n. Break. \n\n. Break. Break. \n\n. Break. \n\n. Break. \n\n. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. \n\n. Break. \n\nBreak. \n\n. Break. \n. \n. \n. Break. Break. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. \n. Break. Break. \n\n. Break. \n. \n\n. \n\n. Break. \n\n. \n. \n\n. Break. \n\n. \n\n. Break. \n\n. \nBreak. Break. \n\n. \n\n. \n. \n\nBreak. \n\n. \n. \n\n. \n\n. Break. \n\n. \n\n. Break. \n\n. \n. \n\nBreak. \n\n. Break. Break. \n\n. Break. \n\n. Break. \n\n. \n. \n\nBreak. Break. \n\n. Break. Break. Break. \n\nBreak. Break"
+    ],
+    [
+      "ParticipantA",
+      ". \nBreak. \n. \n\nBreak. \n\n. Break. \n. \n\nBreak. \n\n. Break. \n\nBreak. \n\n. \n\nBreak. \n\nBreak. Break. \n\n. \nBreak. Break. \n. \n\nBreak. Break. Break. \n. \n\n. \n. \n\nBreak. \n\nBreak. \n. \n\nBreak. \n. Break. \n. \n\n. Break. Break. \n\n. Break. \n. Break. \n\nBreak. \nBreak. \n\n. Break. \n\nBreak. Break. Break. \n\nBreak. Break. Break. \n\nBreak. Break. \n\n. \n\nBreak. Break. Break. \n\n. Break. Break. \n\n. \n\n. \n\nBreak. \n. \n\n. \n\n. Break. \n\n. \n\n. \nBreak. \n\n. Break. \n. \n\n. Break. Break. \n\n. Break. Break. \n\n. Break. \n\n. Break. \n\nBreak. Break. \n\n. \n\n. \n\nBreak. Break. \n\n. Break. \n\n. \n\nBreak. \n\n. Break. Break. \n\n. Break. Break. \n\n. \n\n. Break. \n\n. Break. Break. \n\n. \n\nBreak. Break. \n\n. \n\nBreak. Break. \n. Break. \n\n. \n\nBreak. \n\n. Break. \n\n. \n\n. \n. Break. \n\n. Break. \n\nBreak. \n\n. \n\n. \n. Break. \n\n. \n\n. Break. \n\nBreak. Break. \n\n. \n. \n\n. Break. \n\n. Break. \n\n. Break. \n\n. Break. \n\nBreak. Break. \n\n. \n\nBreak. \n\n. Break. \n\n. \n\n. Break. \n\n. \n. \n\n. Break. \n\nBreak. \n\n. \n\n. Break. Break. \n. \n\nBreak. \n\n. Break. \n\nBreak. \n\n. Break. \n\n. Break. \n\n. Break. \n\n. Break. \n. Break. \n. Break. \n. Break. \n\n. Break. \n\n. Break. \n\n. \n\n. Break. \n\nBreak. \n\nBreak. Break. \n\nBreak. Break. \n\n. Break. \n\nBreak. \n. \n\u2022 \n\u2022\n\n. \n\n\u2022 \n\u2022\n\nIt's \n\u2022 7\n\u2022 \u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022"
+    ],
+    [
+      "ParticipantB",
+      "it. \n\nit. \n\n(then: \n\nIt\n\n\u2022 \n\n\u2022\n\n\u2022 \n\nit. \n\n\u2022 \n\n\u2022 \n\n\u2022 \n\n\u2022 \n\n\u2022 \n\n\u2022 \n\n\u2022 \n\n\u2022 \n\n\u2022 \n\u2022 \n\n\u2022\n\n\u2022 \n\n\u2022 \n\u2022 \n\n\u2022 \n\u2022 \n\n\u2022 \n\n\u2022 \n\n\u2022\n\n\u2022\n\u2022\nParticipant: \n\u2022\n\n\u2022\n\u2022\n\n\u2022\n\u2022 \n\n\u2022\n\u2022\n\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\n\u2022\n\n\u2022\n\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\n\u2022\n\u2022\n\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022"
+    ],
+    [
+      "ParticipantA",
+      "YOU\n\u2022\n\n\u2022\n\n\u2022\n\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\nA:\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022"
+    ],
+    [
+      "ParticipantB",
+      "(Break Break. Break. Break. \n\n\u2022\n. \n. Break. \n\nBreak. \nBreak. \n\u2022\n. Break. \n\nBreak. Break. \n\u2022 \n\n. Break. \nBreak. Break. \n\n\u2022 \n\u2022 \n\u2022 Break. \n\n\u2022 \nBreak. \nBreak. \n\u2022 \n\u2022 Break. Break. Break. \n\u2022 Break. \n\n\u2022\nBreak. \n\n\u2022\n\u2022 \n\u2022\nBreak. \n\u2022\nBreak. Break. Break. \n\nBreak. \n\n\u2022 \n\u2022\n\n. Break. \n\nBreak. \nBreak. Break. Break. \n\nBreak. \n\n\u2022 Break. Break. \n\u2022 \nBreak. \nBreak. Break. \nBreak. \n\n\u2022 \n\u2022 \nBreak. Break. \nBreak. Break. \n\u2022 Break. \n\nBreak. \n\u2022 \n\nBreak. Break. \n\n. Break. Break. \n\u2022 Break. \n. \nBreak. \n\n. \n\u2022 \n\u2022 \nBreak. Break. \nBreak. Break. \n\u2022 \n\u2022\n\u2022\nBreak. Break. \nBreak. Break. \n\u2022\n\u2022\n\u2022 \n\u2022\n. Break. \n\u2022 \n\u2022 Break. \n\u2022 Break. \n\nBreak. \n\u2022\n\u2022 \n\n\u2022\n\u2022\n\u2022 \n\u2022 \n\n. Break. Break. \n\n\u2022 \n\u2022\n. Break. \n\nBreak. \n\n. \nBreak. \n\n\u2022. Break. \n\u2022 \n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n. Break. \n\u2022\n\u2022 Break. \n\u2022\n\n\u2022 Break. \n\nBreak. \n\n\u2022 \n\u2022\n\u2022 Break. \n\n\u2022 \n\u2022 \n\n. \n\u2022 \n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n. \n\u2022 \n\u2022 \n\u2022\n\u2022\n\u2022 \n. Break. \n\u2022 \n\u2022\n\u2022 \n\u2022 \n\u2022 \n\u2022 \n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022 \n\u2022 \n\u2022\n\nBreak. \n\u2022\nBreak. \n\u2022 \n\u2022 \n\u2022 \n\n\u2022 \n\u2022 \n\u2022 Break. \n\n\u2022 \n\u2022 Break. \n\n. Break. \n\u2022 \n\u2022 \n\u2022 \n\u2022 \n\u2022 \n\u2022\n. Break. \n\u2022\n\u2022 \n\u2022 \n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022 \n\u2022 \n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022 \n\u2022 \n\u2022 \n\u2022 \n\u2022 \n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\n. \n\u2022 \n\n\u2022 \n\u2022\n\u2022\n\u2022 \n\n\u2022 \n\u2022\n\u2022 \n\n\u2022"
+    ],
+    [
+      "ParticipantA",
+      "0. \n\na, I 0. \n0.\n\n0.\n\n0. \n\n0\n0. \n0. \n0. \n0. \n0. \n\n0. \n0. \n0. \n\n. \n\n0. \n0. \n0. \n\n0.\n0. \n\n0. \n0. \n\n0. \n0. \n\n0. \n0. \n0. \n0.\n\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n0. \n\u2022 \n0. \n\n0. \n\u2022\n0. \n\n0. \n. \n\n0. \n0. \n0. \n0. \n0. \n0. \n\n0. \n\n\u2022 \n0. \n0. \n\n0. \n\u2022 \n0. \n0. \n\u2022 \n0. \n\n0. \n0. \n0. \n0. \n\n0. \n0. \n\n0. \n\n0. \n\n0. \n\n0. \n\u2022\n\n\u2022 \n\u2022 \n. \n\n\u2022\n\n\u2022\n\u2022\n\n\u2022\n. \n\u2022 \n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022 \n\u2022\n\u2022 \n\u2022 \n\n\u2022 \n\n\u2022 \n\u2022 \n\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022 \n\u2022\n\u2022 \n\u2022\n\u2022 \n\u2022 \n\u2022 \n\u2022 \n\n. \n\n\u2022 \n\u2022 \n\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022 \n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\u2022\n\u2022\n\n\u2022\u2022\u2022\n\u2022\u2022\n\u2022\n\u2022\n\u2022\n\u2022\u2022\n\n\u2022\u2022\u2022\u2022\n\u2022\u2022\u2022\n\n\u2022\u2022\u2022\u2022\n\u2022\u2022\n\u2022\u2022\n\u2022\u2022\u2022\n\u2022\u2022\n\u2022\n\u2022\n\u2022\u2022\n\u2022\n\u2022\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\u2022\n\u2022"
+    ],
+    [
+      "ParticipantB",
+      "or B\n\nBreak. B:\n\nBreak. Break. \n\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022\n\u2022"
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 12,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 23,
+    "multi_turn_emissions": 12,
+    "empty_retries": 2
+  },
+  "conversation_seed": 4037048195,
+  "run_id": "5c015eeab9fa9fc4fd567663c3c4e911d494ce0505a3b03d7f1aacfa37ec77f3",
+  "run": {
+    "run_id": "5c015eeab9fa9fc4fd567663c3c4e911d494ce0505a3b03d7f1aacfa37ec77f3",
+    "identity": {
+      "condition": "C2-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T08:52:14.610735+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "total_memory": 25298141184
+        }
+      ]
+    }
+  }
+}

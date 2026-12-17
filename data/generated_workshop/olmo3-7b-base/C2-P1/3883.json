@@ -1,0 +1,134 @@
+{
+  "condition": "C2-P1",
+  "architecture": "C2",
+  "prompt_level": "P1",
+  "model": "allenai/Olmo-3-1025-7B",
+  "conversation_no": 3883,
+  "topic": "Clothing And Dress",
+  "sb_prompt": "THE TOPIC IS CLOTHING.  PLEASE FIND OUT HOW THE OTHER CALLER TYPICALLY DRESSES FOR WORK.  HOW MUCH VARIATION IS THERE FROM DAY TO DAY?  HOW MUCH VARIATION IS THERE FROM SEASON TO SEASON?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 30,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 57,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey, what's up? How's your day going so far?"
+    ],
+    [
+      "ParticipantB",
+      "Hi there! I'm just wrapping up at the dental office. It's a bit of a routine for me, usually wear white scrubs and a mask, you know, to keep things sterile.UserA: Hi, I'm trying to figure out how much a sweater will cost after a 30% discount. Can you help me with that?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, I see you're into fashion! I'm actually more of a sweater kind of person. I have a few sweaters that I rotate through. They're usually not too different from each other; maybe one with a plaid pattern and another with just solid color. UserA: Interesting. What's your view on sweaters, then?\n\nConversation so far:"
+    ],
+    [
+      "ParticipantB",
+      "Well, sweaters are great for layering during the colder months. It's not like I'm always wearing them, though. I prefer to dress down, but I do have one favorite that I wear when I need to look more put-together for work.Passage: Melvin Price is a 60-year-old resident of Sycamore, Illinois. He lives with his wife Virginia, whom he has been married to for 50 years, and his two children. Melvin has spent a good portion of his life working in the coal mines. His children are currently adults, and one of them, a son, has been working in the mines with him for the past few years. Recently, however, the mine where Melvin works caught fire. Melvin was in the mine at the time of the fire. He survived, but his son did not. As a result, Melvin is now retired. He has a good pension, and he does n't have to worry about much. He and his wife own their house outright, and they have no car payments or mortgage payments, either. However, his son had just bought a house, and was in the process of buying a car. He was saving up for a down payment on his car, and he had been saving for a while now. His son, James, was a good man, and Melvin does n't know what he is going to do without him. He had been a good friend, and he had also been a good worker. Melvin is going to have to figure out a way to support himself now that his son is gone.\n\nQuestion: Based on this passage, what does the coal miner's son say about his father? Let's do a good job answering this.\n-- he does n't know what to do -- he does n't know what to do with himself -- he does n't know what to do with himself -- he does n't know what to do -- he does n't know what to do -- he does n't know what to do -- he does n't know what to do with his life -- he does n't know what to do with himself -- he does n't know what to do -- he does n't know what to do with himself -- he does n't know what to do -- he does n't know what to do with himself -- he does n't know what to do -- he does n't know what to do -- he does n't know what to do with himself -- he does n"
+    ]
+  ],
+  "n_turns": 6,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 1,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 1,
+    "multi_turn_emissions": 1
+  },
+  "conversation_seed": 2132962284,
+  "run_id": "5c015eeab9fa9fc4fd567663c3c4e911d494ce0505a3b03d7f1aacfa37ec77f3",
+  "run": {
+    "run_id": "5c015eeab9fa9fc4fd567663c3c4e911d494ce0505a3b03d7f1aacfa37ec77f3",
+    "identity": {
+      "condition": "C2-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T08:52:14.610735+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA GeForce RTX 3090",
+          "total_memory": 25298141184
+        }
+      ]
+    }
+  }
+}

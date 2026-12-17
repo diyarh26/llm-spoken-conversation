@@ -1,0 +1,282 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 3554,
+  "topic": "Exercise And Fitness",
+  "sb_prompt": "DO YOU DO ANY EXERCISE REGULARLY TO MAINTAIN YOUR HEALTH OR FITNESS LEVEL?  IF SOOR DO IT AS A TASK?  COMPARE YOUR HABITS AND YOUR MOTIVES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a nurse",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "How are you today?"
+    ],
+    [
+      "ParticipantB",
+      "I am well, thank you."
+    ],
+    [
+      "ParticipantA",
+      "Is it very hot where you are?"
+    ],
+    [
+      "ParticipantB",
+      "It is not too hot."
+    ],
+    [
+      "ParticipantA",
+      "What is your occupation?"
+    ],
+    [
+      "ParticipantB",
+      "I am a 22-year-old man with some college. I work as a nurse."
+    ],
+    [
+      "ParticipantA",
+      "That sounds like a good job. What are you doing right now?"
+    ],
+    [
+      "ParticipantB",
+      "I am having a telephone call with an ordinary stranger I just met."
+    ],
+    [
+      "ParticipantA",
+      "How are you feeling today?"
+    ],
+    [
+      "ParticipantB",
+      "I am feeling great!"
+    ],
+    [
+      "ParticipantA",
+      "What is your reason for calling?"
+    ],
+    [
+      "ParticipantB",
+      "I was asked to phone a stranger and talk about exercise and fitness."
+    ],
+    [
+      "ParticipantA",
+      "What are you thinking about when you exercise?"
+    ],
+    [
+      "ParticipantB",
+      "I am thinking about what I want to accomplish in the exercise."
+    ],
+    [
+      "ParticipantA",
+      "What is your favorite exercise?"
+    ],
+    [
+      "ParticipantB",
+      "My favorite exercise is walking in the park on the weekend."
+    ],
+    [
+      "ParticipantA",
+      "How long do you walk for?"
+    ],
+    [
+      "ParticipantB",
+      "I walk for an hour."
+    ],
+    [
+      "ParticipantA",
+      "How often do you walk?"
+    ],
+    [
+      "ParticipantB",
+      "I walk at least once a week, and sometimes more than that."
+    ],
+    [
+      "ParticipantA",
+      "What do you think about exercise?"
+    ],
+    [
+      "ParticipantB",
+      "I think that exercise is important for your health."
+    ],
+    [
+      "ParticipantA",
+      "What kind of exercise do you like?"
+    ],
+    [
+      "ParticipantB",
+      "I like to do exercise regularly to maintain my health or fitness level."
+    ],
+    [
+      "ParticipantA",
+      "What are you wearing?"
+    ],
+    [
+      "ParticipantB",
+      "I am wearing jeans, a shirt, and sneakers."
+    ],
+    [
+      "ParticipantA",
+      "What is your favorite outfit?"
+    ],
+    [
+      "ParticipantB",
+      "My favorite outfit is a good one."
+    ],
+    [
+      "ParticipantA",
+      "What is your favorite color?"
+    ],
+    [
+      "ParticipantB",
+      "I like the color blue."
+    ],
+    [
+      "ParticipantA",
+      "Are you planning on exercising today?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I am planning on exercising."
+    ],
+    [
+      "ParticipantA",
+      "Do you enjoy exercising?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I do enjoy exercising."
+    ],
+    [
+      "ParticipantA",
+      "What is your favorite thing to do when you exercise?"
+    ],
+    [
+      "ParticipantB",
+      "I like to take my time and enjoy the experience."
+    ],
+    [
+      "ParticipantA",
+      "How do you feel about working out?"
+    ],
+    [
+      "ParticipantB",
+      "I think that working out is important to your health."
+    ],
+    [
+      "ParticipantA",
+      "What kind of things do you like to do when you exercise?"
+    ],
+    [
+      "ParticipantB",
+      "I like to maintain my health or fitness level by exercising."
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 41,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 41,
+    "dup_resamples": 1
+  },
+  "conversation_seed": 2496674615,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

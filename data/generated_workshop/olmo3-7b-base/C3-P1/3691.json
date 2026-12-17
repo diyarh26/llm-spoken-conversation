@@ -1,0 +1,281 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 3691,
+  "topic": "Pets",
+  "sb_prompt": "FIND OUT WHAT KIND OF PETS THE OTHER CALLER HAS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 52,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 2,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "What kind of pets do you have?"
+    ],
+    [
+      "ParticipantB",
+      "I have a dog."
+    ],
+    [
+      "ParticipantA",
+      "I have two cats."
+    ],
+    [
+      "ParticipantB",
+      "Nice!"
+    ],
+    [
+      "ParticipantA",
+      "Do you think pets are good for people?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, they are good for people because they can keep people company and they can help people feel better when they're feeling sad."
+    ],
+    [
+      "ParticipantA",
+      "My cats are very independent. They don't like to be touched."
+    ],
+    [
+      "ParticipantB",
+      "Oh, I'm sorry to hear that."
+    ],
+    [
+      "ParticipantA",
+      "I think they're very smart, though."
+    ],
+    [
+      "ParticipantB",
+      "I'm glad they're smart."
+    ],
+    [
+      "ParticipantA",
+      "Do you think they are very smart?"
+    ],
+    [
+      "ParticipantB",
+      "Yes."
+    ],
+    [
+      "ParticipantA",
+      "I have a lot of pictures of my cats on my phone."
+    ],
+    [
+      "ParticipantB",
+      "I'm sure that's nice."
+    ],
+    [
+      "ParticipantA",
+      "You have a dog, so you must have pictures of your dog on your phone."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I do."
+    ],
+    [
+      "ParticipantA",
+      "I guess you have a lot of pictures on your phone."
+    ],
+    [
+      "ParticipantB",
+      "Yes."
+    ],
+    [
+      "ParticipantA",
+      "I'm not sure I want to take a lot of pictures of my cats."
+    ],
+    [
+      "ParticipantB",
+      "Why not?"
+    ],
+    [
+      "ParticipantA",
+      "Because they're very independent and don't like to be touched."
+    ],
+    [
+      "ParticipantB",
+      "Oh, I'm sorry."
+    ],
+    [
+      "ParticipantA",
+      "What do you think about the topic of pets?"
+    ],
+    [
+      "ParticipantB",
+      "I think pets are good for people because they can help people feel better when they're feeling sad."
+    ],
+    [
+      "ParticipantA",
+      "Do you think cats are good for people?"
+    ],
+    [
+      "ParticipantB",
+      "Yes."
+    ],
+    [
+      "ParticipantA",
+      "What do you think?"
+    ],
+    [
+      "ParticipantB",
+      "I think they are."
+    ],
+    [
+      "ParticipantA",
+      "I'm sure they are."
+    ],
+    [
+      "ParticipantB",
+      "I'm glad you think so."
+    ],
+    [
+      "ParticipantA",
+      "My cats are very smart."
+    ],
+    [
+      "ParticipantB",
+      "I'm sure they are."
+    ],
+    [
+      "ParticipantA",
+      "Do you like to be with your cat?"
+    ],
+    [
+      "ParticipantB",
+      "Yes, I do."
+    ],
+    [
+      "ParticipantA",
+      "I think your dog is very smart."
+    ],
+    [
+      "ParticipantB",
+      "I'm sure you do."
+    ],
+    [
+      "ParticipantA",
+      "I think cats are very smart."
+    ],
+    [
+      "ParticipantB",
+      "I'm sure you do."
+    ],
+    [
+      "ParticipantA",
+      "I think it's good to have pets."
+    ],
+    [
+      "ParticipantB",
+      "Yes, I agree."
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 40,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 40
+  },
+  "conversation_seed": 1425081046,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
