@@ -38,6 +38,7 @@ agent runs and the Map Task scoring.
 | 4 | Test the listener gap directly by giving permission for short listening turns | **Done**, for C1–C4 (section 7) |
 | 5a | Second domain: Map Task | **Mostly done**: C1–C4 generated (32 each) and compared on loops and length. Route and move scoring was run but is not valid (worse than a straight line), so task success is still open (section 8) |
 | 5b | Check for memorisation | **Done** (section 9) |
+| 6 | Cut human and LLM text into units the same way; label each backchannel standalone vs turn opener | **Done** (section 7, last part) |
 
 # 3. Data generated (all in the repo)
 
@@ -291,6 +292,40 @@ effect of the permission alone. We ran it for all four architectures.
 **Suggested wording:** "About a quarter of human turns are pure listener responses; LLM
 conversations contain almost none (≤ 0.1%), in every generation architecture, even when
 the prompt explicitly allows such turns."
+
+
+## Same units for humans and LLMs: standalone backchannels vs turn openers
+
+**Before.** The tagger gives C1 about 9% backchannel units, yet C1 has almost no
+listener-only turns. Two numbers that look contradictory.
+
+**The problem.** Human text was cut into Switchboard's own units, LLM text into sentences.
+And a tagger can call "Yeah" a backchannel even when the speaker keeps talking.
+
+**What we did** (`analysis/backchannel_position.py`, no tagger needed):
+
+1. *Wrote down the unit rule:* a turn is split into sentences after `.`, `!` or `?` when the
+   next word starts with a capital letter. A backchannel unit is a sentence made only of
+   listener words (uh-huh, okay, oh, yeah, right, mm-hmm, i see, sure).
+2. *Applied the same rule to Switchboard:* human backchannel units go from 21.7%
+   (Switchboard units) to 22.3% (our sentences), so the rate barely changes. All numbers
+   below use the sentence rule for both sides.
+3. *Labelled every turn that starts with a listener word:* **standalone** (the turn is
+   nothing more) or **turn opener** (the speaker carries on, e.g. "Yeah, totally. I think…").
+
+**What we got:**
+
+| | Turns starting with a listener word | …standalone | …turn opener | Listener-only turns |
+|---|---|---|---|---|
+| Humans | 40.7% | **60.7%** | 39.3% | **24.7%** |
+| Vicuna C1–C4 | 2–32% | 0–0.4% | **≥ 99.6%** | 0–0.1% |
+| Qwen C1–C4 | 9–79% | 0–1.9% | **≥ 98.1%** | 0–0.8% |
+
+**Should we report it? Yes, it explains the contradiction in one table.** LLMs do use
+listener words, often more than people (up to 79% of Qwen C2 turns start with one), but
+almost always to *open* a longer turn: they react and keep talking. People mostly say them
+*alone* and hand the floor back. So the tagger's backchannel share and the near-zero
+listener-only turns are consistent. Details: `results_workshop/backchannel_position/`.
 
 # 8. Item 5a — Second domain: the Map Task
 
