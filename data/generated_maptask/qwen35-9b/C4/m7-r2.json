@@ -1,0 +1,463 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m7",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3623913142,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0,
+    "dup_resamples": 1
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, can you start by drawing a line from the cross marked START? Go down and slightly right to a point, then turn left and go up a bit. From there, head left and down to another spot, then turn right and go up a little, then left again to a point near the burnt forest on your left. Once you're there, turn right and head down towards the ravine on your right, then left a bit, then up slightly. Keep going left and down until you're near the remote village on your left. From there, turn right and go up towards the pine grove on your left. Head left and down, then right and up to a spot, then left and down again. Now turn right and go up a bit, then left to a point, then right and up towards the boat house on your right. Go right and up, then left and up towards the concealed hideout on your right. Head right and up, then left and down, then right and up to a spot, then left and down. Now turn right and head down towards the crane bay on your left. Go left and down, then right and down to a spot, then left and down to the coconut palm on your right. Head left and down to the pebbled shore on your left, then turn right and go up slightly. From there, head left and down, then right and down to a spot, then left and down to the FINISH cross."
+    ],
+    [
+      "Follower",
+      "Whoa, hold on! You're going way too fast. I'm trying to keep up, but you mentioned a \"remote village\" and a \"coconut palm,\" and I don't see either of those on my map. Can we start over? Just go one step at a time."
+    ],
+    [
+      "Giver",
+      "Okay, my bad, let's slow down. Forget the whole route for now. Just look at the START cross. Now, go straight down from that cross until you hit the edge of the burnt forest, which is right there on your left. Draw a tiny line there first. Okay?"
+    ],
+    [
+      "Follower",
+      "Got it. Down to the edge of the burnt forest... okay, I've got the line. Ready for the next bit."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now, from that spot on the edge of the forest, just keep going straight down a little bit more, then turn sharply left and draw a line across to the left edge of your map. Just a short line, don't go all the way down yet. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, straight down a bit, then a sharp left to the edge. Got it. What's next?"
+    ],
+    [
+      "Giver",
+      "Alright, from that left edge, just draw a line going down and slightly to the right until you hit the top edge of the burnt forest. Wait, actually... hold on, I don't see the burnt forest on your map either. Just draw a line straight down from the START cross for now, and then turn right and go up a little bit. Stop there and tell me what you see."
+    ],
+    [
+      "Follower",
+      "Wait, you just said you didn't see the burnt forest on my map, but I definitely have it. And now you're telling me to go back to the start? Okay... straight down from the cross, then right and up a bit. I'm at a spot, but there's nothing here. Just blank space."
+    ],
+    [
+      "Giver",
+      "Okay, ignore the burnt forest for a second, I might have been wrong about its position. From that spot you just drew, keep going down a tiny bit, then turn left and head across. Stop when you hit a little gap in the trees on the left side. That's where we need to be. Okay?"
+    ],
+    [
+      "Follower",
+      "I don't see any \"gap in the trees\" here. I've got the carpenter's cottage nearby, but that's it. Where exactly is this gap?"
+    ],
+    [
+      "Giver",
+      "Okay, let's try again. From the START cross, go down and to the left until you hit the top edge of that burnt forest area. Then, from that point on the forest edge, draw a line straight down for a bit, then turn right and go up just a little bit. Do you see that spot now? It should be near the carpenter's cottage, but not on it."
+    ],
+    [
+      "Follower",
+      "Okay, let me see... down and left to the burnt forest, then straight down, then right and up a bit. Yeah, I'm near the cottage now. I've got it."
+    ],
+    [
+      "Giver",
+      "Great, perfect. Now from that spot near the cottage, just draw a tiny line going left, then turn down sharply and keep going down until you hit the top of the ravine on the right side. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, left a bit, then sharp down... okay, I'm at the top of the ravine. Got it."
+    ],
+    [
+      "Giver",
+      "Perfect. Now from that top spot of the ravine, just draw a line straight down for a tiny bit, then turn right and go up a little bit towards the pine grove. Stop right before you hit the grove. Okay?"
+    ],
+    [
+      "Follower",
+      "Alright, straight down a tiny bit, then right and up... okay, I'm just before the pine grove. Ready."
+    ],
+    [
+      "Giver",
+      "Good. Now from there, just draw a tiny line to the left, then go down a little bit more. Stop right before you reach the ravine again. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, left a tiny bit, then down... yeah, I'm just above the ravine again. Got it."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from that spot, just draw a line straight up a bit, then turn left and go down until you hit a small gap in the trees on the left side. That's where we need to be next. Okay?"
+    ],
+    [
+      "Follower",
+      "Again with the \"gap in the trees\"! I'm telling you, I don't have that on my map. Is it near the tilled land or maybe the cottage? Give me a landmark I actually have."
+    ],
+    [
+      "Giver",
+      "Okay, sorry about that. Let's stick to what I can definitely point to. From where we are now, just go straight up and slightly right until you hit the boat house on the right side. Draw a line to it. Do you see the boat house on your map?"
+    ],
+    [
+      "Follower",
+      "Yeah, I have the boat house. But wait, that's a huge jump across the map. I'm over by the ravine and the boat house is way over on the right. You sure that's right?"
+    ],
+    [
+      "Giver",
+      "Yeah, my bad, you're right\u2014that is a huge jump. I was skipping steps again. Let's take it really slow.\n\nFrom where we are, just draw a tiny line going up and slightly left. Keep going until you hit the remote village on the left side. Okay? Just get to that village first."
+    ],
+    [
+      "Follower",
+      "Look, you keep mentioning a \"remote village\" but I've already told you I don't have that on my map! I have tilled land over there, or the cottage... but no village. Can you check your map again?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on. You're right, I keep saying the \"remote village\" but I see on my map that you actually have \"tilled land\" in that spot instead. My bad, I'm mixing up the names.\n\nOkay, let's try again. From where we are, just draw a tiny line going up and slightly left until you hit that patch of **tilled land** on your left side. Stop right there. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, got it. Up and slightly left to the tilled land. I'm there. What's next?"
+    ],
+    [
+      "Giver",
+      "Good. Now from that spot by the tilled land, just draw a line straight down and slightly left until you hit the bottom edge of the tilled land area. Okay?"
+    ],
+    [
+      "Follower",
+      "Alright, straight down and a bit left... okay, I'm at the bottom edge of the tilled land. Ready."
+    ],
+    [
+      "Giver",
+      "Perfect. Now, from that spot, just draw a tiny line going **right** and slightly **up**. Keep going until you hit the edge of the **boat house** on your right side. Do you see that boat house on your map?"
+    ],
+    [
+      "Follower",
+      "I see the boat house, but again, you're making me jump across the whole map! The boat house is way over to the east, and I'm still over here by the tilled land on the west side. Are you sure there isn't something in between?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on! I'm so sorry, I keep skipping steps and jumping too far. That's my bad.\n\nLet's go back. You're at the bottom of the tilled land. Don't go all the way to the boat house yet. Just draw a tiny line to the **right**, staying close to the tilled land, until you hit a spot just below the pine grove on your map. Do you see the pine grove now? Stop right there, near the bottom of it. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, the pine grove is way up north, and I'm down by the tilled land. If I go right from here, I'm not going to hit the pine grove. I'll be way south of it. Are you sure you're looking at the right spot?"
+    ],
+    [
+      "Giver",
+      "You're absolutely right, I'm confused! Let me check my map again.\n\nOkay, here's what I see: From the bottom of the tilled land, you just need to go **straight up** for a tiny bit, then turn **left** slightly. Go that way until you hit a little cluster of trees\u2014that's the pine grove. But wait... I don't see that pine grove on your map either!\n\nMy bad, I've been hallucinating landmarks. Let's just stick to what we *do* have. From the tilled land, just go **straight up** a little bit. Stop when you're just above it. Okay? That's the only thing I can find near you right now."
+    ],
+    [
+      "Follower",
+      "Okay... straight up a little bit, just above the tilled land. I'm there. Let's just... please, let's try to stay on the same map this time. What's next?"
+    ],
+    [
+      "Giver",
+      "Alright, you're good, we're staying near the tilled land. Now, from that spot just above it, just draw a tiny line going **right** a little bit, then turn **down** slightly. Keep going until you hit the edge of the **coconut palm**. Do you see the coconut palm on your map? It's the tall tree thing. Just get to the trunk of it."
+    ],
+    [
+      "Follower",
+      "Seriously? The \"coconut palm\" again? I told you like ten minutes ago I don't have that! I've got the ravine to the right and the tilled land to the left. There is no palm tree here. Please, just look at the labels on your map and tell me something I actually have."
+    ],
+    [
+      "Giver",
+      "You're totally right, I keep hallucinating stuff! Let's just look at the route line itself.\n\nFrom where you are (just above the tilled land), draw a tiny line **right** to meet the line coming from the START area. Then, from that junction, just keep going **down** and slightly **left** until you hit the spot where the line turns **right** again. Stop there. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, let's see... right to meet the other line, then down and slightly left until it turns right again. Got it. I'm at that turn. What's next?"
+    ],
+    [
+      "Giver",
+      "Perfect. Now from that turn, just draw a tiny line **up** and slightly **right**. Keep going until you hit the edge of the **ravine** on your right side. Stop right before you cross into it. Okay?"
+    ],
+    [
+      "Follower",
+      "Alright, up and slightly right... okay, I'm right at the edge of the ravine. Ready for the next move."
+    ],
+    [
+      "Giver",
+      "Great, you're right at the edge. Now, just draw a tiny line **down** and slightly **left** to meet the main route line coming from the START area. Stop right there where the lines meet. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, down and slightly left... yeah, I've hit the main line. We're back together. What's next?"
+    ],
+    [
+      "Giver",
+      "Perfect, we're back on the main line! Now, just follow the line **down** and slightly **left** for a little bit. Keep going until you see the **boat house** appear on your right side. Draw a tiny line right up to it, but don't go past it yet. Okay?"
+    ],
+    [
+      "Follower",
+      "Again? The boat house is way over to the east! I'm still on the west side of the map. If I go down and left from here, I'm getting further away from the boat house, not closer. Are you sure you're reading your map right?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on! You're totally right, I'm confusing myself again. I keep jumping to the wrong boat house.\n\nOkay, listen closely. We are right here by the **ravine**. From your current spot, just draw a tiny line **down** and slightly **left** again, but this time we're just going to head back towards the **START** area a little bit, then turn **left** again. We need to get to the part of the map that's further west before we head south again. Just follow the line back towards the left edge for a bit. Got it?"
+    ],
+    [
+      "Follower",
+      "Wait, so we're just backtracking now? Okay... down and slightly left, then turning left again towards the edge. I've got it. Where are we actually going?"
+    ],
+    [
+      "Giver",
+      "Yeah, we're backtracking a bit, sorry about that. Just keep going left until you hit the **crane bay** on the left side. That's the next big landmark we need to reach. Draw a line straight to it. Okay?"
+    ],
+    [
+      "Follower",
+      "Crane bay is way down south! I'm still in the top half of the map. If I just go left, I'm never going to hit crane bay. You're definitely reading your map upside down or something. Can you just tell me what's actually near me?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on! You're totally right, I'm getting the directions completely mixed up. Let me re-read my map carefully.\n\nOkay, listen. From where we are right now (just below the tilled land, near the ravine edge), don't go to the crane bay yet\u2014that's way down south.\n\nInstead, from your current spot, just draw a line **up** and slightly **left**. Keep going until you hit the **pine grove** on your left side. That's the next spot. Do you see the pine grove on your map? It should be up there, not down. Okay, go to the pine grove!"
+    ],
+    [
+      "Follower",
+      "The pine grove is way over to the right! I'm on the left side of the map. If I go up and left, I'm just heading toward the start again. I think we're completely lost. Can we just stop and figure out where we both are? I'm currently near the ravine and the tilled land. What's around that area on your map?"
+    ],
+    [
+      "Giver",
+      "Oh wow, okay, you're totally right. I am completely confused. Let me check my map one more time...\n\nWait, here is the problem: On my map, the route goes from the Start, down past the burnt forest, then *right* to the ravine, then *left* again towards the remote village, then *right* to the pine grove. But you don't have a village or the pine grove in the right spots.\n\nOkay, let's just stick to the line we are drawing right now. You are at the bottom edge of the tilled land. On my map, if you keep going straight **down** from there (past the tilled land), you should hit the **ravine** on your right side.\n\nSo, from where you are, just draw a line straight **down**. Stop the moment you hit the line of the ravine on your right. Do that, and we can see if we are matching up there. Okay?"
+    ],
+    [
+      "Follower",
+      "I'm already past the tilled land, and if I go straight down from there, I'm moving away from the ravine, not toward it. The ravine is way up and to the right of the tilled land. I think we're just not seeing the same map at all. Let's just try this: tell me the very first move from START again, and let's go one tiny step at a time. No jumping."
+    ],
+    [
+      "Giver",
+      "Okay, you're right, let's reset completely. Forget everything else.\n\nStart at the cross marked START.\nJust draw a tiny line **down** and **slightly right**.\nStop when you reach a point where the line starts curving **left** again.\nThat's it. Just that one little segment. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, starting over. From the START cross, down and slightly right... and I've stopped at the point where it curves left. Got it. What's the next little bit?"
+    ],
+    [
+      "Giver",
+      "Good. From that spot, just draw a tiny line **up** and **left**. Stop as soon as you see a little cluster of dark spots (that's the burnt forest) appearing on your **left** side. Just get to the edge of it. Okay?"
+    ],
+    [
+      "Follower",
+      "Up and left... okay, I'm at the edge of the burnt forest. Got it. What's next?"
+    ],
+    [
+      "Giver",
+      "Perfect. Now, from that spot on the edge of the burnt forest, just draw a tiny line **down** and **slightly right**. Keep going until you hit a spot that looks like it's about to turn **left** again. Stop right there. Okay?"
+    ],
+    [
+      "Follower",
+      "Alright, down and slightly right... okay, I'm at the point where it looks like it's turning left. Got it. What now?"
+    ],
+    [
+      "Giver",
+      "Now, just draw a tiny line **left** and slightly **down**. Keep going until you hit the edge of the ravine on your right side. Stop right there, just before you touch it. Okay?"
+    ],
+    [
+      "Follower",
+      "Left and slightly down... okay, I'm right at the edge of the ravine. I'm ready."
+    ],
+    [
+      "Giver",
+      "Great, you're right at the edge. Now, just draw a tiny line **left** and slightly **down** to go away from the ravine. Keep going until you hit the **remote village** on your left side. Do you see it now? Just draw a line right up to it."
+    ],
+    [
+      "Follower",
+      "You're doing it again! I've told you like three times, I don't have a \"remote village.\" Is it the tilled land? Because the tilled land is over on the left. Do you mean the tilled land?"
+    ],
+    [
+      "Giver",
+      "Oh, you're absolutely right! My bad, I'm confusing the names again. There is no remote village; it's the **tilled land**.\n\nOkay, let's try one more time. From where you are (at the ravine edge), just draw a tiny line **left** and **down**. Keep going until you hit that patch of **tilled land** on your left side. Stop right there. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, left and down... and I've hit the tilled land. Got it. What's the next move?"
+    ],
+    [
+      "Giver",
+      "Good. Now from that spot on the tilled land, just draw a tiny line **down** and slightly **left** until you reach the bottom edge of the tilled land area. Stop right there. Okay?"
+    ],
+    [
+      "Follower",
+      "Alright, down and slightly left... okay, I'm at the bottom edge of the tilled land. What's next?"
+    ],
+    [
+      "Giver",
+      "Perfect. Now from there, just draw a tiny line **right** and slightly **up**. Keep going until you see the **boat house** appear on your **right** side. Stop right before you hit it. Do you see it now?"
+    ],
+    [
+      "Follower",
+      "Again! I'm still on the west side of the map and the boat house is way over on the east! You can't just go \"right and slightly up\" from the tilled land and hit the boat house. There's a huge gap of map in between. Please, please tell me what's actually between the tilled land and the boat house."
+    ],
+    [
+      "Giver",
+      "You're right, I skipped the whole middle part! I'm sorry, I can't just jump there.\n\nOkay, let's go one tiny step at a time. From where you are (bottom edge of tilled land), just draw a line **straight up** for a little bit. Then turn **right** a tiny bit, but not all the way. Just go until you hit the **pine grove** on your left side. Do you see the pine grove now? Stop right there."
+    ],
+    [
+      "Follower",
+      "The pine grove is way over to the right, not on my left! I'm still on the west side of the map. If I go straight up and then right a tiny bit, I'm nowhere near the grove. We are completely out of sync. Can you just tell me what is directly to the right of the tilled land on your map?"
+    ],
+    [
+      "Giver",
+      "Oh no, I see the problem now! On my map, directly to the right of the tilled land is empty space, and then further right is the **ravine**. I was trying to jump to the pine grove, but the pine grove is actually way further east, past the ravine.\n\nOkay, let's fix this. From where you are (bottom of tilled land), just draw a line **straight up** a bit, then turn **right** again until you hit the edge of the **ravine** on your right side. Stop right there. Do you see the ravine on your map? It should be a dip in the land on your right. Okay?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see it. Straight up, then right to the edge of the ravine. Okay, I'm there. Now what?"
+    ],
+    [
+      "Giver",
+      "Good. Now from that spot right next to the ravine, just draw a tiny line **down** and slightly **left** to go away from the ravine. Keep going until you hit that patch of **tilled land** again on your left side. Wait... you already were there?\n\nOkay, ignore that. From the ravine edge, just go **straight down** a little bit. Stop when you see the edge of the tilled land on your left. Do you see it?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see it. Straight down, and I'm back by the tilled land. We're just circling the same two things now. Can we please just move forward? Where are we actually heading?"
+    ],
+    [
+      "Giver",
+      "Okay, stop circling! Let's just move forward.\n\nFrom where you are by the tilled land, just draw a line **straight up** a tiny bit. Then turn **left** and go up a bit more until you hit a spot near the **START** cross. Stop there. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, we're going back to the start again? We've already been there! I'm totally confused now. Are we actually making a route or just drawing a scribble around the tilled land? Where is the FINISH?"
+    ],
+    [
+      "Giver",
+      "Whoa, calm down! I messed up the sequence in my head. We aren't going back to the start.\n\nLet's try this: From the spot by the tilled land, just draw a line **straight up** a tiny bit. Then turn **right** and go up until you hit the **ravine** on your right. Stop there. Okay? That's the only way forward from here."
+    ],
+    [
+      "Follower",
+      "Look, I've already been to the ravine three times now. We are just going in circles. I'm going to be honest, I think we're both totally lost. Can you just look at your map and tell me what is actually south of the tilled land? Just one thing. What is it?"
+    ],
+    [
+      "Giver",
+      "Okay, stop right there. I need to check my map carefully.\n\nSouth of the tilled land, there is nothing! It's just empty space until you hit the bottom edge of the map area where the pebbled shore is way further down.\n\nWait, looking at my coordinates... the tilled land is at (16, 32). Directly south of that is just blank space until you get to the pebbled shore at (13, 66). There are no landmarks in between!\n\nSo, from where you are at the bottom of the tilled land, there is literally nowhere to go but straight down into empty space. Do you see any landmarks down there on your map? Or is it just blank space too?"
+    ],
+    [
+      "Follower",
+      "It's mostly blank space, yeah, but I've got the pebbled shore way down there and the washed stones even further south. So if you're telling me to just go south from the tilled land, I can do that, but it's a long way. Do you want me to just draw a straight line down to the pebbled shore?"
+    ],
+    [
+      "Giver",
+      "Okay, hold on, straight line down to the pebbled shore? That's going to be a huge gap! My route doesn't go straight down there; it goes up to the boat house first.\n\nOkay, let's try this: From the tilled land, go **up** a tiny bit, then turn **right** sharply. Keep going right until you hit the **boat house** on your right side. Do you see the boat house on your map? Just get to it, don't go past it yet. Okay?"
+    ],
+    [
+      "Follower",
+      "I've told you this so many times! The boat house is on the opposite side of the map! I can't just \"turn right\" and hit it; I'd have to draw a line across the entire map. Is there really nothing else on your map between the tilled land and the boat house? Like a forest, or a hill, or something?"
+    ],
+    [
+      "Giver",
+      "Okay, you are absolutely right to be frustrated. I keep skipping the middle parts because my instructions are wrong for your map.\n\nLet's look at what is actually *between* the tilled land and the boat house on my map.\n1.  From the tilled land, I go **up and left** first.\n2.  Then I hit the **pine grove** on the left.\n3.  Then I go **right** past the pine grove.\n4.  Then I hit the **concealed hideout** on the right.\n5.  Then I go **right** past the hideout.\n6.  Then I hit the **boat house** on the right.\n\nSo, the path isn't a straight line to the boat house. It goes up to the pine grove, then zig-zags right past the concealed hideout to get to the boat house.\n\nDo you see the **pine grove** on your map? If you do, go there first. Then tell me what's to the right of it. That's where we actually start heading toward the boat house. Okay?"
+    ],
+    [
+      "Follower",
+      "I have the pine grove, but it's way over to the east! If I'm at the tilled land and I go up and left, I'm moving away from the grove, not toward it. This is a nightmare. Let's just try this: I'll draw a line from the tilled land straight across to the pine grove. Once I'm there, I'll tell you what I see to the right. Does that work?"
+    ],
+    [
+      "Giver",
+      "Okay, straight across from the tilled land to the pine grove? That's a huge diagonal line across the whole map! My route doesn't do that.\n\nMy route goes **up and left** from the tilled land first, then it zig-zags back towards the right.\n\nBut okay, if you want to draw a line straight across to the pine grove first... go ahead and do that. Just draw the line to the pine grove. Once you're there, tell me what you see immediately to the **right** of the pine grove. That's the next spot on my map. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing a big diagonal line from the tilled land over to the pine grove... alright, I'm there. To the right of the pine grove... I don't see any landmarks immediately next to it, but further right and down a bit, there's the avalanche. Does that mean anything to you?"
+    ],
+    [
+      "Giver",
+      "Okay, you found the **avalanche**? That's a huge help! That means we are on the right side of the map now, near the pine grove.\n\nFrom that spot near the avalanche, just draw a tiny line **down** and slightly **left**. Keep going until you hit the **concealed hideout** on your right side. Do you see it? Just get to the edge of it. Okay?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see the concealed hideout. Down and slightly left... okay, I'm at the edge of it. What's next?"
+    ],
+    [
+      "Giver",
+      "Perfect. Now from that spot on the edge of the hideout, just draw a tiny line **right** and **up** a little bit. Keep going until you hit the **boat house** on your right side. Stop right before you touch it. Okay?"
+    ],
+    [
+      "Follower",
+      "Right and up... okay, I'm right there at the boat house. Got it. Now where are we headed?"
+    ],
+    [
+      "Giver",
+      "Great! Now that we're at the boat house, just draw a tiny line **left** and **down** a bit. Keep going until you hit the edge of the **concealed hideout** again (wait, no, we just left it), actually... go **right** and **up** a little bit more until you hit the **boat house** again? No, that's where we are.\n\nOkay, let's reset that part. From the boat house, draw a line **left** and **down** towards the **concealed hideout** on your left? No, the hideout was to the left of the boat house on my map, but you said you hit it by going left and down from the boat house? Wait, if the boat house is at (54, 57) and the hideout is at (49, 40), then the hideout is to the left and down from the boat house. So if you went left and down to the hideout, you're back at the hideout.\n\nOkay, from the boat house, just draw a line **left** and **down** until you hit the **concealed hideout** on your left side. Stop right there. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, I'm already at the boat house. If I go left and down, I'm just going back to where I was a second ago at the hideout. Are we just zig-zagging back and forth now? Where are we actually trying to go?"
+    ],
+    [
+      "Giver",
+      "You're right, I'm confusing myself again. Let's look at the sequence on my map: Boat House -> Concealed Hideout -> **Crane Bay**.\n\nSo, from the Boat House, we need to go to the **Concealed Hideout** first (which is to the left and down), and *then* from the Hideout, we go to the **Crane Bay**.\n\nOkay, step 1: From the Boat House, draw a line **left** and **down** until you hit the **Concealed Hideout**. Do you see the hideout on your map? Just get to it. Stop there. Okay?"
+    ],
+    [
+      "Follower",
+      "Yeah, I've got it. Left and down back to the hideout. I'm there. Now, please tell me we're finally moving toward the finish. What's next?"
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from that spot at the **concealed hideout**, just draw a tiny line **right** and slightly **down**. Keep going until you hit the **crane bay** on your left side. Do you see the crane bay on your map? It should be a little bay or indentation. Stop right there. Okay?"
+    ],
+    [
+      "Follower",
+      "Right and slightly down... okay, I've reached crane bay. I'm here. What's the final stretch?"
+    ],
+    [
+      "Giver",
+      "Great, you're at the **crane bay**. Now, just draw a tiny line **left** and **down** a little bit. Keep going until you hit the **coconut palm** on your right side. Do you see it? Just get to the trunk of it. Okay?"
+    ],
+    [
+      "Follower",
+      "The coconut palm again?! I've told you a million times, I don't have a coconut palm! I have the pebbled shore down to the left and the washed stones below that. Is it one of those? Just tell me a landmark I actually have on my map!"
+    ],
+    [
+      "Giver",
+      "Okay, sorry! You're right, no coconut palm.\n\nFrom the **crane bay**, just draw a line **left** and **down** a tiny bit until you hit the **pebbled shore** on your left side. Stop right there. Do you see the pebbled shore on your map? It's the little rocky area. Okay?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see it. Left and down to the pebbled shore. I'm there. Is it almost over?"
+    ],
+    [
+      "Giver",
+      "Almost! Now just go **down** and slightly **right** from the pebbled shore. Keep going until you see the **flag ship** appear below you. Stop right next to it. Do you see the flag ship on your map?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see it. Down and slightly right to the flag ship. I'm right here. What's the final step?"
+    ],
+    [
+      "Giver",
+      "Perfect! Now just draw a tiny line **left** and **down** a bit from the flag ship. Keep going until you hit the **FINISH** cross marked with an 'X' right below and to the left of the flag. Stop right there! You're done!"
+    ],
+    [
+      "Follower",
+      "Okay, left and down from the flag ship... and I hit the X! Done! Finally!"
+    ],
+    [
+      "Giver",
+      "Yay! We made it! Thanks for hanging in there, even though I kept mixing up the landmarks. It's a relief to finally finish the route!"
+    ],
+    [
+      "Follower",
+      "Tell me about it! I thought we'd be on this call for another hour. Glad we finally got it sorted. Bye!"
+    ],
+    [
+      "Giver",
+      "No problem at all! Thanks for sticking with me. Good luck on the map! Bye!"
+    ]
+  ],
+  "n_turns": 107,
+  "ended_by": "mutual_closing"
+}

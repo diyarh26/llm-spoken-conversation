@@ -1,0 +1,134 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m2",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 3827325349,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, let's do this. I'll guide you step by step. First, find the START point on your map, that's the cross near the top left. Got it? Good. Now, draw a line going down and slightly to the left from there. Keep going until you reach the diamond mine. That's on your left side. Do you see it?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see it. Diamond mine, got it."
+    ],
+    [
+      "Giver",
+      "Good. Now from the diamond mine, turn right and head up towards the wagon wheel. Keep going until you hit it. It should be on your left side of the path. Are you there?"
+    ],
+    [
+      "Follower",
+      "Wait, wagon wheel? I don't have a wagon wheel on my map."
+    ],
+    [
+      "Giver",
+      "Oh, that's tricky. The wagon wheel might be missing from your map, so forget that for a second. Instead, just keep heading up from the mine, but steer a bit to the right this time. Go until you reach a place called the rift valley\u2014that's the one on your left side. Keep going up from there. Can you find that?"
+    ],
+    [
+      "Follower",
+      "Um, if I go up from the mine to get to the rift valley... that's actually moving to the right, not up. But yeah, I see the rift valley. I'm there."
+    ],
+    [
+      "Giver",
+      "Okay, great, you're at the rift valley. Now, just keep going straight up and a little bit to the right. We're bypassing the mine area now. Keep going until you hit a spot called the outlaws hideout on your left. Can you see that spot? It's a bit further up."
+    ],
+    [
+      "Follower",
+      "Wait, I'm confused. If I'm at the rift valley and I go up, that's like... heading towards the top of the map? But the outlaws hideout is way further down from here. Are you sure?"
+    ],
+    [
+      "Giver",
+      "Oh, you're right, I mixed that up. Forget the outlaws hideout for now. From the rift valley, just keep going straight down (south). You'll hit the stone creek on your right side. Once you pass that, keep going down until you reach the white water on your left. Got it?"
+    ],
+    [
+      "Follower",
+      "Hold on, I don't have any white water listed. But I do have a stone creek... wait, looking at my map, the stone creek is way over on the left side, not the right. And the rift valley is on the far right. To get to the creek from there, I'd have to go way across the map."
+    ],
+    [
+      "Giver",
+      "Ah, my bad, I got my sides mixed up on that part. Let's try again from the rift valley. From there, turn left and head straight down towards the stone creek. You'll see it on your left side now. Keep going down until you hit it. Do you see the stone creek on the left?"
+    ],
+    [
+      "Follower",
+      "Still not quite... if I go left and down from the rift valley, I'll hit the stone creek eventually, but it's more like diagonal. I'm just gonna draw it to the creek. Okay, I'm there."
+    ],
+    [
+      "Giver",
+      "Okay, great, you're at the stone creek. Now, keep going straight down from there. Just head south until you hit the noose on your right side. Once you pass it, keep going down a bit more to reach the swan pond on your left. Can you find the swan pond?"
+    ],
+    [
+      "Follower",
+      "No swan pond here. But I do see the noose on the right as I'm going down. I'll just keep going past it... but I'm not seeing any pond."
+    ],
+    [
+      "Giver",
+      "No worries, forget the pond for now. Just keep going straight down past the noose. Once you're lower down near the bottom edge, look for the saloon bar on your right side. That's the next big landmark. Head there."
+    ],
+    [
+      "Follower",
+      "Okay, so... heading down past the noose... the saloon bar is actually on my left, not my right. But I see it. I'm there."
+    ],
+    [
+      "Giver",
+      "Oh, my bad again, the sides are tricky. Anyway, you're at the saloon bar. Now just keep going straight down from there until you hit the FINISH cross at the very bottom left. That's it!"
+    ],
+    [
+      "Follower",
+      "Wait, I don't have a FINISH cross at the bottom left. I'm at the saloon bar and that's pretty much the bottom of my map. Is it just below the bar?"
+    ],
+    [
+      "Giver",
+      "Hold on, let's check one last time. From the saloon bar, do you see the stone slabs up near the middle-left of your map? If you draw a line back up there, then go down again towards the bottom left corner, that's where the finish is. Can you spot the stone slabs?"
+    ],
+    [
+      "Follower",
+      "Yeah, I see the stone slabs. They're kind of in the middle. So I go from the bar back up to the slabs, then back down to the corner?"
+    ],
+    [
+      "Giver",
+      "Yeah, basically. Go up from the saloon bar to the stone slabs, then head back down towards the bottom left corner. Keep going all the way down to that spot in the very corner. That's the finish. Draw a line there!"
+    ],
+    [
+      "Follower",
+      "Okay, I'm drawing it now. Up to the slabs, then way down to the bottom left corner. Got it. Finished!"
+    ],
+    [
+      "Giver",
+      "Perfect! You made it to the finish line. Thanks for hanging out with me on this, call's done!"
+    ],
+    [
+      "Follower",
+      "No problem! Glad we figured it out. Bye!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 25,
+  "ended_by": "mutual_closing"
+}

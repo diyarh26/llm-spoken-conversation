@@ -1,0 +1,175 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hi. I'm the one with the library card in my hand. What's your team?"
+    ],
+    [
+      "ParticipantB",
+      "Haha, alright. I'm a Steelers guy. Always have been. You?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, Steelers. Nice. Tough to beat sometimes. I'm more of a Bucs fan myself. Honestly, not sure where they're headed this year though. My guy on the radio says they're gonna miss the playoffs again, but I've seen too many comebacks to believe it yet. What do you think?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know, man. I mean, the Bucs have that grit, but the radio guy might be on to something. It feels like they're just... I don't know, stuck? I can't really put my finger on it, but they just don't feel like a powerhouse right now. You think they actually have a shot at a deep run?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that feeling. Sometimes it's just the defense, you know? They're solid, but maybe not dynamic enough to take over games. I don't think they've got the pieces to go deep yet. But hey, you're a Steelers guy\u2014maybe you think they can pull off a miracle?"
+    ],
+    [
+      "ParticipantB",
+      "Look, the Steelers are always a toss-up, right? We've got that identity, that \"Steel Curtain\" thing, but it's a different game now. I mean, I've always felt like we're just one good call away from being elite again, but it's tough. I don't know if I'd call it a miracle, but... yeah, I'm hoping for something crazy. You think the Bucs need a total overhaul, or just a couple of key players?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly? I think they need a total overhaul. Honestly, I'm not sure they even have a shot this year unless they trade half their roster. It feels like rebuilding mode."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I feel that. It's like when you get a car in the shop and you realize it's not just a spark plug issue, you know? Like, the whole engine's shot. Sometimes you just gotta scrap the whole thing and start over. That's the worst part of being a fan though, just waiting for them to actually do it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it's frustrating. Sometimes you feel like you're just watching a car being scrapped in real-time. But hey, maybe they'll surprise us all. What about you? Do you think the Steelers are closer to fixing things, or do you think they're in the same boat?"
+    ],
+    [
+      "ParticipantB",
+      "I think we're a bit better off, but it's still... I don't know, it's a grind. We've got the foundation, but it feels like we're just idling in the driveway. Like, we're running, but we aren't actually going anywhere fast. I've just always felt like we'll get there, you know? Just a gut feeling."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that gut feeling is dangerous sometimes. I've held onto it before and then got crushed. But hey, maybe your engine is just tuned wrong instead of broken. I'd love to hear how you think they'll fix the idling problem if we ever meet in person."
+    ],
+    [
+      "ParticipantB",
+      "Haha, yeah, for sure. I'm usually the one doing the tuning, so I'll give you my professional take on it. But honestly, with football, sometimes you just gotta hope the coach knows what he's doing. Anyway, it was cool chatting with you, man."
+    ],
+    [
+      "ParticipantA",
+      "Thanks, man. Yeah, good luck with the tuning. I'll keep an eye on the Bucs too. Talk soon."
+    ],
+    [
+      "ParticipantB",
+      "Right on. Take it easy."
+    ]
+  ],
+  "n_turns": 16,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3549710797,
+  "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+  "run": {
+    "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T15:14:30.429534+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

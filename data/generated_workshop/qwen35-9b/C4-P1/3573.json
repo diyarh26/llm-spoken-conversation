@@ -1,0 +1,163 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3573,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 67,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey, so what kind of car are you thinking about buying next? Just curious, I'm looking at maybe a used SUV, you know, something with a little more room."
+    ],
+    [
+      "ParticipantB",
+      "An SUV, huh? I don't know about that. Me, I'm sticking with a sedan. Probably another Toyota. I've always felt they're just... right. You know? You don't need all that extra space if you aren't hauling a crew. What's making you go for the SUV?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, yeah, I get that. But honestly, it's gotta do with work. I'm a truck driver, so I've got all sorts of friends who drive huge rigs and they say a big SUV is way better for hauling gear or maybe just having a little extra room when you're out on the road alone. Plus, I want to get out of that truck sometimes and just feel like... you know, a regular guy driving a nice car."
+    ],
+    [
+      "ParticipantB",
+      "I hear you on that. Getting out of the work rig... I get it. I've spent thirty years on the factory floor, so I know the feeling of wanting to leave the job at the gate. But I'll tell you, those big SUVs, they're just too much machine for a trip to the grocery store. I tried one for a year back in the nineties and I hated it. Just felt clunky. You really think you'll prefer the size, or are you just looking for the comfort?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, it's definitely the utility for the road, man. When I'm driving cross-country, a sedan is just... cramped. I need the space to sleep if I'm doing a long run, and the trunk for my stuff. Plus, the ground clearance matters when you're hitting those potholes on some of these older highways. I've got a friend who's a delivery driver too, and he finally swapped out his sedan for a Tacoma, and he loves it. Makes a huge difference in how he sees the world. So yeah, I'm sticking with the SUV. What about you? Do you like your Toyota Camry, or were you thinking of upgrading from something else?"
+    ],
+    [
+      "ParticipantB",
+      "Well, I've had a Camry for a while now, and it's served me just fine. I'm not really looking to \"upgrade\" in the sense of getting something bigger or fancier. Just want another one when this one finally gives up the ghost. I like that it's simple. No bells and whistles I don't need. I just... I don't know, I trust them. Once you find something that works, why mess with it? You mentioned the Tacoma\u2014now that's a different animal. A truck is one thing, but those oversized SUVs... I just can't get behind 'em. You really think you'll be sleeping in it often?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I do sleep in it sometimes, especially on the overnight runs. It's gotta be more comfortable than sleeping in the cab of a big rig, right? Just a matter of preference, I guess. You trust your Camry, that's awesome. Some folks just want reliability without the fuss. I'll take the comfort and the space over the simplicity any day. So, are you gonna keep that Camry until it drops you off somewhere, or is there something else in mind for the future?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, I'm driving it into the ground, for sure. Until the wheels fall off, as they say. I'm not one for trading in every few years just to have the newest gadget on the dashboard. Once I'm done with this one, I'll just go find another Camry\u2014maybe a slightly newer model, but same basic idea. Keeps things easy. I guess we're just on opposite ends of the spectrum here, huh? You want the Swiss Army knife and I just want a good hammer."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's exactly it. I'm the guy who needs the Swiss Army knife for work and life, while you're happy with the good old hammer. It's funny how different things work for different people. So, what kind of Camry are you riding around in now? I'm guessing maybe a 2010 or something?"
+    ],
+    [
+      "ParticipantB",
+      "Close. It's a 2012. Still runs like a top. I've always been pretty meticulous about the oil changes and the maintenance\u2014can't be too careful. I figure if you take care of the machine, the machine takes care of you. How about you? You looking for something recent, or are you diving into the older used market to save a few bucks?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I'm probably looking for something between 2015 and 2020. You know, used but not ancient. I want the newer safety tech\u2014like the lane assist and the backup cameras. I've got a bad habit of drifting out of my lane when I'm tired after a long haul, and I need that stuff to keep me safe. Plus, the newer stuff usually holds its value better if I decide to sell down the road. How about you? Are you the type to fix things yourself, or do you just keep going to the shop until they say it's time to trade it in?"
+    ]
+  ],
+  "n_turns": 13,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1998464000,
+  "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+  "run": {
+    "run_id": "16f6884b92c47709505b9c0cdc6a688a44b508eb1d6120f480ea44e715e9e81d",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:35:01.325496+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

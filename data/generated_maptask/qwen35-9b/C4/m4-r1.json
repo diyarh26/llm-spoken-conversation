@@ -1,0 +1,142 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m4",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1613942498,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, I'm calling you to draw a route. First, find the START here; it's marked with a cross near the bottom left, right by the site of a forest fire. Can you find that spot on your map and mark it?"
+    ],
+    [
+      "Follower",
+      "Got it. Yeah, I see the cross by the forest fire. Marked."
+    ],
+    [
+      "Giver",
+      "Good. Now from that START, walk your line two small steps to the left and up, then take a long step up and left towards the top edge of the map. Draw a line there."
+    ],
+    [
+      "Follower",
+      "Okay... two steps left and up... then a long one further up and left towards the top. Got it."
+    ],
+    [
+      "Giver",
+      "Now from where you are, go up to the top left corner of the map, then draw a line straight down the very left edge to the bottom corner."
+    ],
+    [
+      "Follower",
+      "Up to the top left corner, then all the way down the left edge to the bottom. Done."
+    ],
+    [
+      "Giver",
+      "Okay, now move your line back up towards the bottom left corner, then go right until you're just above the picnic site. From there, head straight right across the bottom edge to the bottom right corner."
+    ],
+    [
+      "Follower",
+      "Wait, I don't have a picnic site on my map. Where is that?"
+    ],
+    [
+      "Giver",
+      "Ah, sorry about that. On my map the picnic site is on the far left edge, about three-quarters of the way down. Since you don't have it, just ignore that landmark and follow the line straight right from the bottom left corner to the bottom right corner instead."
+    ],
+    [
+      "Follower",
+      "Oh, okay. Got it. So just straight across the bottom from left to right. Done."
+    ],
+    [
+      "Giver",
+      "Okay, now from the bottom right corner, head up and left towards the farmyard, then curve left towards the adventure playground."
+    ],
+    [
+      "Follower",
+      "Okay, heading up and left to the farmyard... then curving left over to the playground. Got it."
+    ],
+    [
+      "Giver",
+      "Good. Now from the playground, head straight right until you reach the limestone cliffs on your right side, then curve down and left towards the waterfall."
+    ],
+    [
+      "Follower",
+      "I don't see any limestone cliffs... but I've got the playground. Do you know where the cliffs are relative to something else? Or should I just go right until I'm above the waterfall?"
+    ],
+    [
+      "Giver",
+      "No need to worry about the cliffs for now. Just keep going right from the playground until you're close to the waterfall on your right, then turn left and head down towards the train crossing you can see near the bottom left."
+    ],
+    [
+      "Follower",
+      "Wait, the train crossing is way up near the top left for me, not the bottom. Are you sure?"
+    ],
+    [
+      "Giver",
+      "Whoa, okay, maybe we have the maps flipped or something. If the train crossing is near the top left for you, then instead of heading down, go straight left from the playground until you hit that crossing. Then from there, head up and right towards the granite quarry. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, left from the playground over to the train crossing... and then up and right toward the quarry. Got it."
+    ],
+    [
+      "Giver",
+      "Alright, from the quarry, go straight down until you hit the fallen cairn, then head left and down towards the waterfall. Keep going left past it until you reach the train crossing on your left side."
+    ],
+    [
+      "Follower",
+      "Okay, down from the quarry to the cairn... then left and down toward the waterfall. And then keep going left until I'm back at the train crossing. Done."
+    ],
+    [
+      "Giver",
+      "Great. Now from that train crossing, head up and right until you get to the east lake on your right, then keep going up and right towards the finish line near the top."
+    ],
+    [
+      "Follower",
+      "Up and right to the lake... then further up and right toward the top. Is that the finish?"
+    ],
+    [
+      "Giver",
+      "Yeah, that's it! You've reached the FINISH. We're done!"
+    ],
+    [
+      "Follower",
+      "Awesome. All set then. Thanks!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Glad we got it done."
+    ],
+    [
+      "Follower",
+      "Bye!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 27,
+  "ended_by": "mutual_closing"
+}

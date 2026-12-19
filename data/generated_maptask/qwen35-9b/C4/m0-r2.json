@@ -1,0 +1,174 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m0",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2046086660,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Right, I'm going to draw a line from the START cross at the bottom left. First, go up a tiny bit to the top left corner of the map, then down along the very left edge to the bottom, and turn right to head towards the bottom right corner."
+    ],
+    [
+      "Follower",
+      "Got it. So from the cross, just a bit up to the top left, then all the way down the left edge, and then right towards the bottom corner. Okay."
+    ],
+    [
+      "Giver",
+      "Now turn up and go towards the top right corner, aiming for the east lake but don't go all the way there, just stop when you're opposite the van you see on the left."
+    ],
+    [
+      "Follower",
+      "Okay, turning up toward the top right... heading for the east lake... and I'll stop once I'm level with the van. Got it."
+    ],
+    [
+      "Giver",
+      "Now go down the middle, past the disused monastery on your left, and keep going down until you're just above the alpine garden on the right."
+    ],
+    [
+      "Follower",
+      "Wait, the monastery is to my right, and the garden is to my left. Are you sure? Or maybe our maps are just different? Anyway, I'll just go down the middle and stop just above the garden."
+    ],
+    [
+      "Giver",
+      "Ah, yeah, ours are a bit different there. On my map the monastery is definitely to the left and the garden is on the right. So ignore what I said about the sides. Just go down the middle of the map, past the monastery on the left side, and stop just above the alpine garden."
+    ],
+    [
+      "Follower",
+      "Right, okay. Down the middle, past the monastery, and stopping just above the garden. Done."
+    ],
+    [
+      "Giver",
+      "Now head up towards the top left corner of the map, aiming for the youth hostel but stopping just before you reach it, then turn left and go down towards the bottom left."
+    ],
+    [
+      "Follower",
+      "I don't have a youth hostel on my map. Where is that?"
+    ],
+    [
+      "Giver",
+      "Ah, okay, well that's a bit tricky then. If you don't see a youth hostel, just follow the line down from where you stopped previously until you hit the bottom left area of the map, then turn left and go all the way down to the very bottom edge."
+    ],
+    [
+      "Follower",
+      "Wait, if I'm already at the bottom left and I turn left... that's off the map, isn't it? Do you mean turn right? Or maybe go further down first?"
+    ],
+    [
+      "Giver",
+      "Ah, you're right, that's confusing. From the bottom left area, just go down to the very bottom edge of the map, then turn right and head along the bottom edge towards the middle."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Down to the bottom edge, then right toward the middle. Done."
+    ],
+    [
+      "Giver",
+      "Good. Now keep going right along the bottom edge until you hit the parked van on the left side, then turn up and head straight towards the START cross at the very bottom left corner."
+    ],
+    [
+      "Follower",
+      "Hold on, the van is way up at the top... not on the bottom edge. Are you sure? Or is it in a different spot on your map?"
+    ],
+    [
+      "Giver",
+      "Yeah, you're right, I must have mixed that up. Forget the van for a second. Just keep going right along that bottom edge you just drew until you hit the camera shop on the left, then turn up a tiny bit and head straight for the START cross again."
+    ],
+    [
+      "Follower",
+      "The camera shop is actually above the start cross, not on the bottom edge. Let me just... okay, I'll keep going right along the bottom and then head back up toward the cross. Got it."
+    ],
+    [
+      "Giver",
+      "Yeah, the shop is right next to the START cross at the bottom left, just slightly up and to the right of it. So once you reach the bottom edge, turn left, go back to where the START cross is, and stop there."
+    ],
+    [
+      "Follower",
+      "Wait, I'm already on the bottom edge. To get back to the cross, I'd have to go left, then up. So... go left along the bottom, then up to the cross? Is that it?"
+    ],
+    [
+      "Giver",
+      "Yes, that's exactly it. Go left along the bottom edge until you hit the parked van on the left, then turn up and head straight for the START cross. Stop once you reach it."
+    ],
+    [
+      "Follower",
+      "You keep saying the van is down there, but it's at the top of my map! I'll just go left along the bottom and head straight up to the cross and stop. Done."
+    ],
+    [
+      "Giver",
+      "Right, good. Now look back up the map you drew earlier\u2014find that point near the top left where we started, just before the east lake. From there, draw a line straight down the middle, passing the disused monastery on your left and the alpine garden on your right, until you reach the youth hostel. Then go a bit further right to the thatched mud hut, and finally turn left to connect to the east lake. Stop right there at the cross."
+    ],
+    [
+      "Follower",
+      "Wait, slow down. I still don't have a youth hostel or a mud hut on my map. And you said stop at the cross, but the cross is the START at the bottom left, not at the east lake. Are you sure you're looking at the right spot?"
+    ],
+    [
+      "Giver",
+      "Oh, I see the confusion! Forget the youth hostel and mud hut, those aren't on your map. I meant to say: from that point near the top left (aiming for the east lake area), draw a line down the middle, passing the disused monastery on your left, until you reach the FINISH cross. Stop right there at the cross."
+    ],
+    [
+      "Follower",
+      "Wait, where is the FINISH cross? I only have a START cross on my map. Is the finish in the same place as the start, or is there another cross I'm missing?"
+    ],
+    [
+      "Giver",
+      "Ah, right, my bad. The FINISH cross is way up near the top, just below the east lake. So from that middle point near the monastery, keep going up the middle until you hit that FINISH cross near the lake. Stop there."
+    ],
+    [
+      "Follower",
+      "Okay, so from the monastery, just head straight back up the middle and stop at the finish cross just below the east lake. Got it. Done."
+    ],
+    [
+      "Giver",
+      "Perfect! That's the FINISH cross right next to the east lake. We're done!"
+    ],
+    [
+      "Follower",
+      "Great. All finished then! Thanks."
+    ],
+    [
+      "Giver",
+      "You're welcome! Just to double-check, make sure the line connects smoothly from the bottom START, up the left edge, across the bottom, up the middle past the monastery, and ends right next to the east lake. Looks good?"
+    ],
+    [
+      "Follower",
+      "Yeah, that sounds about right. Got the start, the loop around the edges, then the line up the middle to the lake. All set!"
+    ],
+    [
+      "Giver",
+      "Excellent! I'll call it a day then."
+    ],
+    [
+      "Follower",
+      "Same here. Bye!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 35,
+  "ended_by": "mutual_closing"
+}

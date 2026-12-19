@@ -1,0 +1,195 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3013,
+  "topic": "Recipes/food/cooking",
+  "sb_prompt": "PLEASE DISCUSS FOOD AND COOKING.  WHAT FOODS WOULD YOU INCLUDE IN THE MENU FOR A DINNER PARTY?  SHARE THE RECIPE FOR ONE OF THESE FOODS WITH THE OTHER CALLER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hi, yeah, I'm glad you called me, I think it's gonna be interesting to just swap some recipes around."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, for sure. I'm not much of a professional chef or anything, but I can hold my own in the kitchen. You have any ideas for a menu yet?"
+    ],
+    [
+      "ParticipantA",
+      "Well, I was thinking maybe a roast chicken, something simple but hearty. I've got this recipe for a lemon-herb crust that I've been using for years, actually."
+    ],
+    [
+      "ParticipantB",
+      "Oh, nice. I like a roast chicken. I'm usually the one just tossing things in a crockpot because I'm at the plant all day, but that sounds good. You do the lemon-herb thing right on the skin?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, absolutely. I rub the lemon, thyme, rosemary, and some garlic directly under the skin, kind of loosening it up with a butter knife. It makes the meat so juicy and the skin gets really crispy."
+    ],
+    [
+      "ParticipantB",
+      "That sounds fancy. I don't know, I've always been a little skeptical about the \"under the skin\" thing... I tried it once at a dinner party a few years back and the skin just kind of slid off the whole bird. It was a disaster. Just a mess on the platter. But hey, maybe I just did it wrong."
+    ],
+    [
+      "ParticipantA",
+      "Oh, that's so frustrating, I totally get that. Honestly, I had that happen once too when I was just kind of rushing, but ever since, I just take my time with the knife and make sure I don't tear the skin. Once it sticks, it stays. Does the skin slide off yours too if you just don't be careful, or do you think you did something else wrong?"
+    ],
+    [
+      "ParticipantB",
+      "Nah, I think I just didn't have the hang of it. Honestly, I'm not sure I ever really trusted the method after that. I usually just rub everything on the outside and call it a day. It's easier. You thinking of doing a side dish with that?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I'm thinking maybe some roasted potatoes with rosemary and parsnips, maybe a bit of cream in them too? That would go really well. What about you? What kind of side dishes are you usually comfortable making, or do you stick to the basics?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, definitely the basics. I'm a big fan of just roasting some carrots or maybe doing a simple garlic mash. I don't have the patience for anything too complicated after a long shift. But parsnips... I haven't had those in ages. Do you just toss them in the oven with the potatoes?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the trick. You cut them up the same size as the potatoes so they cook at the same time, then toss them all together with olive oil, salt, and the rosemary. Just dump the whole tray in. It makes the kitchen way less work for you, which is great after a long shift."
+    ],
+    [
+      "ParticipantB",
+      "That's the way to do it. Less cleanup is always a win. I'm actually starving just talking about this. You think you'll do a dessert or just keep it simple with the main?"
+    ],
+    [
+      "ParticipantA",
+      "I'm probably gonna go simple on the dessert side, maybe just some fresh berries with a little bit of whipped cream. Keeps it light. What about you? Anything sweet you'd really like to try, or just stick to something easy too?"
+    ],
+    [
+      "ParticipantB",
+      "I'm usually an easy one too. Maybe some brownies? I've got a box mix I swear by, but if I'm feeling fancy, I might throw some chocolate chips in there. I'm not much of a baker, honestly. I'd rather just eat the dessert than spend two hours making it."
+    ],
+    [
+      "ParticipantA",
+      "That sounds like a solid plan. Honestly, brownies are way better than I expect sometimes. I actually have this weird little thing where I mix in a handful of chopped walnuts in there, just so it's not totally uniform. Makes it a bit more interesting without adding much time. You ever try adding nuts to a mix, or is that too much of a hassle for you?"
+    ],
+    [
+      "ParticipantB",
+      "I've tried it, yeah. I'm not a huge nut person, but I can see why people do it. Gives it a bit of a crunch. I usually just stick to the chips, though. Keeps it simple."
+    ],
+    [
+      "ParticipantA",
+      "Fair enough, nuts are definitely a polarizing thing. Alright, well I'll throw the walnuts in the next batch and see if they really make a difference. Sounds like we've got a menu sorted out, roast chicken, roasted potatoes with parsnips, and the brownies. Pretty simple stuff."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, sounds like a good meal. Not too stressful. Well, it was nice chatting with you! Hope the chicken turns out great."
+    ],
+    [
+      "ParticipantA",
+      "Sounds good, me too. Yeah, I'll stick with that lemon-herb thing and you can just toss those brownies in the oven. Enjoy the food, I'll see ya!"
+    ]
+  ],
+  "n_turns": 21,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1576078811,
+  "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+  "run": {
+    "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T15:14:30.429534+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

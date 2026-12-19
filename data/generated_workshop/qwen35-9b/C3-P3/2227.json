@@ -1,0 +1,183 @@
+{
+  "condition": "C3-P3",
+  "architecture": "C3",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hey. I'm the factory supervisor here, but I'm just a guy, really. I called to hear what you're watching. What's your favorite show?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, hey. Me? I'm the supervisor at the factory, too, actually. Um... I guess I like that new drama on ABC where the kid gets adopted by a rich lady. It's kinda touching, but sometimes it feels too perfect for real life. What about you? What do you watch?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, cool. Must be nice dealing with people all day and then seeing something like that. But honestly, that drama feels a bit... staged? Maybe too clean? I mostly just watch news or reruns of old comedies. Nothing too special. What about you? What made you like that show?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. It's just... sometimes you need a little escape, even if it's not 100% real. I had a bit of a similar situation last year with my own family, actually. My dad came home with a new girlfriend, and we all got kind of close before she passed away. It's a messy thing, but it stayed with me. Does that sound too weird?"
+    ],
+    [
+      "ParticipantA",
+      "No, not weird at all. Actually, sounds pretty real. I never thought I'd see a show like that, but yeah, life's messy. So you got close with her?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, we did, actually. She was funny and kind of broke us up a bit, but then she brought us all together again. It was weird to watch, but also... really comforting."
+    ],
+    [
+      "ParticipantA",
+      "That's... that's heavy stuff. Really good stuff though. I guess I just don't have the time or the stomach for that kind of drama. I'm stuck with stuff like \"The Office\" reruns. It's all just guys and girls and awkward stuff, nothing tragic. Seems like a lighter way to watch TV."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. Sometimes you just want to laugh instead of cry. But... do you think \"The Office\" is too light? Like, is it boring if you're looking for something with more depth?"
+    ],
+    [
+      "ParticipantA",
+      "Not boring, I guess. It's just... I kind of view it as a break. Like, if you're at the factory all day dealing with lines and quotas, coming home to a show where people are just being awkward and making mistakes feels like a reset button. Nothing too heavy to unpack at night."
+    ],
+    [
+      "ParticipantB",
+      "That makes sense, I guess. I can see why you'd want that break after work. It's just... my dad was kinda like that too, you know? He'd come home tired and we'd just watch sitcoms and not talk about anything serious. It felt safe, even if it wasn't super deep. Sometimes I miss that feeling, honestly. But then I'd watch that other show and it'd hit me hard. Kinda confusing. What about you? Do you ever feel like you want something heavier, or is the light stuff always better?"
+    ],
+    [
+      "ParticipantA",
+      "That's... actually a tough question. I've thought about it before, honestly. Sometimes I get that itch for something that hits a little harder, where the characters actually change or lose something. But then I get home and tired, and I just need to forget about the pressure for an hour. It's like, maybe I'm scared of the deep stuff? I don't know. I just never quite find the time to stick with a show that's that intense."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that feeling sometimes. It's like you're too drained to deal with the mess, even if it's real. But hey, maybe you'll find something heavier later?"
+    ],
+    [
+      "ParticipantA",
+      "Maybe. Who knows? Maybe I'll find one that sticks."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, maybe. Hey, well, cool chatting with you about this. I gotta run, actually."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, no rush. Talk soon."
+    ],
+    [
+      "ParticipantB",
+      "Okay, talk soon."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2478474081,
+  "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+  "run": {
+    "run_id": "d39db82293686ddd3d7fff62b38136b85a3b8ee4178147184b3ccfcf60add255",
+    "identity": {
+      "condition": "C3-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T13:36:08.712590+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

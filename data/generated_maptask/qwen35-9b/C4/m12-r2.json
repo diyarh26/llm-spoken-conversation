@@ -1,0 +1,86 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m12",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2207434632,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Right, okay. I'm looking at the start cross near the bottom left. Just off that, there's a caravan park to the left. Follow that line past the caravan park, then keep going up towards the old mill on the right. Keep going until you hit the fence on the left."
+    ],
+    [
+      "Follower",
+      "Got it. So from the start, past the caravan park, up towards the mill wheel, and then stop at the picket fence. Got it."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now turn slightly left and head down that long stretch of empty space. Keep walking until you reach the abandoned cottage on your left. Pass right past it, then swing right towards the fenced meadow on the left. Follow that path along the meadow's edge until you get to the trig point on your right. Once you're at the trig point, turn sharply left. Keep going straight up until you see the monument on your left. Head past it, then turn right towards the nuclear test site. You should see it clearly on your right. Keep walking along that line until you reach the edge of the east lake. Stop right at the lake's edge."
+    ],
+    [
+      "Follower",
+      "Wait, slow down a bit. I don't have a trig point or a nuclear test site on my map. So, I'm at the cottage, then I go right to the fenced meadow... but after the meadow, where am I going? I don't see those other two things."
+    ],
+    [
+      "Giver",
+      "Ah, right. You're right, the trig point isn't there on your map. That's fine. Just keep going straight from the meadow up a bit, then swing right towards that big empty patch. Walk along the bottom edge of that patch. Once you're past the middle of it, turn left and head straight up until you hit the line of the lake on the right. Stop right there."
+    ],
+    [
+      "Follower",
+      "Okay, I think I've got it. So from the meadow, I go straight up a bit, then right along the bottom of that empty space, then left until I hit the east lake. Right there?"
+    ],
+    [
+      "Giver",
+      "Yeah, basically right there. Just make sure you don't go too far east though, keep that big empty patch on your right as you head up. Once you hit that line, turn left and walk straight up towards the west lake. Keep going up past the farm land until you reach the cross at the top. That's the finish!"
+    ],
+    [
+      "Follower",
+      "Wait, the finish is a cross at the top? I don't have a cross at the top of my map. Let me look... I've got the west lake and the farmed land, but nothing else up there. Is it just in the empty space at the very top?"
+    ],
+    [
+      "Giver",
+      "Yeah, it's just up in the empty space above the west lake. Go up past the farm land until you can't see anything else but open space at the very top edge. That's where the finish is. Once you put the cross there, I can hang up!"
+    ],
+    [
+      "Follower",
+      "Okay, got it. Past the farm, straight up to the top edge. Done! I've marked the finish."
+    ],
+    [
+      "Giver",
+      "Perfect! That's the finish line. You're done!"
+    ],
+    [
+      "Follower",
+      "Awesome. Thanks for the help! Bye now."
+    ],
+    [
+      "Giver",
+      "You're welcome! Bye!"
+    ]
+  ],
+  "n_turns": 13,
+  "ended_by": "mutual_closing"
+}

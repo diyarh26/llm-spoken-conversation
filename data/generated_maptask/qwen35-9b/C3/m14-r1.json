@@ -1,0 +1,214 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m14",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 4188752848,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, can you get a piece of paper and a pen ready? I need to draw a route from the START. Just find the cross marked START on your map, that's where we begin."
+    ],
+    [
+      "Follower",
+      "Got it, I'm holding my pen now. I see the cross marked START up near the top left corner of my map. Where do you want me to draw the first line from there?"
+    ],
+    [
+      "Giver",
+      "Okay, from that cross at START, just draw a line straight down and a tiny bit to the left, until you hit a little mark just below and left of the diamond mine. Draw it towards the left side of the map."
+    ],
+    [
+      "Follower",
+      "Wait, the diamond mine is way up near the top, right next to START. If I go left and down a bit, I hit the carved stones at the bottom edge. Are you telling me to draw to the stones? That doesn't seem right if it's towards the mine. Did you mean the mine itself is the next spot?"
+    ],
+    [
+      "Giver",
+      "No no, wait, let's start small. From the START, just draw a tiny line going down and slightly left, like half an inch, until you reach a spot just below the START cross. Don't go all the way to the mine yet, just stop near the top left edge."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Drawing a tiny line down and left from the cross, stopping just below it near the top left edge. Done."
+    ],
+    [
+      "Giver",
+      "Good, now keep going down, but this time swing a little to the right. Aim for a spot just to the left of the diamond mine. Stop when you're right next to it."
+    ],
+    [
+      "Follower",
+      "Okay, coming down from that little spot... wait, if I keep going down and slightly right, I'm heading right towards the diamond mine. Did you mean to draw a line *to* the diamond mine? Because right now I'm just arriving at the spot below START, and that little mark is right there next to the mine. Are you telling me the next landmark is the mine?"
+    ],
+    [
+      "Giver",
+      "Yeah, basically. From that little spot, draw a line straight up towards the diamond mine. Stop right next to it. That's the first bit done. Now, keep going down from the mine, but bend the line to the right this time, aiming for the carved stones. Draw it until you reach the stones."
+    ],
+    [
+      "Follower",
+      "Wait, hold on. The carved stones are way down at the bottom edge of my map, way below the mine. If I draw from the mine down and right, I'm not hitting the stones at all\u2014I'm passing them to the left! Are you telling me to go to the stones at the very bottom? Because that's a long way down, not really next to the mine."
+    ],
+    [
+      "Giver",
+      "Ah, you're right, I'm getting confused with the names. Forget the carved stones for a second. From the diamond mine, just draw a line down and slightly right, but stop *before* you hit the bottom edge, right next to the graveyard on the left side of that line. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, I don't see any graveyard on my map. The only things down there are the trout farm, the totem pole, and the cattle stockade way further down. Did you mean the trout farm? Because that's the only spot to the right of the line coming down from the mine. Should I draw to the trout farm?"
+    ],
+    [
+      "Giver",
+      "No, no, stop! Don't draw to the trout farm yet. The route isn't that long. From the diamond mine, just draw a line straight down. Stop right before you hit the bottom edge of the map. That's it for this bit."
+    ],
+    [
+      "Follower",
+      "Got it, so I'll just draw a straight line down from the diamond mine and stop before I hit the bottom edge. Okay, done. Now what?"
+    ],
+    [
+      "Giver",
+      "Right, from that spot you just made, draw a line curving to the right, heading towards the top part of the map where the carved stones are. Aim for the area just above them, then stop."
+    ],
+    [
+      "Follower",
+      "Wait, the carved stones are way down at the bottom edge of my map, right? If I draw a line from below the mine curving right, I'm aiming for the area where the trout farm and totem pole are. I don't see any carved stones up near the top right. Did you mean the trout farm? Because if I go there, that's the next major spot I see. Should I aim for the trout farm instead?"
+    ],
+    [
+      "Giver",
+      "Yeah, yeah, you're right about the location. Forget the stones for a second. From that spot below the mine, draw a line down and to the right, heading towards the **trout farm**. Stop right next to it. Got it?"
+    ],
+    [
+      "Follower",
+      "Okay, drawing a line down and right from that spot... whoops, I drew it too far. I hit the trout farm already. Do you want me to stop right there at the trout farm, or should I have gone a bit further down?"
+    ],
+    [
+      "Giver",
+      "Stop right there at the trout farm! That's exactly where we wanted to be. Don't go further. Now, from the trout farm, draw a line down and slightly left, heading towards the cavalry which is further down on the right side. Aim for the area just above the cavalry."
+    ],
+    [
+      "Follower",
+      "Wait, I don't see a cavalry on my map. I see a great rock down below and a cattle stockade way down there. Did you mean the cattle stockade? Or maybe the great rock? Because there's nothing labeled \"cavalry\" on my side."
+    ],
+    [
+      "Giver",
+      "No, the cavalry is definitely there, just maybe it looks different on your map. It's the spot down below the trout farm, but higher up than that big rock you see. From the trout farm, draw a line down and left, aiming for that spot just above the big rock. Stop right there."
+    ],
+    [
+      "Follower",
+      "Okay, drawing a line down and left from the trout farm... wait, I'm hitting the totem pole instead. Is that the spot you mean? Because that's just below and left of the trout farm. If I keep going down past it, I hit the great rock. Did you mean to stop at the totem pole?"
+    ],
+    [
+      "Giver",
+      "No, no, stop! Don't go all the way to the great rock yet. The cavalry is actually *above* the great rock. From the trout farm, draw a line down and left, aiming for the spot just *above* that big rock. That's the cavalry. Stop right there. Don't go down to the rock yet."
+    ],
+    [
+      "Follower",
+      "Wait, if I draw down and left from the trout farm, I'm heading straight for the totem pole, which is right on top of the great rock. Is the cavalry supposed to be *on* the totem pole? Because that's the only thing I see just above the big rock. If I stop there, I'm basically stopping at the totem pole. Should I just draw to the totem pole?"
+    ],
+    [
+      "Giver",
+      "Yeah, basically, just treat that spot right above the big rock as the cavalry. If you hit the totem pole or the great rock, that's too far down\u2014stop just *above* the rock where the cavalry should be. Got it?"
+    ],
+    [
+      "Follower",
+      "Okay, got it. I'll draw down from the trout farm and stop just above the great rock, leaving the rock itself untouched. That's the cavalry spot. Done. Now what?"
+    ],
+    [
+      "Giver",
+      "Great, now from that cavalry spot, draw a long line going all the way down and slightly to the left, aiming for the bottom edge of the map near the cattle stockade. Stop right next to the stockade."
+    ],
+    [
+      "Follower",
+      "Wait, if I go all the way down from the cavalry spot (which is just above the great rock), I hit the great rock first. The cattle stockade is way further down at the bottom edge. Are you telling me to draw *through* the great rock to get to the stockade? Because the great rock is right in the middle of that path."
+    ],
+    [
+      "Giver",
+      "Yeah, actually, just draw right through the great rock! It's part of the path. So keep going down past the rock until you hit the cattle stockade way down at the bottom. Stop right next to the stockade. Don't stop at the rock, keep going!"
+    ],
+    [
+      "Follower",
+      "Okay, drawing straight down through the great rock... whoops, I went a little too far and landed right on the cattle stockade instead of just next to it. Did you mean I should stop *before* hitting the stockade, or is landing on it okay?"
+    ],
+    [
+      "Giver",
+      "Landing on it is perfect! That's exactly where we want to be. Now, from the cattle stockade, draw a tiny line straight up and slightly to the left, aiming for the bandit territory just above it. Stop right next to the bandit zone."
+    ],
+    [
+      "Follower",
+      "Got it. Drawing a tiny line up and left from the stockade... oh, wait, that lands right on the bandit territory mark. That's further than \"just next to\" if the territory is a big zone. Do I stop at the edge of the bandit zone, or right on the cross mark?"
+    ],
+    [
+      "Giver",
+      "Stop right at the edge of the bandit territory, just before you hit the zone itself. Don't go all the way into the bandit land yet. That's the spot."
+    ],
+    [
+      "Follower",
+      "Got it, so I'll draw up from the stockade but stop just short of the bandit zone edge, leaving a little gap before the territory starts. Done. Now what?"
+    ],
+    [
+      "Giver",
+      "Perfect. Now from that spot, just draw a tiny line straight up, maybe a fraction of an inch, until you hit the START cross on your map. That's it! You're done."
+    ],
+    [
+      "Follower",
+      "Wait, hold on... if I draw a tiny line straight up from the edge of the bandit zone, I'm heading back towards the top left, right? But the START cross is way up at the very top left corner. The bandit zone is down near the bottom. If I go straight up from the edge, I'll hit the START cross... unless the bandit zone is actually right next to the START? Because on my map, the START is way up high and the bandit territory is way down low. If I draw straight up from the bandit edge, I'd be passing all those landmarks (gold mine, totem pole, etc.) to get back to the START. Are you sure the bandit zone is that close to the START? Or did we start somewhere else?"
+    ],
+    [
+      "Giver",
+      "Wait, don't go all the way back to the START! That's where we *started*. You need to keep going *down* from the bandit territory edge. From that spot, draw a line straight down and slightly to the left, all the way to the very bottom left corner of your map where the FINISH cross is. Stop right there!"
+    ],
+    [
+      "Follower",
+      "Oh! Okay, my bad! I thought we were going back to the start. Drawing a line straight down and left from the bandit territory edge... okay, heading to the bottom left corner. Done!"
+    ],
+    [
+      "Giver",
+      "Perfect! You made it all the way to the FINISH cross at the bottom left. Great job! That's the whole route done."
+    ],
+    [
+      "Follower",
+      "Yeah, that's it! Route complete."
+    ],
+    [
+      "Giver",
+      "Great! You did it!"
+    ],
+    [
+      "Follower",
+      "Phew, okay, I'm done. Thanks for your help!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Glad we got it sorted out. Have a safe walk!"
+    ],
+    [
+      "Follower",
+      "You too! Bye!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 45,
+  "ended_by": "mutual_closing"
+}

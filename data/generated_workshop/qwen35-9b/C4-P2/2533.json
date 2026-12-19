@@ -1,0 +1,155 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2533,
+  "topic": "Baseball",
+  "sb_prompt": "FIND OUT THE OTHER CALLER'S FAVORITE PRO BASEBALL TEAM AND WHERE IT'S HEADED THIS YEAR.  DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Nice to meet ya. So, what's your favorite team? And where do you think they're headed this year?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, gosh. I'm not a huge fan, honestly. But I guess if I had to pick, I'll go with the Cardinals. I don't know... I feel like people always say they're turning a corner, but I'm not so sure they're actually headed anywhere special this year. Just kind of hovering, you know? How about you?"
+    ],
+    [
+      "ParticipantA",
+      "Cardinals? Wow, that's tough, because I grew up in St. Louis and my dad worked at the factory there... actually, we used to have a lot of good players. I still kind of root for 'em, but honestly, after what happened last season with that guy who... well, let's just say it made the whole town feel a little hollow, I'm not so sure they're ready to make a run. They're stuck in that middle zone, you know? Just hitting enough to stay in the game, but not enough to really lead. I feel like they're just coasting this year. How about you? You just said they're hovering, right? Do you think they'll surprise anyone?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, hovering. Exactly. I don't know if I think they'll surprise anyone. I've just... I've seen this cycle before. My brother is obsessed with them, and he's always convinced that *this* is the year everything clicks, but it never really does. It's like they're just going through the motions. I'm kind of skeptical that a few new trades or a change in coaching is gonna actually fix the culture, if that makes sense."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that makes sense. My cousin went through a lot when my dad was working that job, and seeing him so broken up about the team losing, it made me realize how hard it is to break a team's bad habits. It's not just about trades; it's about the whole vibe. I guess I feel like they need to find their own identity again before they can really go somewhere. So I'm pretty skeptical too.\n\nAnyway, I'm glad you called."
+    ],
+    [
+      "ParticipantB",
+      "Me too. It's kind of a relief to talk to someone who isn't just blindly optimistic about it, you know? Most people I know are either totally obsessed or just don't get it. Glad we're on the same page."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. It's refreshing to hear someone else get it. My cousin's been so down lately, you know? He's the type who thinks the Cardinals are always the best, but watching him struggle with it... well, it's been a lot to see. Anyway, I'm glad we agree. Thanks for chatting, really."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. It's tough seeing someone get that wrapped up in it. But anyway, it was nice talking to you! Take care."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, same here. Take care, too."
+    ]
+  ],
+  "n_turns": 11,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3167992491,
+  "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+  "run": {
+    "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T15:14:30.429534+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2501,
+  "topic": "Painting",
+  "sb_prompt": "HAVE YOU DONE ANY PAINTING PROJECTS RECENTLYY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 50,
+    "education": "some college",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Oh, hi! So, did you get to do any painting recently, like a little bit of it?"
+    ],
+    [
+      "ParticipantB",
+      "Actually, I did! I finally got around to doing the guest bedroom a few weeks ago. I went with this sort of... muted sage green. I've always felt like those cool, earthy tones are the only way to go for a bedroom. You know? What about you? Have you done anything lately?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, man, that sounds nice. Sage green is kind of my thing too, actually. I did a whole living room a couple of months back. It was... uh, let's see, mostly just a mess of trying to get it right. I picked out these walls that were supposed to be this creamy beige, but the paint cans didn't match what the store said, so they came out a little too yellow. Turned out kinda ugly. Ended up having to repaint the whole thing. Yeah, it's a real project."
+    ],
+    [
+      "ParticipantB",
+      "Oh, no! That is the worst. I can't stand it when the color is off\u2014like, just a tiny bit too yellow and the whole room feels... I don't know, dated? Or just wrong. Did you have to go back and get it remixed, or did you just pick a totally different color?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I actually just picked a totally different one. Went with a darker, warmer beige instead of that creamy stuff. It turned out okay, I guess. Funny thing is, I didn't even do the actual painting myself. I hired a guy. I'm just a bank teller, so I don't got the arms or the time to be out there rolling paint cans all day. It was kind of a relief, honestly, not having to wrestle with a roller myself. You doing it yourself?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, yeah, I did it myself. I'm a high school teacher, so I spend all day on my feet, but for some reason, I actually find the painting part... I don't know, relaxing? Like, it's the one time I can just zone out and not have twenty-five teenagers asking me questions. Though, my back was definitely feeling it the next morning. I get why you'd hire someone, though. It's a lot of work."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, definitely. Sometimes I just don't have the patience for the prep work\u2014taping off trim and all that. Plus, my back's giving me trouble sometimes too. Anyway, that sage green in your guest room, does it have a specific name, or did you just pick it off a chip at the store?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, I just picked it from a chip. I don't even remember the name\u2014it was just one of those \"natural\" palettes. But you know, I've always felt that the name on the chip doesn't really matter as much as how it looks in the actual light of the room. I've seen \"eggshell\" look like bright yellow in some houses. Did you find the darker beige worked better with the lighting in your living room?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. The lighting made a huge difference. Once the sun hit the walls in the morning, that \"creamy\" stuff just looked sickly, and the darker beige popped out way better. It felt more cozy, you know? Less like a hospital waiting room. So glad you didn't have to redo it yourself, honestly. That would have been a nightmare."
+    ],
+    [
+      "ParticipantB",
+      "Right? A nightmare. I can't imagine doing a whole living room twice. I think that's why I stick to the smaller rooms when I do it myself. Just... manageable, you know? Although, I'll admit, there's something so satisfying about seeing a fresh coat of paint on a wall. It just makes the whole house feel cleaner. Do you think you're done with the living room now, or are you still tweaking things?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, think I'm done. Just got the trim painted up yesterday. Honestly? I'm kinda glad it's over. My back is killing me, and I just wanna sit on my couch and not look at paint cans for a month. You wanna do another room soon, or are you cool for a bit?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, I'm definitely cool for a while. I think I've hit my limit for the season. I'll probably just enjoy the guest room for a few years before I even think about touching a brush again. It's a relief when you can finally put the drop cloths away, isn't it?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, definitely. You just want to walk in there and not see any drop cloths or tape. Just... clean lines. That's all you can ask for, right? No mess, no stress. Just a nice, quiet room to sleep in. That's pretty much it for me, anyway. Maybe we'll run into it again sometime if you decide to tackle the dining room next?"
+    ],
+    [
+      "ParticipantB",
+      "Haha, yeah, maybe. But I think I'll give myself a long break first. It was really nice chatting with you, though! Good luck with that back of yours."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, take care of that back for sure. It was nice talking to you too!"
+    ]
+  ],
+  "n_turns": 17,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2396753915,
+  "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+  "run": {
+    "run_id": "5a8bf21541d5b923c9efd70e0b7c603e63de15fd68f8dc774469c808bcf7f353",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T15:14:30.429534+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

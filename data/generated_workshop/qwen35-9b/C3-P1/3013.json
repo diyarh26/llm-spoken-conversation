@@ -1,0 +1,155 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 3013,
+  "topic": "Recipes/food/cooking",
+  "sb_prompt": "PLEASE DISCUSS FOOD AND COOKING.  WHAT FOODS WOULD YOU INCLUDE IN THE MENU FOR A DINNER PARTY?  SHARE THE RECIPE FOR ONE OF THESE FOODS WITH THE OTHER CALLER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey there, nice to meet you. I'm calling about the food thing. I was thinking of a dinner party... maybe some roast chicken? It's something I actually make, though I'd love to hear what you'd put on your menu. Do you have a favorite dish you'd serve?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, roast chicken sounds classic, honestly. I'd probably stick with something a bit more... let's see, maybe a big pot of chili or a lasagna? Those are easier to just toss in the oven and not watch the whole time, you know? I made lasagna last week, actually. It's not fancy, just layers of noodles, some meat sauce I keep in jars, and cheese. But it's good. Want the recipe?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that makes sense, I totally get the \"set it and forget it\" vibe. I work in a factory so honestly, I don't have the time to babysit a roast chicken, though I love the idea of it. A lasagna sounds way more manageable for a busy weeknight. What kind of sauce did you use? Is it the jar kind you mentioned, or did you make it from scratch? I've always been a bit iffy on making sauces myself, to be honest."
+    ],
+    [
+      "ParticipantB",
+      "I used the jar kind, honestly\u2014mostly because I'm a factory supervisor, so my time is tight and I don't want to spend three hours making a sauce when I could be somewhere else. It's a store-bought meat sauce, but I do add a little bit of my own spaghetti sauce to the mix just to give it a kick, and then I just layer everything up with cheese. It's not gourmet, but it feeds four people easily. Makes sense for your schedule too, right?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly, being a supervisor you don't got hours to spare in the kitchen. Though I do like the idea of throwing in that little bit of your own sauce to make it pop, honestly. A little homemade touch can save a jar meal, you know? Anyway, since you're down for the real deal, here's what I usually whip up: a honey garlic chicken. It's super easy. You just take a chicken breast, slice it thin, toss it in olive oil, honey, garlic powder, and a splash of soy sauce, then bake it for about twenty minutes. Simple, right?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds... actually pretty simple, honestly. I'll admit, I'm a little skeptical about all this \"homemade\" thing sometimes. Like, why bother making a sauce from scratch when you can just heat up a jar? I had a friend once who got really into gourmet cooking and spent hours marinating beef, but I still ended up eating a frozen pizza because I was too tired to even boil water. It just didn't feel worth the stress for me. But hey, if your honey garlic chicken turns out good, I'd love to try it sometime. Does it come out sticky or dry?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, it's not dry at all, usually pretty juicy if you don't overdo the soy. The honey keeps it sticky and sweet, so it stays moist. Look, I get the stress thing, totally makes sense. I've been known to order takeout when I'm running late from the factory too. But sometimes, making that extra ten minutes of sauce just feels nice, like a little break from the assembly line. Anyway, if you ever feel up to trying it, let me know, I can send you the measurements. Until then, hope that chili of yours turned out good!"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, no pressure at all! I'll probably stick to the jar stuff for now unless I get super tired of the same old thing. Hope the chili hits the spot, and hey, if you ever need a supervisor's perspective on managing a shift, give me a call sometime. Take care!"
+    ],
+    [
+      "ParticipantA",
+      "Haha, deal! Though I might give you a call just to hear about that chili recipe you mentioned, you never know. Thanks for chatting, it was nice talking to a real person instead of just recipes. Bye!"
+    ]
+  ],
+  "n_turns": 11,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 12249968,
+  "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+  "run": {
+    "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T10:23:37.704620+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

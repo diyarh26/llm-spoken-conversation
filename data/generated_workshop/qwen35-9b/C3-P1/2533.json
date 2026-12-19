@@ -1,0 +1,163 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2533,
+  "topic": "Baseball",
+  "sb_prompt": "FIND OUT THE OTHER CALLER'S FAVORITE PRO BASEBALL TEAM AND WHERE IT'S HEADED THIS YEAR.  DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hey, yeah. So, what's your favorite team? And do you think they're gonna make it to the playoffs this year?"
+    ],
+    [
+      "ParticipantB",
+      "I'm actually not a huge baseball fan myself, to be honest. My sister's a die-hard Cubs fan and she's been through so much heartbreak over the years, so it kind of makes me skeptical about the whole \"hopeful\" stuff people say. What about you?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, that's funny. My brother is a die-hard Cardinals fan too. It's just... he's been through it, you know? We won in '82, so we know how good it feels, but he's seen the heartbreak too. It's tough. Anyway, you know, I'm a supervisor at a factory, so I don't get to watch as much, but I still follow my team. Where's yours?"
+    ],
+    [
+      "ParticipantB",
+      "Hey, I work at a shop too, just fixing cars instead of running a factory, so I actually watch a lot of games when I can. My team is the White Sox. Honestly, I'm pretty skeptical about them this year, especially with that manager and all the injuries. Do you really think the Cardinals will make the playoffs, or are you just holding on to that '82 memory?"
+    ],
+    [
+      "ParticipantA",
+      "Well, I'm not just holding on to the memory, honestly. It's just that we've been through the heartbreak so many times\u2014'03, '13, '18... it's almost like a rite of passage for us. But this year? I think we're actually ready. We got some young talent coming up and the pitching staff looks solid. Maybe you're right about the White Sox though, sounds like they've got some rough patches ahead with that manager. Do you think they'll bounce back at all, or is it over for them?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, honestly, my sister told me about the Cubs stuff\u2014how she's seen it all, the heartbreak and the near-misses\u2014and she's pretty tired of it now. I feel the same way about the White Sox; the manager's been a real drag, and the injuries are piling up. I don't think they're going to bounce back anytime soon, to be honest. It feels like a long road ahead for both of us, actually."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sucks. My brother's been saying the same thing lately\u2014he's ready to move on. But hey, we're both stuck in this boring job stuff, so at least we can vent together, right?"
+    ],
+    [
+      "ParticipantB",
+      "Totally. It's just weird trying to get excited about it when you're stuck in the same old grind all week, you know? I'll take the venting over the hype any day."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it is. Sometimes I just want to forget the whole game exists and go home to fix the line on the assembly floor. Honestly, maybe we're just two tired people looking for something to hate together."
+    ],
+    [
+      "ParticipantB",
+      "Haha, exactly! I think we're just looking for something solid to grip onto when the rest of the week is so draining. At least we're on the same page about it not being that exciting right now. Well, I gotta run, I've got a car to diagnose. Nice chatting!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, good talk. Catch you later."
+    ]
+  ],
+  "n_turns": 13,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2273421980,
+  "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+  "run": {
+    "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T10:23:37.704620+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

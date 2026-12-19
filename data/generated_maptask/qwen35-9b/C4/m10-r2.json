@@ -1,0 +1,94 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m10",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1704843165,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm starting at the cross on the top left. Okay, first head straight down a bit, then swing left towards the diamond mine on the left. Go down past that mine, then turn right and head towards the highest viewpoint on the right."
+    ],
+    [
+      "Follower",
+      "Got it. Down to the mine, then across to the viewpoint. I'm there."
+    ],
+    [
+      "Giver",
+      "Good, now head straight down from the viewpoint. Keep going until you pass the springboks on your left, then turn left and head back towards the left side of the map. Keep going down past the top field station until you hit the banana tree on your left. Turn left there and head down again. Keep going down past the gold mine on the left until you reach the rope bridge on the left. Turn left at the bridge and head down. Keep going down until you see the giraffes on your right. Turn left there and head down towards the great lake on the right. Go down past the lake, then turn left and head straight to the finish at the bottom left corner."
+    ],
+    [
+      "Follower",
+      "Wait, hold on. I don't have springboks or a gold mine on my map. But okay, so from the viewpoint, I go down, then left across the map, then down past the field station to the banana tree... then down again to the rope bridge? Then down to the giraffes, then down towards the lake and finally over to the bottom left corner?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on a second. I didn't say \"left across the map.\" From the viewpoint, you just head straight down! Keep going down until you pass the springboks on your left. Then, turn left and head towards the field station on the right side. Go down past that station until you see the banana tree on your left. From there, turn left and keep going down. Pass the gold mine on your left (wait, you said you don't have it? Hmm, just keep going down past where that would be). Then you'll hit the rope bridge on your left. Turn left there and head down. Keep going until you see the giraffes on your right. Turn left there and head down towards the great lake on your right. Go down past the lake, then turn left and head straight to the finish at the bottom left corner. Okay? Start walking from the viewpoint straight down!"
+    ],
+    [
+      "Follower",
+      "Okay, sorry, I'm confused. You're saying from the viewpoint I go straight down, then turn left to the field station? But the field station is way over on the left side of my map, not the right. Are you sure?"
+    ],
+    [
+      "Giver",
+      "Wait, hold on. I think I'm describing my map and you're looking at yours. Let me try again with what I see.\n\nFrom the viewpoint, head straight down. Go past the springboks on your left\u2014wait, do you even have those? If not, just keep going down. Then turn left and head towards the field station. On my map, that station is on the right side of the path, but if you're facing down, it might look like it's to your left? No, wait, on my map, when I go down from the viewpoint, the field station is on the right. But you said it's on the left on your map... okay, so maybe on your map, from the viewpoint, you turn left and go towards the field station? Go down past that station until you hit the banana tree on your left. Then turn left and keep going down. Keep going down until you see the gold mine on your left\u2014if you have it. Then you'll hit the rope bridge on your left. Turn left there and head down. Keep going until you see the giraffes on your right. Turn left there and head down towards the great lake on your right. Go down past the lake, then turn left and head straight to the finish at the bottom left corner. Okay? Start walking from the viewpoint straight down!"
+    ],
+    [
+      "Follower",
+      "Right, I'm following. So from the viewpoint, I go straight down, then I turn left to head towards the field station. Since the station is on the far left for me, that's a big turn. Then down past the station to the banana tree... got it. And then down again to the rope bridge?"
+    ],
+    [
+      "Giver",
+      "Okay, wait. I need to clarify this. From the viewpoint, you head straight down. Then, instead of turning left immediately, keep going down until you pass the springboks on your left. Then, turn left and head towards the field station. On my map, the station is on the right, but since it's not on yours, just follow the line until you see the banana tree on your left. Turn left there and keep going down. Keep going down until you reach the rope bridge on your left. Turn left at the bridge and head down. Keep going until you see the giraffes on your right. Turn left there and head down towards the great lake on your right. Go down past the lake, then turn left and head straight to the finish at the bottom left corner. Okay? Start walking from the viewpoint straight down!"
+    ],
+    [
+      "Follower",
+      "I'm with you. Straight down from the viewpoint, then a left turn towards the field station and banana tree. Then down again to the rope bridge, then down to the giraffes, then down to the lake, and finally left to the finish at the bottom left. I've got the line drawn."
+    ],
+    [
+      "Giver",
+      "Almost there! Wait, you missed the long part in the middle. After the rope bridge, don't just head straight down to the lake. You have to keep going down, but first swing way over to the right side of the map to find the giraffes on your right. Then turn left there and head down towards the great lake on your right. Once you're past the lake, turn left and walk all the way to the finish in the bottom left corner. Okay? Finish the line now!"
+    ],
+    [
+      "Follower",
+      "Oh, okay. So from the rope bridge, I go down, then swing way over to the right to hit the giraffes, then down to the lake, then over to the bottom left for the finish. Got it, all done!"
+    ],
+    [
+      "Giver",
+      "Perfect! That's the whole route. You're done!"
+    ],
+    [
+      "Follower",
+      "Awesome. Thanks for the help! Bye!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Bye!"
+    ]
+  ],
+  "n_turns": 15,
+  "ended_by": "mutual_closing"
+}

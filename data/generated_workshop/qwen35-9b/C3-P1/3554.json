@@ -1,0 +1,167 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 3554,
+  "topic": "Exercise And Fitness",
+  "sb_prompt": "DO YOU DO ANY EXERCISE REGULARLY TO MAINTAIN YOUR HEALTH OR FITNESS LEVEL?  IF SOOR DO IT AS A TASK?  COMPARE YOUR HABITS AND YOUR MOTIVES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a nurse",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so I guess I do exercise, mostly just because I *have* to. My boss made it a company perk or something, so I go to the gym three times a week. It feels like a tax I have to pay, honestly. Just another line item in the budget for my own health. How about you? Did you go regularly, or was it more of a \"if I feel like it\" kind of thing?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly? It's definitely the \"if I feel like it\" kind of thing for me. I try to stay active, sure, but mostly because I need to get my mind off things after a long shift, not really to chase a number on a scale or anything. But then I think about my brother... he was into all that fitness stuff, ran marathons, ate like a baby. But honestly, the pressure just got to him, he was so beat up by it all that he ended up giving up and gaining weight instead. That whole experience just made me skeptical about the whole \"fitness is everything\" thing. So yeah, I just kind of do what feels right in the moment. How's it working out for you?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's... actually kind of interesting. My routine feels so rigid sometimes, like I'm just ticking boxes, but I guess I didn't think about the pressure aspect you mentioned with your brother. It's funny, I used to think being strict was the only way to make it stick, but hearing that makes me wonder if I'm doing the same thing\u2014just forcing myself through the motions without really feeling the benefit. Did he ever mention why the pressure got to him so much?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, he didn't exactly say \"I'm quitting fitness.\" More like, he'd get up for the run, and he'd just feel so heavy and judged by everyone else, even his friends. It felt like his body was betraying him. He ended up eating comfort food just to cope with how stressed he felt from the gym, and then he'd hate himself for it. It's like a cycle. So yeah, maybe being strict isn't always the answer. What about you? Do you ever feel that way, like you're just going through the motions?"
+    ],
+    [
+      "ParticipantA",
+      "Oh wow, that sounds really rough for him. I definitely see where you're coming from. Actually, to be honest, that's exactly how I've been feeling lately. It feels like I'm just ticking boxes, you know? I'm here at the gym because my boss said it's a perk, but I'm just staring at the treadmill screen wondering if I'm actually doing it for me or just checking a line item. It feels kinda hollow sometimes, like I'm just performing a task rather than enjoying it."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that feeling sometimes. Like, I'm just moving through the motions because I have to, not because I actually want to. It's exhausting. Sometimes I just want to skip the whole thing and maybe go for a walk outside instead, where it feels more natural. But then I feel guilty because I *should* be doing the gym stuff. It's this weird tug-of-war in my head. What do you usually do when you start feeling that way? Do you just power through, or do you bail?"
+    ],
+    [
+      "ParticipantA",
+      "Sometimes I just power through and hate every second of it, but honestly, lately I've been trying to bail on the \"tasks\" and just show up for the walk. It feels... lighter. Less like a transaction. But I'm still worried that if I stop ticking those boxes, my boss might think I'm slacking off. What do you think? Is that guilt feeling worth fighting against?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think the guilt is real, but maybe it's not worth fighting if your body's just burning out. I mean, I know my brother went down that path too, trying to be perfect and just collapsing from it. So yeah, maybe showing up for the walk and just letting yourself breathe is better than forcing the whole workout routine. At least you're doing something that feels like *you* again, right?"
+    ],
+    [
+      "ParticipantA",
+      "That's actually a relief to hear. I think it might be worth trying, honestly. Maybe I can swap one of those \"mandatory\" sessions for a walk, just to see if it feels less like a chore. It feels like I'm finally starting to untangle that knot I've had for years. Thanks for sharing that\u2014it helps make sense of why I feel so drained lately."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that makes sense. You might actually feel better overall if you loosen up a bit. Hey, I gotta run, my shift starts soon, but good luck with the walk!"
+    ],
+    [
+      "ParticipantA",
+      "Sounds good, thanks. I'll give the walk a shot tomorrow. Talk soon!"
+    ],
+    [
+      "ParticipantB",
+      "You too! Take care."
+    ]
+  ],
+  "n_turns": 14,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2496674615,
+  "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+  "run": {
+    "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T10:23:37.704620+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

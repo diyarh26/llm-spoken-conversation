@@ -1,0 +1,187 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Nice to hear you, how are you doing?"
+    ],
+    [
+      "ParticipantB",
+      "Pretty good, just finished fixing a muffler on a '98 Camry. You? How's your day going?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, pretty good. Just got off a shift at the library, honestly. Still got that one... that whole thing about football kind of sticking in my head. It's weird, you know? Like, half of it makes total sense to me, the other half just feels like a joke to me. You said you're fixing up that old Camry, so you must know a thing or two about getting stuff running, right?\n\nSo, what's your pick for this year? Who do you think is going to pull it together?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, fixing that Camry was a pain in the ass, but at least it's gonna run smooth now. As for football... I don't know, I'm just kind of stuck on the 49ers. I made up my mind years ago that they're the only team that actually matters. It's weird, I can't really say why, but it just feels right. What about you? Who's your team? And do you think they're gonna make it to the playoffs this year?"
+    ],
+    [
+      "ParticipantA",
+      "That's a bold pick for the 49ers, honestly. I remember when I first got into this whole thing back in the nineties, I was just as stuck on them; felt like the game would go on forever without them winning. But lately? Eh, I'm not so sure. Seems like they're just kinda coasting, you know? I'm more of a Chiefs fan now, actually. That guy, Patrick Mahomes... he's just got something special that nobody else really has.\n\nSo, you think the Niners make the playoffs this year? Or do you think they're gonna just kind of fade away like last season?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I'm worried about that too. It feels like they're just rolling along without actually trying. But hey, you're stuck with the Chiefs, right? That's the guy everyone's talking about, isn't it? Do you think they'll finally win it all this year, or is that just wishful thinking?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, honestly? I'm kinda nervous about it myself. He's so talented it feels almost unfair, but sometimes that pressure just makes you freeze up. And with the way the defense's been this preseason, I'm not sure if they're gonna click or if it's all just wishful thinking. You ever feel like that? Where do you see your team at the end of the season?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, totally get that feeling. You know, there's no way to fix a car if the engine's just rattling along, right? Feels like the Niners are just running on fumes right now. But hey, I'm still gonna root for 'em. Can't help myself. What about you with the Chiefs? Do you think that defense is gonna actually step up or just keep blowing games like last year?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly, I think the defense is finally clicking. They looked way more aggressive in that last preseason game, actually. Feels like they realized they had to play tough to keep up with him. I'm optimistic, yeah. What about your Camry? Does it run smoother now, or did you have to go back to the shop?"
+    ],
+    [
+      "ParticipantB",
+      "Ha, nah, it's purring now. Runs smoother than honey. Glad you're feeling good about the Chiefs, though. I still think the Niners have a shot, even if it's a long shot. But hey, if you're optimistic, who am I to argue?"
+    ],
+    [
+      "ParticipantA",
+      "Glad to hear the Camry is running smooth again. And yeah, fair enough on the Niners. I still don't know why I switched to the Chiefs\u2014kinda feels like I just made up my mind years ago and haven't been able to shake it. But hey, if you're gonna root for the Niners, I guess I'll let you be the hero if they pull off the upset. Just don't expect me to wear the green jersey if they lose."
+    ],
+    [
+      "ParticipantB",
+      "Haha, fair enough. I'll take the green jersey off my own back if the Niners can't deliver. Maybe I should go get some coffee while we wait and see how this season shakes out. You wanna hop on a call later next week to see who actually made it?"
+    ],
+    [
+      "ParticipantA",
+      "Sounds good to me. Let's meet up next week and see who actually delivered. Coffee sounds perfect to talk about the standings in real-time. What time works for you?"
+    ],
+    [
+      "ParticipantB",
+      "How about Tuesday around 6? Yeah, that works. I'll text you when I'm done."
+    ],
+    [
+      "ParticipantA",
+      "Perfect, Tuesday at six works. Text me when you're free."
+    ],
+    [
+      "ParticipantB",
+      "Will do. Talk soon, man."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, talk soon. Take care."
+    ]
+  ],
+  "n_turns": 19,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2748667266,
+  "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+  "run": {
+    "run_id": "fec4bbb845199c58d52ba62f8b3da1dc3b4c35bd28aaeedb033feb40540231b3",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T10:23:37.704620+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

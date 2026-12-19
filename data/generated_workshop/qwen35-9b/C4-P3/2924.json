@@ -1,0 +1,187 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2924,
+  "topic": "Trial By Jury",
+  "sb_prompt": "DISCUSS POSSIBLE CHANGES IN THE WAY TRIALS BY JURY ARE CONDUCTED.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 26,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Right, I'm just starting to think about jury duty. I did it last month and honestly, the whole thing felt a bit... rigid? Like everyone just stood there staring at each other for hours. What about you? Did you go through with it?"
+    ],
+    [
+      "ParticipantB",
+      "Nah, I haven't actually served. I've been called a couple of times, but I always ended up getting dismissed during selection. But yeah, I get that. From what I've heard, it's just... a lot of sitting around?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, definitely. It felt like a chore. But I did see a few things that seemed... unnecessary. Like, why do we have to swear an oath to tell the truth if we're already supposed to be honest? And sometimes the questions felt way too personal. We got asked stuff about our past jobs and where we lived back in high school\u2014seemed like a long time ago. Do you think that kind of digging is really needed, or does it just slow everything down?"
+    ],
+    [
+      "ParticipantB",
+      "I mean, it sounds like a waste of time, right? Like, why does it matter where you lived in high school? It feels more like they're just trying to find a specific \"type\" of person rather than actually looking for someone fair. I'm not sure I buy into the whole process as much as some people do."
+    ],
+    [
+      "ParticipantA",
+      "Totally fair point. Maybe that's where the real friction is. Some folks feel like if they pick a jury member from their own town, the verdict might be biased just because of where you grew up. But then again, if you pull names from all over the country, you lose that local connection people rely on for fairness. It's just... hard to know what actually makes it better."
+    ],
+    [
+      "ParticipantB",
+      "Right? It's a weird balance. Honestly, I've always been kind of skeptical about the whole \"peer\" thing. Like, is it actually fairer, or is it just... unpredictable? I had a family member go through a trial a few years back and the experience was just... a mess. It didn't feel like it was about the facts, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that sucks. I heard stories about that too\u2014how sometimes the verdict has nothing to do with the actual evidence. It can feel... random. Like, did we decide based on the facts, or just vibes? I don't know if that makes me want to serve less, or maybe more, to see if we can actually fix that. What do you think?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know... I think I'd be too stressed. Like, if the system is already that broken, does it even matter if one person tries to fix it from the inside? Maybe. But I feel like it's more about how the lawyers play the room than the actual truth. Do you think there's even a way to make it less about \"vibes\"?"
+    ],
+    [
+      "ParticipantA",
+      "That's a tough one. Maybe if the lawyers weren't allowed to show the jury the other side's witnesses? Or maybe limit the cross-examination time so they don't just try to embarrass people? I dunno, it feels like that'd change the whole game, but I'm not sure how you'd stop lawyers from doing it without making the trial longer or confusing for the jury."
+    ],
+    [
+      "ParticipantB",
+      "True. I feel like if you tried to restrict the lawyers, they'd just find some other way to manipulate things. It's kind of their job, right? To make their side look better. It just seems... I don't know, exhausting."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it is exhausting. Just sitting there for days, listening to experts yell at each other... I remember one time we were stuck in a hallway for two hours just waiting to go back in. My legs were killing me. Do you think if we had to actually read the evidence ourselves, instead of just listening to summaries, it would help? Like, maybe we'd catch something they were trying to hide?"
+    ],
+    [
+      "ParticipantB",
+      "Maybe? But I feel like most people would just get overwhelmed. Like, if you're not a lawyer, looking at a mountain of legal documents probably just feels like reading a different language. Plus, I bet the lawyers would just find a way to spin the documents too."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, probably would. Just... maybe the instructions from the judge? Sometimes they read 'em fast, too fast, and you forget stuff. What if we got a written summary instead? Something we could read at our own pace before voting?"
+    ],
+    [
+      "ParticipantB",
+      "That actually makes a lot of sense. Like, just having it in writing so you don't have to rely on your memory while you're stressed out? I'd definitely prefer that. Seems like a small change, but it'd probably help people actually follow along."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. Small stuff like that might actually matter more than we think. Like, maybe limiting how many times lawyers can repeat the same argument? I felt like they were saying the same thing over and over until it just got annoying. But hey, I guess I should probably stop rambling\u2014my shift starts in ten minutes. Thanks for talking about it!"
+    ],
+    [
+      "ParticipantB",
+      "Haha, no worries, you weren't rambling! It was actually kind of nice to talk about. Good luck with your shift! Bye."
+    ],
+    [
+      "ParticipantA",
+      "You too! Bye."
+    ]
+  ],
+  "n_turns": 19,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 4167829346,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

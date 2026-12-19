@@ -1,0 +1,183 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 3186,
+  "topic": "Restaurants",
+  "sb_prompt": "WHAT KIND OF DINING OUT DO YOU ENJOY? WHAT THINGS DO YOU LOOK FOR IN A RESTAURANT THAT WOULD GET YOU TO GO BACK AGAIN?  SEE WHETHER THE OTHER CALLER'S PREFERENCES ARE SIMILAR TO YOURS.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 58,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "an insurance adjuster",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, hey, so how's it going? What kind of places do you usually hit for dinner?"
+    ],
+    [
+      "ParticipantB",
+      "Not too bad, thanks. Honestly? I'm a pretty simple guy. I usually just go for a standard diner or maybe a burger joint. Nothing too fancy. How about you?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. I'm pretty skeptical about all the fancy \"experiences\" they keep pushing, honestly. To me, it's all about the food being real and the service not feeling like you're being watched. I actually have a bit of a story about a place I went to last month..."
+    ],
+    [
+      "ParticipantB",
+      "Go on. I'm listening."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so this fancy steakhouse, very dim, soft jazz... I went in, sat down, and the waiter kept coming by like, \"Need anything?\" every two minutes, even though I just wanted a water. Then the steak came out... well, it was rare, like, raw, and they told me it was \"perfectly seared\" for a 100 bucks. It tasted like nothing! I thought, \"I'm a mechanic, I fix engines, not meat,\" but still. I paid the bill, left the money, and walked out. Never going back. Just glad to get some real burgers at home. You ever hit a place like that? Or do you prefer the simple stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Oh man, yeah. I've definitely been there. That \"experience\" stuff... I don't know. I just never really bought into it. Like, why does the lighting have to be so dim that I can't even see the menu? I'm with you, I'll take the simple stuff any day. Just give me a booth and a plate of food that actually tastes like something. No fuss."
+    ],
+    [
+      "ParticipantA",
+      "Exactly! I'm glad we see it the same way. Speaking of simple stuff, what's the best burger joint you've found in your area?"
+    ],
+    [
+      "ParticipantB",
+      "There's this little spot called \"Big Al's\" just a few blocks from my office. It's basically just a counter and four stools, but they do a smash burger that's actually legit. No fancy aioli or gold flakes or whatever\u2014just meat, cheese, and a toasted bun. You got a go-to spot around where you live?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I know that place; I actually fix the car that drops you off there sometimes. It's the only joint I'd trust with a meal. I wouldn't touch a place with a fancy menu if it didn't have a greasy spoon next door. You ever try that place?"
+    ],
+    [
+      "ParticipantB",
+      "Wait, you fix the car for the guy who drops me off? Small world. And no, I haven't tried the greasy spoon next door... is it any good?"
+    ],
+    [
+      "ParticipantA",
+      "Haha, yeah, small world. The owner's my uncle. As for the spoon? Yeah, it's decent. Good gravy, thick batter, and the eggs are always fried right. It's a little greasy, but that's the point. You should give it a shot sometime."
+    ],
+    [
+      "ParticipantB",
+      "I might just do that. Honestly, sounds way better than half the places I've been to lately. I'll have to stop in next time I'm in the area."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, you should. Just tell my uncle you're coming, he'll throw in some extra gravy. Hey, we gotta wrap up? I gotta get back to the shop before I lose the shift."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, sounds good. I'll definitely check it out. Take it easy, man."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, take care, man. Thanks for the chat."
+    ],
+    [
+      "ParticipantB",
+      "Anytime. Bye."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 4158518874,
+  "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+  "run": {
+    "run_id": "5fdd70fc98ef1e49292c1c61f2f889441b56089a9d2fbc9d0e85e8fd6cc02300",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T17:37:00.722255+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

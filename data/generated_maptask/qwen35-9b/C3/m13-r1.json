@@ -1,0 +1,150 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m13",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2356072449,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 3,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Right, I'm looking at a map here and I need you to draw a route from START to FINISH. Just follow what I tell you. We start at the bottom. Find the cross marked START near the bottom middle, okay? That's at the extinct volcano. It's right above the tribal settlement which is in the very bottom left corner. So find the volcano first."
+    ],
+    [
+      "Follower",
+      "Got it, I see the cross near the bottom middle just above that tribal settlement on the left. I'll mark the start there. Now you say where to go next?"
+    ],
+    [
+      "Giver",
+      "Okay, from that start point, move up and slightly left. Go to the top edge of the map, then head straight right across the very top until you hit the top right corner. Then drop down sharply to the bottom right corner. From there, go up and left towards the middle right, then curve left and down towards the center. Keep going left and down until you reach the top left corner. Then head down the left edge to the bottom left corner. Go up, then right, then down, then right again to the bottom left corner. Then go up, right, up, right, then down to the very top left corner. Now go down the left side, then right, then up, then right to the bottom left corner. Then go up, right, up, right, then down to the bottom left corner. Then go up, right, up, right, then down to the bottom left corner. Wait, that's confusing. Let's try again. Start at the bottom middle, go up and left to the top edge, then right across the top to the top right corner, then down to the bottom right corner, then up and left to the center, then left and down to the bottom left corner, then up, right, down, right to the bottom left, then up, right, up, right, then down to the top left, then down the left edge to the bottom left, then up, right, up, right, then down to the bottom left. Okay, I'm rambling. Let's simplify. From the start, go up and left to the top edge, then right to the top right corner, then down to the bottom right corner, then up and left to the center, then left and down to the bottom left corner. That should get you to the tribal settlement area. From there, go up and right to the bottom left corner, then up, right, up, right, then down to the bottom left corner. Then go up, right, up, right, then down to the bottom left corner. Then go up, right, up, right, then down to the bottom left corner. Wait, no. Let's just say: from START, go up and left to the top edge, then right to the top right corner, then down to the bottom right corner, then up and left to the center, then left and down to the bottom left corner. Then from there, go up, right, up, right, then down to the"
+    ],
+    [
+      "Follower",
+      "Whoa, hold on! That's way too confusing. I can't draw that. Can you just start simple? Like, from the cross at the volcano, go straight up a bit to the submerged rocks?"
+    ],
+    [
+      "Giver",
+      "Yeah, you're right, sorry about that. Let's start fresh. From the cross at the START (the extinct volcano), go straight up just a little bit, then turn left. Follow that line up until you hit the top edge of the map. Now walk all the way across the top edge to the right corner. From the top right corner, drop straight down until you hit the bottom right corner. Then go straight left along the bottom edge to the very bottom left corner. From there, head straight up the left edge until you hit the tribe settlement. Okay, that's the first part. Now, from the tribal settlement, go right, then up a bit, then left again towards the center of the map. Keep going left and down until you reach the left edge near the top left corner. Then go down the left edge to the bottom left corner. Then go up, right, up, right, then down to the bottom left corner. Then go up, right, up, right, then down to the bottom left corner. Wait, no\u2014let me try again. From the tribal settlement, go right to the center, then up towards the middle. From there, go left and down until you hit the left edge. Then go up the left edge to the top left corner. Then go right across the top to the top right corner. Then down to the bottom right corner. Then left along the bottom to the bottom left corner. Then up the left edge to the tribal settlement again. Hmm, I'm still messing up. Let's just say: from the START, go up and left to the top left corner, then right across the top to the top right corner, then down to the bottom right corner, then left along the bottom to the bottom left corner, then up the left edge to the tribal settlement. That should work. Now, from the tribal settlement, go right, then up, then left again to the center, then down and right towards the middle of the map. Keep going down and right until you reach the saxon barn. From there, go left, then up, then left again to the white mountain. From the white mountain, go down and left to the golden beach on the left side. Then go up and right towards the center. From there, go down and right towards the secret valley. From the secret valley, go up and right to the slate mountain. From the slate mountain, go down and left to the extinct volcano again? No, wait\u2014that's wrong"
+    ],
+    [
+      "Follower",
+      "Whoa, slow down! That's way too much going on. Just stick to one path. Let's try this: from the START (the extinct volcano), go straight up to the crevasse, then down to the saxon barn. Okay?"
+    ],
+    [
+      "Giver",
+      "Okay, you're right, let's keep it simple. From the START (the volcano), go straight up to the white mountain on the right side. Then from there, go straight down to the saxon barn on the right side. That's it for now, then we'll go left from the barn to the rope bridge. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, the white mountain isn't on the right side; it's on the left! It's way up in the top left corner. And the saxon barn is down on the left side too, below it. I don't see a \"right side\" mountain here. So from the START (the volcano), go straight up to the crevasse, then down a bit to the left to find the saxon barn. That's the spot."
+    ],
+    [
+      "Giver",
+      "Oh, you're right, I got the mountain location wrong in my head. Forget the mountain for a second. Okay, listen: from the START cross at the bottom, go straight up until you hit the top edge of the map, then come all the way down the left side until you hit the tribal settlement at the very bottom left. From there, go straight up until you hit the rope bridge on the left side. Then from the rope bridge, go straight right across the middle of the map until you hit the saxon barn on the right side. Got that bit? From the barn, go left and down a little bit, then curve right towards the center. Then go straight up until you hit the secret valley on the left side. From there, go right and up to the slate mountain on the right. Then from the mountain, go down and left to the golden beach on the left. Then go up and right to the next golden beach on the right. Then go down and left to the pelicans on the left. From there, go up and right to the white mountain on the right. Then go down and left to the secret valley again? No wait, that's not right. Let me re-orient. From the pelicans, go up and left to the white mountain. Then from the white mountain, go down and left to the golden beach. Then go up and right to the slate mountain. Then from the slate mountain, go down and left to the secret valley. Then go up and right to the FINISH cross. Does that make sense?"
+    ],
+    [
+      "Follower",
+      "Whoa, hold on! I'm getting lost trying to follow all these jumps. I don't see a \"right side\" mountain, I don't see any pelicans, and there isn't a \"golden beach\" on the right. Also, if I go up to the top edge and then all the way down the left, I just end up back where I started or near the tribe.\n\nLet's start over really simple. From the START cross (above the tribe), go straight up. Does that take you to the **crevasse** (it's just above the tribe, roughly middle-left)? If so, from there, go straight down to the **saxon barn** (which is below and left of the crevasse). Can you confirm that path works?"
+    ],
+    [
+      "Giver",
+      "Right, you're totally right about the direction. Let me fix that. From the START cross, don't go up\u2014go straight down a tiny bit to the very bottom edge, then move left to the tribal settlement. Then go straight up that left edge until you hit the rope bridge. From the rope bridge, go straight right across the middle until you hit the saxon barn on the right side. Got that part? From the barn, go left and down a little, then curve right towards the center. Then go straight up until you hit the secret valley on the left side. From there, go right and up to the slate mountain on the right. Then from the mountain, go down and left to the golden beach on the left. Then go up and right to the next golden beach on the right. Then go down and left to the pelicans on the left. From there, go up and right to the white mountain on the right. Then go down and left to the secret valley again? No wait, that's not right. Let me re-orient. From the pelicans, go up and left to the white mountain. Then from the white mountain, go down and left to the golden beach. Then go up and right to the slate mountain. Then from the slate mountain, go down and left to the secret valley. Then go up and right to the FINISH cross. Does that make sense?"
+    ],
+    [
+      "Follower",
+      "Whoa, hold on! I'm getting really confused because there are no \"right side\" mountains or pelicans on my map, and I definitely don't see a golden beach on the right either. Also, we can't keep going back and forth like that.\n\nLet's just try one simple thing: From the START cross (the volcano), go straight **up** and slightly **left**. Does that take you to the **crevasse**? That's the only thing up there near the middle. Can you confirm that?"
+    ],
+    [
+      "Giver",
+      "Yeah, exactly! From the START cross, go up and slightly left to that crevasse. Then from there, just go straight down until you hit the Saxon Barn. Got it?"
+    ],
+    [
+      "Follower",
+      "Got it. So from the crevasse, go straight down to the Saxon Barn. I'm drawing that line now. Okay, I've hit the barn. Now from the barn, go up and slightly right to the rope bridge, right?"
+    ],
+    [
+      "Giver",
+      "Actually, no! From the barn, go straight **left** a bit, then turn **down** sharply to the collapsed shelter. That's the next spot on the line."
+    ],
+    [
+      "Follower",
+      "Oh! Okay, my bad. From the barn, straight left and then sharply down to the collapsed shelter. Got it, drawing that now. I'm at the shelter. Next, go up and right to the machete?"
+    ],
+    [
+      "Giver",
+      "No, there's no machete. From the collapsed shelter, just go straight **left** until you hit the **rope bridge**."
+    ],
+    [
+      "Follower",
+      "Oh, okay! From the collapsed shelter, straight left to the rope bridge. Got it, drawing that line. Okay, I'm at the rope bridge now. From here, go up and right a bit to hit the secret valley?"
+    ],
+    [
+      "Giver",
+      "No, not quite. From the rope bridge, go straight **up** a little bit, then turn **right** to hit the secret valley. You're almost there!"
+    ],
+    [
+      "Follower",
+      "Got it, straight up then right to the secret valley. Drawing that now. Okay, I'm at the valley! From here, go up and right to the slate mountain, then down and left to the golden beach, then up and right to the white mountain, then down and left to the golden beach again, then up and right to the pelicans, then up and left to the white mountain again? Wait, that's getting confusing again. Can we just say: from the valley, go up to the slate mountain, then down to the extinct volcano? No, that's back to the start! Oh, I see the problem. I need to go to the FINISH cross, which is right next to the volcano. So from the valley, go down and right to the extinct volcano, and then just stop? Wait, the volcano IS the start. Where is the finish? Is the finish right next to the volcano? Oh, I see! The route is a loop? Or maybe I just need to go to the volcano and stop? Wait, the instructions say \"from START to FINISH\". Maybe the finish is just the volcano? No, that doesn't make sense. Let me re-read the map. Oh! The start is at the volcano, and the finish must be somewhere else. Wait, the user said \"from the valley, go up and right to the slate mountain, then down and left to the golden beach, then up and right to the white mountain, then down and left to the golden beach again, then up and right to the pelicans, then up and left to the white mountain again? No, that's not right. Let me re-orient. From the pelicans, go up and left to the white mountain. Then from the white mountain, go down and left to the golden beach. Then go up and right to the slate mountain. Then from the slate mountain, go down and left to the secret valley. Then go up and right to the FINISH cross. Does that make sense?\" Oh! So the finish is next to the valley? No, the user said \"then go up and right to the FINISH cross\". So after the valley, go up and right to the finish? But the finish is at the volcano, which is next to the start. So the route is a loop? Or maybe the finish is just the volcano? I'm so confused. Let me try again. From the rope bridge, go up and right to the secret valley. Got it"
+    ],
+    [
+      "Giver",
+      "No, stop right there! You're going the wrong way. From the secret valley, go **down** and slightly **right** to the FINISH cross. That's it! We're done."
+    ],
+    [
+      "Follower",
+      "Whoa, okay! You're right, I was overthinking it. From the secret valley, just go down and slightly right to the FINISH cross. Got it! Drawing that final line... and there it is! Route complete!"
+    ],
+    [
+      "Giver",
+      "Great! That's it? Phew, I thought you'd get lost in all my earlier rambling. So the full route was: start at the volcano, up to the crevasse, down to the barn, left to the shelter, left to the bridge, up to the valley, then down-right to the finish. Yep, that works!"
+    ],
+    [
+      "Follower",
+      "Yep, that's the whole thing! Start at the volcano, up to the crevasse, down to the barn, left to the shelter, left to the bridge, up to the valley, and finally down-right to the finish. Done!"
+    ],
+    [
+      "Giver",
+      "Awesome, glad we got it sorted! You can hang up now."
+    ],
+    [
+      "Follower",
+      "Alright, sounds good! I'll mark it up here and we can wrap up. Cheers!"
+    ],
+    [
+      "Giver",
+      "You too!"
+    ],
+    [
+      "Follower",
+      "Sounds good, talk later!"
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 29,
+  "ended_by": "mutual_closing"
+}

@@ -1,0 +1,183 @@
+{
+  "condition": "C3-P2",
+  "architecture": "C3",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "Qwen/Qwen3.5-9B",
+    "ParticipantB": "Qwen/Qwen3.5-9B"
+  },
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, so what kind of shows do you like watching?"
+    ],
+    [
+      "ParticipantB",
+      "Well, I usually just like reality stuff... things like that. Do you?"
+    ],
+    [
+      "ParticipantA",
+      "I guess I do watch some of that, but honestly, I don't really know why. I mean, I usually just end up watching whatever's on."
+    ],
+    [
+      "ParticipantB",
+      "Oh yeah? It's weird sometimes... I like seeing real people, you know, like it's more... raw? But then I also just turn it off if it's too sad. Actually, my job is in a factory so I don't really have time for much. But you said you just watch whatever's on, so what kinda stuff usually ends up being on?"
+    ],
+    [
+      "ParticipantA",
+      "Right, well, I work in a factory too, so I guess that explains it. Sometimes I end up watching old reruns just to kill time, or maybe something with a few dumb jokes if I'm tired. But yeah, you don't have much time, so maybe you stick to the reality stuff because it's easier?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, actually that makes sense. I don't really need a lot of brain power sometimes, you know? Just seeing stuff happen is enough. Sometimes I just want to relax after a shift. But then again, some of that reality stuff can get kinda dark or mean, which is hard to deal with. Do you watch any of those shows, or just the funny ones?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I do watch some of those, especially the ones where people are fighting or crying, but it's just... weird. You know? It feels kind of unnecessary sometimes. I guess I can't really explain why I feel that way, though."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I get that. It's just... weird to watch people hurt themselves on TV, you know? Like, why do they have to show the crying? Sometimes I feel like I can't even watch it anymore. But other times, I just want to see what's gonna happen next."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. Sometimes I just turn it off before they even start crying. It's like, why do we need to see it? I guess I just don't like the whole feeling of it."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, totally. It's just... uncomfortable. Sometimes I feel like it's too much, but then I'm stuck with it because I'm the only one watching. Do you ever feel that way, or do you just kind of ignore it?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, sometimes I feel that too, but I guess I just keep channel-surfing until I find something else. It's weird, you know? I've felt that way about reality TV for years, but I can't really put my finger on why. Maybe it's just too raw for me? What about you, though? Do you think the shows get worse or better over time?"
+    ],
+    [
+      "ParticipantB",
+      "Maybe worse? Like, they try too hard to make it look real? Sometimes it just feels fake even when it's real people. But hey, at least we both got factory jobs, so we can understand each other."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the thing, right? Sometimes it feels staged. I mean, I just don't know what to make of it all honestly. But hey, at least we can relate on the factory stuff."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it's kind of funny that we both do that. I guess the factory is just one of those things that keeps life real for us, even if the TV stuff feels fake sometimes. Anyway, well, good talking to you. I gotta run, my shift ends in an hour."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, yeah, sounds good. Hey, if you ever get to see a good comedy on, maybe send me the name. Or whatever. Take care."
+    ],
+    [
+      "ParticipantB",
+      "Sure, I'll keep that in mind. Take care too, bye!"
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3562008770,
+  "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+  "run": {
+    "run_id": "e52bc7b61516788e4771201cbcd91c626076af5f56567467acfcf4f9fc364e3e",
+    "identity": {
+      "condition": "C3-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        },
+        "ParticipantB": {
+          "name": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T12:03:42.194622+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

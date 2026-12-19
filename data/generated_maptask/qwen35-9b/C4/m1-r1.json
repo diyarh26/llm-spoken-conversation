@@ -1,0 +1,142 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m1",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2880074198,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm looking at my map here. Let's try to draw the route. Start at the bottom, near the bottom edge. Find the big pyramid near the top center of the map. From the start, head left towards the baboons, but go way down to the bottom left corner first, then up towards the white mountain on the left side. Pass the footbridge on your left, then the abandoned truck on your right. Keep going up past the baboons, then turn left towards the white mountain. Go up and right to the remote village on the left side. From there, head down and right, then up again towards the old temple on the right. Cross over the poisoned stream, then go left to the cobbled street. Finally, head up and right to the pyramid, then down to the finish line. Can you start by finding the start at the bottom?"
+    ],
+    [
+      "Follower",
+      "Yeah, got it. I see the cross at the bottom. Ready."
+    ],
+    [
+      "Giver",
+      "Okay, from that cross, go up and to the left a bit, then keep going left until you hit the edge of the map. Now, head down to the very bottom corner. Once you're at the corner, turn right and go up the left edge. Stop when you see a spot that's halfway up the left side, near the bottom. That's where the baboons are\u2014go there next."
+    ],
+    [
+      "Follower",
+      "Wait, I don't have any baboons on my map. Halfway up the left side... maybe near the banana tree? Or the truck? Where exactly are they?"
+    ],
+    [
+      "Giver",
+      "Uh, ignore the truck for a second, that's not it. And no banana tree either. Look way down at the bottom-left corner, near that river bend. There's a small black dot right there. That's the baboons. Go there first."
+    ],
+    [
+      "Follower",
+      "I don't see a river bend or a dot... but okay, I'll just mark a spot in the bottom-left corner for the baboons. I'm there. What's next?"
+    ],
+    [
+      "Giver",
+      "Okay, now from those baboons, head straight up towards the left edge of the map. Keep going up until you reach a spot that's about three-quarters of the way up the left side. You'll see a small bridge crossing a stream there\u2014that's the footbridge. Go there next."
+    ],
+    [
+      "Follower",
+      "Actually, the footbridge is more towards the middle, a bit to the right of the edge. I've got it, though. I'm at the footbridge."
+    ],
+    [
+      "Giver",
+      "Okay, good. From the footbridge, turn right and go straight across it. Don't stop there yet\u2014keep going right until you hit the edge of the map on that side. Then, head up a bit. You'll see a little hut on the right side of the map, look like an old temple. That's next. Go there."
+    ],
+    [
+      "Follower",
+      "Alright, got it. Heading right across the bridge, over to the edge, then up to the old temple. Done."
+    ],
+    [
+      "Giver",
+      "Great. Now from the old temple, turn left and go down towards the bottom of the map. You'll pass a little truck on your way down on the right side of the path. Keep going down past the truck until you hit the bottom edge of the map. Stop there."
+    ],
+    [
+      "Follower",
+      "Wait, the truck is on the left side of my map, not the right. But okay, I'll just go down from the temple, pass the truck area, and hit the bottom edge. I'm there."
+    ],
+    [
+      "Giver",
+      "Oh, you missed the truck spot! Wait, look back at the route line we drew... we actually went *up* from the temple, not down. We missed the truck completely. I'm going to have to redraw that whole section from the temple. Let's ignore the truck for now and just follow the line *up* from the temple first, towards the top right corner, then loop back down to find the truck later. Okay, follow the line up from the temple to the top right."
+    ],
+    [
+      "Follower",
+      "Wait, you're confusing me. You just said go down to the bottom edge, now you're saying we go up to the top right? Okay... I'm moving the line up from the temple towards the top right corner. Done."
+    ],
+    [
+      "Giver",
+      "Okay, now from the top right corner, turn left and head straight towards the center of the map. Keep going until you hit the pyramid. That's next."
+    ],
+    [
+      "Follower",
+      "Got it. Heading left from the top right, straight to the pyramid. I'm there."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from the pyramid, look left and down a bit. You'll see a little winding road there\u2014that's the cobbled street. Go down that street. From there, turn right and head towards the bottom edge, but not the very corner, just a bit right of center. You'll see the START cross there. Go to it."
+    ],
+    [
+      "Follower",
+      "Okay, moving down from the pyramid to the cobbled street, then turning right and heading down to the start cross. I'm back at the start. Now what?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on! You're back at the START, but we haven't finished the route yet. We skipped a huge chunk. From the cobbled street, you need to head *up* towards a small village on the left side, then go right and *down* past a stream on the left, then back up to the right side where the abandoned truck is. Only *after* that do we go to the finish. Let's try again: from the street, go up to the village first."
+    ],
+    [
+      "Follower",
+      "Okay... this is getting messy. I'm at the cobbled street, so I'll head up to the remote village. Got it. I'm at the village."
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from the village, turn right and head down a bit. You'll hit a stream on the left side of your path\u2014make sure you cross *over* that stream, not under it. Keep going down past the stream until you reach the abandoned truck on your right. Got it?"
+    ],
+    [
+      "Follower",
+      "Wait, the stream is to the right of the village on my map, not the left. And the truck is way over on the left side. I'm a bit lost... but I'll just draw it from the village, down across the stream, and over to the truck. Done. Now what?"
+    ],
+    [
+      "Giver",
+      "Okay, now from that truck, head up towards the top left corner of the map. Keep going up until you hit the edge, then turn right and follow the top edge across to the very right corner. Once you're at the right corner, head down towards the bottom right area, but stop just above the bottom edge. That's where the finish line is. Go there."
+    ],
+    [
+      "Follower",
+      "Okay, heading up from the truck to the top left, then all the way across the top edge to the right corner, and then down to just above the bottom edge... got it. I'm at the finish."
+    ],
+    [
+      "Giver",
+      "Phew, okay, that's it! You made it to the finish. Great job!"
+    ],
+    [
+      "Follower",
+      "Thanks! That was... a bit of a ride. Glad we finally got there. Bye!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Glad we got it done. Bye!"
+    ]
+  ],
+  "n_turns": 27,
+  "ended_by": "mutual_closing"
+}

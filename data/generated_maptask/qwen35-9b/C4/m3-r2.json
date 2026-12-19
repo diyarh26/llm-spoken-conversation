@@ -1,0 +1,102 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m3",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1895296351,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm starting at the cross near the top left. Head down and right a bit towards the cliffs on the left, then turn left and go down past the forge."
+    ],
+    [
+      "Follower",
+      "Wait, the forge? I don't have a forge on my map. Where is that?"
+    ],
+    [
+      "Giver",
+      "Oh, okay, maybe I'm describing it wrong then. You don't have the forge? Okay, forget that. Just go down from the start, pass the cliffs on the left, and keep going down until you see a little old pine tree on your right. Stop there."
+    ],
+    [
+      "Follower",
+      "Got it. I'm at the old pine. What's next?"
+    ],
+    [
+      "Giver",
+      "Keep going down from the pine, turn left and head right across the open space until you reach the pine forest on your left, then turn right and go down towards the bakery on the right."
+    ],
+    [
+      "Follower",
+      "Okay, got it. I've gone past the pine forest and I'm stopping at the bakery. Now what?"
+    ],
+    [
+      "Giver",
+      "Good, keep going down from the bakery. There's a canal running along the right side of your path there; follow it down a bit, then turn left and head towards the edge of the water until you see the crane bay on your left. Stop when you reach it."
+    ],
+    [
+      "Follower",
+      "I don't see a canal, but I've got the crane bay. I'm stopped there. Where to?"
+    ],
+    [
+      "Giver",
+      "Okay, from the crane bay, turn right and head down towards the wheatfields on your right. Keep going down along the edge of those fields until you hit the rocket warehouse on your left. Stop there."
+    ],
+    [
+      "Follower",
+      "Wait, the wheatfields are way up above the crane bay on my map. Are you sure?"
+    ],
+    [
+      "Giver",
+      "Oh, wow, okay, so you've got the wheatfields up there near the top then? That's weird because I thought they were down near the end... Anyway, ignore that part. Just look for the rocket warehouse on the left side of your path from the crane bay, it's kind of sticking out like a little block, and stop there."
+    ],
+    [
+      "Follower",
+      "Okay, I see it. I'm at the rocket warehouse. What now?"
+    ],
+    [
+      "Giver",
+      "Alright, from the warehouse, just keep heading straight down until you hit the very bottom edge of your map near the old lighthouse on the left. That's where we finish."
+    ],
+    [
+      "Follower",
+      "Got it. Straight down to the lighthouse. I'm there. All done!"
+    ],
+    [
+      "Giver",
+      "Great, we're done!"
+    ],
+    [
+      "Follower",
+      "Yep, thanks! Bye."
+    ],
+    [
+      "Giver",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 17,
+  "ended_by": "mutual_closing"
+}

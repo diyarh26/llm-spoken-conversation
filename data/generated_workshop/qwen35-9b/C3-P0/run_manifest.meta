@@ -1,0 +1,50 @@
+{
+  "run_id": "3b8c322054c6daff3ff8e43602d935d08e9aac2f75a71fee218869d6d56bdbe0",
+  "identity": {
+    "condition": "C3-P0",
+    "models": {
+      "ParticipantA": {
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      },
+      "ParticipantB": {
+        "name": "Qwen/Qwen3.5-9B",
+        "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+      }
+    },
+    "precision": "nf4",
+    "thinking": "off",
+    "sampling_defaults": {
+      "top_k": 0,
+      "min_p": 0.0,
+      "do_sample": true
+    },
+    "seed": 20261115,
+    "decoding": {
+      "max_new_tokens": 512,
+      "min_new_tokens": 2,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "stop_at_sentence": false,
+      "max_turns": 40
+    },
+    "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+    "packages": {
+      "torch": "2.12.0+cu126",
+      "transformers": "5.12.1",
+      "accelerate": "1.14.0",
+      "bitsandbytes": "0.46.1",
+      "huggingface-hub": "1.33.0"
+    },
+    "devices": {
+      "single": null,
+      "a": null,
+      "b": null
+    },
+    "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+  },
+  "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+  "created_utc": "2026-12-11T07:52:42.199275+00:00"
+}

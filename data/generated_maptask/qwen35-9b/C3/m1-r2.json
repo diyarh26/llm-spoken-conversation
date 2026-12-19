@@ -1,0 +1,186 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m1",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1731741000,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm starting now. I'm at the START near the bottom of the map, right by the water. Just head left towards the edge, then up a bit to the bottom left corner where the baboons are. Go all the way up to the top left, then swing right towards the white mountain. From there, keep going right past the mountain and down a bit to where the remote village is. Then head right again towards the cobbled street."
+    ],
+    [
+      "Follower",
+      "Got it, head left towards the edge, then up to the bottom left corner where the baboons are. Go all the way up to the top left, then swing right towards the white mountain. From there, keep going right past the mountain and down a bit to where the remote village is. Then head right again towards the cobbled street."
+    ],
+    [
+      "Giver",
+      "Wait, hold on. When you get to the white mountain on the left, don't just go right. Go down towards the bottom edge first, near the baboons, then cut up to the top left corner. Then swing right towards the pyramid. From the pyramid, head down towards the cobbled street. Once you hit that street, keep going right past the village, but before you get there, look for the footbridge on the left side of the path. Cross it, then head right towards the old temple. From the temple, go down, then left, then down again past the abandoned truck on your right. Then head right towards the START again? No, wait. Backtrack from the truck to the stream, go right to the FINISH. Oh wait, I messed up the start. Start at the bottom, go left to the baboons, up to the top left, right to the white mountain, down to the stream, right to the temple, down to the truck, right to the stream, then right to the FINISH. Wait, no. Let me retrace. Start bottom, left to baboons, up to top left, right to mountain, down to stream, right to temple, down to truck, right to stream, right to FINISH. Okay, tell me when you hit the footbridge and the temple."
+    ],
+    [
+      "Follower",
+      "Wait, whoa, hold on, I'm confused. You're talking about baboons and going to the top left corner, but on my map, the top left just has the white mountain and that's it. I don't see any baboons or a top left corner to go to. My map starts near the bottom by the water, heads left to the lemon grove, then up to the white mountain. Then down to the remote village. I don't see a cobbled street or footbridge there yet. Can you tell me which landmarks you see next so I can find them on my map?"
+    ],
+    [
+      "Giver",
+      "Right, ignore the baboons for a second. You're heading up that left path towards the white mountain. Keep going until you reach the mountain itself. Once you're right there, don't stop at the mountain; keep going right along the ridge. You'll hit a place where the water comes out over a cliff on your left side\u2014that's the crest falls. Follow that drop-off to the right, then turn down and look for a little bridge crossing a stream on your left. That's the footbridge. Cross it and keep going right. Soon you'll see a temple building on your right side. That's the old temple."
+    ],
+    [
+      "Follower",
+      "Got it, heading up left towards the white mountain, keep going right past it to the cliff edge, then turn down to find the footbridge crossing the stream on my left. Cross that, keep going right, and I should see the old temple building on my right side."
+    ],
+    [
+      "Giver",
+      "Got it, so you crossed that stream on the left and are heading right... okay, hold on, if you keep going right past the temple, you should start heading back down towards the bottom of the map. Can you tell me if you see an abandoned truck parked on your right side near some ruins? That's the next thing you need to find."
+    ],
+    [
+      "Follower",
+      "Heading right past the temple... okay, I'm scanning the area to my right. I see the white mountain up top and the poisoned stream below that, but I don't see an abandoned truck parked near any ruins yet. Is it near the stream? Or did I miss something while going past the temple?"
+    ],
+    [
+      "Giver",
+      "Wait, hold on. Don't go past the temple yet. Look to the left of the temple, almost at the bottom edge of the map. You should see a truck parked there, kind of isolated. That's the abandoned truck. Once you spot that on your right, you'll know you're on the right track. Then just keep heading left from the truck towards the stream you crossed earlier. Okay, go find the truck now."
+    ],
+    [
+      "Follower",
+      "Wait, left of the temple? That's weird, the abandoned truck is actually way down lower on my map, near the bottom left area, past the footbridge. It's definitely not to the left of the temple; it's almost at the bottom edge itself. Let me check my map near the bottom left, past the footbridge... yeah, there's the truck sitting there. Okay, found it! Now, do I just head right from here to get to the FINISH?"
+    ],
+    [
+      "Giver",
+      "No, wait, you're moving the wrong way. From the truck, you need to go LEFT, not right. Head left until you hit the poisoned stream cutting across the bottom part of the map. That's the stream you've been avoiding. Once you cross that stream heading left, you'll be close to the start area again, but don't stop there yet. Keep going right from the stream towards the very bottom edge, find the START point again (the cross), and then follow the path up from there towards the pyramid. Wait, I'm confusing myself. Let's try again.\n\nOkay, listen: From the abandoned truck, go LEFT towards the stream. Cross the stream heading left. Now you're near the bottom left. Don't go all the way to the top yet. Instead, head RIGHT from the stream, back towards the center bottom. You should see the START point there (the cross) if you haven't passed it already. If you haven't reached it, keep going right from the stream until you hit the START cross. Once you're at the START, I'll tell you where to go next. Do you see the START cross near the bottom now?"
+    ],
+    [
+      "Follower",
+      "Wait, hold on, you're getting us mixed up again. I'm definitely NOT near the START yet. I'm at the abandoned truck near the bottom left, and the instructions say to head LEFT to cross the stream first. Okay, I'm heading left from the truck now. I'm crossing the stream right now. I'm not seeing the START cross here on the bottom edge where I am. Where is the START actually supposed to be? Is it way over to the right? I'm confused about the direction."
+    ],
+    [
+      "Giver",
+      "Right, the START is right where you just crossed that stream. You're actually standing on it right now, or right next to it. The cross is marked right there on the bottom edge near the truck. So, once you're clear of the stream on the left side, just keep walking a little bit to the right until you hit the cross mark on the ground. That's where we start. Okay, once you see that cross, tell me and I'll give you the next bit to go up towards the pyramid."
+    ],
+    [
+      "Follower",
+      "Okay, I'm crossing the stream now... moving right a bit... ah, there it is, the cross mark on the ground! I'm at the START now."
+    ],
+    [
+      "Giver",
+      "Okay, great, you're at the START. Now we're going to do a big circle. Head left towards the very bottom left corner of the map where the baboons are hanging out. Go all the way up to the top left corner, then swing right past the white mountain. Keep going right until you hit the poisoned stream again, then follow that stream right all the way until you reach the old temple. From the temple, head down to find the abandoned truck on your right. Now, here's the tricky part: from the truck, head left to cross that stream again, but this time don't go to the start. Instead, head right towards the pyramid at the top. Once you get close to the pyramid, head down towards the cobbled street, then right to the remote village, and finally keep going right to the FINISH. Are you ready to head left for the baboons?"
+    ],
+    [
+      "Follower",
+      "Okay, heading left towards the bottom left corner... wait, hold on, I don't see any baboons on my map in that area. My map has a lemon grove up there at the top left, but no baboons. And the white mountain is definitely there, so I'll go past that. But I'm confused about the poisoned stream\u2014I see a poisoned stream down near the middle, but not really following it all the way to the temple like that. And the cobbled street? I don't see any street on my map, just the village and the stream. I think I'm missing some stuff on my map. Okay, I'll head left now towards the lemon grove at the top left, then up? No, down? Wait, you said top left corner. Okay, heading left from the START towards the top left corner where the lemon grove is."
+    ],
+    [
+      "Giver",
+      "Whoa, stop! You're going the wrong way. The START is at the bottom, not the top left. You just crossed the stream at the bottom, right? Go **right** from the stream cross you just found, past the abandoned truck on your right, then keep going right until you hit the pyramid at the very top edge of the map. Don't go to the lemon grove or baboons\u2014they aren't on your route. Find the pyramid first!"
+    ],
+    [
+      "Follower",
+      "Right, sorry about that. Okay, so from the stream cross, I head right past the abandoned truck... and now I keep going right until I hit the pyramid at the very top edge. Wait, looking at my map, the pyramid is way up high at the top, but the truck is way down low. Did I miss a path connecting them? I'm just walking right from the truck towards the top edge now."
+    ],
+    [
+      "Giver",
+      "Yeah, just keep walking straight right from the truck until you hit that top edge of the map. The pyramid is right there waiting for you. Once you see the pyramid, stop and tell me, because from there we gotta head down to find the cobbled street and the village. Don't stop until you actually see the pyramid shape!"
+    ],
+    [
+      "Follower",
+      "Okay, walking right from the truck... yeah, I see it! The pyramid is right there at the top edge. I've found it!"
+    ],
+    [
+      "Giver",
+      "Great, you've got the pyramid! Now, don't stop there yet. From the pyramid, head down towards the bottom right corner of the map. Keep going down until you hit the cobbled street. Once you're on that street, just keep going straight right until you reach the remote village. Then, continue right a bit more to find the FINISH marked with a cross. That's where we end! Go get it."
+    ],
+    [
+      "Follower",
+      "Heading down from the pyramid... okay, I'm walking down the side. Wait, I don't see a cobbled street on my map there, just open space leading down past the footbridge and the stream. Is the street actually the path along the water? I'm heading down now, but I don't see the village yet on my side\u2014maybe it's not on my map? Where exactly should I look for the village once I get lower down?"
+    ],
+    [
+      "Giver",
+      "Wait, don't go all the way down the side yet! Look to your **left** as you head down from the pyramid. Just a little bit to the left of where you are, there's a little white path cutting through the grass\u2014that's the cobbled street. Follow that white line down to the left until you hit the **remote village** sitting right on top of it. That's the spot! Don't go past the village yet, tell me when you see the buildings there."
+    ],
+    [
+      "Follower",
+      "Okay, heading down from the pyramid and looking left... ah, there's that white path cutting through! Following it down now... wait, I'm not seeing any buildings or village on my map along that path. It looks like just empty space on my side. Do I just keep walking along this white line until I hit the edge or something? Where exactly is the village supposed to be on my map?"
+    ],
+    [
+      "Giver",
+      "Hold on, let's reorient. You might be looking at the wrong line. From the pyramid, look slightly to your **left** and down a bit\u2014you should see a stream of water running across. Follow that stream. On the **left bank** of that stream, there should be a cluster of small buildings or huts. That's the remote village. Don't look for a paved street; the village is right next to the water. Once you see those huts, tell me!"
+    ],
+    [
+      "Follower",
+      "Okay, looking left and down from the pyramid... I see a stream running across! Following that stream to the left bank... ah, there are some small huts clustered there on the water's edge. That must be the remote village. I see the buildings now!"
+    ],
+    [
+      "Giver",
+      "Perfect, you found the village huts! Now, keep walking along that same white path you were on, but this time turn slightly right as you pass the huts. Follow that line further down and right until you see the water again. Right next to that water, near the bottom right corner of the map, you'll find the FINISH marked with a cross. That's our goal! Head there now."
+    ],
+    [
+      "Follower",
+      "Heading right along the path past the huts... okay, I'm seeing the water again on my right side now. Just a bit further down towards the bottom right corner... ah, there it is! The cross marking the FINISH!"
+    ],
+    [
+      "Giver",
+      "Boom! You made it to the FINISH cross! That's the end of the route. Great job navigating all those twists and turns with me."
+    ],
+    [
+      "Follower",
+      "Yeah, I'm standing right next to that cross. Looks like we're done! Thanks for walking me through it, even if my map was a little tricky."
+    ],
+    [
+      "Giver",
+      "Awesome! So we're all good. Call ends now."
+    ],
+    [
+      "Follower",
+      "Alright, call ended."
+    ],
+    [
+      "Giver",
+      "Great job!"
+    ],
+    [
+      "Follower",
+      "Thanks!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Glad it worked out."
+    ],
+    [
+      "Follower",
+      "You too!"
+    ],
+    [
+      "Giver",
+      "Nice! Talk soon!"
+    ],
+    [
+      "Follower",
+      "Take care!"
+    ]
+  ],
+  "n_turns": 38,
+  "ended_by": "mutual_closing"
+}

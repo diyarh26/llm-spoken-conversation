@@ -1,0 +1,82 @@
+{
+  "domain": "maptask",
+  "architecture": "C3",
+  "map": "m6",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 1389047825,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, let's get started. I'm at the START, that cross near the top left. Look to your left, there's a diamond mine. Head down from the start, go past that mine, then turn right and head towards the middle. Keep going until you see a graveyard on your left side. Once you're past the graveyard, turn right again. You'll see a fast flowing river coming up on your right; follow it until you hit a carved wooden pole on your right. Turn left there and head towards an apache camp. Pass the camp on your left, then keep going until you reach a walled city on your left. From there, head straight down until you see some flat rocks on your left. Continue down past the rocks to a stone creek. At the creek, turn right and head towards the bottom of the map. You should see a buffalo on your right side; go past it to a cattle ranch on your left. Then head towards the bottom left to find a fort on your right. That's where the FINISH cross is. Start drawing from the top left cross, going through all those points I just told you about, and end at the bottom left cross. Okay, start drawing."
+    ],
+    [
+      "Follower",
+      "Okay, I'm starting at the cross. I see the diamond mine to the left, so I'll go down past it. Heading right towards the middle now... wait, I don't see a graveyard on my left. Is that what you mean by \"graveyard\"? Maybe I'm looking at the wrong spot. Keep going down until you see something on the left that looks like a graveyard. Once I find it, I'll turn right."
+    ],
+    [
+      "Giver",
+      "Wait, hold on. The graveyard is actually pretty far down, near the bottom left corner of your map, not near the top. You might be looking at the wrong spot. Keep going down past the diamond mine, then turn right and follow the river on your right side all the way down until you see the walled city on the left. Then keep going down until you hit the flat rocks, and continue past them until you reach the stone creek. Once you're at the creek, turn right and keep heading down towards the very bottom left. That's where the graveyard is, and right next to it should be the carved wooden pole. Don't stop until you see that pole on your right side, then turn left towards the apache camp area."
+    ],
+    [
+      "Follower",
+      "Oh, okay, I see now. I was looking way too high up. Let me keep going down past that mine on the left... heading right... wait, I see the canoes on the left now, but no river yet. Keep going down. Ah, there's the fast running creek on my right now! Following it down... okay, I'm past the canoes. Keep following that creek right. Oh! There's the apache camp on my left now. I'll pass it on the left. Keep going... oh wow, there's a walled city right there on the left! Okay, passing the city on the left... keeping straight down... here are the flat rocks on the left. Continuing down past them... there it is, the stone creek! Turning right now... heading down towards the bottom... oh, I see a buffalo on my right side. Going past it... hmm, I don't see a cattle ranch on the left, but there's a fort down in the bottom left corner on my right. Okay, heading towards that fort now... found the finish cross! Done!"
+    ],
+    [
+      "Giver",
+      "Okay, great job! You made it all the way to the finish cross. Just to make sure, you ended up at the bottom left corner? Yep, that's the FINISH. You're done!"
+    ],
+    [
+      "Follower",
+      "Yeah, that's the finish. Thanks!"
+    ],
+    [
+      "Giver",
+      "No problem! Glad it worked out."
+    ],
+    [
+      "Follower",
+      "You're welcome!"
+    ],
+    [
+      "Giver",
+      "Great! We're done."
+    ],
+    [
+      "Follower",
+      "Okay, I'll end the call now."
+    ],
+    [
+      "Giver",
+      "Sounds good, bye!"
+    ],
+    [
+      "Follower",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 12,
+  "ended_by": "mutual_closing"
+}

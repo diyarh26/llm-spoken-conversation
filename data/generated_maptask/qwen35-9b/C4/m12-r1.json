@@ -1,0 +1,158 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m12",
+  "rep": 1,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 2468855647,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Hey, I'm starting at the caravan park on the left. It's near the bottom left corner, just past the start cross. Can you find that and draw a line from it down towards the old mill on the right?"
+    ],
+    [
+      "Follower",
+      "Got it. So from the caravan park, heading down to the mill wheel?"
+    ],
+    [
+      "Giver",
+      "Yeah, that's right. Keep going straight down past the mill wheel. Stop when you hit the fenced meadow on the left side, just a bit above the mill."
+    ],
+    [
+      "Follower",
+      "Wait, the fenced meadow is actually to the right of the mill wheel on my map. Do you mean go further down and then over to the right?"
+    ],
+    [
+      "Giver",
+      "No, look carefully. The meadow is on the *left* side, up near the top of the old mill. If you go straight down past the mill, you'll just hit empty ground. You need to head slightly left and up a bit from the mill to find the meadow there. Then draw a line from the caravan park to that meadow. Got it?"
+    ],
+    [
+      "Follower",
+      "Okay, I see it now. I've got the line from the caravan park, down past the mill wheel, and over to the meadow. What's next?"
+    ],
+    [
+      "Giver",
+      "Good, that's the first bit done. Now from that meadow, head down and slightly left to the abandoned cottage. You'll see it's on the left side now, near the bottom. Once you've drawn to the cottage, draw a line back up and to the right, going all the way to the trig point near the middle of the map. Okay?"
+    ],
+    [
+      "Follower",
+      "Hold on, I'm a bit confused. The cottage is way up in the middle for me, not at the bottom. And I don't see a trig point on my map at all. Can you describe where that is?"
+    ],
+    [
+      "Giver",
+      "Wait, hold on\u2014I think I might have given you the wrong directions for that part. Let me start fresh from the meadow you just drew. From the meadow on the left, go *down* a bit, then turn right and follow the line towards the old mill again, but this time stop when you reach the point where the line crosses over to the right side of the map. That's where the trig point is\u2014it's near the old mill, on the right side. Okay, draw from the meadow to that spot. Got it?"
+    ],
+    [
+      "Follower",
+      "Okay, let me try that... so from the meadow, back down towards the mill wheel, then across to the right. I've marked that spot as the trig point. Got it. What's after that?"
+    ],
+    [
+      "Giver",
+      "Actually, wait\u2014the trig point isn't near the mill. It's way up north, almost at the top edge of the map, just left of the center. You're looking for a small triangle symbol there. From your spot, draw a straight line *up* towards that triangle. Once you hit it, that's the next spot. Okay?"
+    ],
+    [
+      "Follower",
+      "Okay, got it. I'm drawing a line from the trig point spot way up to that triangle near the top center. Done. What's next?"
+    ],
+    [
+      "Giver",
+      "Great, now from that triangle, head down and right towards the nuclear test site. It's a bit further east, near the middle-right edge. Draw a line straight to it. Once you've done that, head further down and slightly right to the monument. You'll see it's a bit lower than the test site. Draw to that next. Okay?"
+    ],
+    [
+      "Follower",
+      "I don't have a nuclear test site on my map. Is it near the golf course or the monument? Maybe you can tell me where it is relative to the monument?"
+    ],
+    [
+      "Giver",
+      "Actually, it's not near the monument\u2014that's on the left side for you. The test site is way over on the right edge, roughly in the middle vertically. Just find the spot that's about three-quarters of the way across the map and halfway down, draw a line there from the triangle, then connect that to the monument. Okay?"
+    ],
+    [
+      "Follower",
+      "Wait, the monument is on the right side of my map too, but it's a bit above the middle. I've marked the test site spot on the far right edge, and then I've drawn the line from there over to the monument. Is that right?"
+    ],
+    [
+      "Giver",
+      "Yes, perfect! That's the nuclear test site to the monument done. Now, from the monument, head down and slightly left to the fenced meadow. You'll see it's on the left side now, near the bottom. Draw a line to that meadow. Got it?"
+    ],
+    [
+      "Follower",
+      "Wait, we're going back to the meadow? That's way down at the bottom right for me. Just to be sure, you want me to go from the monument, which is higher up, all the way down to that fenced meadow?"
+    ],
+    [
+      "Giver",
+      "Yeah, yeah, down to that meadow. It's on the left side of the map for me, so look for the one on the left. Once you hit that, head straight down to the old mill on the right side of the map, just above the bottom edge. Draw from the meadow to the mill. Got it?"
+    ],
+    [
+      "Follower",
+      "I'm really confused now. The mill wheel is to the left of the meadow for me, and it's not really near the bottom edge. Are you sure about the layout? Let me double check... okay, I'll just draw the line from the meadow to the mill wheel like you said, but it feels like we're crossing over everything."
+    ],
+    [
+      "Giver",
+      "Okay, forget the meadow connection for a sec. Just draw a line from the monument straight down to the old mill on your map. That's it. Then from the mill, head left and down towards the START cross. Once you hit the START, you're done!"
+    ],
+    [
+      "Follower",
+      "Okay, drawing a line from the monument straight down to the mill wheel... got it. Now from the mill wheel, heading left and down to the START cross. Done! I've hit the START. That's it?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on! We're not done yet! That line just takes you *back* to the start, but we need to go the *whole* way from the actual START at the bottom left all the way up to the FINISH near the top middle. Let me try again. Find the START cross at the very bottom left, then draw a line *up* past the caravan park, then *right* past the old mill on the right side, then *down* and *left* to the fenced meadow on the left side, then *up* to the trig point, then *right* to the nuclear test site, then *left* to the monument, then *right* to the east lake, and finally stop at the FINISH cross. Can you draw that whole path?"
+    ],
+    [
+      "Follower",
+      "Wait, that's a lot to take in. Let me try to follow it... Start cross, up past caravan park, then right past the mill wheel, then down and left to the meadow... okay. Then up to the trig point, right to the test site, left to the monument, right to the east lake... and then to the FINISH. Where's the FINISH cross? I don't see one on my map."
+    ],
+    [
+      "Giver",
+      "Right, the FINISH isn't a separate dot on your map like the START. It's actually on top of that east lake spot I just mentioned. So when you draw the line to the east lake, stop right where the water ends and look for a little cross marking right there on the lake edge. That's the finish line! You're all done!"
+    ],
+    [
+      "Follower",
+      "Okay, I've got it. I just drew the line to the east lake and stopped at the edge. So we're all finished?"
+    ],
+    [
+      "Giver",
+      "Yes! That's the finish line. You've successfully traced the whole route from the START at the bottom left all the way up to the FINISH near the east lake. Great job!"
+    ],
+    [
+      "Follower",
+      "Awesome, glad we finally got it. Thanks!"
+    ],
+    [
+      "Giver",
+      "You're welcome! Take it easy."
+    ],
+    [
+      "Follower",
+      "You too, bye!"
+    ],
+    [
+      "Giver",
+      "Sounds good, bye!"
+    ]
+  ],
+  "n_turns": 31,
+  "ended_by": "mutual_closing"
+}

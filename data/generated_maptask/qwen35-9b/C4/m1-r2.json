@@ -1,0 +1,222 @@
+{
+  "domain": "maptask",
+  "architecture": "C4",
+  "map": "m1",
+  "rep": 2,
+  "models": {
+    "Giver": {
+      "name": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    },
+    "Follower": {
+      "name": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    }
+  },
+  "precision": "nf4",
+  "thinking": "off",
+  "conversation_seed": 754066873,
+  "git_commit": "e51c6c4c7f6891fd6ea3610874c7c1bc4c75d8e2",
+  "max_turns": 126,
+  "decoding": {
+    "max_new_tokens": 512,
+    "temperature": 0.8,
+    "top_p": 0.95
+  },
+  "quality_counters": {
+    "hit_token_cap": 1,
+    "multi_turn_emissions": 0
+  },
+  "turns": [
+    [
+      "Giver",
+      "Okay, I'm on the line. Listen, on my map there's a START marked with a cross way down near the bottom, roughly in the middle horizontally. Can you find that first? Once you do, I'll tell you where to start drawing."
+    ],
+    [
+      "Follower",
+      "Yeah, I see it. Right there. Go ahead."
+    ],
+    [
+      "Giver",
+      "Alright, don't start drawing yet. First, look at what's right next to your START point. Do you see a line coming out of it going left? And way over on the far left edge of your map, about halfway up from the bottom, is there a spot with baboons? You need to draw a line from your START all the way over to those baboons first."
+    ],
+    [
+      "Follower",
+      "Wait, baboons? I don't have any baboons on my map. Let me look... nope, nothing. What else is over there on the left? I've got a banana tree down low and an abandoned truck further up."
+    ],
+    [
+      "Giver",
+      "Whoa, hold on. The abandoned truck you mentioned... that's actually way up near the top of my map, on the left side, almost at the very edge. It's not near your START. Let me get this straight: on your map, do you see the baboons anywhere, or maybe something like... an old temple? Wait, no, I don't see a temple near the bottom either. Just the truck near the top-left? Okay, ignore that for a sec. Look at your START again. What's the big white mountain on your map? Where is it relative to your START? Is it to the left or right?"
+    ],
+    [
+      "Follower",
+      "The white mountain is way up and to the left from the start. Like, far north-west."
+    ],
+    [
+      "Giver",
+      "Right, that's the one. Okay, ignore the truck for now. From your START, draw a line going left, then curve up towards that white mountain. Don't stop at the mountain though\u2014keep going past it to the very top left corner of your map. Once you're there, draw a line all the way across the top to the right side, near the top edge. Then, head straight down from that right-side point until you hit the middle of the map. From there, turn left and snake your way through the middle until you find a spot that looks like a pyramid. If you see a pyramid, great. If not, keep looking for it. Once you find the pyramid, draw a line down and left towards the bottom, avoiding the big stream that cuts across the bottom, until you hit your FINISH mark near the bottom center. Wait, actually, hold on. Let me rephrase. Just draw a loop starting at your START, going left to the top-left corner, then across the top to the right, then down the middle, then left again near the bottom, but make sure you don't cross the stream at the very bottom. Then end where the line stops. Does that make sense? Or should I describe it step-by-step?"
+    ],
+    [
+      "Follower",
+      "Hold on, that's a lot to take in. Let's do it step-by-step or I'm gonna mess it up. So, starting from the cross, I go left and curve up past the white mountain to the top-left corner? Got it. What's next?"
+    ],
+    [
+      "Giver",
+      "Yeah, keep going from that top-left corner, draw a line straight across to the right side of your map (near the top edge). Then, head straight down from that right-side point until you hit the middle of the map. From there, turn left and snake your way through the middle until you find a spot that looks like a pyramid. If you see a pyramid, great. If not, keep looking for it. Once you find the pyramid, draw a line down and left towards the bottom, avoiding the big stream that cuts across the bottom, until you hit your FINISH mark near the bottom center. Wait, actually, hold on. Let me rephrase. Just draw a loop starting at your START, going left to the top-left corner, then across the top to the right, then down the middle, then left again near the bottom, but make sure you don't cross the stream at the very bottom. Then end where the line stops. Does that make sense? Or should I describe it step-by-step?\n\nOkay, simpler version: After you hit the top-left corner, draw a line straight across to the right edge of your map. Then, head straight down from that right-side point until you hit the middle of the map. From there, turn left and snake your way through the middle until you find a spot that looks like a pyramid. If you see a pyramid, great. If not, keep looking for it. Once you find the pyramid, draw a line down and left towards the bottom, avoiding the big stream that cuts across the bottom, until you hit your FINISH mark near the bottom center. Wait, actually, hold on. Let me rephrase. Just draw a loop starting at your START, going left to the top-left corner, then across the top to the right, then down the middle, then left again near the bottom, but make sure you don't cross the stream at the very bottom. Then end where the line stops. Does that make sense? Or should I describe it step-by-step?\n\nOkay, let's do it step-by-step. After you hit the top-left corner, draw a line straight across to the right edge of your map. Then, head straight down from that right-side point until you hit the middle of the map. From there, turn left and snake your way through the middle until you find a spot that looks like a pyramid. If you see a pyramid, great. If not, keep looking for it. Once you find the pyramid, draw"
+    ],
+    [
+      "Follower",
+      "Whoa, you're repeating yourself a bit! Slow down. Okay, I've got the line going across the top to the right edge. Now I'm heading straight down to the middle... okay, I'm in the middle. Now you said turn left and look for a pyramid? Let me see... yeah, I see a pyramid up near the top center. Is that it?"
+    ],
+    [
+      "Giver",
+      "No wait, the pyramid is way up high\u2014like, almost at the very top of your map, near the center. But you don't need to stop there yet. Keep going down past that pyramid. You need to keep going down until you hit a cobbled street on your left side. Once you're on that street, keep going down-left until you reach a remote village. Now, draw a line from that village all the way back down towards the bottom of your map. You'll pass a big abandoned truck on your right side. Keep going down past the truck, then loop around to the left side near the bottom edge. You should hit the FINISH mark (the cross) right there at the bottom. Are you near the bottom now?"
+    ],
+    [
+      "Follower",
+      "Wait, the cross is where I started, remember? You said start at the cross. And the truck is way up on the left for me, not on the right. I'm getting confused. Where is this cobbled street? I don't see one."
+    ],
+    [
+      "Giver",
+      "Whoa, slow down. You're mixing up your START with my FINISH. Listen carefully: the cross you started at is actually my *end* point. On your map, that cross is the finish line, but it's way down at the bottom, near the center.\n\nOkay, let's reset. Ignore what I said about the top pyramid for a second. Look at your START (the cross at the bottom). From there, draw a line going **up** and slightly **left**. You'll hit a spot with an abandoned truck on your right side. Keep going up-left past that truck, then curve right and up towards a footbridge. Once you're at the footbridge, turn left and follow the path towards a white mountain on your right. Keep going up to the top-left corner, then snake your way back down the left side, passing a cobbled street and a remote village on your left. From the village, head right towards a pyramid. Once you hit the pyramid, draw a line down and right to the cobbled street, then continue right towards the old temple. From the temple, head down to the stream, then right to the stream again, then down to the FINISH (the cross) at the bottom.\n\nWait, that's still confusing. Let's try one more time, very simple. Start at your cross. Go up-left to the truck. Then go up-right to the footbridge. Then go left-up to the white mountain. Then go left to the top corner. Then snake down the left side to the village. Then go right to the pyramid. Then go down-right to the street, then right to the temple, then down to the stream, then right to the finish cross. Does that work?"
+    ],
+    [
+      "Follower",
+      "I'm really lost now. My truck is on the left, the footbridge is further down from that, and the temple is over on the right. This path you're describing is jumping all over the place. Let's just do one move at a time. I'm at the cross at the bottom. Where exactly do I go from there?"
+    ],
+    [
+      "Giver",
+      "Okay, calm down. Just ignore everything else for a second. From your cross at the bottom, draw a line going **straight up**. Keep going up until you hit the abandoned truck on your left side. Stop drawing right there, next to the truck. Does that make sense? Just that one segment."
+    ],
+    [
+      "Follower",
+      "Wait, if I go straight up from the cross... I don't hit the truck. The truck is way over to the left. I'd have to go up and then a good bit to the left to get to it. You want me to go up and then left, or just straight up?"
+    ],
+    [
+      "Giver",
+      "Up and a bit to the left. Okay, imagine you're standing at the cross. Step left about a quarter of the way to the left edge, then step up until you're level with the truck. Draw a line connecting those two points. Stop there. Don't go past the truck yet. Just that little line to the truck."
+    ],
+    [
+      "Follower",
+      "Okay, got it. I've drawn a line from the cross up and over to the truck. I'm at the truck now. What's next?"
+    ],
+    [
+      "Giver",
+      "Great. Now from the truck, just draw a line straight **up** and slightly **right** towards the top of the map. Keep going until you hit the footbridge. Stop there. Don't worry about the white mountain yet, just get to the bridge."
+    ],
+    [
+      "Follower",
+      "Hold on, the footbridge is actually *below* the truck on my map. To get to the bridge from the truck, I'd have to go down and slightly to the right, not up. Are you sure it's up?"
+    ],
+    [
+      "Giver",
+      "Whoa, okay, you're right, I got that backwards! Sorry, my bad. From the truck, go **down** and slightly **right** until you hit the footbridge. Stop there. Don't worry about the mountain yet. Just the truck to the bridge."
+    ],
+    [
+      "Follower",
+      "Got it. Down and right from the truck... okay, I'm at the footbridge now. What's next?"
+    ],
+    [
+      "Giver",
+      "Okay, good. Now from the footbridge, just draw a line going **up and right** towards a white mountain. Keep going until you hit the mountain. Stop there."
+    ],
+    [
+      "Follower",
+      "Wait, the white mountain is way up and to the left of the footbridge. To get there, I'd have to go up and left, not right. You sure about that?"
+    ],
+    [
+      "Giver",
+      "Oh, you are totally right again! I keep mixing up left and right in my head. My apologies.\n\nFrom the footbridge, go **up and to the left** until you hit the white mountain. Stop there."
+    ],
+    [
+      "Follower",
+      "Okay, got it. Up and left from the bridge... okay, I'm at the white mountain. What now?"
+    ],
+    [
+      "Giver",
+      "Perfect. Now from the white mountain, just draw a line **straight down** and slightly to the right until you hit that remote village. Stop right there."
+    ],
+    [
+      "Follower",
+      "Okay, let's see... straight down and a bit right... yeah, I've got the remote village right here. I'm at the village. What's next?"
+    ],
+    [
+      "Giver",
+      "From the village, draw a line **straight up** towards the pyramid. Stop as soon as you reach the pyramid."
+    ],
+    [
+      "Follower",
+      "Alright, straight up from the village... okay, I've hit the pyramid. I'm there. Now what?"
+    ],
+    [
+      "Giver",
+      "From the pyramid, draw a line **down and left** until you reach the cobbled street. Stop right there."
+    ],
+    [
+      "Follower",
+      "I'm looking... but I don't see a cobbled street on my map. Do you see one? What else is near there?"
+    ],
+    [
+      "Giver",
+      "Whoops, my bad. Forget the cobbled street\u2014my map has one but yours doesn't. From the pyramid, just draw a line **down and left** until you hit that big **poisoned stream** that cuts across the bottom of your map. Stop right where the line hits the stream."
+    ],
+    [
+      "Follower",
+      "Wait, the poisoned stream isn't at the bottom for me. It's way up near the top right, kind of in the middle. If I go down and left from the pyramid, I'm moving away from it. Are you sure it's down and left?"
+    ],
+    [
+      "Giver",
+      "Whoa, hold on. You're right, I was describing *my* map's layout, but your map is totally different. Let's start fresh from the pyramid.\n\nOn *your* map, look to the **right** of the pyramid. Is there a big stream there? Go down from the pyramid towards the right side, but stop just before you hit that stream. Don't cross it yet. Just stop near the bottom edge of the map, on the left side. Got it? Just get to the bottom-left corner area."
+    ],
+    [
+      "Follower",
+      "I'm confused. You said go right, then stop on the left side? Which one is it? Also, if I go down and right from the pyramid, I'll hit that poisoned stream pretty quickly. Where exactly do you want me to stop?"
+    ],
+    [
+      "Giver",
+      "Okay, ignore the \"right\" part for a second. From the pyramid, just draw a line **straight down** until you hit that big poisoned stream on your map. Stop right there, just before you touch the water. Don't cross it yet."
+    ],
+    [
+      "Follower",
+      "Okay, straight down from the pyramid... got it. I'm right at the edge of the poisoned stream. Now what?"
+    ],
+    [
+      "Giver",
+      "Good, stop right at the edge of the stream. Now, turn your line **to the left** and follow the bank of the stream along the bottom of the map until you hit the wall or edge of the map on the left side. Stop there."
+    ],
+    [
+      "Follower",
+      "Wait, the stream doesn't go across the bottom for me. It's way up high. If I go left from where I am, I'm just moving across the middle of the map. Are you sure the stream is at the bottom?"
+    ],
+    [
+      "Giver",
+      "Yeah, you're right, my bad\u2014I'm describing my map where the stream is at the bottom, but on yours it's high up. Forget the stream for a second.\n\nFrom where you are at the stream edge, just keep going **straight down** until you hit the very bottom edge of your map. Stop there. Don't worry about the stream anymore, just go to the bottom border."
+    ],
+    [
+      "Follower",
+      "Okay, straight down to the bottom edge. I'm there. What's the final move?"
+    ],
+    [
+      "Giver",
+      "Now, look at the very bottom edge of your map. Do you see the cross marking the FINISH point? If you do, draw a line straight from where you are right now (the bottom edge) directly to that cross. If you don't see a cross at the bottom, just draw a tiny dot there to mark it, then draw the final line to it. That's it!"
+    ],
+    [
+      "Follower",
+      "Yeah, I see the cross. I've got the line going straight to it. That's it, we're done!"
+    ],
+    [
+      "Giver",
+      "Great! You made it to the finish. We're done!"
+    ],
+    [
+      "Follower",
+      "Awesome. Thanks for helping me out. Bye!"
+    ],
+    [
+      "Giver",
+      "You got it! Bye!"
+    ]
+  ],
+  "n_turns": 47,
+  "ended_by": "mutual_closing"
+}
