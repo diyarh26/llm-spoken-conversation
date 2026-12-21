@@ -125,4 +125,37 @@ All 200 conversations contain the expected target IDs, condition labels, model i
 
 The [Gemma analysis directory](../results/workshop/gemma4-31b-it/) contains the Phase 1 comparison of 500 generated calls with the relevant human references. It keeps C3-P3 separate from the P0–P2 comparison. The analysis uses the repository's established preprocessing, evaluation, and original statistical checks. The earlier C1/C2 spot-check table above uses pooled turn statistics and should be read with its own denominator.
 
-C4 and the workshop robustness analyses remain pending. Independent cross-review is pending.
+The workshop robustness analyses and independent cross-review remain pending.
+
+## C4
+
+### Switchboard source, attribution, and licensing
+
+The Switchboard-derived prompts and caller metadata in the production JSONs originate from the published Switchboard Dialog Act Corpus (SwDA), as distributed by Christopher Potts. The research team did not originate these fields. This course project used the dataset for academic research to replicate prior work.
+
+All applicable upstream attribution and licensing terms remain in effect for the SwDA-derived material, including the caller demographics embedded in the JSONs. The project's CC BY 4.0 notice for the generated dialogue does not override the upstream dataset's terms or grant additional rights in the source material.
+
+See the [original SwDA source and download](https://compprag.christopherpotts.net/swda.html), the [upstream CC BY-NC-SA 3.0 notice](https://creativecommons.org/licenses/by-nc-sa/3.0/), and the [repository's SwDA attribution and source notes](../docs/SWDA_SOURCE.md) for provenance, citations, and preserved license notices.
+
+### Configuration and technical corrections
+
+Gemma remained Participant A on A40 GPU 0 at `842da3794eaa0b77d5f08bae87a17459d91ff475`; OLMo 3 7B Instruct remained Participant B on A40 GPU 1 at `6e5971d9eba42665f5bd5a0fcf047f299ce1dccc`. Both used NF4 double quantization and native chat templates. The frozen shared commit, production IDs, prompts, seed 20261115, decoding and stopping logic were preserved. OLMo's FP16 overflow was addressed by BF16 compute and BF16 nonquantized tensors. Gemma retained FP16. Controlled loading-order diagnostics found altered OLMo quantization-state checksums with Gemma-first initialization. Reversing initialization caused a new Gemma sampling failure. Independent Python processes with one A40 per model resolved the observed initialization interference while preserving the original shared conversation loop. The corrected 20-conversation pilot passed technical validation. Later dialogue degradation in the isolated validation and unusual outputs in the pilot and production were preserved without intervention.
+
+The validated runtime implementation, exact package freeze, and reproducibility instructions are in [the C4 technical corrections directory](gemma4-31b-it-c4-implementation/README.md). The recorded software versions were Python 3.11, PyTorch 2.12.0+cu126, torchvision 0.27.0+cu126, Transformers 5.12.1, Accelerate 1.14.0, bitsandbytes 0.46.1 and Hugging Face Hub 1.33.0. Both technical corrections are documented in all four condition manifests. No shared generation code was changed.
+
+### Production and validation
+
+All 200 original conversations and four condition manifests were validated. Original JSON bytes match both independent backups. The frozen shared runner and checkpoints were preserved; Gemma used NF4/FP16 and OLMo used NF4/BF16, with one isolated Python process per physical A40. No coherence-directed changes or output cleaning were introduced.
+
+| Condition | Conversations | Generated turns | Mean turns | Token cap hits |
+|---|---:|---:|---:|---:|
+| C4-P0 | 50 | 1441 | 28.82 | 34 |
+| C4-P1 | 50 | 1060 | 21.20 | 1 |
+| C4-P2 | 50 | 1124 | 22.48 | 0 |
+| C4-P3 | 50 | 1127 | 22.54 | 0 |
+
+All 369,150 sampled tokens in completed conversations passed the recorded numerical checks. Initial and final quantization-state inventories matched for completed attempts. The provider-interrupted attempt may lack a final inventory; its available startup and per-call evidence is retained. The full JSON/trace/IPC history and speaker sequence were checked.
+
+Provider billing recorded 57,748.159 seconds of GPU compute (16 hours 2 minutes 28 seconds), $18.5442 in GPU charges and $0.2939 in disk charges, totaling **$18.8380** at the final billing check. The account balance after stopping the recovery allocation was $9.8683; its final charge may post later. The full conversation generation and remote archiving finished at approximately 23:20 UTC on December 20. The off-Pod backup connection was interrupted, preventing the verified-backup shutdown marker from being sent; the provider stopped the Pod at 05:08 UTC on December 21 after credit was exhausted. The additional idle allocation accounts for part of the billed runtime. Once credit was replenished, the completed outputs were recovered without further generation, all 200 individual archives and four condition archives were verified, and the Pod was stopped. Sampled GPU memory maxima were 24,555 MiB on GPU 0 and 9,699 MiB on GPU 1 (sampled rather than allocator-exact peaks).
+
+All unusual dialogue remains preserved. The provider confirmed the production Pod stopped after the final checksum-verified recovery. The original diagnostic and corrected pilot Pods also remain stopped. Independent review and formal workshop evaluation remain pending.

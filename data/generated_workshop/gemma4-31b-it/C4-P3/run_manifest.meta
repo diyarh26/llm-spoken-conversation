@@ -1,0 +1,63 @@
+{
+  "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+  "identity": {
+    "condition": "C4-P3",
+    "models": {
+      "ParticipantA": {
+        "name": "google/gemma-4-31B-it",
+        "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+      },
+      "ParticipantB": {
+        "name": "allenai/Olmo-3-7B-Instruct",
+        "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+      }
+    },
+    "precision": "nf4",
+    "thinking": "off",
+    "sampling_defaults": {
+      "top_k": 0,
+      "min_p": 0.0,
+      "do_sample": true
+    },
+    "seed": 20261115,
+    "decoding": {
+      "max_new_tokens": 512,
+      "min_new_tokens": 2,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "stop_at_sentence": false,
+      "max_turns": 40,
+      "speaker_precision": {
+        "ParticipantA": {
+          "quantization": "nf4",
+          "compute_dtype": "float16",
+          "nonquantized_dtype": "float16"
+        },
+        "ParticipantB": {
+          "quantization": "nf4",
+          "compute_dtype": "bfloat16",
+          "nonquantized_dtype": "bfloat16"
+        }
+      },
+      "model_process_isolation": "one process per physical GPU"
+    },
+    "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+    "packages": {
+      "torch": "2.12.0+cu126",
+      "transformers": "5.12.1",
+      "accelerate": "1.14.0",
+      "bitsandbytes": "0.46.1",
+      "huggingface-hub": "1.33.0"
+    },
+    "devices": {
+      "single": null,
+      "a": "cuda:0",
+      "b": "cuda:1"
+    },
+    "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+  },
+  "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+  "created_utc": "2026-12-20T21:27:36.498970+00:00"
+}

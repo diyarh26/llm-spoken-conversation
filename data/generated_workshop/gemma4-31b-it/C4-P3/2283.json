@@ -1,0 +1,184 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2283,
+  "topic": "Gardening",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER DOES IN THE WAY OF LAWN AND GARDEN WORK.DOES THE OTHER CALL ENJOY DOING IT?  COMPARE THIS TO YOUR OWN SITUATION.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 24,
+    "education": "a college degree",
+    "occupation": "a pharmacist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, I think we were both supposed to talk about gardening? I'm not really a pro or anything, but I figured I'd give it a shot. Do you do much with a lawn or a garden?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I do a little of both. My mom used to have a huge vegetable garden and she'd spend half the summer on her knees. I just tend a small plot in the backyard\u2014mainly weeds and making sure the tomatoes don\u2019t get eaten by squirrels."
+    ],
+    [
+      "ParticipantA",
+      "Haha, the squirrels are the worst. Seriously. I've got a tiny patch of herbs out back, but honestly? I'm not even sure if I enjoy it. It just feels like more work after a long day at the store. Do you actually like doing it, or is it just kind of a chore?"
+    ],
+    [
+      "ParticipantB",
+      "It started as a chore, but now it\u2019s kind of relaxing. Mowing the lawn is a drag, but watching plants grow, even if they\u2019re just a few basil or mint, is nice. You get to touch the earth and smell things, y\u2019know? Plus, I sort of pride myself on making the dandelions in my neighbor\u2019s yard disappear. Not my own, of course."
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) That's kind of mean! But I get it. I don't know, I've always been a bit skeptical about the whole \"healing power of nature\" thing. Like, I tried this organic composting thing a few years back\u2014really got into it\u2014and it just turned into a giant mess that attracted every fly in the neighborhood. It was a disaster. Now I just stick to the pots."
+    ],
+    [
+      "ParticipantB",
+      "Oh, I respect that. My cousin tried organic mulching once and ended up with mushrooms popping up in the grass every summer. I think part of it is the mess, but honestly, seeing something sprout makes me happy in a weird way. Pots are easier, but I miss the big garden. Want to swap advice sometime? Maybe we could both get a little better at it."
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) I don't know if there's much advice I can give! I'm mostly just trying to keep my mint from taking over the whole porch. But sure, why not? It's a nice idea."
+    ],
+    [
+      "ParticipantB",
+      "Honestly, I just like to keep things tidy, but every now and then I let things get a bit wild for a week. I think as long as there\u2019s a little color around, it feels good. What about you\u2014do you just pick and plant stuff you actually use, or do you go for the weird decorative stuff?"
+    ],
+    [
+      "ParticipantA",
+      "Mostly stuff I can actually use. I'm a grocery store manager, so I'm around food all day, but there's something different about picking your own basil for a pizza. I can't really do the decorative stuff... I don't have the patience for things that just look pretty but don't actually *do* anything, you know?"
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. I get that. My lawn? I just try to keep it mostly brown, not green, you know? If you ever want help with the herbs, maybe I\u2019ll come over and help before they take over your patio."
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) Deal. I might actually need that if the mint keeps acting like a weed. Anyway, it was nice chatting with you for a bit!"
+    ],
+    [
+      "ParticipantB",
+      "Nice chatting with you too. Same here. Good talking about something actual instead of just talking."
+    ]
+  ],
+  "n_turns": 14,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 523650311,
+  "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+  "run": {
+    "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T21:27:36.498970+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2485,
+  "topic": "Family Reunions",
+  "sb_prompt": "DISCUSS PLANNING A FAMILY REUNION.  DRAW ON YOUR EXPERIENCES AND THOSE OF THE OTHER CALLER FOR MAKING THE NEXT GET-TOGETHER SUCCESSFUL AND MEMORABLE.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 45,
+    "education": "a high-school education",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, I guess we're both supposed to talk about family reunions? I'll be honest, just the thought of planning one makes my head spin a little. Do you do them often?"
+    ],
+    [
+      "ParticipantB",
+      "Not really, but my folks used to try to plan every year and it always turned into a bigger mess. I just kind of did what worked for me."
+    ],
+    [
+      "ParticipantA",
+      "Oh, I hear that. I think when people try to make it this \"big production\" every single year, it just puts too much pressure on everything. Like, you're trying to please everyone and then someone gets mad about the food or where it's at and the whole thing just goes south. Was it the planning part that was a mess, or the actual party?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, it was mostly the planning. Trying to coordinate dates, finding a place that could fit everyone, and arguing about who should bring dessert ended up taking more time than actually organizing the whole thing."
+    ],
+    [
+      "ParticipantA",
+      "Right? Exactly! It's like a full-time job. I had this one time\u2014God, it was years ago\u2014where my aunt tried to organize this massive getaway at a lake house for like twenty of us. She spent months on a spreadsheet, just... obsessing over it. And then, get this, half the people didn't even check their emails and showed up on the wrong weekend! I almost felt bad for her, but I was just thinking, \"This is why we can't have nice things.\" Did you guys ever try to do it simpler, or did they always go for the big scale?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, my mom just kind of picked a random weekend and hoped for the best. She never sent invites the way they do these days, more like a few texts and a call. If people couldn't make it, we\u2019d just do it with whoever showed up. No need for spreadsheets or stress about the guest list."
+    ],
+    [
+      "ParticipantA",
+      "See, that's the way to do it! Just keep it loose. I think we overcomplicate things now. Like, with the phones and everything, people think they have to have a perfect itinerary. But really, the best parts are usually the things you didn't plan, right? Like just sitting around the porch talking. Did you find that the smaller, unplanned ones actually felt more... I don't know, relaxed?"
+    ],
+    [
+      "ParticipantB",
+      "For me, the ones that were more spontaneous were always the best. You didn\u2019t have to deal with the drama, and everyone just seemed to be in the moment instead of stressed about the logistics."
+    ],
+    [
+      "ParticipantA",
+      "Mhm. That's the truth. Once you take the \"event\" part out of it, it's actually about the family again. I think that's where I went wrong with that lake house disaster\u2014we were so focused on the \"experience\" that we forgot to just... hang out. Do you think if you tried to do one now, you'd keep it that way? Just a \"come if you can\" kind of thing?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, yeah. I\u2019d go that way. Too many people, too much expectation. Simple is better."
+    ],
+    [
+      "ParticipantA",
+      "Amen to that. I think if I ever try to organize one again, I'm just picking a park or something with a grill and telling everyone to bring their own drinks. No spreadsheets, no \"itineraries,\" nothing. Just... show up. Do you think your family would be on board with that, or are they still in that \"big production\" mindset?"
+    ],
+    [
+      "ParticipantB",
+      "I think mine would love it. My cousins are always saying you can't control who comes anyway, so why overthink it? We'd actually have a better time if it was low-key."
+    ],
+    [
+      "ParticipantA",
+      "That's the spirit. Your cousins have it figured out. It's funny how we spend all this time worrying about the \"perfect\" day, and the people actually attending are usually just thinking, \"I hope there's good food and I don't have to dress up.\" I mean, who actually wants to be the one in charge of the guest list? It's just a recipe for a headache."
+    ],
+    [
+      "ParticipantB",
+      "Agreed. I\u2019d rather someone else handling all that. Just show up, eat, and catch up."
+    ],
+    [
+      "ParticipantA",
+      "Exactly! Just show up and let someone else deal with the fallout if the potato salad goes bad. That's the dream. I think that's the secret to a successful reunion\u2014just lowering the bar until everyone's happy."
+    ],
+    [
+      "ParticipantB",
+      "I like that. It's less pressure for everyone."
+    ],
+    [
+      "ParticipantA",
+      "Totally. It just makes the whole thing feel more natural. I guess that's the big takeaway here, huh? Just keep it simple and don't let the planning kill the vibe."
+    ],
+    [
+      "ParticipantB",
+      "Right. Simpler is better. No one wins with overthinking it."
+    ],
+    [
+      "ParticipantA",
+      "Couldn't have said it better myself. Well, I think we've pretty much solved the mystery of the family reunion! It's been really nice chatting with you."
+    ],
+    [
+      "ParticipantB",
+      "Me too! Glad we got it sorted. Good talking with you."
+    ]
+  ],
+  "n_turns": 22,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2880767862,
+  "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+  "run": {
+    "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T21:27:36.498970+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

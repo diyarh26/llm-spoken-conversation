@@ -1,0 +1,188 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2794,
+  "topic": "Federal Budget",
+  "sb_prompt": "WHAT SHORT AND LONG-TERM STEPS DO YOU AND THE OTHER CALLER THINK SHOULD BE TAKEN TO IMPROVE THE US BUDGET?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 37,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about the federal budget? Kind of a weird way to start a conversation with a stranger, right?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it is weird. My uncle always said government money could buy you a bagel but not a real coffee. I\u2019ve been doing some basic carpentry work lately, which kind of makes the whole federal budget thing seem huge and overcomplicated. You ever think about it much?"
+    ],
+    [
+      "ParticipantA",
+      "Not really, honestly. I mean, I work at a library, so I see how the funding cuts hit us on the ground, but the actual... the big numbers? It all feels a bit like make-believe to me. Like they're just moving digits around on a screen and hoping for the best. Do you feel like it actually affects your work, or is it just noise?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, it\u2019s a little of both. In the short term, if there\u2019s funding for materials, I can get stuff to do a project faster, but long term, if the budget is tight, it means I might have to make do with less or ask the company to cut other corners. But I don\u2019t really know how it all ties together in Washington. Never had the time to follow it closely. Do you think people notice when their taxes go up? I remember last year, my paychecks just went down with no real explanation."
+    ],
+    [
+      "ParticipantA",
+      "Oh, for sure. People definitely notice. I actually had a thing happen a few years back where I thought I was getting a specific tax credit for some continuing education\u2014since I only did some college\u2014and it just... didn't happen. I spent weeks trying to track it down, calling offices, and it felt like I was just getting bounced around a giant machine that didn't actually know where the money was. That's kind of why I'm skeptical about the \"plan\" part of the budget. It feels like they don't even know where it's all going. Do you think they actually have a handle on it, or are they just winging it?"
+    ],
+    [
+      "ParticipantB",
+      "I don\u2019t know if anyone really does know. I\u2019ve heard politicians talk like they have all the answers, but when things hit my life, like with the library, it\u2019s a black box. There\u2019s talk of spending for roads or schools, but it never feels targeted, just spread out. My dad used to say, \u201cYou can\u2019t build a good table with sand and wishful thinking.\u201d Guess that applies to budgets too, huh?"
+    ],
+    [
+      "ParticipantA",
+      "Exactly. Spot on. It's like they're trying to build a house but they can't even agree on where the foundation goes. I mean, if we're talking short-term fixes, maybe they should just... I don't know, simplify the whole thing? Stop the \"spreading it out\" and actually put it where it's needed. But then you have people fighting over whose project is more important. Do you think there's actually a way to fix it, or is it just always gonna be this mess?"
+    ],
+    [
+      "ParticipantB",
+      "I dunno, maybe if more folks actually cared\u2014like, not just when it hits them on the wallet\u2014there\u2019d be better decisions. On the job site, I see when things get delayed because there wasn 't the right materials or oversight. It\u2019d be easier if someone could just say, \"Okay, we need this, let's fix it.\" But, yeah, I guess it\u2019s complicated. Guess it\u2019s easier to yell at the guy who cuts your lumber than to figure out how much it all means for the country."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the truth. It's always easier to blame the person right in front of you than the people in D.C. who are actually signing the checks. I feel like that's the long-term problem, honestly\u2014nobody feels responsible for the actual outcome, just the process. Anyway, I don't want to keep you if you've got things to do. You think we've covered enough for whatever this project was?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think we hit the main points. Maybe the next time the budget comes up, I\u2019ll give you a call and see if you think we\u2019re any closer to making sense of it. Gotta run, back to sawdust for me. Good luck with your library."
+    ],
+    [
+      "ParticipantA",
+      "Haha, thanks. Good luck with the carpentry. Take it easy!"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, same here. Gotta hustle. Bye for now."
+    ],
+    [
+      "ParticipantA",
+      "Bye!"
+    ]
+  ],
+  "n_turns": 15,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 4224178226,
+  "run_id": "c462f28a758861a31b9832268574b8e61868db125e5a3d1068106a3f45c4096f",
+  "run": {
+    "run_id": "c462f28a758861a31b9832268574b8e61868db125e5a3d1068106a3f45c4096f",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T15:54:32.912644+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

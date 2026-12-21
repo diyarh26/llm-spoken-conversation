@@ -1,0 +1,200 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 3439,
+  "topic": "Credit Card Use",
+  "sb_prompt": "PLEASE DISCUSS CREDIT CARDS.  FIND OUT HOW THE OTHER CALLER MAKES USE OF CREDIT CARDS.  HOW DO THEY COMPARE TO YOUR OWN?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "some college",
+    "occupation": "an insurance adjuster",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 1,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about credit cards. You use 'em much?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly? I just use mine for the essentials and sometimes for those little splurges. Kind of rely on the limit, but I try not to max it out."
+    ],
+    [
+      "ParticipantA",
+      "See, that's where you get me. I can't do the... the relying on the limit thing. I just don't trust it. I use mine for the big stuff, like the car or home repairs, but if I can't pay it off pretty quick, I don't want to see it on the statement. You ever feel like you're just... I don't know, borrowing from yourself?"
+    ],
+    [
+      "ParticipantB",
+      "Haha, yeah, that\u2019s kind of how I think about it. When I use a credit card it's like I\u2019m lending money to myself for a while, but I always feel guilty if I drag it out."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. The guilt. I mean, I'm okay with using them for the convenience, you know, for the points and all that... but the interest? That's where I draw the line. I just can't stand the idea of paying a bank extra money just because I wanted something a month sooner. You usually pay yours off in full?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I pay most things off right after I buy them. I like keeping the numbers clean."
+    ],
+    [
+      "ParticipantA",
+      "Right. Smart. Me too. I just... I don't know, I've always felt like if you start letting those balances sit, you're just giving them a handle to pull you in. I've seen a lot of that in my line of work\u2014people getting buried in things they can't see. You ever have a card that you just... don't touch for months?"
+    ],
+    [
+      "ParticipantB",
+      "No, not really. But I know a few folks who do that and then freak out when it pops up."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's the worst. Just a total surprise. I've got one in my dresser\u2014just for emergencies, really\u2014that I haven't swiped in probably three years. I guess I just like knowing exactly where I stand. You think you're more of a \"use it for everything\" person, or do you still carry cash sometimes?"
+    ],
+    [
+      "ParticipantB",
+      "I carry a little cash on weekends, just in case. Don't go overboard though."
+    ],
+    [
+      "ParticipantA",
+      "Same here. I mean, some places still don't take cards if it's under a certain amount, and it's just... I don't know, it feels more real when you're handing over a twenty, you know? You can actually see it leaving your hand."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, there\u2019s something about that. Less abstract. But I guess I\u2019m more comfortable with plastic if it saves me."
+    ],
+    [
+      "ParticipantA",
+      "Right. I get that. It's just a tool, really. As long as you're the one holding the handle and not the other way around."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Feels better when you\u2019re in control, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Exactly. That's the only way to do it. Well, I think we've pretty much covered it. It was nice chatting with you."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, same here. Glad we actually did."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2715842613,
+  "run_id": "b92282481b02bf906c9b8ccd250932e13e410ed327518779df4b5aaacf2b656f",
+  "run": {
+    "run_id": "b92282481b02bf906c9b8ccd250932e13e410ed327518779df4b5aaacf2b656f",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T18:03:16.532002+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

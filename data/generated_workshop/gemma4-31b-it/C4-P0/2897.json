@@ -1,0 +1,160 @@
+{
+  "condition": "C4-P0",
+  "architecture": "C4",
+  "prompt_level": "P0",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2897,
+  "topic": "Job Benefits",
+  "sb_prompt": "WHAT DO YOU CONSIDER THE MOST IMPORTANT BENEFITS BESIDES SALARY IN A JOB WITH A LARGE ORGANIZATION?  HOW SATISFIED ARE YOU WITH THE CURRENT BENEFITS OF YOUR JOB?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 50,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, I think I remember you mentioning something about job benefits? I'm curious to hear your take on what actually matters when you're working for one of those giant companies."
+    ],
+    [
+      "ParticipantB",
+      "That's fair\u2014I've thought about it a lot. Honestly, beyond the paycheck, I think things like health care support, mental health resources, and professional development opportunities are really important to me. It\u2019s easy to focus on the salary, but when you\u2019re deep in the grind day in and day out, having a workplace that values your overall well-being makes a huge difference."
+    ],
+    [
+      "ParticipantA",
+      "I hear you on that. Especially the mental health stuff\u2014it feels like every company talks about it now, but not many actually make it easy to use. For me, it's the flexibility. Like, if I can work from home a few days a week or shift my hours around so I'm not spending half my life in traffic, that's worth a lot more to me than a small bump in pay. Do you feel like your current place actually walks the walk with those benefits, or is it more of a \"on paper\" thing?"
+    ],
+    [
+      "ParticipantB",
+      "It's a mix, to be honest. Our health insurance is solid and we have access to counseling if needed, but flexibility is definitely not something we've gotten much of\u2014most days still feel pretty rigid. I appreciate the formal benefits we have, but I do wish there was more personal consideration about what actually helps people balance life outside of work."
+    ],
+    [
+      "ParticipantA",
+      "That's the thing with the big corporations, right? They've got these massive HR handbooks with a thousand pages of benefits, but they forget that the people actually doing the work are human beings with lives. It's like they're checking a box by offering the insurance, but they're still stuck in that 1990s mindset of \"if I can't see you in your chair, you aren't working.\" Do you think it's just your specific manager being rigid, or is it the whole culture of the company?"
+    ],
+    [
+      "ParticipantB",
+      "I think it\u2019s a combination. There are moments when it feels more like the system is just following a template, but other times, individual managers can make a real difference. Still, I wish the bigger picture reflected that staff actually value work-life harmony. I get that the numbers are in favor of squeezing more out of us, but it\u2019s exhausting when you feel like you\u2019re just a cog in a machine that doesn\u2019t care about the people operating it."
+    ]
+  ],
+  "n_turns": 8,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2725439880,
+  "run_id": "230863b0120208107dc39225d6cfdc7db348424c9f3e946a16e0600e50944665",
+  "run": {
+    "run_id": "230863b0120208107dc39225d6cfdc7db348424c9f3e946a16e0600e50944665",
+    "identity": {
+      "condition": "C4-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T11:47:03.789552+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

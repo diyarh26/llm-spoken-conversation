@@ -1,0 +1,200 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 4363,
+  "topic": "Football",
+  "sb_prompt": "PLEASE DISCUSS PROFESSIONAL FOOTBALL.  FIND OUT THE OTHER CALLER'S FAVORITE PRO FOOTBALL TEAM AND WHERE IT'S HEADED THIS YEAR.       DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 27,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're the ones who have to talk about football?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, honestly, it\u2019s kind of surprising I even get to. I\u2019ve watched some games with my brother, and we always argue about which teams are overhyped. You? Any crazy stories or just the usual, huh?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, nothing crazy. I'm not really a die-hard fan. I mean, I'll watch a game here and there, but I'm not the type to spend my whole Sunday screaming at a TV, you know? Just the usual. What about you? You got a favorite team, or do you just like arguing with your brother?"
+    ],
+    [
+      "ParticipantB",
+      "I have one, but I don\u2019t act like a fan in real life\u2014more of a \"passing interest.\" I like the underdog stories. My brother is all about stats and big-name quarterbacks. I think Dallas Cowboys or something, but I don\u2019t know much\u2014was never into the details. Any team you'd say I should check out this season?"
+    ],
+    [
+      "ParticipantA",
+      "The Cowboys, huh? Man, they're always the ones everyone talks about, but they're kind of the opposite of an underdog. If you like those \"against all odds\" vibes... I don't know, maybe some of the smaller market teams? I've always had a soft spot for the Lions, even though it's usually a disaster. Why the passing interest, though? Like, what keeps you from getting really into it?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, it\u2019s just that it\u2019s fun to hear about, you know? Plus, I\u2019ll join in the chaos if people are hyped for the big wins or losses. But I gotta admit, I\u2019m curious which one you\u2019d actually hope for. Got any teams you think are sneaking up on people this year? Maybe I should check out whatever the Lions pull off. I\u2019ll be rooting from the sidelines, I guess."
+    ],
+    [
+      "ParticipantA",
+      "I mean, the Lions are actually looking decent lately, which is weird because I'm used to them just... failing. But honestly, I've always had a weird relationship with the whole sport. Like, I love the energy of a crowd and the strategy of it, but some of the other stuff\u2014the business side, the way it's marketed\u2014I don't know. It just feels off to me sometimes. But yeah, if you want a \"sneaking up\" team, maybe keep an eye on whoever's in the AFC North. It's usually a total grind. You think you'll actually watch a game this year, or just keep listening to your brother rant?"
+    ],
+    [
+      "ParticipantB",
+      "I might just listen, I\u2019m probably more likely to check the standings on my phone than sit down for a whole game. But maybe if the Lions make a run, I\u2019ll pretend I care. My brother says the Bengals are really dangerous, but I\u2019m not sure. You know, I\u2019m kind of rooting for any underdog I can find. Maybe we should compare notes when we see how the teams do."
+    ],
+    [
+      "ParticipantA",
+      "Haha, fair enough. Checking the standings is definitely the low-effort way to go. And yeah, your brother's probably right about the Bengals\u2014they've got that spark. Comparing notes sounds good, though I'm probably just as clueless as you are about the actual rosters. I'm more of a \"vibe\" watcher."
+    ],
+    [
+      "ParticipantB",
+      "Same, really. It\u2019s the energy, not the plays. Maybe if we both end up writing them a few wins, we can pretend we know something. Guess that\u2019s how you get into it\u2014following the mood instead of the stats."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. It's way less stressful that way. Like, if they lose, whatever, the vibe was still cool. Beats stressing over a spreadsheet of stats."
+    ],
+    [
+      "ParticipantB",
+      "Well said. I\u2019d rather cheer for the atmosphere than the injury reports. Let\u2019s just hope the games have some fun moments this season."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, for sure. That's the best part anyway. Well, I think that's about it for the prompt, huh? It was actually pretty chill talking to you."
+    ],
+    [
+      "ParticipantB",
+      "Glad to hear it! Football\u2019s better with a casual to bounce ideas off of. Maybe next time we can just talk about car stuff instead."
+    ],
+    [
+      "ParticipantA",
+      "Haha, I'm down for that. I'll hold you to it. Take care!"
+    ],
+    [
+      "ParticipantB",
+      "You too! See you if we end up talking football again."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2919624212,
+  "run_id": "c462f28a758861a31b9832268574b8e61868db125e5a3d1068106a3f45c4096f",
+  "run": {
+    "run_id": "c462f28a758861a31b9832268574b8e61868db125e5a3d1068106a3f45c4096f",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T15:54:32.912644+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
