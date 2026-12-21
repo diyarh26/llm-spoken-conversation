@@ -1,0 +1,203 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2283,
+  "topic": "Gardening",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER DOES IN THE WAY OF LAWN AND GARDEN WORK.DOES THE OTHER CALL ENJOY DOING IT?  COMPARE THIS TO YOUR OWN SITUATION.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 24,
+    "education": "a college degree",
+    "occupation": "a pharmacist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, I think we were both told to talk about gardening? Kind of a random way to meet a stranger, right?"
+    ],
+    [
+      "ParticipantB",
+      "Right? Totally random. I mean, I'm down for it, but yeah, it's a weird way to start a conversation."
+    ],
+    [
+      "ParticipantA",
+      "Haha, for sure. So, uh... do you actually do much gardening? Or are you more of a \"buy a few pots and hope for the best\" kind of person?"
+    ],
+    [
+      "ParticipantB",
+      "(Laughs) Honestly? Definitely more of the \"hope for the best\" type. I have a couple of things on my porch, but I'm not exactly a pro. What about you? You into the whole big yard thing or just keeping it simple?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, definitely keeping it simple. I don't have a huge yard, and honestly... I'm not a huge fan of the whole process. I mean, I try, but I've always been a bit skeptical that most of the stuff you read in those gardening blogs actually works in real life."
+    ],
+    [
+      "ParticipantB",
+      "No way, I totally get that. Like, some of those \"hacks\" you see online seem like total nonsense. I've always felt like people overcomplicate it to sell more products, you know?"
+    ],
+    [
+      "ParticipantA",
+      "Right? Exactly. Like, I actually tried one of those \"miracle\" soil additives a few years back\u2014spent way too much money on it\u2014and my plants literally died faster than the ones I did nothing to. It was just... frustrating."
+    ],
+    [
+      "ParticipantB",
+      "Man, that's the worst. It's like you're paying to kill your own plants. I had something similar happen with a family member\u2014they went all in on some \"organic\" regime they read about, spent a fortune, and it was just a disaster. Total waste of time."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. It's just... I don't know, it feels like a bit of a scam sometimes. Like, just give the plant some water and leave it alone, right? Do you actually enjoy the work part of it, or is it more of a chore for you?"
+    ],
+    [
+      "ParticipantB",
+      "For me, it's definitely more of a chore. I don't mind it in small doses, but the idea of spending an entire weekend weeding or pruning? Nah. I'm just not built for that. How about you? Do you hate the whole thing, or just the \"miracle\" side of it?"
+    ],
+    [
+      "ParticipantA",
+      "I wouldn't say I hate it, but yeah, the labor part is a slog. Especially since I'm on my feet all day managing a grocery store, the last thing I want to do when I get home is... I don't know, fight with a weed whacker? It just feels like more work."
+    ],
+    [
+      "ParticipantB",
+      "I feel that. I'm a pharmacist, so I'm basically standing or walking for my entire shift, too. By the time I clock out, my legs are shot. The last thing I want to do is go home and start another shift in the dirt."
+    ],
+    [
+      "ParticipantA",
+      "Oh man, I bet. We're basically in the same boat then. Just... total exhaustion. I think that's why I'm so over the \"hobby\" part of it. Like, if it's not effortless, I'm not interested."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, if I wanted another job, I'd just apply for one. I'm with you\u2014if it takes a manual or a chemistry degree to keep a shrub alive, I'm just not feeling it."
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) Right? Like, just grow or don't grow. It's not that deep. Honestly, I think I'm just gonna stick to a few low-maintenance things and call it a day."
+    ],
+    [
+      "ParticipantB",
+      "That's the way to do it. Honestly, just keep it easy. Low-stress is the only way to go."
+    ],
+    [
+      "ParticipantA",
+      "Totally. Honestly, I think we've pretty much solved the mystery of gardening. Keep it simple and don't believe the hype."
+    ],
+    [
+      "ParticipantB",
+      "(Laughs) Pretty much. I think we've cracked the code."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, for sure. Well, it was actually pretty cool chatting with you! I'm glad I didn't get stuck with someone who wanted to talk about soil pH for an hour."
+    ],
+    [
+      "ParticipantB",
+      "(Laughs) Oh man, me too. That would've been a nightmare. It was great talking to you!"
+    ],
+    [
+      "ParticipantA",
+      "You too! Take it easy."
+    ]
+  ],
+  "n_turns": 23,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3494285393,
+  "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+  "run": {
+    "run_id": "ff5801584ae63cd19cb40e3d79aa47b1b0851c93f901c7a615a5c2647907199f",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T18:30:50.465429+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

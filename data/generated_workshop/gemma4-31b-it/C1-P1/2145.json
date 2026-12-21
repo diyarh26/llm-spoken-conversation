@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 688445558,
+  "conversation_no": 2145,
+  "topic": "Women's Roles",
+  "sb_prompt": "DISCUSS THE CHANGES IN THE ROLES OF WOMEN IN AMERICAN SOCIETY OVER THE PAST GENERATION OR TWO.  WHICH CHANGES HAVE BEEN THE MOST SIGNIFICANT? DO YOU HAVE AN OPINION ON WHAT FURTHER CHANGES WILL TAKE PLACE OVER THE NEXT GENERATION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 45,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we were both signed up for that conversation study?\nParticipantB: Yeah, I'm Mike. Nice to meet you.\nParticipantA: You too. So, uh, I guess we're supposed to talk about women's roles? Like, how things have changed over the last couple decades?\nParticipantB: Right. Yeah.\nParticipantA: It's a big topic. I mean, just looking at my own life, and then looking at my mom... it's like two different worlds. My mom basically just stayed home and handled everything, and I never really questioned it until I got into school.\nParticipantB: True. Things are definitely different now.\nParticipantA: Do you think it's for the better? I personally think the biggest shift was just the expectation that women *should* have a career, not just a \"job\" until they get married.\nParticipantB: I don't know. I mean, sure. But I feel like it just added more pressure.\nParticipantA: Pressure?\nParticipantB: Yeah. Like, now you've gotta do both. The house and the job. It doesn't seem like the load actually got lighter, just shifted.\nParticipantA: Well, that's fair, but I think it's better to have the choice. My older sister\u2014she's a lawyer\u2014she went through a really nasty divorce a few years back. If she hadn't spent those years building her own career, she would have been completely stranded. Totally dependent on him. It was scary to watch.\nParticipantB: I get that. I really do.\nParticipantA: Do you think you've seen it change in your line of work?\nParticipantB: Hmm. I mean, I see more women bringing their cars in alone now, I guess. Not always bringing the husband to translate what's wrong with the engine.\nParticipantA: (Laughs) Right.\nParticipantB: But I don't know. I've always felt like some things just... work better the way they used to. I can't really put my finger on it, but I just think the old way had a certain balance.\nParticipantA: See, I disagree with that. I think that \"balance\" was just based on women not having a say in things. I think we're moving toward a place where it's actually equal, where the guy might be the one staying home. Do you think we'll see more of that in the next generation?\nParticipantB: Probably. I mean, I see it happening. But I'm skeptical it'll actually be \"equal.\" I think people just naturally fall into certain roles.\nParticipantA: You think it's biological?\nParticipantB: Maybe. Or just how things are. I don't know. I just have a feeling about it.\nParticipantA: I used to think that too, until I saw my sister's kids. Her daughter is six and she's already talking about being an astronaut or a CEO. It's like, the ceiling is just gone for them.\nParticipantB: Yeah, well, kids say a lot of things.\nParticipantA: (Pause) You sound like you've really made up your mind on this.\nParticipantB: I guess I have. It's just how I see it.\nParticipantA: Fair enough. I suppose that's why they paired us up.\nParticipantB: (Chuckles) Probably.\nParticipantA: Well, I should probably get going, I've got to head into the bank in a bit.\nParticipantB: Sounds good. It was nice talking to you, Sarah.\nParticipantA: You too, Mike. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 820,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

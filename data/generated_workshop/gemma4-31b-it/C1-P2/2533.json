@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 79223529,
+  "conversation_no": 2533,
+  "topic": "Baseball",
+  "sb_prompt": "FIND OUT THE OTHER CALLER'S FAVORITE PRO BASEBALL TEAM AND WHERE IT'S HEADED THIS YEAR.  DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, uh, I'm calling for that project... the one where we talk to a stranger about baseball?\nParticipantB: Oh! Right. Yeah, I was waiting for the call.\nParticipantA: Cool. So, uh, I guess we just dive in?\nParticipantB: Sure.\nParticipantA: Do you have a favorite team?\nParticipantB: I do. The Cardinals. St. Louis.\nParticipantA: Oh, nice. You from Missouri?\nParticipantB: No, just grew up with it. My dad was obsessed.\nParticipantA: I get that.\nParticipantB: How about you?\nParticipantA: I'm a Cubs fan.\nParticipantB: (Laughs) Oh, man. The rivalry.\nParticipantA: Right? It's a bit stressful.\nParticipantB: So, where do you think they're headed this year? Your team?\nParticipantA: Honestly... I don't know. I feel like they've got the talent, but they just can't stay consistent. I mean, I hope they make a run, but I'm kind of on the fence.\nParticipantB: Yeah, baseball is weird like that. One week they're untouchable, the next they can't hit a beach ball.\nParticipantA: Exactly. What about the Cardinals? You think they've got a shot?\nParticipantB: I mean, people are saying they're rebuilding, but I'm a bit skeptical. I feel like they keep saying the same thing every year and then the results are just... meh.\nParticipantA: You don't think they'll turn it around?\nParticipantB: I don't know. I want to believe it, but I've seen this movie before. My brother-in-law is a huge stat guy, and he's been trying to convince me the numbers look good, but I just don't feel it.\nParticipantA: I get that. Like, the \"on paper\" stuff doesn't always happen on the field.\nParticipantB: Exactly.\nParticipantA: My cousin is the same way. He\u2019s a total baseball nerd. He spent the whole off-season telling me the Cubs were locked in for a deep run because of some trade they made, and I was just like... I'll believe it when I see it.\nParticipantB: (Laughs) That's the only way to do it.\nParticipantA: Yeah. It's just... I love the game, but I hate the hype.\nParticipantB: I'm with you. The hype is the worst part.\nParticipantA: Totally.\nParticipantB: Well, I guess we did it. Found the teams, made the predictions.\nParticipantA: I guess so.\nParticipantB: It was nice talking to you.\nParticipantA: You too! Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 637,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

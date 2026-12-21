@@ -1,0 +1,216 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2283,
+  "topic": "Gardening",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER DOES IN THE WAY OF LAWN AND GARDEN WORK.DOES THE OTHER CALL ENJOY DOING IT?  COMPARE THIS TO YOUR OWN SITUATION.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 31,
+    "education": "some college",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 24,
+    "education": "a college degree",
+    "occupation": "a pharmacist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about gardening? I'm not really an expert or anything, but I figured I'd give it a shot. Do you do much with a lawn or a garden yourself?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I sort of do both, but it's not like a real hobby or nothing. I just try to keep things neat, you know?"
+    ],
+    [
+      "ParticipantA",
+      "I get that. Same here. I mean, I've got a little patch of grass and some flower beds, but it's more like... chores, you know? Just trying to keep it from looking like a jungle. Do you actually enjoy doing it, or is it just one of those things you have to do?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, I used to enjoy it a bit more. But these days it's mostly just necessary. Especially when it's hot out. It's a relief when everything stays green without me having to worry about it."
+    ],
+    [
+      "ParticipantA",
+      "Right? Exactly. Like, when it rains for a few days and you don't have to drag the hose around... that's the best part. I don't know, I've always been a little skeptical about all those \"miracle\" fertilizers and stuff people swear by. I tried some of that high-end organic mix a few years back\u2014spent a ton of money on it\u2014and my plants just died anyway. Total waste."
+    ],
+    [
+      "ParticipantB",
+      "That's pretty typical. My mom was into those fancy stuff, but my tomatoes just kept getting blight. I stick with basic stuff. It gets the job done."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, the basic stuff is usually the way to go. Honestly, after that whole organic disaster, I just kind of gave up on the fancy side of things. It feels like a scam sometimes, you know? Just marketing. Do you grow a lot of vegetables, or mostly just the tomatoes?"
+    ],
+    [
+      "ParticipantB",
+      "Depends, I guess. Last year I had a big attempt at growing stuff for the whole family. ended up with zucchini everywhere, so I cut back. I'm not really into it as a hobby, just a small patch for the kids to play in."
+    ],
+    [
+      "ParticipantA",
+      "Oh man, zucchini. I've heard that happens\u2014like once they start, they just take over everything. I don't have kids, but I get the \"not a hobby\" thing. Between managing a grocery store and everything else, the last thing I want to do when I get home is work another job in the dirt. Do you have to spend a lot of time on the lawn, or is it pretty low-maintenance?"
+    ],
+    [
+      "ParticipantB",
+      "Lawn's mostly just cutting the grass in the fall, if I even remember. Most of the rest is weeding or moving shrubs. I try to do the big stuff when it's cooler. Not much time for anything fancy."
+    ],
+    [
+      "ParticipantA",
+      "That makes sense. I'm the same way. I usually just wait until it cools down or I'm just not doing it at all. I mean, as long as the neighbors aren't complaining, it's fine, right?"
+    ],
+    [
+      "ParticipantB",
+      "Heh, yeah, neighbors keep you honest. I've had people complain about my lawn, but that's more the pain than the pleasure. It's easier to let it grow wild, honestly."
+    ],
+    [
+      "ParticipantA",
+      "Oh, for sure. I mean, who actually has the time to be obsessive about it? I've always thought some people just do it for the status, you know? Like they want the perfect green carpet to show off. It seems like a lot of stress for... what, grass?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it's kinda weird how much it takes over people's weekends. I think you're onto something\u2014most of it's just to look good, not because it's fun. I guess some people see it as a way to relax, but I don't get it."
+    ],
+    [
+      "ParticipantA",
+      "Right? I mean, I can see wanting to relax, but for me, digging in the dirt just feels like more work. Like, why spend your day off doing something that makes your back ache? I'd rather just sit on the porch and look at it."
+    ],
+    [
+      "ParticipantB",
+      "Fair. I grew up with a garden and I hated it, but my mom liked getting dirty. I'm with you, though\u2014sitting on the steps and admiring someone else's is easier."
+    ],
+    [
+      "ParticipantA",
+      "Haha, exactly. Let someone else do the sweating. I think that's why I'm so over the \"hobby\" part of it. It's just... a lot."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I hear you. For me it's more of a necessity than a pleasure."
+    ],
+    [
+      "ParticipantA",
+      "Totally. I think that's where I'm at. It's just a box to check on the to-do list. Anyway, I don't want to take up too much more of your day. It was nice chatting with you!"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, same. Glad it was a decent chat. Good talking, I guess. See you, I don't have much more to say."
+    ]
+  ],
+  "n_turns": 22,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1251686013,
+  "run_id": "b92282481b02bf906c9b8ccd250932e13e410ed327518779df4b5aaacf2b656f",
+  "run": {
+    "run_id": "b92282481b02bf906c9b8ccd250932e13e410ed327518779df4b5aaacf2b656f",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T18:03:16.532002+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

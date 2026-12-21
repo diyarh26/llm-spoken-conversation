@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 457724014,
+  "conversation_no": 2469,
+  "topic": "Hobbies And Crafts",
+  "sb_prompt": "WHAT HOBBIES DO YOU HAVE IN YOUR SPARE TIME?  DO THEY INCLUDE ANY HANDICRAFTSWOODWORKING?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "a college degree",
+    "occupation": "a librarian",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a pharmacist",
+    "stance": 1,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I believe we were connected to talk about our personal interests and hobbies?\nParticipantB: Yes, that's right! I'm Jenna. It's nice to meet you over the phone.\nParticipantA: Nice to meet you too. So, to get us started, what do you usually do in your spare time?\nParticipantB: I've always been a bit of an outdoors person, so I do a lot of hiking and gardening. How about you?\nParticipantA: I love gardening too, though I mostly stick to a few balcony planters since I live in an apartment. I spend a lot of my free time reading and doing yoga.\nParticipantB: Yoga is great for clearing the head. Do you read anything in particular, or just whatever catches your eye?\nParticipantA: Mostly historical fiction and some non-fiction about psychology. I find it fascinating. Do you have any indoor hobbies when the weather is bad?\nParticipantB: Definitely. I'm really into crafting. I love making things with my hands.\nParticipantA: Oh, that's interesting! What kind of crafts do you do?\nParticipantB: I do a lot of knitting and crochet. I actually just finished a blanket for my nephew.\nParticipantA: That sounds lovely. I've tried knitting once, but I think I lacked the patience for it.\nParticipantB: It definitely takes some patience at first! But once you get the rhythm, it's very relaxing. Do you do any other kind of hands-on projects?\nParticipantA: Not really. I'm more of a digital person. I do some graphic design for fun on my tablet.\nParticipantB: That's a different kind of craft, I suppose! A digital one.\nParticipantA: Exactly. I guess I've always been drawn to the screen. Do your handicrafts include anything more heavy-duty, like woodworking?\nParticipantB: Actually, yes! I've been getting into basic woodworking over the last couple of years.\nParticipantA: Really? That's impressive. I didn't expect that. What got you into it?\nParticipantB: My dad used to have a workshop in the garage, and I started helping him build a few bookshelves. I realized I loved the smell of the wood and the feeling of shaping something solid.\nParticipantA: That sounds so satisfying. Do you have your own tools now?\nParticipantB: I do. I have a small workbench in my shed with a miter saw and some hand planes. It's not a professional shop, but it works for me.\nParticipantA: What's the proudest thing you've built so far?\nParticipantB: I made a small coffee table from reclaimed oak. It took me forever to sand it down, but the finish turned out beautiful.\nParticipantA: I can imagine. There's something special about using reclaimed materials.\nParticipantB: There really is. It feels like you're giving the wood a second life. Have you ever thought about trying something like that?\nParticipantA: I think I'd be terrified of the power tools, to be honest. I'm much more comfortable with a stylus and a screen.\nParticipantB: That's fair! Different strokes for different folks. I bet your digital art is amazing.\nParticipantA: Thank you. It's a different kind of peace, I guess. One is about precision and pixels, and yours is about grain and texture.\nParticipantB: I love that description. It's funny how we both like creating things, just in completely different mediums.\nParticipantA: It really is. I think it's cool that you've balanced the \"soft\" crafts like knitting with the \"hard\" crafts like woodworking.\nParticipantB: Thanks! It keeps me balanced. When I'm tired of the noise of the saw, I can just sit and knit for a while.\nParticipantA: That sounds like a perfect Saturday.\nParticipantB: It really is. Well, it's been great chatting with you about this, Sarah.\nParticipantA: I've enjoyed it too, Jenna. It was a pleasure!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 898,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

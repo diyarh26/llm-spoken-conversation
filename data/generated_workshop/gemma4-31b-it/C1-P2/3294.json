@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3195645965,
+  "conversation_no": 3294,
+  "topic": "Right To Privacy",
+  "sb_prompt": "FIND OUT WHAT EVERYDAY OCCURRENCES THE OTHER CALLER CONSIDERS TO BE AN INTRUSION OF PRIVACY.  WHAT CAN BE DONE TO PREVENT THEM?  DO YOU AGREE OR DISAGREE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 48,
+    "education": "a college degree",
+    "occupation": "a nurse",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 36,
+    "education": "some college",
+    "occupation": "a librarian",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, I guess we're the two strangers assigned to talk about privacy. I'm Jim.\nParticipantB: Oh, hi Jim. I'm Sarah. \nParticipantA: Nice to meet you, Sarah. So, uh, I guess we just jump right into it?\nParticipantB: Yeah, sure. \nParticipantA: Do you want to start? Like, what's something that just feels like an intrusion to you in your day-to-day?\nParticipantB: Hmm. Honestly? Probably the way my phone seems to listen to me. I'll be talking about, I don't know, a specific brand of vacuum, and then ten minutes later I see an ad for it on Instagram. It's... it's a bit creepy.\nParticipantA: Oh, totally. I'm with you there.\nParticipantB: I mean, I know people say it's just algorithms and data patterns, but it feels more direct than that.\nParticipantA: Right. I think it's a huge deal. Like, we've just accepted this idea that our private conversations are basically product research for some company in California.\nParticipantB: Yeah. I'm not sure if there's even a way to stop it, though. I've tried the settings, but it feels like a drop in the bucket.\nParticipantA: I think we'd need actual legislation. Like, real laws with teeth. I'm a nurse, so I deal with HIPAA and all that at work, and we have very strict boundaries about patient info. But in the \"real world\"? It's like the Wild West.\nParticipantB: Right.\nParticipantA: Actually, it's a big thing for me because my sister spent a few years dealing with a really invasive stalker. Someone who just... figured out how to track her through her apps and her digital footprint. It really changed how I look at the \"convenience\" of all this tech.\nParticipantB: Oh wow. That's... that's a lot more serious than an ad for a vacuum.\nParticipantA: Yeah, it is. It makes the small stuff feel like a slippery slope. Like, if a company can track your location for a coupon, a bad actor can do it for other reasons.\nParticipantB: I get that. I really do. Though, I'll be honest, sometimes I wonder if we overthink it. Like, I work at a library, and I see people just leave their laptops open or talk about their whole lives on the phone in the stacks. I feel like we've kind of given up on privacy anyway.\nParticipantA: You think so?\nParticipantB: I don't know. I just mean, I once had a situation where a neighbor was just... overly curious. Like, she'd \"accidentally\" see my mail or ask too many questions about who was visiting my house. And I felt violated, but then I realized I'm perfectly fine with a GPS app knowing exactly where I am at 2:00 PM on a Tuesday. It's a weird contradiction.\nParticipantA: That's a fair point.\nParticipantB: Yeah.\nParticipantA: I guess it's the difference between a person knowing and a machine knowing?\nParticipantB: Maybe. Or maybe we just trust the machine more because it doesn't have a motive... supposedly.\nParticipantA: Right. But the motive is money. And that can be just as dangerous.\nParticipantB: True.\nParticipantA: So, do you think there's anything we can actually do? Or are we just... doomed to be tracked?\nParticipantB: I don't know. Maybe just... be more mindful? I've started leaving my phone in another room when I have a real conversation.\nParticipantA: That's a start. I've gone full \"airplane mode\" for whole weekends.\nParticipantB: Really?\nParticipantA: Yeah. It's the only way to actually feel like you're not being watched.\nParticipantB: I don't think I have that kind of willpower.\nParticipantA: Haha, fair enough.\nParticipantB: Yeah.\nParticipantA: Well, I feel like we've hit the nail on the head. It's a mess.\nParticipantB: It really is.\nParticipantA: Well, it was nice talking to you, Sarah.\nParticipantB: You too, Jim. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 990,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

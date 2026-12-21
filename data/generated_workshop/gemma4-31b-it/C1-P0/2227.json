@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1601558720,
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I'm not sure if you remember, but we were paired up for this conversation exercise. I'm Alex.\nParticipantB: Oh, right! I remember. I'm Maya. Nice to meet you.\nParticipantA: Nice to meet you too, Maya. So, the goal today is to talk about our favorite TV shows. Do you want to start, or should I?\nParticipantB: I can start! I've been watching a lot of stuff lately. My absolute favorite right now is \"Stranger Things.\"\nParticipantA: Oh, that's a classic. What is it about that show that you like the most?\nParticipantB: I love the 80s vibe\u2014the clothes, the music, the bikes. Plus, the friendship between the kids is really sweet, even when they're fighting monsters.\nParticipantA: I agree, the nostalgia factor is huge. I think that's why it appeals to so many different age groups.\nParticipantB: Definitely. What about you, Alex? What's your go-to show?\nParticipantA: I've actually been really into \"Succession\" lately.\nParticipantB: I've heard of it, but I've never seen it. What's it about?\nParticipantA: It's about a dysfunctional family that owns a global media empire, and the children are all fighting to take over from their father.\nParticipantB: That sounds kind of stressful. Is it a drama?\nParticipantA: It is, but it's also a dark comedy. I love the dialogue; the way they insult each other is almost an art form.\nParticipantB: That sounds very different from \"Stranger Things.\" My shows are usually more about adventure or fantasy.\nParticipantA: It is different. I think I prefer character studies and power dynamics, whereas you seem to like world-building and atmosphere.\nParticipantB: That makes sense. Do you watch any comedies, or just heavy dramas?\nParticipantA: I do! I love \"The Office.\" I've probably seen it four times.\nParticipantB: No way! I love \"The Office\" too. Who is your favorite character?\nParticipantA: Definitely Dwight. His commitment to things that don't actually matter is hilarious.\nParticipantB: I'm more of a Jim fan, but Dwight is definitely the funniest.\nParticipantA: See, so we do have some common ground! We both like cringe-humor.\nParticipantB: True. Do you watch any anime? I'm really into \"Death Note\" right now.\nParticipantA: I haven't watched much anime, but I've heard \"Death Note\" is like a high-stakes game of cat and mouse.\nParticipantB: Exactly! It's a psychological thriller. It's all about the battle of wits between the two main characters.\nParticipantA: That actually sounds like something I would enjoy, given my interest in \"Succession.\" It's all about strategy.\nParticipantB: I think you would love it. It's way more intense than a normal high school show.\nParticipantA: I'll have to add it to my list. So, overall, do you think our tastes are similar or different?\nParticipantB: I think they're a mix. We both like smart writing and humor, but I like the supernatural stuff and you like the corporate stuff.\nParticipantA: I think that's a fair assessment. I'm into the \"real world\" power struggles, and you're into the \"other world\" mysteries.\nParticipantB: Which is probably why this conversation is interesting! It's cool to see what people outside my school watch.\nParticipantA: I feel the same way. It's a nice break from the stuff my college friends usually talk about.\nParticipantB: Well, I think I've got a few new things to watch now.\nParticipantA: And I've got a reason to finally start an anime.\nParticipantB: Awesome. It was really nice talking to you, Alex.\nParticipantA: You too, Maya. Have a great day!\nParticipantB: You too! Bye!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 901,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

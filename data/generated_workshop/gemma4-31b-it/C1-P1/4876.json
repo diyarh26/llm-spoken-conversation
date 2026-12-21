@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2799620954,
+  "conversation_no": 4876,
+  "topic": "Child Care",
+  "sb_prompt": "FIND OUT WHAT CRITERIA THE OTHER CALLER WOULD USE IN SELECTING CHILD CARE SERVICES FOR A PRESCHOOLER.  IS IT EASY OR DIFFICULT TO FIND SUCH CARE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 55,
+    "education": "some college",
+    "occupation": "an insurance adjuster",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 42,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Jim. I think we're both doing that study thing?\nParticipantB: Oh, right! Yes. I'm Sarah.\nParticipantA: Nice to meet you, Sarah. So, uh, I guess we're supposed to talk about child care?\nParticipantB: Yeah, that's the one. Preschool stuff.\nParticipantA: Right. I'll be honest, I'm a little rusty on this. It's been a while since I had a kid in that age bracket.\nParticipantB: (Laughs) Fair enough. I'm in the thick of it\u2014well, my sister is. I've been helping her out a lot.\nParticipantA: Oh, okay. So you've seen the current state of things.\nParticipantB: Definitely. It's a nightmare, honestly.\nParticipantA: Really?\nParticipantB: Yeah. Like, finding a spot that isn't a three-month waiting list? Nearly impossible.\nParticipantA: I remember it being tough, but I didn't know it was that bad. I mean, I'm an insurance adjuster, so I see a lot of claims, and I've noticed more \"home-daycare\" accidents lately. Not to be a downer, but it makes me wonder about the quality.\nParticipantB: Exactly! That's the thing. You have the big corporate centers that feel like factories, and then the home setups where you're just... hoping they're actually following the rules.\nParticipantA: Right. That's where I get conflicted. I like the idea of a small, family environment\u2014it feels more natural. But then you worry about the safety side of it.\nParticipantB: I totally get that. My sister actually had a situation where the provider just... stopped reporting things. Like, the kid would come home with a bruise and they'd be like, \"Oh, he just tripped,\" but it happened every week.\nParticipantA: See, that's the part that doesn't sit right with me. I actually had a similar thing happen with my oldest. We had a sitter who was lovely, really sweet, but she just wasn't... organized. One time she forgot to lock the back door and he almost wandered into the street. I didn't fire her because she was so good with him emotionally, but I never really trusted her again.\nParticipantB: That's the trade-off, isn't it? The \"vibe\" versus the actual logistics.\nParticipantA: Exactly.\nParticipantB: For me, if I were picking, I'd prioritize the teacher-to-child ratio over everything. I don't care how fancy the building is if one person is watching twelve three-year-olds.\nParticipantA: That makes sense. I'd probably look at the certifications. I know it's boring, but I want to know they've had the training.\nParticipantB: For sure. Though, honestly, some of the \"certified\" places are just as bad.\nParticipantA: (Sighs) I guess there's no perfect system.\nParticipantB: No, definitely not. Just the least-worst option.\nParticipantA: (Laughs) That's a good way to put it.\nParticipantB: It really is.\nParticipantA: Well, I think we've pretty much hit the nail on the head.\nParticipantB: Yeah, I think so too.\nParticipantA: It was nice talking to you, Sarah.\nParticipantB: You too, Jim. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 798,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2870628669,
+  "conversation_no": 2993,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, so, uh, I think I'm the person you're supposed to call about the car thing?\nParticipantB: Yeah, I think so. I'm Mark.\nParticipantA: I'm Sarah. Nice to meet you.\nParticipantB: You too. So, uh... you want to start?\nParticipantA: Sure. Um, I guess I'm thinking about getting something smaller. I have a mid-size sedan now, but it just feels like too much car for what I do.\nParticipantB: Right. Like, just for commuting?\nParticipantA: Yeah, exactly. Just the bank and back. I've been thinking about maybe a hybrid.\nParticipantB: Oh, yeah. Hybrids are a toss-up for me.\nParticipantA: Really?\nParticipantB: I don't know. Some of the tech seems great, but I just don't know about the long-term stuff. Like, the batteries and all that.\nParticipantA: See, that's where I'm at. I have these... I don't know, mixed feelings. I like the idea of saving on gas, obviously, but for some reason, I've just always felt uneasy about them.\nParticipantB: Yeah?\nParticipantA: I can't even really tell you why. I just decided years ago that I wasn't sure about them. It's kind of a gut feeling, I guess.\nParticipantB: I get that. I actually had a buddy who bought one of those early hybrids\u2014like, way back\u2014and he had a nightmare of a time with the repairs. Like, the shop couldn't even figure out what was wrong with it for months.\nParticipantA: Oh wow.\nParticipantB: Yeah. So I'm kind of with you. I like the efficiency, but the reliability part... I don't know.\nParticipantA: Exactly. So, what about you? What are you looking for?\nParticipantB: Well, I'm a carpenter, so I definitely need a truck. I've got a Ford now, but it's getting old. I'm looking at maybe a crew cab, something with a bit more room.\nParticipantA: For the tools?\nParticipantB: Yeah, and for when I've got a couple of guys with me. But I'm debating between sticking with gas or trying an electric one.\nParticipantA: Electric? That's a big jump.\nParticipantB: Right? That's the part that doesn't sit right with me. I mean, the torque is supposed to be great for hauling, but then you've got the charging. If I'm out at a job site in the middle of nowhere, I can't exactly plug it into a wall.\nParticipantA: (laughs) True. I don't think I could ever do a full electric.\nParticipantB: Yeah, probably not for me either.\nParticipantA: It's funny, we're both kind of in the middle.\nParticipantB: Yeah. Kind of.\nParticipantA: I guess I'll probably just end up with a standard gas car. It's easier.\nParticipantB: Probably the safest bet.\nParticipantA: Yeah. Well, I think that pretty much covers it.\nParticipantB: Yeah, I think so too.\nParticipantA: It was nice talking to you, Mark.\nParticipantB: You too, Sarah. Take care.\nParticipantA: Thanks, you too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 777,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

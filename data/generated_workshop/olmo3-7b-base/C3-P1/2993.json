@@ -1,0 +1,282 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 2993,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Do you work for a car company?"
+    ],
+    [
+      "ParticipantB",
+      "I work as a carpenter. How about you?"
+    ],
+    [
+      "ParticipantA",
+      "I work as a cashier. Tell me, what are the most important things in a car for you?"
+    ],
+    [
+      "ParticipantB",
+      "I think safety is the most important thing in a car. Have you ever been in a car accident? What do you do to make sure you drive safely?"
+    ],
+    [
+      "ParticipantA",
+      "Yes, I have been in a car accident before. I always wear my seatbelt and I never drive under the influence. What about you?"
+    ],
+    [
+      "ParticipantB",
+      "I agree. Safety is key. How about getting good gas mileage? I am always on the lookout for good gas mileage."
+    ],
+    [
+      "ParticipantA",
+      "I can't say I pay attention to gas mileage as much as safety. Do you have a lot of cars in your family?"
+    ],
+    [
+      "ParticipantB",
+      "No, I don't. I just have one car. What about you?"
+    ],
+    [
+      "ParticipantA",
+      "I have two cars. I don't get to use them much. I have a new one, though, that I really like. Do you have any car preferences?"
+    ],
+    [
+      "ParticipantB",
+      "I don't really have any car preferences. I am just looking for something reliable and safe. What kind of car do you have?"
+    ],
+    [
+      "ParticipantA",
+      "I have a Honda Civic. It's been great for me."
+    ],
+    [
+      "ParticipantB",
+      "That sounds like a good car. How long have you had it?"
+    ],
+    [
+      "ParticipantA",
+      "I've had it for about five years. It's still in great condition."
+    ],
+    [
+      "ParticipantB",
+      "I think I'd like to buy a car that I could have for a while. What else would you want in a car?"
+    ],
+    [
+      "ParticipantA",
+      "I would want to buy a car that is fuel-efficient."
+    ],
+    [
+      "ParticipantB",
+      "What about the make and model of the car you like so much?"
+    ],
+    [
+      "ParticipantA",
+      "I like Honda Civics. They are reliable and safe."
+    ],
+    [
+      "ParticipantB",
+      "I think I'll go with that. I don't want to spend too much on a car."
+    ],
+    [
+      "ParticipantA",
+      "I don't think you'll have to spend too much. What is your budget?"
+    ],
+    [
+      "ParticipantB",
+      "I'm not sure. Maybe a couple of hundred dollars."
+    ],
+    [
+      "ParticipantA",
+      "How about something in the low $30,000 range?"
+    ],
+    [
+      "ParticipantB",
+      "What's your budget?"
+    ],
+    [
+      "ParticipantA",
+      "I can't afford a car right now."
+    ],
+    [
+      "ParticipantB",
+      "Are you looking for a new car?"
+    ],
+    [
+      "ParticipantA",
+      "Yes, I am."
+    ],
+    [
+      "ParticipantB",
+      "What kind of car are you looking for?"
+    ],
+    [
+      "ParticipantA",
+      "I'm looking for a car that gets good gas mileage."
+    ],
+    [
+      "ParticipantB",
+      "What's your budget?"
+    ],
+    [
+      "ParticipantA",
+      "It's between $30,000 and $60,000."
+    ],
+    [
+      "ParticipantB",
+      "What do you like about the Civic so much?"
+    ],
+    [
+      "ParticipantA",
+      "It's safe and fuel-efficient."
+    ],
+    [
+      "ParticipantB",
+      "So you'd like a car that's reliable and gets good gas mileage."
+    ],
+    [
+      "ParticipantA",
+      "Yes, I would."
+    ],
+    [
+      "ParticipantB",
+      "I think I'll have to go with a Civic."
+    ],
+    [
+      "ParticipantA",
+      "What else do you want?"
+    ],
+    [
+      "ParticipantB",
+      "I'd like to get a car that is safe, but not necessarily expensive."
+    ],
+    [
+      "ParticipantA",
+      "What sort of car do you drive now?"
+    ],
+    [
+      "ParticipantB",
+      "I drive a Toyota."
+    ],
+    [
+      "ParticipantA",
+      "Do you like it?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know if I'd like it. What do you like about the Civic?"
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 40,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 40,
+    "dup_resamples": 1
+  },
+  "conversation_seed": 55831455,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

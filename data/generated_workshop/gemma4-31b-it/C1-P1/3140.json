@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3606379846,
+  "conversation_no": 3140,
+  "topic": "Social Change",
+  "sb_prompt": "DISCUSS RECENT SOCIAL CHANGES.  HOW IS LIFE IN AMERICA DIFFERENT TODAY COMPARED TO LIVING TEN YEARS AGO?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "a college degree",
+    "occupation": "a plumber",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a farmer",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, so... I think we're supposed to talk about social change?\nParticipantB: Right. Yeah. I got the prompt.\nParticipantA: Cool. I'm Sarah.\nParticipantB: I'm Mark. Nice to meet you, Sarah.\nParticipantA: You too. So, uh... big question. Ten years ago versus now. Where do you even start with that?\nParticipantB: Honestly? I think the way we communicate. Like, the speed of everything. It feels like everyone is just... louder now.\nParticipantA: Yeah. Definitely louder.\nParticipantB: Do you feel that? Or is it just me?\nParticipantA: No, I get it. I mean, I work as a plumber, so I'm in people's houses all day. And I've noticed that people are just more... on edge. Like they can't put their phones down for ten minutes while I'm fixing a leak.\nParticipantB: I bet. I'm a farmer, so I'm mostly away from people, but when I go into town, it's the same thing. Everyone's in their own little bubble.\nParticipantA: It's weird, right? Like, we're more connected but we're not.\nParticipantB: Exactly. I actually think it's kind of fascinating how it shifted. Like, the way we organize things now. It's way more efficient, but we lost something.\nParticipantA: I don't know if I agree. Some of it feels better.\nParticipantB: Oh yeah? In what way?\nParticipantA: I don't know... just more awareness, I guess? Like, people are more open about things they used to hide.\nParticipantB: True.\nParticipantA: I actually tell people this sometimes, but like a few years back, I had a really bad run-in with a contractor who tried to screw me over because I was a woman in the trade. And back in the day, I think I would've just eaten it. But now? There are groups for this. There's a whole conversation about it.\nParticipantB: That makes sense.\nParticipantA: Yeah. But then there's the other side of it. The polarization. That part doesn't sit right with me. It feels like you can't even have a normal conversation anymore without someone getting offended or angry.\nParticipantB: I totally see that. My older brother actually went through a really rough patch with that. He got really sucked into some online echo chambers a few years ago, and for a while, he was basically a stranger to me. He just saw everything through this lens of \"us versus them.\"\nParticipantA: Wow. Did he get out of it?\nParticipantB: Eventually. It took a lot of talking. It really shaped how I look at the internet, honestly. I think the technology changed the way we actually think, not just how we talk.\nParticipantA: That's a heavy thought.\nParticipantB: It is. But it's interesting. I mean, look at the economy too. Ten years ago, the idea of \"remote work\" was a luxury. Now it's like... the standard for half the country.\nParticipantA: Well, not for me. Hard to fix a toilet from a laptop.\nParticipantB: (Laughs) Fair point.\nParticipantA: (Laughs) Yeah. But I guess that's the divide now, right? The people in the offices and the people in the field.\nParticipantB: Totally. It feels like there are two different Americas.\nParticipantA: Yeah. It's a lot to take in.\nParticipantB: Definitely.\nParticipantA: Well... I think we hit the prompt.\nParticipantB: I think so too.\nParticipantA: It was nice talking to you, Mark.\nParticipantB: You too, Sarah. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 870,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

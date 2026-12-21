@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2494836404,
+  "conversation_no": 2226,
+  "topic": "Books And Literature",
+  "sb_prompt": "FIND OUT WHAT BOOKS THE OTHER CALLER READS FOR ENJOYMENT OR SELF-IMPROVEMENT.         DO YOU HAVE SIMILAR OR DIFFERENT INTERESTS IN BOOKS?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 27,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi! I'm Sarah. I think we're doing that reading study thing?\nParticipantB: Oh, yeah. I'm Jen. \nParticipantA: Nice to meet you, Jen. So, uh... this is a bit weird, calling a stranger to talk about books, but here we are. Do you read much?\nParticipantB: Not really. Not for fun, anyway.\nParticipantA: Oh, really? Not even a little?\nParticipantB: I mean, I read manuals for work, mostly. Technical stuff. I tried getting into novels a few years back, but... I don't know. It just never clicked.\nParticipantA: That's a shame! I'm the opposite. I'm an accountant, so my day is all numbers and spreadsheets, and I just *need* to escape into a story when I get home. It's like a mental palate cleanser.\nParticipantB: I get that. I just prefer movies or shows.\nParticipantA: I love those too, but there's something about the internal monologue in a book, you know? You get into the character's head in a way a screen can't do.\nParticipantB: Maybe. I just always felt like it was a bit... I don't know, pretentious? Or just slow.\nParticipantA: Pretentious! That's funny. I used to feel that way about \"the classics\" in school. I hated being told I *had* to like something. But then I found historical fiction and it changed everything for me.\nParticipantB: What's historical fiction?\nParticipantA: Oh, like stories set in the past. I love the 1920s or the Victorian era. I actually had this experience a few years ago\u2014I was reading this book about the Great Depression, and it matched up so perfectly with some old letters my grandmother left behind that I actually started researching my own family tree. It turned into this huge obsession for six months.\nParticipantB: That's cool. I guess that's more like a hobby than just reading.\nParticipantA: I suppose so! But do you read anything for self-improvement? Like, those \"how-to\" books or psychology?\nParticipantB: Nah. If I want to learn something, I just watch a YouTube video. Seems faster.\nParticipantA: (Laughs) Fair enough. I'm a sucker for a good non-fiction book on behavioral economics. I love seeing how the brain works.\nParticipantB: See, that sounds like work to me.\nParticipantA: (Laughs) You've got a point. So, if you had to pick one book you actually liked\u2014maybe from school or something\u2014what would it be?\nParticipantB: Honestly? I liked *The Outsiders*. Just because it was short and got straight to the point.\nParticipantA: Oh, a classic! That's a great one. It's very visceral.\nParticipantB: Yeah. But that was a long time ago.\nParticipantA: Well, I won't force you to start a book club. \nParticipantB: (Laughs) Thanks. I think I'm good.\nParticipantA: It was nice chatting with you anyway, Jen.\nParticipantB: You too, Sarah. Take care.\nParticipantA: You too. Bye!\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 739,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1433225379,
+  "conversation_no": 3013,
+  "topic": "Recipes/food/cooking",
+  "sb_prompt": "PLEASE DISCUSS FOOD AND COOKING.  WHAT FOODS WOULD YOU INCLUDE IN THE MENU FOR A DINNER PARTY?  SHARE THE RECIPE FOR ONE OF THESE FOODS WITH THE OTHER CALLER.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Sarah. I think we're doing that... uh, the project where we talk about food?\nParticipantB: Oh, right! Yeah. I'm Jen. Nice to meet you.\nParticipantA: Nice to meet you too. So, uh... dinner parties. Do you actually throw them?\nParticipantB: Not really. Maybe once a year? Usually just a few friends. I'm a supervisor at a plant, so by the time I get home, the last thing I want to do is stand over a stove for four hours.\nParticipantA: Oh wow, me too. I'm a factory supervisor myself. I get it. I just want to crash on the couch.\nParticipantB: No way. Really? Where do you work?\nParticipantA: Just over in the industrial park on the east side.\nParticipantB: Small world. I'm not too far from there.\nParticipantA: Yeah, it's a small town. Anyway, for a menu... I don't know. I usually go with a roast chicken. It's easy.\nParticipantB: Classic. I usually do a pasta bake. Less stress.\nParticipantA: I like pasta, but I've always had mixed feelings about those fancy dinner party things. You know, the themed ones.\nParticipantB: Themed? Like... a murder mystery dinner?\nParticipantA: No, just like, \"French Night\" or \"Taco Night.\" I don't know. Some of it seems fine, but other parts just feel... I don't know, forced?\nParticipantB: I get that. I've always been a little skeptical of the \"experience\" side of dining. Like, do we need a theme to enjoy a meal?\nParticipantA: Exactly. I decided years ago I wasn't into it. I can't really explain why, it just never clicked for me.\nParticipantB: I had a cousin who tried to host one of those \"molecular gastronomy\" things\u2014you know, with the foams and the liquid nitrogen? It was a disaster. We spent more time waiting for the science experiment to work than actually eating.\nParticipantA: Oh god. That sounds exhausting.\nParticipantB: It was. I told everyone, \"Just give me a potato and some salt.\"\nParticipantA: (Laughs) Right? Keep it simple. So, if you're doing a pasta bake, what goes in it?\nParticipantB: Usually just ziti, a lot of ricotta, mozzarella, and I brown some Italian sausage first. I just toss it all in a dish with marinara and bake it until the top is brown.\nParticipantA: That sounds good. I usually do a lemon-herb chicken with roasted carrots.\nParticipantB: How do you do the carrots?\nParticipantA: I just toss them in olive oil, salt, pepper, and a little honey. Roast them at 400 for about twenty minutes.\nParticipantB: Honey is a good touch.\nParticipantA: Yeah, it gives them that nice glaze.\nParticipantB: I'll have to try that. I usually just do salt.\nParticipantA: It's a game changer.\nParticipantB: I bet. Well, I should probably get going, I've got a few things to wrap up before I head out.\nParticipantA: Yeah, me too. It was nice talking to you, Jen.\nParticipantB: You too, Sarah. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 762,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

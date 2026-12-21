@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2670971921,
+  "conversation_no": 2485,
+  "topic": "Family Reunions",
+  "sb_prompt": "DISCUSS PLANNING A FAMILY REUNION.  DRAW ON YOUR EXPERIENCES AND THOSE OF THE OTHER CALLER FOR MAKING THE NEXT GET-TOGETHER SUCCESSFUL AND MEMORABLE.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 45,
+    "education": "a high-school education",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, is this Sarah? I'm Linda, your cousin from the Ohio side. I think we've only met once at a funeral ten years ago.\nParticipantB: Oh, hi Linda! Yes, this is Sarah. It has been a long time. I believe we're coordinating the family reunion for this summer?\nParticipantA: That's right. I'm so glad we're doing this. My kids are growing up so fast, and I hate that they don't know their cousins.\nParticipantB: I completely agree. My children are the same way. I thought we could start by brainstorming how to make this one really special since the last one was a bit disorganized.\nParticipantA: Now, you're talking! The last one was a disaster because nobody knew who was bringing what, and we ended up with five potato salads and no meat.\nParticipantB: I remember hearing about that. Maybe we should implement a digital sign-up sheet this time? I can set up a shared document where everyone lists their contributions.\nParticipantA: A digital sheet, huh? Now, I'm not much of a computer person, but if you can send me a link, I can try. Or, I can call the aunts who aren't on the internet and tell them what to bring.\nParticipantB: That would be a huge help. I think having your personal touch with the older generation is key. Now, what about the location? Do you think a park is better, or maybe renting a large cabin?\nParticipantA: A park is cheaper, but the weather is a gamble. I remember back in '98 when it poured on us and we had to cram forty people into a tiny gazebo.\nParticipantB: That sounds chaotic. I've been researching some lakefront rentals that have indoor common areas and outdoor decks. That way we have a backup plan for rain.\nParticipantA: I like that. A lake would be great for the kids. They can swim and run around while the adults actually get a chance to talk.\nParticipantB: Exactly. To make it memorable, I was thinking we could do a \"family history\" corner. Maybe a table with old photos and a family tree where people can add their own stories.\nParticipantA: Oh, I love that! I have a trunk full of old Polaroids from my mother's attic that would be perfect for that. I can bring those.\nParticipantB: That would be wonderful. I can provide the boards and the markers. Do you think we should have a set theme, or just keep it casual?\nParticipantA: Keep it casual. People get stressed when they have to dress up or find a specific costume. Let's just do \"Comfortable and Happy.\"\nParticipantB: Fair point. I've noticed that when things get too structured, people tend to disengage. Speaking of engagement, should we plan some organized games, or let things happen naturally?\nParticipantA: A few games are good, but nothing too fancy. A three-legged race or a cornhole tournament always goes over well with the men in the family.\nParticipantB: Cornhole is a classic. I'll add that to the list. I also thought about doing a \"talent show\" for the kids, but I don't want to force anyone into the spotlight.\nParticipantA: Maybe make the talent show optional? Like, a \"volunteer\" stage. That way the shy ones can just watch and eat watermelon.\nParticipantB: That's a smart approach. Now, about the food\u2014since we want to avoid the potato salad disaster, should we suggest a main course that we provide, and have everyone else bring sides?\nParticipantA: That's the best way to do it. If we provide the burgers and hot dogs, it takes the pressure off. I can help with the grilling; I've got a professional-grade grill and I'm pretty good at it.\nParticipantB: Perfect. I can handle the beverage station and the desserts. I'll make sure we have plenty of options for the cousins with allergies.\nParticipantA: Good thinking. I forgot about little Timmy's peanut allergy. We have to be careful with that.\nParticipantB: I'll make a note to put \"Nut Free\" labels on the dishes. Now, how do you think we should handle the invitations? Email or traditional mail?\nParticipantA: For the older folks, a real card in the mail means a lot. It feels like a real invitation. The younger ones can just get a text.\nParticipantB: I can design a simple postcard and mail them out. It adds a nice touch of nostalgia to the whole event.\nParticipantA: You're really on top of this, Sarah. I think we're going to have a much better time this year.\nParticipantB: I think so too, Linda. Your experience with the family dynamics and my love for spreadsheets should make us a great team.\nParticipantA: I reckon so! I'll start digging through those photo albums tonight.\nParticipantB: Great. I'll send you a draft of the location options by tomorrow. It was lovely talking to you!\nParticipantA: You too, dear. I'll talk to you soon. Bye!\nParticipantB: Bye!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1133,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

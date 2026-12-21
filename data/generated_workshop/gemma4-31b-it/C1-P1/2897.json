@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 4265667291,
+  "conversation_no": 2897,
+  "topic": "Job Benefits",
+  "sb_prompt": "WHAT DO YOU CONSIDER THE MOST IMPORTANT BENEFITS BESIDES SALARY IN A JOB WITH A LARGE ORGANIZATION?  HOW SATISFIED ARE YOU WITH THE CURRENT BENEFITS OF YOUR JOB?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 50,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, uh, is this the person I'm supposed to call for the... the study? About job benefits?\nParticipantB: Yes, it is! I've been waiting for the phone to ring.\nParticipantA: Great. I'm Mark.\nParticipantB: I'm Susan. Nice to meet you, Mark.\nParticipantA: You too. So, uh, I guess we just dive in? What do you think is the most important thing besides the paycheck when you're working for a big company?\nParticipantB: Oh, for me, it's definitely the flexibility. Like, the ability to actually have a life outside the office. I've felt that way for years. I can't really explain why, but I just... I decided a long time ago that if I can't leave for a doctor's appointment without feeling guilty, the job isn't worth it.\nParticipantA: Yeah, I get that.\nParticipantB: Do you?\nParticipantA: I mean, mostly. I'm an accountant, so during tax season, flexibility is kind of a myth. But normally, yeah. I think for me, it's the health insurance. Like, the actual quality of the plan.\nParticipantB: That's fair. Is yours any good?\nParticipantA: It's... okay. Some of it's fine, but some of it is a nightmare. I actually had a bit of a situation a few years back. I had a health scare\u2014nothing too crazy, but it required a specialist\u2014and I spent three weeks fighting with the provider because my \"premium\" plan didn't cover the specific clinic I needed. I still tell people about it because it's just wild how they can promise a benefit and then put a wall up the second you actually need it.\nParticipantB: That's frustrating. Truly.\nParticipantA: It really was. So, what about you? You mentioned flexibility\u2014are you actually satisfied with what you have now?\nParticipantB: I am. I work as a receptionist, and my boss is wonderful. I have my set hours, but if I need to slip out, it's no big deal. I don't know, I just feel strongly that that's the only benefit that actually matters. Everything else is just... noise.\nParticipantA: Just noise?\nParticipantB: Yeah. I mean, 401k matches are nice, but you can't spend those now, right?\nParticipantA: True, but I kind of disagree. I mean, I see it as a safety net. I'm okay with my current package overall, but it's like... mixed. I like the dental, I hate the bureaucracy of the disability insurance. It's just a toss-up.\nParticipantB: I guess it depends on where you are in life.\nParticipantA: Exactly.\nParticipantB: I think I just reached a point where I stopped caring about the \"perks\" and started caring about my time.\nParticipantA: That makes sense. I'm not quite there yet. I still find myself checking the brochure for new additions to the plan every year, hoping for something better.\nParticipantB: (Laughs) Well, I hope you find a good specialist covered this year.\nParticipantA: Thanks. Yeah, me too.\nParticipantB: Well, I think we've pretty much covered it.\nParticipantA: Yeah. It was nice chatting with you, Susan.\nParticipantB: You too, Mark. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 785,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

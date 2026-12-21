@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2905352315,
+  "conversation_no": 2226,
+  "topic": "Books And Literature",
+  "sb_prompt": "FIND OUT WHAT BOOKS THE OTHER CALLER READS FOR ENJOYMENT OR SELF-IMPROVEMENT.         DO YOU HAVE SIMILAR OR DIFFERENT INTERESTS IN BOOKS?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 44,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 27,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I'm not sure if the connection is working, but I think I've reached you. I'm Sarah.\nParticipantB: It's working! I'm Maya. It's nice to meet you, even if it is over the phone.\nParticipantA: Nice to meet you too. So, we're supposed to chat about our reading habits, right?\nParticipantB: Yes, that's what I was told. I'm excited. Do you read a lot?\nParticipantA: I try to. Life gets busy, but I usually have a book on my nightstand. What about you?\nParticipantB: I'm a bit of a bookworm. I usually read a few books a month, mostly for fun.\nParticipantA: That's impressive. What was the last thing you read for enjoyment?\nParticipantB: I just finished a sci-fi novel called \"Project Hail Mary.\" It was incredible. Do you like science fiction?\nParticipantA: Not really. I find it a bit too detached from reality. I prefer things that feel more grounded.\nParticipantB: That makes sense. So, what do you usually gravitate toward?\nParticipantA: I love historical fiction. I just finished a novel set in 1920s Paris. I love learning about the era while following a story.\nParticipantB: Oh, that sounds lovely. I can see why you'd like that. Do you ever read non-fiction for self-improvement?\nParticipantA: I do. I've been reading a lot about mindfulness and stress management lately. It helps with the work-life balance.\nParticipantB: I completely relate to that. I've been diving into a lot of books about productivity and time management.\nParticipantA: Really? Which ones have you found helpful?\nParticipantB: \"Atomic Habits\" was a game changer for me. It's all about small changes leading to big results.\nParticipantA: I've heard of that one! I think I saw it at the library. Is it a quick read?\nParticipantB: It's a decent length, but it's written in a way that's very easy to digest. Not too academic.\nParticipantA: I appreciate that. I usually avoid things that feel like a textbook. I prefer a more conversational tone.\nParticipantB: I agree. So, besides historical fiction and mindfulness, is there anything else you enjoy?\nParticipantA: I'm a big fan of memoirs. I love reading about people's lived experiences\u2014especially women who have overcome adversity.\nParticipantB: I like memoirs too, though I tend to read more about entrepreneurs or tech founders.\nParticipantA: That's interesting. It sounds like we both enjoy learning from others, just in different contexts.\nParticipantB: True. I think we both use reading to grow, even if the genres are different.\nParticipantA: Definitely. Do you prefer physical books, or are you an e-reader person?\nParticipantB: I love my Kindle for traveling, but there's nothing like the smell of a real book, right?\nParticipantA: Exactly! I can't stand the idea of a screen before bed. I need the actual pages.\nParticipantB: Me too. It feels more like a ritual. Do you have a favorite author?\nParticipantA: I've always loved Kristin Hannah. Her stories are so emotional and well-researched.\nParticipantB: I haven't read her, but I'll add her to my list. I usually go for Andy Weir when I want something gripping.\nParticipantA: It sounds like we have a bit of a divide between the \"emotional\" and the \"technical,\" but we both love a good plot.\nParticipantB: I think that's a fair assessment! It's a nice balance.\nParticipantA: It really is. I'm glad we got to chat about this.\nParticipantB: Me too! It gave me a few new ideas for my reading list.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 869,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

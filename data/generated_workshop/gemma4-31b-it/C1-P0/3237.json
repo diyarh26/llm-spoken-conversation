@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2486124066,
+  "conversation_no": 3237,
+  "topic": "Houses",
+  "sb_prompt": "FIND OUT ABOUT THE OTHER CALLER'S HOME.  IS IT A TYPICAL HOME FOR THE AREA?  HOW DOES IT COMPARE TO YOUR HOME?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 1,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there, I think we were connected through that community exchange program to chat about our living situations?\nParticipantB: Oh, yes! I was wondering when the call would happen. I'm Sarah, by the way.\nParticipantA: Nice to meet you, Sarah. I'm Elena. So, where are you calling from?\nParticipantB: I'm over in the suburbs of Columbus, Ohio. How about you?\nParticipantA: I'm actually in a smaller town just outside of Asheville, North Carolina.\nParticipantB: Oh, I've heard it's beautiful there. Do you live in a house or an apartment?\nParticipantA: I'm in a small cottage. It's an older place, probably built in the 40s. What about you?\nParticipantB: I'm in a two-story single-family home. It's a pretty standard subdivision build from the early 2000s.\nParticipantA: That sounds very organized. Is your place typical for your neighborhood?\nParticipantB: Definitely. Every house on my block looks almost exactly the same, just different paint colors. It's very \"cookie-cutter.\"\nParticipantA: That's so different from where I am. My neighborhood is a mix of old cabins and newer builds.\nParticipantB: Do you have a big yard with your cottage?\nParticipantA: I do, but it's mostly wild woods and a small garden patch. It's not very manicured.\nParticipantB: I'm a bit jealous! I have a flat, grassy lawn that I have to mow every single weekend.\nParticipantA: I bet! Does your home have a lot of space inside?\nParticipantB: It does. Three bedrooms and two and a half baths. It's more than I need, honestly.\nParticipantA: I'm the opposite. I only have one bedroom and a tiny loft, so I'm always rearranging things to make space.\nParticipantB: Do you find it cramped, or do you like the coziness?\nParticipantA: I love the coziness, but the kitchen is tiny. I can barely fit a toaster and a coffee maker on the counter.\nParticipantB: My kitchen is huge, but it feels a bit empty. I wish I had some of that \"character\" your place probably has.\nParticipantA: It definitely has character\u2014like the floors creak in every room and the windows stick when it rains.\nParticipantB: See, that sounds charming to me. My house is so \"perfect\" that it feels a bit sterile.\nParticipantA: I think we both want a little bit of what the other person has!\nParticipantB: I think you're right. Do you have a fireplace in your cottage?\nParticipantA: I do! A big stone one. It's the centerpiece of the living room.\nParticipantB: I have a gas fireplace, but it's just a feature in the wall. Not nearly as rustic.\nParticipantA: Is your home close to where you work, or do you have a long commute?\nParticipantB: It's about a twenty-minute drive. It's a quiet area, which is nice, but I have to drive everywhere.\nParticipantA: I'm lucky; I can walk to the local market from my front door.\nParticipantB: That sounds like a dream. I love the idea of a walkable neighborhood.\nParticipantA: It has its perks, though the noise from the street can be a bit much sometimes.\nParticipantB: I can imagine. My biggest noise is just the neighbor's lawnmower on Saturday mornings.\nParticipantA: Well, it sounds like we live in completely different worlds, even though we're around the same age.\nParticipantB: It really is interesting how much the region and the type of home change the vibe of your daily life.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 843,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

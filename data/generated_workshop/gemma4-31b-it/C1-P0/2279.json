@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2037477413,
+  "conversation_no": 2279,
+  "topic": "Family Life",
+  "sb_prompt": "IF YOU HAVE CHILDRENY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 37,
+    "education": "a high-school education",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, is this the number for the community focus group on family planning?\nParticipantB: Yes, it is. I'm one of the coordinators for the peer-to-peer exchange. You must be the participant I was scheduled to call?\nParticipantA: That's me. I'm Sarah.\nParticipantB: Nice to meet you, Sarah. I'm Mark. So, the goal today is just to have an open conversation about the topic of having children.\nParticipantA: Okay, sounds good. I'm ready.\nParticipantB: Great. To get us started, I'll just jump right in. Do you have any children?\nParticipantA: I do. I have two girls, ages seven and ten.\nParticipantB: Oh, wow. So you've been a parent for a while then.\nParticipantA: Yeah, about ten years now. It\u2019s been a wild ride, let me tell you.\nParticipantB: I can imagine. I don't have any children myself. I'm actually still finishing up some certifications after my degree.\nParticipantA: I bet you're enjoying that freedom while it lasts!\nParticipantB: (Laughs) I definitely am. Do you think having children changed the direction your life took?\nParticipantA: Oh, absolutely. I finished high school and went straight into working at the warehouse, but once the kids came, everything became about them.\nParticipantB: Do you feel like that was a sacrifice, or more of a choice you were happy with?\nParticipantA: A bit of both, I guess. I mean, I didn't get to travel or do the \"college thing\" like you did, but I wouldn't trade my girls for anything.\nParticipantB: That makes sense. I think for my generation, there's a lot of pressure to get the degree and the career set up before even thinking about kids.\nParticipantA: Is that what you're feeling? Like you have to have it all figured out first?\nParticipantB: Exactly. I feel like if I don't have a stable salary and a house, I'd be doing a disservice to a child.\nParticipantA: I get that, but you know, you kind of figure it out as you go. We didn't have much when we started, but we made it work.\nParticipantB: Do you think the \"making it work\" part is harder now than it was ten years ago?\nParticipantA: Definitely. Everything is so expensive now. I look at the price of daycare and I just shake my head.\nParticipantB: That's actually one of the main reasons I'm hesitant. The financial barrier seems huge.\nParticipantA: It is. But you also find ways to save that you never thought of. You stop buying the fancy stuff and start buying the bulk packs.\nParticipantB: (Laughs) I can see that. Do you think children make people more mature?\nParticipantA: Oh, for sure. I was a pretty carefree person at twenty, but having a baby forces you to grow up real fast.\nParticipantB: I feel like I've matured through my studies, but it's a different kind of maturity. More intellectual than... practical?\nParticipantA: Exactly. Practicality is the name of the game when you've got a toddler throwing a tantrum in a grocery store.\nParticipantB: I can't even imagine that level of stress. Do you ever miss the quiet?\nParticipantA: Every single day. Sometimes I just sit in my car for ten minutes in the driveway before I go inside just to have a moment of silence.\nParticipantB: That is a very relatable image, even without kids.\nParticipantA: (Laughs) I'm sure it is. So, do you think you'll want them eventually, or are you leaning towards not having any?\nParticipantB: I'm undecided. I like the idea of passing on knowledge and raising a person, but I also value my independence.\nParticipantA: It's a trade-off. You give up a lot of \"me time,\" but you get a kind of love that's hard to describe.\nParticipantB: I've heard that. My parents always say the same thing.\nParticipantA: Parents usually do! They forget the sleepless nights and only remember the hugs.\nParticipantB: That's a fair point. I suppose the biological clock is a real thing, even for men, in terms of wanting to start a legacy.\nParticipantA: It is. Just don't rush into it because you feel you \"should.\" Do it because you actually want to.\nParticipantB: I appreciate that perspective, Sarah. It's interesting to hear the side of someone who's actually in the thick of it.\nParticipantA: Well, I'm happy to share. It's nice to talk to someone who's actually listening.\nParticipantB: I'm glad we had this chat. I think it's given me a lot to think about.\nParticipantA: You're welcome, Mark. Good luck with your certifications.\nParticipantB: Thank you! It was a pleasure talking to you.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1123,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

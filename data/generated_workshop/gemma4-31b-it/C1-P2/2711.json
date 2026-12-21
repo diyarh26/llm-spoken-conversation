@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 2987579725,
+  "conversation_no": 2711,
+  "topic": "Vacation Spots",
+  "sb_prompt": "PLEASE DISCUSS TYPES OF VACATIONS AND TRIPS YOU ENJOY.  FIND OUT WHETHER THE OTHER CALLER CAN INTEREST YOU IN A VACATION SPOT YOU HAVEN'T VISITED.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 37,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 25,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hey, so, uh, I think we were supposed to talk about vacation spots?\nParticipantB: Right, yeah. I got the prompt. \nParticipantA: Cool. So, uh, I don't know. I guess I'll start? I'm kind of a big fan of the \"do nothing\" vacation. You know, just a beach, a book, maybe a drink with an umbrella in it.\nParticipantB: (Laughs) The classic.\nParticipantA: Yeah. I mean, I work in a restaurant, so my whole life is just... moving. I'm on my feet for ten hours a day. When I actually get time off, the idea of \"exploring\" a city sounds like more work.\nParticipantB: I totally get that. I actually drive a rig\u2014truck driver\u2014so I'm on the road constantly. For me, it's kind of the opposite. I can't stand the idea of sitting still for a week.\nParticipantA: Really?\nParticipantB: Yeah. I feel like if I'm not seeing something new or moving toward a destination, I just get restless. I like the mountains, or like, national parks. Stuff where you have to actually hike to see the view.\nParticipantA: See, that's where you lose me. I like the view, but I'd rather see it from a lounge chair.\nParticipantB: Fair enough.\nParticipantA: Actually, I did this one trip a few years back\u2014I went down to the Gulf Coast, just rented a tiny shack right on the water. I didn't leave that beach for four days. I think I read three novels. I felt like a new person when I came back. I tell people all the time, that was the only time in my adult life I actually felt rested.\nParticipantB: I get that. But like, do you ever feel like you missed out on the... I don't know, the culture of the place?\nParticipantA: Not really. The culture of \"not having a boss yelling at me\" is my favorite culture.\nParticipantB: (Laughs) That's a valid point.\nParticipantA: What about you? You mentioned mountains. You got a favorite spot?\nParticipantB: I'm really into the Pacific Northwest. Like, Olympic National Park. My sister actually spent a year living in a van traveling through there, and she used to tell me these stories about the rainforests and the coastlines that just... it sounded like another planet. It kind of shaped how I look at trips. Like, I want to feel small, you know?\nParticipantA: I get that. Being small is good.\nParticipantB: Right? Like, just being overwhelmed by nature. \nParticipantA: I mean, I can appreciate that. I just... I don't know. I'm not a big hiker.\nParticipantB: You don't have to be. Some of those spots you can just drive to a lookout and just... look.\nParticipantA: Now we're talking. Drive to a lookout. I can do that.\nParticipantB: Exactly.\nParticipantA: So, honestly, I've never been to the Northwest. Is it actually worth the flight, or is it just \"green\" everywhere?\nParticipantB: Oh, it's definitely worth it. It's not just green, it's like... deep, moody green. And the air smells different. Like pine and salt.\nParticipantA: Hmm. I might be open to that. As long as there's a decent place to get a burger and a beer nearby.\nParticipantB: Oh, for sure. There are these little mountain towns that are great for that.\nParticipantA: Alright, you've almost convinced me. Almost.\nParticipantB: (Laughs) I'll take \"almost.\"\nParticipantA: Yeah. Well, I think that's the gist of it.\nParticipantB: Yeah, I think so too.\nParticipantA: It was nice talking to you.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 896,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

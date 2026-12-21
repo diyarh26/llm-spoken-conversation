@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 66590577,
+  "conversation_no": 3537,
+  "topic": "Universal Health Ins",
+  "sb_prompt": "DO YOU BELIEVE THAT THE US GOVERNMENT SHOULD PROVIDE UNIVERSAL HEALTH INSURANCE",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 32,
+    "education": "some college",
+    "occupation": "a nurse",
+    "stance": 0,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm Jim. I think we were both asked to call and talk about... uh, universal health insurance?\nParticipantB: Right, yeah. I'm Mark.\nParticipantA: Nice to meet you, Mark. So, uh, I'll just jump in. I'm pretty much in favor of it. I think the way we do it now is just... it's a mess.\nParticipantB: (Laughs) Yeah, that's one way to put it.\nParticipantA: I mean, I'm a real estate agent, so I see people all the time who are terrified to move or change jobs because they're scared of losing their coverage. It seems crazy.\nParticipantB: Oh, absolutely. I'm a nurse, so I see the other side of that every day.\nParticipantA: Oh, you're in the thick of it then.\nParticipantB: Yeah. I mean, I've had patients come into the ER\u2014people who could've just gone to a clinic weeks ago\u2014but they waited until it was a crisis because they didn't have insurance and they didn't want the bill.\nParticipantA: Exactly. That's the thing. It ends up costing the system more in the long run, right?\nParticipantB: Totally. It's way more expensive to treat a stage four something than to just catch it early.\nParticipantA: See, that's what happened with my brother.\nParticipantB: Oh yeah?\nParticipantA: Yeah, he had a plan, but the deductibles were just... insane. He kept putting off a specialist visit for a year because he couldn't afford the co-pay and the deductible. By the time he went, it was a much bigger deal. He almost lost his leg.\nParticipantB: Wow. I'm sorry to hear that.\nParticipantA: Yeah. It just shaped how I feel about it. Like, why is health a privilege?\nParticipantB: Right. I actually had a similar thing happen to me a few years back. I was working a different job, not nursing yet, and I had a freak accident\u2014broke my collarbone and a few ribs.\nParticipantA: Ouch.\nParticipantB: Yeah. I remember sitting in the hospital bed just... staring at the ceiling, thinking about how I was going to pay for it. I was 25, I had nothing. I ended up with a bill that took me years to pay off. It's a weird feeling, knowing you're healthy enough to work but you're basically bankrupt because of one bad day.\nParticipantA: It's a nightmare. I mean, do you think the government could actually handle it, though? Like, without it becoming a total bureaucratic disaster?\nParticipantB: Honestly? I don't know. I mean, the DMV exists, so we know they can make things slow... but I'd rather have a slow system where I'm covered than no system at all.\nParticipantA: (Laughs) Fair point. I guess I worry about the quality of care dropping if everyone's on one plan, but then again, look at how some of these private insurers operate. They just deny everything anyway.\nParticipantB: Oh, man. I spend half my shift fighting with insurance companies on the phone just to get a patient a specific medication. It's exhausting.\nParticipantA: I can imagine.\nParticipantB: It really is.\nParticipantA: Well, it sounds like we're on the same page. It's a bit of a mess.\nParticipantB: Definitely.\nParticipantA: Well, I think that pretty much covers it for the prompt.\nParticipantB: Yeah, I think so too.\nParticipantA: Alright, it was good talking to you, Mark.\nParticipantB: You too, Jim. Take care.\nParticipantA: Thanks. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 855,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

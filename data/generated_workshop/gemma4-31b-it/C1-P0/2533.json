@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P0",
+  "architecture": "C1",
+  "prompt_level": "P0",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 929978451,
+  "conversation_no": 2533,
+  "topic": "Baseball",
+  "sb_prompt": "FIND OUT THE OTHER CALLER'S FAVORITE PRO BASEBALL TEAM AND WHERE IT'S HEADED THIS YEAR.  DO YOU AGREE WITH THE CALLER'S PREDICTION?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 34,
+    "education": "a college degree",
+    "occupation": "a car mechanic",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there, I'm Sarah. I think we were connected for a chat about sports?\nParticipantB: Yes, that's right! I'm Elena. Nice to meet you, Sarah.\nParticipantA: Nice to meet you too. So, are you a big sports fan?\nParticipantB: I am, though I'll admit I'm a bit more of a seasonal fan. How about you?\nParticipantA: Same here. I mostly follow baseball. I just love the atmosphere of the games.\nParticipantB: Me too. There's nothing like a ballpark in the summer. Do you follow a specific team?\nParticipantA: I do! I'm a huge fan of the Atlanta Braves. What about you?\nParticipantB: Oh, interesting! I actually root for the New York Yankees.\nParticipantA: The classic choice! You can't go wrong with the Yankees.\nParticipantB: True, though it comes with a lot of pressure for them to win every single year.\nParticipantA: I bet. So, looking at the current season, where do you think the Yankees are headed this year?\nParticipantB: Honestly, I think they're headed straight for the World Series. I feel like their lineup is stronger than it's been in years.\nParticipantA: You're feeling optimistic! Do you think they have the pitching to back up the hitting?\nParticipantB: I do. I think their rotation is stabilizing, and if they stay healthy, they're unstoppable.\nParticipantA: I see your point, but I'm not entirely sure I agree. I feel like the AL East is just too volatile this year.\nParticipantB: That's fair. It is a tough division. Do you think they'll crumble under the pressure?\nParticipantA: Not necessarily crumble, but maybe they'll hit a slump at the wrong time. I think the Braves have a better shot at the title this year.\nParticipantB: The Braves are always a powerhouse. What makes you think they're the ones to beat this time?\nParticipantA: I just feel like their chemistry is peak right now, and their young talent is really stepping up.\nParticipantB: I can't argue with that. The Braves have a very cohesive feel to them.\nParticipantA: Exactly. I'm predicting a Braves-Yankees World Series, actually.\nParticipantB: Now that's a prediction I can get behind! That would be an incredible matchup.\nParticipantA: Right? The atmosphere would be electric.\nParticipantB: Definitely. Do you think it would go to a full seven games?\nParticipantA: Oh, absolutely. I can't imagine a series between those two ending any sooner.\nParticipantB: I agree. It would be a battle of endurance.\nParticipantA: So, even though I disagree that the Yankees are a lock for the win, I'm glad we agree on the potential for a great series.\nParticipantB: Me too. It makes the season much more exciting when you have a rival to look forward to.\nParticipantA: Totally. I'll be keeping a close eye on your team's stats.\nParticipantB: And I'll be doing the same for the Braves.\nParticipantA: It's been great chatting with you, Elena.\nParticipantB: You too, Sarah! Enjoy the games.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 733,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+  "run": {
+    "run_id": "aef7a323d3c5e3573659859ad20c28ba787c3e84fc67b34cfc0acb253f1c6e56",
+    "identity": {
+      "condition": "C1-P0",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-11T20:43:47.586901+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

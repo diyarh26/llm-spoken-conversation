@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 466868650,
+  "conversation_no": 4048,
+  "topic": "Drug Testing",
+  "sb_prompt": "HOW DO YOU FEEL ABOUT THE PRACTICE OF SOME COMPANIES OR GOVERNMENT AGENCIES TESTING EMPLOYEES OR PROSPECTIVE EMPLOYEES FOR DRUGS?  IS RANDOM SPOT TESTING JUSTIFIED?  WHAT LIMITS SHOULD THERE BE?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 28,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 40,
+    "education": "a college degree",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hey, so... I think we're supposed to talk about drug testing?\nParticipantB: Right, yeah. I got the prompt. I'm Mike, by the way.\nParticipantA: I'm Leo. Nice to meet you.\nParticipantB: You too. So, uh... jumping right in, I guess. How do you feel about it? The whole company testing thing?\nParticipantA: Honestly? I'm not a fan.\nParticipantB: Really?\nParticipantA: Yeah. I just... I don't know. I've always felt like it's a bit much.\nParticipantB: A bit much? Like, in terms of privacy, or just the principle of it?\nParticipantA: Both, I guess. It just feels intrusive. I've worked in accounting for a few years now, and we don't do it, but I've had friends in other firms who had to do it just to get the job. Seems weird to me.\nParticipantB: See, I get the privacy part, but I kind of lean the other way. I teach high school, so I see a lot of the fallout from substance abuse. I actually had a close friend\u2014a colleague\u2014who really struggled with prescription pills for a while. It got to the point where he wasn't... well, he wasn't functioning.\nParticipantA: Right, but does testing actually stop that?\nParticipantB: Maybe not stop it, but it creates a boundary. Like, a reason to get help before things go totally sideways. I feel like in some jobs, it's just a safety thing.\nParticipantA: Sure, if you're driving a crane or something. But for an office job? I don't see the point.\nParticipantB: True, the \"office\" part is debatable. But what about random spot testing? You think that's over the line?\nParticipantA: Oh, definitely.\nParticipantB: Totally random?\nParticipantA: Yeah. It's just... it feels like a lack of trust from day one. Like, \"We think you're a junkie, so we're gonna check.\"\nParticipantB: I see that. I do. But I wonder if the \"fear\" of the random test is actually the deterrent. Like, if you know it could happen Tuesday morning, you're less likely to do something risky on Monday night.\nParticipantA: Maybe. I don't know. I just never liked the idea. I can't really put my finger on it, but it's always just felt wrong to me.\nParticipantB: Fair enough. Do you think there should be any limits then? Like, only if there's \"reasonable suspicion\"?\nParticipantA: Yeah, that sounds more fair. Like, if you're showing up late and nodding off at your desk, then sure, test me. But just because it's Tuesday? No.\nParticipantB: I can get behind that. Reasonable suspicion makes a lot of sense. I guess I just worry about the people who are really good at hiding it until it's too late.\nParticipantA: I guess.\nParticipantB: Yeah. It's a tough balance.\nParticipantA: It is.\nParticipantB: Well, I think I've got the gist of where you're coming from.\nParticipantA: Same here.\nParticipantB: Cool. I'll let you get back to your day then.\nParticipantA: Sounds good. Take care.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 778,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

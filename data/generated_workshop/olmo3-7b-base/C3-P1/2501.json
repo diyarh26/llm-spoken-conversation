@@ -1,0 +1,281 @@
+{
+  "condition": "C3-P1",
+  "architecture": "C3",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "allenai/Olmo-3-1025-7B",
+    "ParticipantB": "allenai/Olmo-3-1025-7B"
+  },
+  "conversation_no": 2501,
+  "topic": "Painting",
+  "sb_prompt": "HAVE YOU DONE ANY PAINTING PROJECTS RECENTLYY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 50,
+    "education": "some college",
+    "occupation": "a high-school teacher",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "What are you doing now?"
+    ],
+    [
+      "ParticipantB",
+      "Just chillin'."
+    ],
+    [
+      "ParticipantA",
+      "What about?"
+    ],
+    [
+      "ParticipantB",
+      "Nothing in particular."
+    ],
+    [
+      "ParticipantA",
+      "What are you interested in?"
+    ],
+    [
+      "ParticipantB",
+      "I'm not interested in anything."
+    ],
+    [
+      "ParticipantA",
+      "Why not?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know. I'm just not interested."
+    ],
+    [
+      "ParticipantA",
+      "OK, let me ask you something. Have you done any painting projects recently?"
+    ],
+    [
+      "ParticipantB",
+      "yea."
+    ],
+    [
+      "ParticipantA",
+      "When was the last one you did?"
+    ],
+    [
+      "ParticipantB",
+      "I don't remember."
+    ],
+    [
+      "ParticipantA",
+      "Was it your first one or one you've been doing for a while?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "How long was it?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "How did it go?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "Can you tell me?"
+    ],
+    [
+      "ParticipantB",
+      "No."
+    ],
+    [
+      "ParticipantA",
+      "Why not?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "Let me ask you. Have you ever taken painting lessons?"
+    ],
+    [
+      "ParticipantB",
+      "yea."
+    ],
+    [
+      "ParticipantA",
+      "When did you take the last one?"
+    ],
+    [
+      "ParticipantB",
+      "I don't remember."
+    ],
+    [
+      "ParticipantA",
+      "When were you a kid?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "When did you start taking lessons?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "How old were you then?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "How did you learn?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "What do you do now?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "What did you do when you first started?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ],
+    [
+      "ParticipantA",
+      "How did you feel about it?"
+    ],
+    [
+      "ParticipantB",
+      "I don't know."
+    ]
+  ],
+  "n_turns": 42,
+  "seed_turns": 2,
+  "ended_by": "turn_cap",
+  "multi_turn_emissions": 40,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 40
+  },
+  "conversation_seed": 1810376857,
+  "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+  "run": {
+    "run_id": "4699cae5eb3e7192bf6adf79de60b95e86ddb0bdf68bae5f743f406cef365b00",
+    "identity": {
+      "condition": "C3-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-1025-7B",
+          "revision": "a81bae42db3975be1671e27b9c9a56da1a9f980f"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "adapter": "plain-transcript-v1",
+        "adapter_sha256": "bced34baa8af8f92eff7550fab33f7e0e5b60ed4fe3ccac56ab3ef6d3634d78c"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": "cuda:0",
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "e921f1becf032ce9e32821d3370418875c9a9603",
+    "created_utc": "2026-12-17T19:08:25.912437+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

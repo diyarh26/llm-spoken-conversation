@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 715794841,
+  "conversation_no": 2485,
+  "topic": "Family Reunions",
+  "sb_prompt": "DISCUSS PLANNING A FAMILY REUNION.  DRAW ON YOUR EXPERIENCES AND THOSE OF THE OTHER CALLER FOR MAKING THE NEXT GET-TOGETHER SUCCESSFUL AND MEMORABLE.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 45,
+    "education": "a high-school education",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 35,
+    "education": "a college degree",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi! I'm... well, I don't think they gave us names, just the prompt. I guess I'm Participant A?\nParticipantB: Right. I'm B. So, uh, family reunions.\nParticipantA: (laughs) Jumping right in! I love it. I actually really enjoy planning these things. I think it's the only way to get everyone in one place without a fight breaking out.\nParticipantB: Really? I don't know. I always felt like the planning is where the fighting actually starts.\nParticipantA: Oh, for sure, there's always that one cousin who hates the location. But I feel like if you just take charge\u2014you know, be the boss of it\u2014it goes smoother. I usually handle the food side of things.\nParticipantB: See, that's the part that gets me. I'm a bus driver, so I'm used to schedules and routes, but family is... unpredictable.\nParticipantA: That's the fun part! I remember this one time, about five years ago, we tried to do a potluck at the city park. My aunt brought this huge batch of potato salad, but she forgot to keep it on ice. Half the family got a stomach bug by Sunday.\nParticipantB: Oh wow.\nParticipantA: Total disaster! But we still laugh about it now. That's why now I insist on a catered platter or something from a restaurant. Safety first.\nParticipantB: (sighs) I get that. My sister tried to organize a big one for our dad's 60th a few years back. She spent months on it. Everything was \"perfect\" on paper, but by the end of the first night, she was in tears because half the family wasn't talking to each other.\nParticipantA: Oh, no. Was it a specific argument?\nParticipantB: Just... old stuff. I think that's why I'm skeptical. You can plan the best menu and the best venue in the world, but you can't plan the mood.\nParticipantA: That's true, that's true. But don't you think getting together helps clear the air eventually? Like, you have to face it?\nParticipantB: Maybe. I just think smaller is better. Like, just the immediate family.\nParticipantA: I don't know, I'm a \"the more the merrier\" kind of person. I work a front desk, so I'm used to a lot of noise and people coming and going. I love the chaos of a big group.\nParticipantB: I can imagine. I spend my day with kids on a bus, so by the time I get home, I just want quiet.\nParticipantA: (laughs) Fair enough! So, if you had to do one\u2014like, if you were forced to\u2014what's one thing you'd do to make it actually \"successful\"?\nParticipantB: Honestly? A strict time limit. Like, a Sunday brunch. Everyone comes, eats, catches up for three hours, and then they leave before the old grudges come out.\nParticipantA: A brunch! I like that. Very classy. I'd probably add a game. Like a trivia contest about the grandparents. That keeps people focused on the past instead of arguing about the present.\nParticipantB: That's actually a pretty good idea. Keeps the focus off the drama.\nParticipantA: Right? See, we're planning it!\nParticipantB: (laughs) I guess we are.\nParticipantA: Well, I think I've got my ideas sorted for the next one.\nParticipantB: Me too. I think I'm good.\nParticipantA: It was nice chatting with you!\nParticipantB: You too. Bye.\nParticipantA: Bye!",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 834,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

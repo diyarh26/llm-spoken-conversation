@@ -1,0 +1,208 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, I guess we're supposed to talk about TV shows?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that\u2019s the deal. What shows do you like to watch?"
+    ],
+    [
+      "ParticipantA",
+      "Honestly? I don't really watch much. I mean, I'll put something on in the background while I'm eating, but I'm not a big \"TV person,\" if that makes sense. How about you?"
+    ],
+    [
+      "ParticipantB",
+      "Not really, but I used to like the old sitcoms\u2014like Seinfeld and The Big Bang Theory. Never really got into dramas or anything that serious, more just laughing with the family."
+    ],
+    [
+      "ParticipantA",
+      "Right, I get that. The light stuff. I can see why people like that, but I don't know... sitcoms always felt a little fake to me. Like, the laugh tracks and the way everything wraps up in twenty minutes. Just never really clicked."
+    ],
+    [
+      "ParticipantB",
+      "Totally understand. Sometimes I think people say they love them because it's easy\u2014no heavy thinking, just comfortable. But I get how you feel, too. Ever seen something weird I wouldn't expect, like some random documentary or anime?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, not really. I've seen a few documentaries here and there, but I'm not into the whole anime thing. Just never could get into it. You into that kind of stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Not really, but I did try watching one of my cousin\u2019s obsession, something about dinosaurs. It was actually pretty cool. What\u2019s the one show you're most curious about? Or is there one you used to watch a lot?"
+    ],
+    [
+      "ParticipantA",
+      "Hmm. I guess when I was younger, I watched a lot of those nature shows\u2014like Planet Earth and stuff. I don't know, I just liked seeing things that were actually real, you know? Not scripted. Not since then, really."
+    ],
+    [
+      "ParticipantB",
+      "That makes sense. I used to catch bits of The Discovery Channel when I had cable. Maybe we could just give each other recommendations sometime, instead of sitting through another hour of sitcoms. Would you ever try something like that?"
+    ],
+    [
+      "ParticipantA",
+      "I mean, sure. I'm not promising I'll actually watch it, but I wouldn't mind hearing what you'd suggest. Might be a change of pace."
+    ],
+    [
+      "ParticipantB",
+      "Alright, if you ever wanna rant or just see what people are into now, I\u2019d say try something like Stranger Things. It\u2019s not nature, but it\u2019s a whole different vibe. Or if you're into real stuff, maybe those BBC nature docs. You might surprise yourself."
+    ],
+    [
+      "ParticipantA",
+      "Stranger Things, huh? I've heard of it. Everyone seems to be talking about that one. I'll keep the BBC stuff in mind, though\u2014probably more my speed."
+    ],
+    [
+      "ParticipantB",
+      "Fair enough. If you ever change your mind, let me know what you start watching lately. I just might not get it, but I like hearing about what people pick."
+    ],
+    [
+      "ParticipantA",
+      "Will do. It was cool chatting with you, though."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, same to you. Good talk."
+    ],
+    [
+      "ParticipantA",
+      "Take care. Bye."
+    ],
+    [
+      "ParticipantB",
+      "Alright, bye. You too."
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1074942317,
+  "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+  "run": {
+    "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T21:27:36.498970+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

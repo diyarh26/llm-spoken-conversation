@@ -1,0 +1,204 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 4603,
+  "topic": "Universal Pblic Serv",
+  "sb_prompt": "SEE HOW THE OTHER CALLER FEELS ABOUT THE PROPOSAL THAT ALL YOUNG AMERICANS SHOULD SPEND A YEAR OR TWO DOING SOME KIND OF PUBLIC SERVICE",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "a college degree",
+    "occupation": "a grocery store manager",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a school bus driver",
+    "stance": 2,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about this idea of young people doing public service? For a year or two?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I mean, I\u2019ve heard about that before. Never really thought about doing it myself, though. What about you? Any thoughts on the idea?"
+    ],
+    [
+      "ParticipantA",
+      "Eh, I don't know. I'm not really sold on it. Just seems... I don't know, a bit much, maybe? I've always felt like it's something that should be a choice, not a requirement. What about you? You think it's a good move?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, I\u2019m a little ambivalent. I did volunteer stuff in high school\u2014helping at the food pantry, you know, just for fun. But a whole year? That\u2019s a big chunk of time, out of school. Feels like it might take away from figuring out what you want to do for your career. I guess it could be good for some people, though. Maybe makes you more interested in helping others. Have you ever done any real volunteer work?"
+    ],
+    [
+      "ParticipantA",
+      "Not really. I mean, I've helped out here and there, but nothing formal. I mostly just focused on getting through college and getting into the workforce, you know? Just trying to get my footing. I get what you're saying about the career thing\u2014it feels like a lot to ask someone to just... put their life on hold."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think you\u2019d be pretty tired at the end of it. There's some benefits, but I can see how it'd be tough on the everyday guy. Maybe it'd help you look back on yourself later, though? I wonder if it'd actually change people\u2019s perspectives. What would you do if you *did* have to do it?"
+    ],
+    [
+      "ParticipantA",
+      "(laughs) Man, I don't even know. Probably something with logistics or maybe... I don't know, something in a warehouse? I'm a manager at a grocery store now, so I'm used to the chaos of moving things around. But honestly, I think I'd just spend the whole time counting down the days until I could get back to my own life. Does that sound too cynical?"
+    ],
+    [
+      "ParticipantB",
+      "No, not really. I guess everyone has their own way of looking at it. Maybe you\u2019d be surprised what you\u2019d end up liking if you had to try something new. My cousin did a gap year and she said it made her appreciate the little things more. Still, I get why you'd be wary. Extra pressure, right?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. Extra pressure. And I mean, it's a nice sentiment, the \"appreciating the little things\" part, but... I don't know. I just think people are better off finding their own way. Forcing it usually doesn't turn out great, does it?"
+    ],
+    [
+      "ParticipantB",
+      "Not really, no. I think some people come out of it seeing the world differently, maybe. But for others it just feels like they\u2019re missing out on stuff they want to do. Hard to say what\u2019s best for everyone. Just seems like a lot to ask."
+    ],
+    [
+      "ParticipantA",
+      "Right. Exactly. I mean, who gets to decide what's \"best\" for everyone? Seems like a slippery slope to me."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that\u2019s a good point. People making big life decisions for other folks doesn\u2019t always go over well. I guess I\u2019d hope the right kind of service feels meaningful, not just something to check off. But I can see why you wouldn\u2019t want to do something you don\u2019t pick yourself."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. That's the heart of it, I think. Once it's a requirement, it just becomes a chore. And once it's a chore, the \"meaningful\" part usually goes right out the window."
+    ],
+    [
+      "ParticipantB",
+      "I can relate to that. I\u2019d probably just try to do the least annoying thing. (chuckles) But I guess it could open your eyes to what\u2019s out there, you know? Maybe you'd meet cool people or see the world differently. Still, I respect your point about it feeling like a burden."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. I mean, meeting people is great, but you can do that without the government telling you where to be for twelve months. It just... it doesn't sit right with me. But hey, it was interesting chatting with you about it."
+    ],
+    [
+      "ParticipantB",
+      "No worries, man. It\u2019s a valid stance. Thanks for the chat\u2014I guess we\u2019ve both got our own stuff to take care of."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, for sure. Take it easy."
+    ]
+  ],
+  "n_turns": 19,
+  "seed_turns": 2,
+  "ended_by": "closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1146817187,
+  "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+  "run": {
+    "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T21:27:36.498970+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

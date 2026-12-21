@@ -1,0 +1,200 @@
+{
+  "condition": "C2-P1",
+  "architecture": "C2",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_no": 3237,
+  "topic": "Houses",
+  "sb_prompt": "FIND OUT ABOUT THE OTHER CALLER'S HOME.  IS IT A TYPICAL HOME FOR THE AREA?  HOW DOES IT COMPARE TO YOUR HOME?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 34,
+    "education": "some college",
+    "occupation": "a truck driver",
+    "stance": 2,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "a restaurant server",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Um, hi. I'm not even sure if I have the right number, but I think we're supposed to... talk about our houses?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, yeah! I was wondering if I had the right person. I'm Sarah. I think we're both doing that study thing?"
+    ],
+    [
+      "ParticipantA",
+      "Right, the study. I'm Jen. Nice to meet you. So, uh, where are you calling from? Like, what part of town?"
+    ],
+    [
+      "ParticipantB",
+      "I'm over in the East End, near the old mill district. How about you?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, okay. I'm way out by the valley, near the highway interchange. I've got a little place there\u2014mostly just a rental, though. Do you own your spot or are you renting?"
+    ],
+    [
+      "ParticipantB",
+      "I'm renting. It's a small two-bedroom in one of those converted lofts. Pretty typical for the mill area, I guess, but it's... kind of a nightmare with the noise. Do you like your place?"
+    ],
+    [
+      "ParticipantA",
+      "It's alright. I mean, it's quiet, which is the main thing for me. I just... I don't know, I've never really liked the idea of renting long-term. I feel like you're just paying someone else's mortgage, you know? But it works for now. Is the noise just from the neighbors or like, the street?"
+    ],
+    [
+      "ParticipantB",
+      "A bit of both, honestly. The walls are thin, so I can hear my neighbor's TV, but it's mostly the trucks heading into the mill. It gets loud. I get what you mean about the mortgage thing, though. I've wanted to buy, but... I don't know, the market is just insane right now."
+    ],
+    [
+      "ParticipantA",
+      "Oh, believe me, I know about the trucks. I drive one for a living, so I'm usually the one making the noise, not hearing it. But yeah, the market is a joke. I actually tried to buy a small place a few years back, but the inspection came back with all these \"hidden\" issues the agent swore weren't a problem. It just made me kind of cynical about the whole process. Did you look at any places, or just give up because of the prices?"
+    ],
+    [
+      "ParticipantB",
+      "Oh man, I totally get that. I did look, but I had a similar thing happen where the place looked great on paper, but when I actually went inside, it smelled like... I don't even know, something damp? And the agent just kept insisting it was \"character.\" I eventually just stopped looking because it felt like a gamble I couldn't afford. Did you end up finding something else after that, or did you just stick with the rental?"
+    ],
+    [
+      "ParticipantA",
+      "Nah, I just stuck with the rental. I mean, I'm still open to it, but after that experience, I just sort of... I don't know, I started doubting if the \"dream\" of owning is even real for people like us. Like, is it actually a good investment or is it just a way to get stuck with someone else's plumbing problems?"
+    ],
+    [
+      "ParticipantB",
+      "Right? Exactly. I mean, I love the idea of having a place that's actually mine, where I can paint the walls whatever color I want, but then you look at the interest rates and the repairs... it feels like a trap sometimes. I'm kind of torn on it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, a trap is a good word for it. Like, you're \"free\" to paint the walls, but you're a slave to the bank for thirty years. I don't know. I guess it depends on if you actually like the house or if you're just doing it because that's what you're supposed to do."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, is it actually about the home, or is it just a status thing? I feel like I'm halfway there\u2014I want the stability, but I don't want the stress of it all."
+    ],
+    [
+      "ParticipantA",
+      "That's the thing, though. Stability is a nice word, but I've seen too many people get \"stable\" right into a foreclosure when something goes wrong. It just feels like a bit of a gamble."
+    ],
+    [
+      "ParticipantB",
+      "That's the scary part. Like, one bad month or a roof leak and suddenly you're underwater. It's a lot of pressure to put on one building."
+    ],
+    [
+      "ParticipantA",
+      "Totally. It's like we're told this is the only way to actually get ahead, but the more I look at it, the more it feels like a sales pitch."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, for sure. Like, a giant sales pitch. I don't know, I still kind of want it, but I think I've just lost the blind faith in it, you know?"
+    ],
+    [
+      "ParticipantA",
+      "I hear that. I think that's the only way to actually survive it\u2014just not believing the hype too much. Anyway, I should probably get going soon, I've got a long haul starting tomorrow."
+    ],
+    [
+      "ParticipantB",
+      "Oh, totally. I don't want to keep you. It was actually really nice talking to someone who gets it, though. Safe travels tomorrow!"
+    ],
+    [
+      "ParticipantA",
+      "Thanks, I appreciate that. Good luck with the noise in the loft! Take care."
+    ]
+  ],
+  "n_turns": 23,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2766694842,
+  "run_id": "d65c8602024b137f444c0954b03e75a47f36f59f50e80015ced8624849adfa07",
+  "run": {
+    "run_id": "d65c8602024b137f444c0954b03e75a47f36f59f50e80015ced8624849adfa07",
+    "identity": {
+      "condition": "C2-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T07:38:06.045446+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "condition": "C4-P3",
+  "architecture": "C4",
+  "prompt_level": "P3",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2546,
+  "topic": "Capital Punishment",
+  "sb_prompt": "COMPARE YOUR OPINIONS AND THOSE OF THE OTHER CALLER ON CAPITAL PUNISHMENT.  DO EITHER OF YOU THINK IT SHOULD BE RESTRICTED TO CERTAIN CRIMES OR CIRCUMSTANCES?  HOW DO THE POLICIES AND PRACTICES OF YOUR STATE FIT WITH YOUR OPINIONS?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 41,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 38,
+    "education": "some college",
+    "occupation": "a real estate agent",
+    "stance": 1,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to dive right into it? The whole death penalty thing?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I guess we are. Honestly, I kind of feel both ways about it. My dad always talked about how it\u2019s a deterrent for really bad crimes, but lately, I keep seeing stories about innocent people getting caught. What about you? Have you ever thought much about capital punishment?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get where you're coming from. I'm kind of in the same boat. Like, there's some stuff\u2014really sick stuff\u2014where you think, \"Yeah, that's the only way it's fair.\" But that part about innocent people... that's the part that keeps me up. I actually had a cousin who got caught up in a legal mess years back, almost went down for something he didn't do. It really changed how I look at the system. Not that he was facing the needle, but you know... it just shows how wrong things can go. You live in a state that still does it?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I live in Texas. It's around here a lot of people are pretty much against it, but when it comes to the worst offenses, there\u2019s still a long list of folks who think it\u2019s necessary. I mean, when you see what\u2019s out there, you wonder\u2014does it do more good than it does bad? Do you think it should only be for the absolute worst?"
+    ],
+    [
+      "ParticipantA",
+      "Texas, huh? Man, I know they don't mess around down there. And yeah, I mean, if it's gonna happen at all, it's gotta be for the absolute worst of the worst. Like, mass killings or something truly heinous. But I don't know... once you start drawing that line, who's the one deciding where it goes? That's where it gets dicey for me. Do you think there's actually a crime bad enough to justify it, or is the risk of a mistake just too high?"
+    ],
+    [
+      "ParticipantB",
+      "I think the risk is just too high. Even if you set the line super clear, you know, I\u2019ve read about people getting the sentence reversed after 20 years, sometimes more. The system isn\u2019t perfect. Plus, haven\u2019t we got better ways to keep people from doing those terrible things in the first place? It feels like we\u2019re punishing the idea, you know? Just\u2026 not sure it\u2019s worth it."
+    ],
+    [
+      "ParticipantA",
+      "Right. Exactly. I mean, you can't exactly take it back once it's done. That's the thing. Life without parole is still a hell of a punishment, right? Just lock 'em up and throw away the key. You don't have to risk killing someone who shouldn't have been there in the first place."
+    ],
+    [
+      "ParticipantB",
+      "You make a good point. My mom used to talk about that a lot. She worked in corrections for a time, and she said it\u2019s a heavy weight to carry. She doesn't think it's worth it at all, not even for the worst cases. What about the victims\u2019 families though? Do you think it gives them closure or just more grief?"
+    ],
+    [
+      "ParticipantA",
+      "That's the tough part. I mean, I can see why a family would want it\u2014wanting that kind of justice when you've lost everything. But I wonder if it actually helps. Like, does it really fill the hole, or does it just keep the wound open for years while you're fighting appeals and waiting for a date? I'm not sure there's a right answer there."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think you\u2019re right\u2014there\u2019s no easy answer. I've read some people say it\u2019s about the worst crimes, and others say it never feels fair. I still lean that way, but I guess I can understand why some folks feel like a lifetime of misery is worse than a quick end. It\u2019s messy either way."
+    ],
+    [
+      "ParticipantA",
+      "It really is. Just messy. I guess that's why they're having us talk about it, huh? 'Cause there isn't some simple fix."
+    ],
+    [
+      "ParticipantB",
+      "Guess not. I think the more we talk, the more we see how complicated it is. Maybe it\u2019s just one of those things we keep debating and can never really agree on."
+    ],
+    [
+      "ParticipantA",
+      "Probably. I mean, we're just two strangers on a phone and we can't even settle it in twenty minutes, right? It's a heavy topic."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it is. Thanks for talking about it with me. Maybe we\u2019ll both think a little differently now."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, for sure. It was good chatting with you. Take care."
+    ],
+    [
+      "ParticipantB",
+      "Thanks, you too. You. Good chatting. Bye."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1988944346,
+  "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+  "run": {
+    "run_id": "e1488c0eeb65e30ca5ce7de6194945e0033d2911a521f384c54e297d061b6e7e",
+    "identity": {
+      "condition": "C4-P3",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T21:27:36.498970+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

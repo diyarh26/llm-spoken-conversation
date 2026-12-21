@@ -1,0 +1,200 @@
+{
+  "condition": "C4-P2",
+  "architecture": "C4",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 2897,
+  "topic": "Job Benefits",
+  "sb_prompt": "WHAT DO YOU CONSIDER THE MOST IMPORTANT BENEFITS BESIDES SALARY IN A JOB WITH A LARGE ORGANIZATION?  HOW SATISFIED ARE YOU WITH THE CURRENT BENEFITS OF YOUR JOB?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "an accountant",
+    "stance": 1,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 50,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 0,
+    "anchor": 2
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're the ones supposed to talk about job benefits? I'm not really sure how this works, but yeah. I'm an accountant, so I see the numbers side of it a lot. What about you? What do you do?"
+    ],
+    [
+      "ParticipantB",
+      "I work in a big office, just an administrative assistant. I mostly answer phones and help with scheduling. But honestly, I think benefits are way more important than the paycheck sometimes, you know what I mean? Like, health insurance and stuff keep you going. What do you think is most important, then?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I get that. I mean, health insurance is huge. Especially if something actually goes wrong, you don't want to be staring at a bill you can't pay. For me, I think... uh, flexibility is the big one. Like, being able to work from home or just not having to be in a cubicle for eight hours straight. I'm kind of mixed on it, though. Like, the remote work stuff is great, but then it feels like you're always on the clock, you know? Like the office never really closes. Do you get much flexibility in your role?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, not really. Most days I'm just sitting at the desk, same time every day. But, I did get some paid time off last year, which I used for a vacation. Not a lot of perks, but that was nice. What kind of flexibility have you had?"
+    ],
+    [
+      "ParticipantA",
+      "Well, uh... I've got a hybrid setup now, so I'm home a couple days a week. Which is great, mostly. But I actually had a weird experience a few years back. I had a family emergency\u2014my dad got really sick\u2014and I had to take a bunch of time off. My company at the time had this \"flexible\" policy, but it felt like they were counting every single minute I was away. Like, they'd say \"you're flexible\" but then they'd guilt-trip you for not answering emails at 9 PM. It just felt... fake, I guess. So now I'm kind of skeptical when a company brags about \"work-life balance.\" Do you feel like your place is honest about that kind of stuff?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I think so. Our benefits are clear. They tell you what's covered, and if you ask, someone actually explains it, not just gives you a pamphlet. Though, sometimes it's awkward. I mean, you never really know what you're getting until you see the actual plan. I wish they made it sound more exciting. What about retirement or things like that?"
+    ],
+    [
+      "ParticipantA",
+      "Right, the pamphlets are the worst. Just a bunch of corporate speak. As for retirement... I mean, I've got a 401k and the company matches a bit, which is fine, I guess. It's a good safety net. But honestly, it feels so far away, you know? Like, it's hard to get excited about money I can't touch for another thirty years. Do you have a plan like that, or do you feel like it's just... not a priority right now?"
+    ],
+    [
+      "ParticipantB",
+      "No, not really. I just pay in and forget about it. I\u2019m more focused on paying the bills and saving for other stuff. Like, a vacation or a car or something to actually make life easier. Not just growing a number in a bank. But, I guess, you gotta think about the long haul. I wish people talked more about the future stuff instead of the perks. How about vacation days? Are you getting any?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, I totally get that. Like, I'd rather have a nice trip now than a slightly bigger pile of money when I'm sixty. As for vacation... uh, I get three weeks a year. But, man, it's hard to actually take them. Especially during tax season, it's like... forget about it. My boss will technically say \"yes,\" but then you get these \"urgent\" calls while you're trying to relax. It kind of defeats the purpose, right? Do you find it easy to actually unplug when you take your time off?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds exhausting. I know what you mean. I can finally disconnect, but the work stuff follows you home. Like, you never really leave. I used to love when I had more days off. Now it\u2019s kind of a luxury. I try to actually do it, but it\u2019s hard to say no. At least you have three weeks, that\u2019s better than nothing."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, true. I guess I can't complain too much since I have them. It's just... I don't know, it feels like the \"benefit\" is only a benefit if you actually get to use it without feeling guilty. But yeah, three weeks is decent. I think I'm just a bit burnt out. Maybe I just need to actually turn my phone off for a week."
+    ],
+    [
+      "ParticipantB",
+      "Huh. That's relatable. Maybe you could use more days off. I know sometimes people think you're supposed to \"make the most\" of the time. But yeah, three weeks is a start."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. I think I just need to actually do it. Anyway, uh... I guess that's kind of it for the benefits talk? It was actually kind of nice to just vent about it to someone who gets it."
+    ],
+    [
+      "ParticipantB",
+      "Well, I guess it makes it better for the chat. Not so much for the real life. But good to talk about it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, for sure. Well, it was nice meeting you. Take care."
+    ],
+    [
+      "ParticipantB",
+      "You too. Thanks for the chat. Goodbye."
+    ]
+  ],
+  "n_turns": 18,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 1639605594,
+  "run_id": "b92282481b02bf906c9b8ccd250932e13e410ed327518779df4b5aaacf2b656f",
+  "run": {
+    "run_id": "b92282481b02bf906c9b8ccd250932e13e410ed327518779df4b5aaacf2b656f",
+    "identity": {
+      "condition": "C4-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T18:03:16.532002+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "condition": "C3-P2",
+  "architecture": "C3",
+  "prompt_level": "P2",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "google/gemma-4-31B-it"
+  },
+  "conversation_no": 2227,
+  "topic": "Tv Programs",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER'S FAVORITE TV SHOWS ARE AND WHY.  ARE YOUR INTERESTS SIMILAR OR DIFFERENT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 22,
+    "education": "a college degree",
+    "occupation": "a factory supervisor",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 16,
+    "education": "a high-school education",
+    "occupation": "a factory supervisor",
+    "stance": 1,
+    "anchor": 0
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about TV shows? I'm not really a huge TV person, honestly, but I'll play along. What about you? You got any favorites?"
+    ],
+    [
+      "ParticipantB",
+      "Me neither, really. I mean, I don't have a ton of time for it since I'm working as a supervisor at the plant, but... I don't know, I guess I like some of those reality competition things? Like, the ones where people are trying to build stuff or survive in the woods. I don't know, just something to turn my brain off after a long shift. What about you? Like, if you *had* to pick something you actually liked?"
+    ],
+    [
+      "ParticipantA",
+      "No way, you're a plant supervisor too? Small world. I actually do the same thing. \n\nAnd uh... I don't know. If I have to pick... maybe some of those old crime procedurals? Like Law & Order or something. I don't know, I guess it's just easy to watch. But honestly, I've always felt like most of that stuff is just... I don't know, kind of a waste of time? Like it's all just fake. But yeah, I get the \"turning your brain off\" part. My days are pretty loud, so silence is usually my favorite program."
+    ],
+    [
+      "ParticipantB",
+      "Wait, really? You're a supervisor too? That's wild. \n\nAnd yeah, I totally get that. The \"fake\" part is what gets me with the reality stuff. Like, I love the building shows, but then you realize half the drama is just edited in to make it look like people are fighting. It's kind of annoying. I actually had this happen\u2014well, not on TV, but at my job\u2014where management tried to make it look like we were doing one thing for the inspectors when we were actually doing another. It just felt... I don't know, slimy? So now when I see that kind of thing on a show, I can't even enjoy it. I'm just like, \"Yeah, they're lying to us."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, exactly. That's pretty much it. Once you see how the sausage is made, you can't really go back to just... enjoying it, I guess. It's like you're watching the strings on a puppet. I've felt that way about most TV for a few years now. It just feels like a performance. But man, I hear you on the management stuff. The \"slimy\" part is the worst. It's like they think you're stupid or something."
+    ],
+    [
+      "ParticipantB",
+      "Right? Like, \"Oh, they'll just believe this.\" It's just... frustrating. \n\nBut, I don't know, some of it's okay. Like, if it's just a silly show where everyone knows it's fake, I can deal with it. But when they try to act like it's *real*... that's where I can't do it. Do you ever watch any of those documentaries? Or are those too \"performative\" for you too?"
+    ],
+    [
+      "ParticipantA",
+      "I mean, I've tried. But honestly? Yeah, I think a lot of them are the same thing. Especially the ones on the big networks. They have a specific angle they want to push, and they just... edit everything to fit that narrative. It's like they're telling you what to think instead of just showing you what's there. I don't know, I just stopped trusting them a while back. Do you actually find any that feel... I don't know, honest?"
+    ],
+    [
+      "ParticipantB",
+      "Hmm. I don't know if \"honest\" is the right word, but maybe the really old ones? Like, the ones that are just... a guy talking about nature or something. No music pumping in the background to tell you how to feel, just like, \"here is a bird.\" I don't know. I guess I just prefer things that don't try so hard to sell me something. Do you think there's *anything* on TV that isn't just... a sales pitch or a performance?"
+    ],
+    [
+      "ParticipantA",
+      "I don't know. Maybe the news? But even then, it's all about the ratings and the clicks now. It's like everything's a product. I think... I don't know, maybe just some random local broadcast? But even that's a stretch. I'm not sure there's anything left that isn't trying to steer you in some direction. It's kind of depressing if you think about it too much."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, it really is. Kind of a bummer. I think that's why I stick to the building stuff, even if it's fake. Like, at least the bridge they built is actually a bridge, you know? Even if the people arguing over it are just acting. \n\nBut... honestly, I think I'm just tired. I've had a long day. Maybe that's why I'm thinking about it this way."
+    ],
+    [
+      "ParticipantA",
+      "I hear you. Trust me, I get it. Those shifts just... they drain you. I think I'm kind of in the same boat. I'm probably just beat. Anyway, it was cool talking to you\u2014especially meeting another supervisor who actually gets the \"fake\" thing. You should probably get some rest."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, for sure. It was really nice talking to you too. I'm glad I didn't have to do this with someone who just... I don't know, loves every single thing on TV. Take it easy, okay? Bye."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, for sure. Glad we were on the same page. Take it easy. Bye."
+    ]
+  ],
+  "n_turns": 15,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3562008770,
+  "run_id": "3e672bd51ea7c7954033da84e246d8310798f562b491f4ce360d5fec666453e5",
+  "run": {
+    "run_id": "3e672bd51ea7c7954033da84e246d8310798f562b491f4ce360d5fec666453e5",
+    "identity": {
+      "condition": "C3-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-13T21:45:21.469804+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

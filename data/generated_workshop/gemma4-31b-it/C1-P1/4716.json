@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1045149720,
+  "conversation_no": 4716,
+  "topic": "Gun Control",
+  "sb_prompt": "DISCUSS GUN CONTROL.  WHERE DO YOU AND THE OTHER CALLER STAND ON A SCALE FROM 1 TO 10",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 33,
+    "education": "some college",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: I'm guessing you're the person I'm supposed to talk to about the gun control thing?\nParticipantB: Yeah, I think so. I'm Mark.\nParticipantA: I'm Sarah. Nice to meet you, I guess.\nParticipantB: Nice to meet you too. So, uh... this is kind of a weird way to start a conversation.\nParticipantA: Right? Just jump right into the deep end. \nParticipantB: Exactly. Do you want to go first? Like, where do you land on the scale?\nParticipantA: Me? Oh, I'm a solid 9. Definitely want way more restrictions.\nParticipantB: Oh, wow. Okay.\nParticipantA: Why the \"wow\"?\nParticipantB: Nothing, just... I don't know. I'm probably more like a 4. Maybe a 5.\nParticipantA: Only a 5? You're pretty middle-of-the-road then.\nParticipantB: I guess. I just feel like the laws we have are... I don't know, they don't always do what people think they're doing.\nParticipantA: I get that, but like, it's just common sense, right? Too many guns, too many accidents.\nParticipantB: I mean, sure, but...\nParticipantA: I've just always felt this way. Like, since my early twenties. I can't even really explain it, it's just a gut feeling that we've gone way too far with it.\nParticipantB: You can't really say why?\nParticipantA: Not specifically. I just look at the news and I'm like, \"This is insane.\" It's just a wrongness to me.\nParticipantB: I get that. I really do. But I have a cousin\u2014he's a bit of a country guy\u2014and he's had a few run-ins with people trespassing on his property. He's always told me that the laws are mostly just hurdles for the people who actually follow them.\nParticipantA: See, I think that's the argument people always use to avoid actual change.\nParticipantB: Maybe. But it's hard to ignore when someone you know is actually dealing with it.\nParticipantA: I mean, I'm an electrician, I go into all sorts of houses. I've seen guns just lying around on coffee tables while kids are running around. That's the part that gets me.\nParticipantB: That is definitely sketchy.\nParticipantA: It's terrifying.\nParticipantB: Yeah. I agree with you on the safety stuff. I just... I don't know if a 9 is the way to go. Like, total bans or whatever.\nParticipantA: I didn't say total ban, just... tighter. Way tighter.\nParticipantB: Right. It's just a slippery slope, I guess.\nParticipantA: I hear that a lot. I still think the risk of not doing anything is way higher.\nParticipantB: Fair enough.\nParticipantA: You think you'll ever move up to a 6 or 7?\nParticipantB: Maybe. I don't know. I think I just need to see a plan that actually works first.\nParticipantA: Well, we're probably not gonna solve it on one phone call.\nParticipantB: (laughs) Probably not.\nParticipantA: Anyway, it was cool talking to you, Mark.\nParticipantB: You too, Sarah.\nParticipantA: Take it easy.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 798,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 731242892,
+  "conversation_no": 2452,
+  "topic": "Middle East",
+  "sb_prompt": "FIND OUT WHAT THE OTHER CALLER THINKS ABOUT CURRENT US POLICY IN THE MIDDLE EAST. SHOULD US POLICY BE CHANGED OR NOT?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 31,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 2,
+    "anchor": 0
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hey, so... I think we're supposed to talk about the Middle East?\nParticipantB: Yeah, that's what the prompt said. I'm Mike.\nParticipantA: I'm Sarah. Nice to meet you.\nParticipantB: You too. So, uh... kind of a big topic to jump into.\nParticipantA: Right? I mean, I'll just go first. I think we need to get out. Like, totally.\nParticipantB: Oh, really? Just like that?\nParticipantA: Yeah. I've felt that way for, I don't know, five or six years now. I can't really point to one specific thing, but it just feels wrong to be so involved over there.\nParticipantB: I get that. I do, but... I don't know. I'm a bit skeptical that just leaving fixes anything.\nParticipantA: Why's that?\nParticipantB: Well, I actually spent a few months in Jordan a while back. Just doing some contract framing work for a project. And I saw how things were on the ground\u2014like, the stability was so fragile. I remember thinking that if the US just vanished, the power vacuum would be a nightmare.\nParticipantA: I mean, is it really stable now?\nParticipantB: Maybe not. But it's... managed?\nParticipantA: I don't know. I just look at it and think, we're just poking a hornet's nest. Every time we \"help,\" it feels like we're just making it worse. I can't explain the logic of it perfectly, but my gut just says we're out of our depth.\nParticipantB: Fair enough. I guess I just worry about the people there. Like, if we pull the plug, who actually wins?\nParticipantA: Probably the people who were already there before we showed up.\nParticipantB: (laughs) I wish it were that simple.\nParticipantA: Is it not?\nParticipantB: I think it is, in a way. I just... I don't know. I'm not an expert. I just build stuff.\nParticipantA: Same. I fix cars. I spend my day looking at engines, not maps. But I still feel it. Like, we're just trying to fit a square peg in a round hole.\nParticipantB: Yeah, I can appreciate that. I do that with old houses all the time.\nParticipantA: Exactly. You just eventually realize the peg isn't gonna fit and you stop forcing it.\nParticipantB: (pause) Yeah. I see your point. I still have my doubts, but I get where you're coming from.\nParticipantA: Well, I think we've basically answered the prompt.\nParticipantB: (laughs) Yeah, I think so.\nParticipantA: It was nice talking to you, Mike.\nParticipantB: You too, Sarah. Take it easy.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 666,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

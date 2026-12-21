@@ -1,0 +1,184 @@
+{
+  "condition": "C2-P1",
+  "architecture": "C2",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_no": 2993,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "Hi, I'm... well, the person who was supposed to call you. I think we're both doing that exercise about the cars?"
+    ],
+    [
+      "ParticipantB",
+      "Oh, right. Yeah, that's me. I'm the guy. I was wondering if I had the right number for a second."
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) Yeah, you've got the right person. I'm glad it's working. So, uh... I guess we just dive in? Like, what are you thinking for your next car?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, let's do it. Honestly, I've been looking at trucks, probably another F-150 or maybe a Silverado. I need something for work, obviously, but... I don't know. I'm kind of torn on the newer ones. Some of the tech is great, but other parts of it just feel like too much. What about you?"
+    ],
+    [
+      "ParticipantA",
+      "See, I'm kind of the same way. I'm thinking a crossover, maybe a RAV4, because I need the space, but the new screens and all the \"smart\" features... I don't know. Some of it's handy, but some of it just feels unnecessary. I actually decided a few years back that I'm over the fancy gadgets, though I can't really put my finger on why. I just don't trust them."
+    ],
+    [
+      "ParticipantB",
+      "I get that. Totally. Like, the backup cameras are great, but when they start putting the actual climate controls inside a touch screen? I hate it. My brother-in-law actually had a newer model where the infotainment system just... died. Completely bricked. He was fighting with the dealership for months to get it fixed, and he couldn't even use his defrost in the middle of winter. After watching him deal with that, I'm not so sure about all the bells and whistles."
+    ],
+    [
+      "ParticipantA",
+      "Oh wow, no defrost? In the winter? That's actually a nightmare. See, that's exactly what I mean. Like, I'm fine with a GPS or something, but the basic stuff should just... work. It's like they're over-engineering things that were perfectly fine for thirty years."
+    ],
+    [
+      "ParticipantB",
+      "Exactly. Like, give me a knob I can turn without looking at a screen while I'm driving. It's just safer. You think you'll stick with a crossover then, or are you thinking about something smaller?"
+    ],
+    [
+      "ParticipantA",
+      "I think I'll stick with the crossover. I've got a lot of stuff to haul, and I just can't go back to a sedan. But I'll probably spend an hour in the dealership just poking at the dashboard to see if I can actually find the buttons before I commit."
+    ],
+    [
+      "ParticipantB",
+      "(Laughs) I hear you. I'll be doing the same thing. I'm actually thinking about looking for something slightly used\u2014maybe a couple of years old\u2014just so I know the bugs have been worked out. You thinking new or used?"
+    ],
+    [
+      "ParticipantA",
+      "Probably used. I don't think I have the patience to be the guinea pig for whatever new system they're trying out this year. Plus, the depreciation on the new ones is just... it's crazy."
+    ],
+    [
+      "ParticipantB",
+      "Oh, for sure. It's a waste of money. I mean, you basically lose a few thousand the second you drive it off the lot. No thanks."
+    ],
+    [
+      "ParticipantA",
+      "Right? It's just wild. I guess we're pretty much on the same page then. Not too much fancy stuff, and definitely something that's already been on the road for a bit."
+    ],
+    [
+      "ParticipantB",
+      "Yeah, sounds like we are. I think we're looking for the same kind of middle ground. Anyway, it was good talking to you."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, it was good talking to you too. Good luck with the truck search!"
+    ],
+    [
+      "ParticipantB",
+      "Thanks, I appreciate it. Good luck with the RAV4! Take care."
+    ],
+    [
+      "ParticipantA",
+      "Thanks! You too. Bye now."
+    ]
+  ],
+  "n_turns": 19,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 421263095,
+  "run_id": "d65c8602024b137f444c0954b03e75a47f36f59f50e80015ced8624849adfa07",
+  "run": {
+    "run_id": "d65c8602024b137f444c0954b03e75a47f36f59f50e80015ced8624849adfa07",
+    "identity": {
+      "condition": "C2-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T07:38:06.045446+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 163059365,
+  "conversation_no": 3508,
+  "topic": "Recycling",
+  "sb_prompt": "WHAT IS BEING DONE IN YOUR COMMUNITY OR AREA ABOUT RECYCLING WASTE MATERIALS?  DO YOU THINK MORE SHOULD BE DONE?  DO YOU HAVE ANY IDEAS ON HOW TO ENCOURAGE MORE RECYCLING OR ON WHAT OTHER MATERIALS SHOULD BE INCLUDED?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 45,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 38,
+    "education": "a college degree",
+    "occupation": "a carpenter",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there, I'm Sarah. I think we were both signed up for this... the conversation about recycling?\nParticipantB: Oh, right. Yeah. I'm Jen. Nice to meet you.\nParticipantA: Nice to meet you too. So, uh, do you want to just dive in? Like, what's the deal with recycling where you live?\nParticipantB: Honestly? It's a bit of a mess. We have the curbside bins, but I feel like half the stuff just ends up in the same landfill anyway.\nParticipantA: Really? I mean, I get the cynicism, but where I am, they've actually stepped it up. They started this new composting program for all organic waste, and it's been a game changer.\nParticipantB: Composting is great if you have a backyard, but... I don't know. I have a cousin who worked for the waste management plant for a few years, and he used to tell me that so much of the plastic we sort just gets tossed because it's contaminated. It felt like a bit of a performance, you know?\nParticipantA: See, that's the thing. My sister-in-law actually runs a non-profit focused on sustainable urban planning, and she's always saying the same thing about the \"performance\" aspect. But her take is that the only way to fix the contamination is better education, not just giving up on the system.\nParticipantB: I guess. I just wonder if we're focusing on the wrong thing. Like, why are we obsessing over the bottle when the packaging is the problem?\nParticipantA: Exactly! That's where I'm at. I think we need to push for more laws on the production side. Like, banning certain plastics entirely.\nParticipantB: True.\nParticipantA: Do you think people would actually go for that? Like, if things got a bit more expensive or less convenient?\nParticipantB: Probably not. People want it easy. I think if you want more recycling, you have to make it effortless, or people just won't do it.\nParticipantA: I agree, but I also think there's a psychological shift that needs to happen. I've started trying to source reclaimed wood for my projects\u2014I do carpentry\u2014and it's just so much more satisfying than buying new stuff from a big box store.\nParticipantB: Oh, you're a carpenter? No way, I'm a carpenter too.\nParticipantA: No kidding! Small world.\nParticipantB: Right? Though, to be honest, that's why I'm a bit skeptical about some of the \"green\" materials. Some of the recycled composites they try to sell us are just... they're not as durable.\nParticipantA: I've noticed that with some of the cheaper stuff. But I feel like the tech is catching up.\nParticipantB: Maybe. I just think we've been sold a bit of a fairy tale about where the plastic goes.\nParticipantA: Fair enough. I still think we have to try something, though. I'd love to see more construction waste being mandated for recycling. Like, old drywall and studs.\nParticipantB: Now that, I could get behind. That's just common sense.\nParticipantA: Right? It's just a waste to throw it all in a skip.\nParticipantB: Totally.\nParticipantA: Well, I feel like we've pretty much covered the prompt.\nParticipantB: Yeah, I think so.\nParticipantA: It was nice chatting with you, Jen.\nParticipantB: You too, Sarah. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 809,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

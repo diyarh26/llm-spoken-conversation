@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3845294658,
+  "conversation_no": 2993,
+  "topic": "Buying A Car",
+  "sb_prompt": "WHAT KIND OF CAR DO YOU THINK YOU MIGHT BUY NEXT?  WHAT SORTS OF THINGS WILL ENTER INTO YOUR DECISION?  SEE IF YOUR REQUIREMENTS AND THE OTHER CALLER'S REQUIREMENTS ARE SIMILAR.",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 47,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 35,
+    "education": "some college",
+    "occupation": "a carpenter",
+    "stance": 1,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there. I think we're supposed to talk about... let's see... buying a car?\nParticipantB: Right. Yeah. I got the prompt.\nParticipantA: Okay. Well, I'll go first if you want. I'm thinking about something smaller. Maybe a hybrid.\nParticipantB: A hybrid, huh?\nParticipantA: Yeah. I mean, I've had a mid-sized sedan for a decade. I just don't need the space anymore.\nParticipantB: Makes sense. I'm actually looking at the opposite. Probably a truck.\nParticipantA: A truck?\nParticipantB: Yeah, something with a decent bed. I do carpentry, so I'm tired of hauling everything in a cramped SUV.\nParticipantA: That makes sense for your work. I guess for me, it's more about the gas and... I don't know, the environment, I guess.\nParticipantB: See, that's where I get stuck. I like the idea of the electric stuff, but I don't know.\nParticipantA: Why not?\nParticipantB: I don't know. Just feels... I don't know, a bit flimsy? Or maybe just not ready for primetime.\nParticipantA: I get that. I actually felt the same way about hybrids years ago. I just decided they weren't for me back then.\nParticipantB: Really?\nParticipantA: Yeah. I can't even tell you why exactly. I just had this feeling that it wasn't the right move. But now... I don't know, I've changed my mind.\nParticipantB: I get that. My brother-in-law went all in on a full electric thing a few years back. He loved it for six months, then he spent half his weekends stressing about where to charge it on trips.\nParticipantA: Oh, wow.\nParticipantB: Yeah. It just made me cautious. Like, the tech is cool, but is it practical?\nParticipantA: Exactly. That's the part that doesn't sit right with me either. The reliability. I work at a bank, so I'm a bit of a creature of habit. I just want something that starts every morning.\nParticipantB: Totally. \nParticipantA: So, are you looking at a specific brand?\nParticipantB: Probably a Ford or maybe a Chevy. Something I can get parts for easily.\nParticipantA: Smart. I'm looking at Toyota. They seem to hold their value.\nParticipantB: They do.\nParticipantA: I guess we're both looking for reliability, just in different sizes.\nParticipantB: Guess so.\nParticipantA: Well, it was nice chatting with you.\nParticipantB: You too. Good luck with the car search.\nParticipantA: Thanks. You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 636,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 3283093310,
+  "conversation_no": 2557,
+  "topic": "Recycling",
+  "sb_prompt": "WHAT IS BEING DONE IN YOUR COMMUNITY OR AREA ABOUT RECYCLING WASTE MATERIALS?  DO YOU THINK MORE SHOULD BE DONE?  DO YOU HAVE ANY IDEAS ON HOW TO ENCOURAGE MORE RECYCLING OR ON WHAT OTHER MATERIALS SHOULD BE INCLUDED?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 55,
+    "education": "a high-school education",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 46,
+    "education": "some college",
+    "occupation": "a car mechanic",
+    "stance": 0,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi, I'm... well, the program gave me your number. I'm calling to talk about the recycling thing?\nParticipantB: Right, yeah. I got the same prompt. I'm Sarah.\nParticipantA: I'm Linda. Nice to meet you, I guess.\nParticipantB: Nice to meet you too. So, uh, where you from?\nParticipantA: Just outside of Scranton. You?\nParticipantB: Ohio. Just outside Columbus.\nParticipantA: Oh, okay. So, do you guys actually do much for recycling out there?\nParticipantB: I mean, we have the curbside bins, but honestly? It feels like half of it just goes to the landfill anyway. I've read a few things about how the market for plastic just crashed. It's kind of a mess.\nParticipantA: See, that's what gets me. Like, I do it, I rinse out my jars and everything, but then I hear it's all just trash.\nParticipantB: Exactly. It's frustrating. I'm a mechanic, so I see the industrial side of it too\u2014oil, tires, metal. We're great with metal because there's money in it, but the rest? Who knows.\nParticipantA: Metal's easy. My brother-in-law actually ran a scrap yard for years before he retired. He always told me that if it doesn't make a profit, the city doesn't really care about it.\nParticipantB: He's probably right. That's the reality of it.\nParticipantA: I don't know. I still feel like we should do it. Like, I don't like the idea of just piling it all up in a hole in the ground. But then I think about the time I spend scrubbing a peanut butter jar and I'm like... is this even worth it?\nParticipantB: I get that. I actually think we should be way more aggressive. Like, mandatory composting for everything. I started a bin in my backyard and it's a game changer.\nParticipantA: Composting... I don't know. I tried it once, but the smell... and the bugs. I couldn't do it.\nParticipantB: You gotta get the mix right! If you have enough brown stuff, it doesn't smell.\nParticipantA: Maybe. I just don't have the patience for it.\nParticipantB: Fair enough. What about the city? Do they do anything where you live?\nParticipantA: Not much. We have one center you can drive to, but it's way out of the way. Most people just throw everything in the regular trash because it's easier.\nParticipantB: That's the problem. It's too hard. If you make it a chore, people won't do it. I always say, the city should just give everyone a third bin for organics and just pick it up.\nParticipantA: I guess that would help. I just wonder if the government actually knows where it goes.\nParticipantB: Probably not. They just want it out of sight.\nParticipantA: Yeah. That sounds about right.\nParticipantB: Do you think there's anything else that should be recycled? Like, stuff that's not on the list?\nParticipantA: I don't know. Maybe those plastic bags? I hate that you can't put them in the bin. I have a whole drawer full of them at home because I don't want to throw them away, but I don't know where else to put them.\nParticipantB: Oh, man, I have a hoard of those too. It's ridiculous. I think we should just ban the bags entirely. Make everyone use cloth.\nParticipantA: I agree with that. Though some people really like the bags.\nParticipantB: They're just lazy, honestly.\nParticipantA: (Laughs) Well, maybe.\nParticipantB: Anyway, I think I've rambled enough.\nParticipantA: Me too. It was nice talking to you, Sarah.\nParticipantB: You too, Linda. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 917,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

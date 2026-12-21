@@ -1,0 +1,208 @@
+{
+  "condition": "C4-P1",
+  "architecture": "C4",
+  "prompt_level": "P1",
+  "models": {
+    "ParticipantA": "google/gemma-4-31B-it",
+    "ParticipantB": "allenai/Olmo-3-7B-Instruct"
+  },
+  "conversation_no": 3439,
+  "topic": "Credit Card Use",
+  "sb_prompt": "PLEASE DISCUSS CREDIT CARDS.  FIND OUT HOW THE OTHER CALLER MAKES USE OF CREDIT CARDS.  HOW DO THEY COMPARE TO YOUR OWN?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 51,
+    "education": "some college",
+    "occupation": "an insurance adjuster",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 26,
+    "education": "a college degree",
+    "occupation": "an office receptionist",
+    "stance": 1,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh... I guess we're supposed to talk about credit cards?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that\u2019s the deal. Tell me, how do you use a credit card?"
+    ],
+    [
+      "ParticipantA",
+      "I don't know, a bit of everything, I guess. Gas, groceries... the usual. I generally try to pay the balance off every month, but I'm not one of those people who obsesses over the points or the rewards stuff. You know, the \"hacking\" the system thing. Doesn't really sit right with me. How about you?"
+    ],
+    [
+      "ParticipantB",
+      "Honestly, I just use mine for everything\u2014restaurants, shopping online, even some bills. I never go over my limit, but I do carry a balance sometimes if I get busy. I don\u2019t chase rewards or anything like that. I just see it as a tool, not a game."
+    ],
+    [
+      "ParticipantA",
+      "Fair enough. Carrying a balance... I don't know, I can't really do that. Once I hit a certain point with interest, it just feels wrong, you know? Like I'm paying for something I already used months ago. I just can't get behind it. Does the interest ever bother you, or is it just part of the cost of doing business?"
+    ],
+    [
+      "ParticipantB",
+      "It does bother me a bit, actually. I try to keep it under control but sometimes the interest adds up and I wish there was a better way. I think about it, especially when I have to make payments. It's not easy when you're stuck paying for stuff you don't have the money for right now. How do you feel about credit cards in general?"
+    ],
+    [
+      "ParticipantA",
+      "I guess... mixed. I mean, it's convenient. I'm an insurance adjuster, so I see the paperwork side of things\u2014how it helps people get through a crisis or a big repair. That part makes sense. But the rest of it? The whole idea of spending money you haven't earned yet... I don't know. I decided years ago I wasn't going to let it run my life. I can't really put my finger on why, it's just a gut feeling. Does that make sense?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that sounds like a real decision. Some people say it\u2019s about building credit for the future, but I get where you\u2019re coming from. I just use mine for needs and keep an eye on the numbers. No fancy spending for points, for sure. So, do most of your friends or family use credit cards or see them as a necessity like you do with insurance?"
+    ],
+    [
+      "ParticipantA",
+      "Pretty much everyone I know uses them. My wife's got a couple, and most of my buddies are the same way. It's just how things are now, right? Like, you can't even rent a car or book a hotel room half the time without one. So I use 'em, but I still have that... I don't know, that hesitation. I guess I'm just an old-fashioned guy in some ways. Do you feel like you'd be lost without yours, or could you go back to just cash and checks?"
+    ],
+    [
+      "ParticipantB",
+      "No, I don\u2019t think I\u2019d ever go back to just cash or checks. You\u2019d have to carry a ton of cash to get anywhere, and paying with checks feels so slow. It\u2019s not about being lost, I guess, more like practical, but also a little scary. The more you rely on them, the more they start to feel like more debt, even if it's good debt at the time. Do you ever worry it turns into bad stuff?"
+    ],
+    [
+      "ParticipantA",
+      "Yeah, definitely. I think that's where the hesitation comes from. I've seen too many people get in over their heads\u2014especially in my line of work, you see the fallout when things go sideways. It starts with one big purchase or a bad month, and then suddenly you're just treading water. It's a slippery slope. I just... I've always felt like once you start relying on that \"extra\" money, you've already lost the battle. You ever feel like you're just one bad month away from it getting messy?"
+    ],
+    [
+      "ParticipantB",
+      "All the time. That\u2019s why I keep things low. If something unexpected comes up, I\u2019d rather pay cash if I can. But I know some people don\u2019t have that option. I guess I admire anyone who can keep their finances in check, but I guess it\u2019s easier said than done."
+    ],
+    [
+      "ParticipantA",
+      "It really is. Easier said than done. I think we're both just trying to keep our heads above water in a way. It's funny... we're total strangers and here we are talking about our bank accounts. Guess that's the prompt for us, huh?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, I know, it\u2019s weird talking about it like we\u2019re experts! But it\u2019s not something people think about until it actually affects them."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. Until the bill comes or the limit hits, it's all just numbers on a screen. Well, it's been... interesting talking to you. I think we've pretty much covered it."
+    ],
+    [
+      "ParticipantB",
+      "Me too. Thanks for sharing. Sounds like we\u2019re on the same page, even if we don\u2019t say it the same way. Good chat."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, for sure. Take care."
+    ],
+    [
+      "ParticipantB",
+      "You too. Talk soon."
+    ]
+  ],
+  "n_turns": 20,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 3939650314,
+  "run_id": "c462f28a758861a31b9832268574b8e61868db125e5a3d1068106a3f45c4096f",
+  "run": {
+    "run_id": "c462f28a758861a31b9832268574b8e61868db125e5a3d1068106a3f45c4096f",
+    "identity": {
+      "condition": "C4-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "allenai/Olmo-3-7B-Instruct",
+          "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40,
+        "speaker_precision": {
+          "ParticipantA": {
+            "quantization": "nf4",
+            "compute_dtype": "float16",
+            "nonquantized_dtype": "float16"
+          },
+          "ParticipantB": {
+            "quantization": "nf4",
+            "compute_dtype": "bfloat16",
+            "nonquantized_dtype": "bfloat16"
+          }
+        },
+        "model_process_isolation": "one process per physical GPU"
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": "cuda:0",
+        "b": "cuda:1"
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-20T15:54:32.912644+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        },
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

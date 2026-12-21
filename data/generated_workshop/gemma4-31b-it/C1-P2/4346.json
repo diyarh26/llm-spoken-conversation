@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 661704010,
+  "conversation_no": 4346,
+  "topic": "Public Education",
+  "sb_prompt": "DISCUSS WITH THE OTHER CALLER WHETHER THERE IS SOMETHING SERIOUSLY WRONG WITH OUR PUBLIC SCHOOL SYSTEMS TODAYY",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 29,
+    "education": "a high-school education",
+    "occupation": "a plumber",
+    "stance": 1,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 29,
+    "education": "some college",
+    "occupation": "a bank teller",
+    "stance": 2,
+    "anchor": 2
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi. So, uh, I think we're supposed to talk about the schools? Public education?\nParticipantB: Right. Yeah. I got the prompt.\nParticipantA: Cool. Um. I don't know. Do you think there's something seriously wrong with it?\nParticipantB: I mean... yeah. I think so.\nParticipantA: Yeah?\nParticipantB: I don't know. It's hard to put a finger on it. I just kind of felt like it was off since I was a kid. Like, something wasn't quite right with how they did things.\nParticipantA: I get that. I mean, I have mixed feelings. Like, some of it was fine. I liked my teachers, mostly. But then there's other stuff.\nParticipantB: Like what?\nParticipantA: I don't know. Just the way it felt. Like you're just... in a box, you know? I just decided a long time ago that it wasn't really working for me. I can't even tell you why exactly, it just felt wrong.\nParticipantB: Yeah. Exactly. It's like a gut feeling. I did some college, but even then, it felt like the public school part before it just didn't... it didn't prepare me for anything.\nParticipantA: See, that's the thing. I'm a plumber. And honestly? I didn't need half the stuff they were hammering into us. But then there's things I wish I'd actually learned.\nParticipantB: Right.\nParticipantA: Like, I don't know. Basic stuff.\nParticipantB: Yeah. I work at a bank, so I deal with numbers all day, and I feel like the way they taught math was just... memorizing things. Not actually understanding why it works.\nParticipantA: Uh-huh.\nParticipantB: Do you think it's like, a new thing? Or has it always been like that?\nParticipantA: Probably always. I just... I don't know. I think some parts of it are okay. Like, the kids get to be together, and that's good. But the rest of it? I'm not so sure.\nParticipantB: Yeah. I'm kind of skeptical about the whole system. Like, I've felt that way for years. I can't really point to one specific thing that broke, but it just feels broken.\nParticipantA: Yeah. I'm the same way. I just made up my mind about it back in the day and never really changed it.\nParticipantB: It's weird.\nParticipantA: Yeah. It is.\nParticipantB: Well. I guess that's it, then.\nParticipantA: Yeah. Pretty much.\nParticipantB: Alright. Nice talking to you.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 644,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

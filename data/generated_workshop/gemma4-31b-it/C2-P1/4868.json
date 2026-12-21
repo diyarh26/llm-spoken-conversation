@@ -1,0 +1,200 @@
+{
+  "condition": "C2-P1",
+  "architecture": "C2",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_no": 4868,
+  "topic": "Family Finance",
+  "sb_prompt": "DOES YOUR FAMILY KEEP A MONTHLY BUDGETCAN YOU GIVE A GENERAL DESCRIPTION OF YOUR PROCEDURES",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 55,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 2
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 56,
+    "education": "some college",
+    "occupation": "a farmer",
+    "stance": 2,
+    "anchor": 1
+  },
+  "turns": [
+    [
+      "ParticipantA",
+      "Hello!"
+    ],
+    [
+      "ParticipantB",
+      "Hello!"
+    ],
+    [
+      "ParticipantA",
+      "So, uh, I'm not sure if you got the same instructions I did, but I think we're supposed to talk about family budgeting?"
+    ],
+    [
+      "ParticipantB",
+      "Yeah, that's what they told me. I'm... well, I'm not entirely sure how to start. Do you?"
+    ],
+    [
+      "ParticipantA",
+      "(Laughs) No, not really. I guess we could just... I don't know, start with whether we actually do it? For me, not really. Not in any formal way. How about you?"
+    ],
+    [
+      "ParticipantB",
+      "Same here. I mean, I keep track of the big stuff for the farm, obviously, but for the house? Not really. I just kind of... look at the balance before I buy something."
+    ],
+    [
+      "ParticipantA",
+      "Yeah, that's how I do it too. I mean, I've tried the whole spreadsheet thing\u2014or the apps\u2014but it never really sticks. I just don't see the point, honestly."
+    ],
+    [
+      "ParticipantB",
+      "Right. It just feels like a lot of busy work, you know? Like you're just counting pennies that are already gone."
+    ],
+    [
+      "ParticipantA",
+      "Exactly. It's like... I don't know, it just always felt like a waste of time to me. I tried it once or twice years ago, but it never clicked. Just didn't seem right."
+    ],
+    [
+      "ParticipantB",
+      "I get that. I actually had a cousin who was obsessed with it\u2014had every single cent mapped out in a ledger\u2014and it just ended up causing all this stress and fighting in their house. Like, they were more worried about the numbers on the page than actually living."
+    ],
+    [
+      "ParticipantA",
+      "See, that's exactly it. It just turns into a chore. Like, why spend your weekend auditing your own life?"
+    ],
+    [
+      "ParticipantB",
+      "Exactly. And it's never as simple as the apps make it look, either. Something always comes up\u2014a fence breaks or the car needs a part\u2014and then the whole budget is just... wrong."
+    ],
+    [
+      "ParticipantA",
+      "Right. It's too rigid. Life doesn't happen in a neat little column."
+    ],
+    [
+      "ParticipantB",
+      "(Laughs) That's the truth. It's just... I don't know, I've always felt like as long as the bills are paid and there's something left over, it's fine. You ever feel like people just push it because they want to feel in control?"
+    ],
+    [
+      "ParticipantA",
+      "Oh, absolutely. I think it's a control thing. Like they're trying to convince themselves they've got everything figured out, but you can't actually plan for everything."
+    ],
+    [
+      "ParticipantB",
+      "Totally. It\u2019s a bit of an illusion, really. Like you're pretending you can predict the future."
+    ],
+    [
+      "ParticipantA",
+      "Right. Exactly. I mean, I've just always felt that way, for some reason. Like, I can't even tell you why, but it just never sat right with me."
+    ],
+    [
+      "ParticipantB",
+      "I know what you mean. It's just a gut feeling, I guess. Once you see how it wears people down, you just don't want any part of it."
+    ],
+    [
+      "ParticipantA",
+      "Yeah. I think we're probably just better off just... winging it, as long as the lights stay on."
+    ],
+    [
+      "ParticipantB",
+      "(Laughs) Yeah, exactly. As long as the lights stay on, we're doing alright."
+    ],
+    [
+      "ParticipantA",
+      "Well, I think that pretty much sums it up. Guess we've both reached the same conclusion."
+    ],
+    [
+      "ParticipantB",
+      "Yeah. I'd say so. Well, it was nice chatting with you!"
+    ],
+    [
+      "ParticipantA",
+      "You too! Take care now."
+    ]
+  ],
+  "n_turns": 23,
+  "seed_turns": 2,
+  "ended_by": "mutual_closing",
+  "multi_turn_emissions": 0,
+  "decoding": {
+    "max_new_tokens": 512,
+    "min_new_tokens": 2,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "stop_at_sentence": false,
+    "max_turns": 40
+  },
+  "quality_counters": {
+    "hit_token_cap": 0,
+    "multi_turn_emissions": 0
+  },
+  "conversation_seed": 2653339298,
+  "run_id": "d65c8602024b137f444c0954b03e75a47f36f59f50e80015ced8624849adfa07",
+  "run": {
+    "run_id": "d65c8602024b137f444c0954b03e75a47f36f59f50e80015ced8624849adfa07",
+    "identity": {
+      "condition": "C2-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        },
+        "ParticipantB": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 512,
+        "min_new_tokens": 2,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0,
+        "stop_at_sentence": false,
+        "max_turns": 40
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T07:38:06.045446+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

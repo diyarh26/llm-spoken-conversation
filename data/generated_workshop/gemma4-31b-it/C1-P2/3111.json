@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P2",
+  "architecture": "C1",
+  "prompt_level": "P2",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1890752002,
+  "conversation_no": 3111,
+  "topic": "Crime",
+  "sb_prompt": "DISCUSS CRIME IN AMERICAN CITIES TODAY.  WHAT ARE YOUR CONCERNS AND THE CONCERNS OF THE OTHER CALLER?  WHAT STEPS CAN BE TAKEN TO REDUCE CRIME?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "man",
+    "age": 45,
+    "education": "a college degree",
+    "occupation": "an electrician",
+    "stance": 0,
+    "anchor": 1
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "man",
+    "age": 31,
+    "education": "a college degree",
+    "occupation": "a bank teller",
+    "stance": 1,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hey, so, uh, I guess we're the two people talking about crime today?\nParticipantB: Yeah, I think so.\nParticipantA: Cool. I'm... uh... I'm from over in Ohio. You?\nParticipantB: I'm in Pennsylvania. \nParticipantA: Oh, nice. Close enough. So, uh, I don't know, where do you want to start? I mean, crime in cities... it's a big topic.\nParticipantB: Right. Yeah. I guess... I don't know. I feel like it's a bit of a mixed bag. Like, you see the news and it looks like everything is falling apart, but then you go to some neighborhoods and it's totally fine.\nParticipantA: See, I disagree a bit there. I think it's gotten way worse. I do electrical work, so I'm in and out of a lot of different city centers, and man... the brazenness of it now? It's wild. You see people just taking stuff in broad daylight.\nParticipantB: I mean, I get that. I work at a bank, so I see the fallout of it\u2014fraud, theft\u2014but I also feel like some of it is exaggerated for the cameras.\nParticipantA: Maybe some. But I had a brother-in-law who was a cop in Philly for twenty years. He told me before he retired that the culture just shifted. Like, the respect for the law is just... gone. He used to say they stopped making arrests for certain things because the courts wouldn't even touch them.\nParticipantB: See, that's where I struggle with it. Like, I agree that the crime is bad, but then I think about the people doing it. I have a cousin who got caught up in some stuff a few years ago\u2014not violent, just... desperation stuff. And the system just kind of chewed him up. It didn't help him, it just made him a criminal.\nParticipantA: Right, but you can't let people just do whatever they want because they're desperate. You gotta have a line. If you don't have a line, the city just decays.\nParticipantB: Yeah, I know. I just... I don't know if more police is the answer. I mean, I'm fine with them being there, but does it actually stop the root of it?\nParticipantA: I think it does, to an extent. You need a presence. When I'm working a job in a bad area, I feel a lot better if I see a patrol car around the corner. It keeps people honest. I think we need to get back to, you know, basic accountability.\nParticipantB: Maybe. I just feel like it's a toss-up. Like, on one hand, I want to feel safe walking to my car at night, but on the other hand, I don't want the city to feel like a police state.\nParticipantA: Well, it's not a police state to just... I don't know, actually prosecute people when they steal a car?\nParticipantB: (Laughs) Yeah, fair point.\nParticipantA: I really think it's about the courts. The police do the work, then the DA just lets them walk. My brother-in-law used to get so pissed about that. He'd spend eight hours on a case and the guy would be out by noon the next day.\nParticipantB: I've heard that. I think that's the part I agree with you on. The consistency isn't there.\nParticipantA: Exactly. So, what do you think would actually work? Besides just... I don't know, hoping for the best?\nParticipantB: I don't know. Maybe more of the social stuff? Like, I don't know, mental health programs? I think a lot of the \"crazy\" crime in cities is just people having breakdowns and no one to help them.\nParticipantA: I mean, sure, that helps. But you still need the stick, not just the carrot. You need people to know that if they cross the line, there's a consequence.\nParticipantB: Yeah. I guess. It's just hard to find the balance.\nParticipantA: It is. It really is.\nParticipantB: Yeah.\nParticipantA: Well... I think that's pretty much the gist of it.\nParticipantB: Yeah, I think so too.\nParticipantA: Alright then. Nice talking to you.\nParticipantB: You too. Bye.\nParticipantA: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 1007,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+  "run": {
+    "run_id": "752e8b8e3957e8b4809c0ccc09fc28fe6e9ccfe17d19cc7341bffcf4bb7234b2",
+    "identity": {
+      "condition": "C1-P2",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b03055c1bf2d91e00260c90df33618ecdf1a10e9c8c8d570218b5900788a0ff8"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T10:27:19.717163+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}

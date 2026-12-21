@@ -1,0 +1,92 @@
+{
+  "condition": "C1-P1",
+  "architecture": "C1",
+  "prompt_level": "P1",
+  "model": "google/gemma-4-31B-it",
+  "conversation_seed": 1448313558,
+  "conversation_no": 3883,
+  "topic": "Clothing And Dress",
+  "sb_prompt": "THE TOPIC IS CLOTHING.  PLEASE FIND OUT HOW THE OTHER CALLER TYPICALLY DRESSES FOR WORK.  HOW MUCH VARIATION IS THERE FROM DAY TO DAY?  HOW MUCH VARIATION IS THERE FROM SEASON TO SEASON?",
+  "persona_a": {
+    "label": "ParticipantA",
+    "gender": "woman",
+    "age": 30,
+    "education": "some college",
+    "occupation": "a factory supervisor",
+    "stance": 0,
+    "anchor": 0
+  },
+  "persona_b": {
+    "label": "ParticipantB",
+    "gender": "woman",
+    "age": 57,
+    "education": "some college",
+    "occupation": "a dental hygienist",
+    "stance": 2,
+    "anchor": 1
+  },
+  "raw_output": "ParticipantA: Hello!\nParticipantB: Hello!\nParticipantA: Hi there. I think we're supposed to talk about... clothing?\nParticipantB: Right. Yes. Clothing and dress. \nParticipantA: Haha, kind of a random thing to call a stranger about, huh?\nParticipantB: It really is. I'm not sure who came up with this.\nParticipantA: Probably some sociology student. Anyway, I'm Sarah.\nParticipantB: Nice to meet you, Sarah. I'm Diane.\nParticipantA: Nice to meet you too. So, uh, the prompt said we should start with what we wear for work. I'll go first since I'm the one who brought it up. I'm a factory supervisor, so it's pretty much uniforms for me. Steel-toed boots, heavy pants, and a high-vis vest.\nParticipantB: Oh, wow. That sounds... practical.\nParticipantA: It is! Though I'm always fighting with the laundry because of the grease. What about you?\nParticipantB: Well, I'm a dental hygienist. So, scrubs. Mostly.\nParticipantA: Scrubs are the best.\nParticipantB: They really are. I just throw on a different color\u2014usually light blue or grey\u2014and I'm set.\nParticipantA: Do you have much variation? Like, day to day?\nParticipantB: Not really. I mean, I might change the color of the scrub top, but it's the same silhouette every single day. What about you? Do you ever get to wear, like, \"normal\" clothes?\nParticipantA: Not really during the shift. I might wear a different t-shirt under the vest, but that's about it. But I love the *idea* of dressing up. I'm a big believer that how you dress changes how you feel. Like, if I put on a real dress for a wedding or something, I actually feel more confident. Like a different version of myself.\nParticipantB: Really?\nParticipantA: Yeah! I actually had this thing happen a few years ago\u2014I went to a professional networking event and I wore this tailored blazer I'd saved up for. I swear, people treated me totally differently than they do at the plant. It was wild how much a piece of fabric changes people's perceptions.\nParticipantB: I don't know... I've always felt like that's a bit of a myth.\nParticipantA: Oh, really?\nParticipantB: Yeah. My sister is a corporate lawyer. She spends a fortune on these high-end suits, and she always says the clothes are just a costume. Like, she's still the same person, and the people she deals with are still the same people. I think we put too much weight on the \"look\" of things.\nParticipantA: I get that, but I think there's a psychological side to it for the person wearing it.\nParticipantB: Maybe. I just think it's a lot of stress for something that doesn't actually change the outcome of your day.\nParticipantA: Fair enough. What about seasons? Do you change up your work gear for winter?\nParticipantB: Just a cardigan over the scrubs. The office is always freezing.\nParticipantA: Same here. I just layer up. I wear thermal leggings under my work pants in January or I'd freeze solid.\nParticipantB: (Laughs) I can imagine.\nParticipantA: Yeah. It's not exactly high fashion.\nParticipantB: No, I don't think we're winning any awards here.\nParticipantA: (Laughs) Definitely not. Well, I think that pretty much covers the prompt.\nParticipantB: I think so too.\nParticipantA: It was nice chatting with you, Diane.\nParticipantB: You too, Sarah. Take care.\nParticipantA: You too. Bye.\nParticipantB: Bye.",
+  "seed_turns": 2,
+  "hit_token_cap": false,
+  "n_new_tokens": 850,
+  "decoding": {
+    "max_new_tokens": 4096,
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "no_repeat_ngram_size": 0
+  },
+  "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+  "run": {
+    "run_id": "4f7d80bb588ed417f3aee171fd1552b8a86b88fd533627895681447eecae8ac6",
+    "identity": {
+      "condition": "C1-P1",
+      "models": {
+        "ParticipantA": {
+          "name": "google/gemma-4-31B-it",
+          "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+        }
+      },
+      "precision": "nf4",
+      "thinking": "off",
+      "sampling_defaults": {
+        "top_k": 0,
+        "min_p": 0.0,
+        "do_sample": true
+      },
+      "seed": 20261115,
+      "decoding": {
+        "max_new_tokens": 4096,
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.0,
+        "no_repeat_ngram_size": 0
+      },
+      "source_sha256": "fe67030a4d9bb237a2f0315bf0ceb707e331281e63b973f3fdf0b599fada8d59",
+      "packages": {
+        "torch": "2.12.0+cu126",
+        "transformers": "5.12.1",
+        "accelerate": "1.14.0",
+        "bitsandbytes": "0.46.1",
+        "huggingface-hub": "1.33.0"
+      },
+      "devices": {
+        "single": null,
+        "a": null,
+        "b": null
+      },
+      "input_sha256": "b6c743a7e596a438c9fbe6c2bc36815249bf9fa7f99f3468c7a7daa17af1a18f"
+    },
+    "git_commit": "6793f6cdcb6c7aac1fbe545053f7c519bc8141ce",
+    "created_utc": "2026-12-12T06:04:47.107627+00:00",
+    "hardware": {
+      "cuda": "12.6",
+      "gpus": [
+        {
+          "name": "NVIDIA A40",
+          "total_memory": 47699722240
+        }
+      ]
+    }
+  }
+}
